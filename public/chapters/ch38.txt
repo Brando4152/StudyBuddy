@@ -1,0 +1,1543 @@
+Transport Operations
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+EMS Operations
+
+Knowledge of operational roles and responsibilities to ensure patient, public, and personnel safety.
+
+Principles of Safely Operating a Ground Ambulance
+
+Risks and responsibilities of emergency response (pp 1437–1453)
+Risks and responsibilities of transport (pp 1440–1453)
+
+Air Medical
+
+Safe air medical operations (pp 1453–1458)
+Criteria for utilizing air medical response (pp 1453–1454)
+
+Medicine
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely ill patient.
+
+Infectious Diseases
+
+Awareness of
+
+How to decontaminate equipment after treating a patient (pp 1442–1443)
+How to decontaminate the ambulance and equipment after treating a patient (pp 1442–1443)
+
+KNOWLEDGE OBJECTIVES
+
+List the nine phases of an ambulance call; include examples of key tasks EMTs perform during each phase. (pp 1426–1443)
+Name the medical equipment carried on an ambulance; include examples of supplies that are included in each main category of the ambulance equipment checklist. (p 1428)
+Name the safety and operations equipment carried on an ambulance; include examples of how each item might be used by EMTs in an emergency. (pp 1433–1434)
+Discuss the importance of performing regular vehicle inspections; include the specific parts of an ambulance that should be inspected daily. (p 1435)
+List the minimum dispatch information required by EMS to respond to an emergency call. (p 1436)
+Describe some high-risk situations and hazards during both pretransport and transport that may affect the safety of the ambulance and its passengers. (pp 1436–1441, 1443–1453)
+Discuss the specific considerations required to ensure scene safety; include personal safety, patient safety, and traffic control. (pp 1437–1440)
+Describe the key elements that must be included in the written patient care report upon patient delivery to the hospital. (p 1441)
+Summarize the tasks EMTs must complete in the postrun phase. (pp 1442–1443)
+Define the terms cleaning, disinfection, high-level disinfection, and sterilization. (p 1442)
+Discuss the guidelines for safely and defensively driving an ambulance. (pp 1443–1445)
+Identify key steps EMTs should take to improve safety while en route to the scene, the hospital, and the station. (pp 1443–1453)
+List the three factors that dictate the use of lights and siren to the scene and to the hospital; include the risk-versus-benefit factors regarding their use. (pp 1450–1451)
+Describe the specific, limited privileges that are provided to emergency vehicle operators by most state laws and regulations. (p 1450)
+Explain the additional risks and special considerations posed by the use of police escorts, and the hazards and special considerations posed by crossing intersections. (pp 1451–1452)
+Describe the capabilities, protocols, and methods for accessing air ambulances. (pp 1453–1457)
+Describe key scene safety considerations when preparing for helicopter emergency medical services, such as a helicopter medevac, including establishing a landing zone, securing loose objects, reducing onsite hazards, and approaching the aircraft. (pp 1455–1458)
+
+SKILLS OBJECTIVES
+
+Demonstrate how to perform a daily inspection of an ambulance. (pp 1435–1436)
+Demonstrate how to present a verbal report that would be given to receiving personnel at the hospital upon patient transfer. (p 1441)
+Demonstrate how to write a written report that includes all pertinent patient information following patient transfer to the hospital. (p 1441)
+Demonstrate how to clean and disinfect the ambulance and equipment during the postrun phase. (pp 1442–1443)
+
+Emergency Vehicle Design
+
+An ambulance is a vehicle that is used for treating and transporting patients who need emergency medical care. The first use of motor-powered ambulances occurred in the late 1800s. For many decades after that, a hearse was the vehicle typically used as an ambulance. While a hearse had enough room for someone to lie down, it left little room for supplies or medical attendants.
+
+Currently, ambulance designs are based on NFPA 1917, Standard for Automotive Ambulances, and, in large part, on suggestions from the ambulance industry and from EMS personnel (FIGURE 38-2). One of the most significant developments in ambulance design has been the emphasis on creating the safest environment possible in the driver’s compartment and the patient compartment. Another development is the use of first-responder vehicles (FIGURE 38-3), which respond initially to the scene with personnel and equipment to treat the sick and injured.
+
+FIGURE 38-2 Ambulances are crash tested by manufacturers while being designed.
+
+Courtesy of AEV. Used with permission.
+
+FIGURE 38-3 First responders, such as firefighters (A) and law enforcement personnel (B), are often the first to arrive at a scene.
+
+A, B: © Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+YOU are the Provider
+
+You are completing your morning vehicle checkoff. This is your first shift at your new station following successful completion of your new hire orientation, which included your mandatory emergency vehicle operator course. At 0800 hours, you are dispatched to 1800 Main Road for an “assault.” It is a cold, rainy morning, and there is heavy traffic in front of your station. You pull the ambulance out of the bay. Your partner informs you that the scene of the call is only a few miles away from your station.
+
+What attributes should an emergency vehicle operator possess?
+What factors should you consider before responding to the scene?
+
+The modern ambulance is a vehicle for emergency medical care that has the following features:
+
+A driver’s compartment
+A patient compartment that can accommodate two EMTs and at least one patient in a supine position (Additional patients may be seated on a bench seat or swivel seat with appropriate safety restraints.)
+Equipment and supplies to provide emergency medical care at the scene and during transport, to safeguard personnel and patients from hazardous conditions, and to carry out light extrication procedures
+Two-way radio communication so ambulance personnel can speak with the dispatcher, the hospital, public safety authorities, and online medical control
+Design and construction that ensure maximum safety, efficiency, and comfort
+
+Each state establishes its own standards for licensing or certifying ambulance operators. Many agencies now use the federal specifications (NFPA 1917) that cover the three types of basic ambulance designs (FIGURE 38-4 and TABLE 38-1).
+
+FIGURE 38-4 A. The conventional, truck cab-chassis has a modular ambulance body that can be transferred to a newer chassis (type I). B. The standard van ambulance has a forward-control integral cab body (type II). C. The specialty van ambulance has a cab that is mounted on a cut-away van chassis (type III).
+
+A: © Jones & Bartlett Learning; B: Courtesy of Captain David Jackson, Saginaw Township Fire Department; C: © Kevin Norris/ShutterStock.
+
+TABLE 38-1 Basic Ambulance Designs
+
+Type I
+
+	
+
+Conventional, truck cab-chassis with a modular ambulance body that can be transferred to a newer chassis as needed
+
+
+Type II
+
+	
+
+Standard van, forward-control integral cab-body ambulance
+
+
+Type III
+
+	
+
+Specialty van cab with a modular ambulance body that is mounted on a cut-away van chassis
+
+
+© Jones & Bartlett Learning.
+
+The six-pointed Star of Life emblem (FIGURE 38-5) identifies vehicles as ambulances. It is often affixed to the sides, rear, and roof of the ambulance. Local or state regulatory authorities determine what emblems may be displayed on the side of a prehospital care ambulance. FIGURE 38-6 illustrates some of the required features of a licensed or certified ambulance.
+
+FIGURE 38-5 The Star of Life.
+
+Courtesy of National Highway Traffic Safety Administration.
+
+FIGURE 38-6 Warning lights and public address systems are necessary on licensed or certified ambulances.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Phases of an Ambulance Call
+
+An ambulance call has nine phases: preparation, dispatch, en route, arrival at scene, transfer of patient to ambulance, en route to receiving facility (transport), at receiving facility (delivery), en route to station, and postrun, as shown in TABLE 38-2. These nine phases address the vehicle and its crew and their roles when responding to a medical emergency. The details of patient care are not included in these nine phases.
+
+TABLE 38-2 Phases of an Ambulance Call
+
+Preparation for the call
+Dispatch
+En route
+Arrival at scene
+Transfer of the patient to the ambulance
+En route to the receiving facility (transport)
+At the receiving facility (delivery)
+En route to the station
+Postrun
+
+
+© Jones & Bartlett Learning.
+
+The Preparation Phase
+
+During the preparation phase, you will check to make sure all of your equipment is functional and the appropriate supplies are in their proper place on the vehicle. Getting into the habit of performing a thorough vehicle checkoff will ensure you have the necessary supplies to respond to any call and will familiarize you with where items are kept so that you may quickly provide appropriate care without having to search for equipment. New equipment should be placed on an ambulance only after proper instruction is given on its use and care, and, additionally, after approval by the medical director.
+
+Equipment and supplies should be durable and, to the extent possible, standardized. This makes it easy to quickly exchange equipment with other ambulances or restock after responding to a call.
+
+Store equipment and supplies in the ambulance according to how urgently and how often they are used (FIGURE 38-7). Consider grouping equipment required for critical interventions in a similar location so that you do not have to waste valuable time retrieving these items from multiple locations. For example, package equipment for airway management, artificial ventilation, and oxygen delivery together and within easy reach of the head of the primary stretcher. Place items for cardiac care, control of external bleeding, and monitoring blood pressure at the side of the stretcher. Make sure batteries are fresh and equipment is functioning properly. The most common cause of automated external defibrillator (AED) malfunction is a dead battery.
+
+FIGURE 38-7 Store equipment and supplies in the ambulance according to how urgently and how often they are used.
+
+© Silvia Massacote/Shutterstock.
+
+Storage cabinets and kits should open easily. They should also close securely so they do not fly open while the ambulance is in motion. The fronts of cabinets and drawers should be transparent so you can quickly identify the contents inside; if they are not, be sure to label each container (FIGURE 38-8). During this phase, all hard equipment and gear bags should be securely fastened in an appropriate mounting bracket or secured with webbing or straps. Loose items in the back of an ambulance can become lethal projectiles in the event of a collision.
+
+FIGURE 38-8 Containers should be placed in cabinets and drawers with transparent fronts for quick identification.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Medical Equipment
+
+As an EMT, you have access to a large variety of medical equipment and supplies, far more than can be described here. Certain items on the ambulance must be available at all times, as dictated by state and jurisdictional requirements.
+
+Basic Supplies
+
+TABLE 38-3 lists the common supplies carried on ambulances. These include basic items such as personal protective equipment (PPE) and sharps containers, airway and ventilation equipment, basic wound care and bleeding control supplies, splinting supplies, childbirth supplies, an AED, patient transfer equipment, medications, communication equipment, and other regionally appropriate supplies.
+
+TABLE 38-3 Ambulance Equipment Checklist
+
+Basic Supplies
+
+
+Pillows and pillowcases
+Sterile sheets
+Blankets
+Towels
+Disposable emesis bags or basins
+Boxes of disposable tissue
+Bedpan (optional)
+Urinals (one each for men and women; optional)
+Blood pressure cuffs (pediatric, adult, large adult)
+Blood glucose monitor
+Stethoscope
+Disposable drinking cups
+Unbreakable container of water
+Wet wipes
+Chemical cold/hot packs
+Sterile irrigation fluid
+Restraining devices
+Plastic bags for waste or severed parts
+Hypoallergenic nitrile, vinyl, or other disposable hypoallergenic gloves (various sizes)
+Sharps container
+Set of hearing protectors
+
+
+Airway and Ventilation Equipment
+
+
+Infection control kits (goggles, masks, waterproof gowns)
+Oropharyngeal airways and nasopharyngeal airways of various sizes
+Continuous positive airway pressure (CPAP) equipment
+Advanced airway supplies, if local protocol permits (laryngeal mask airway, Combitube, King airways), with secondary placement confirmation devices
+Bag-mask devices (adult, child, and infant)
+Mounted suction unit and portable suction unit
+Assorted oxygen delivery devices (adult and pediatric)
+Oxygen supply units (both portable and installed)
+Pulse oximeter
+
+
+Basic Wound Care Supplies
+
+
+Trauma shears
+Sterile sheets
+Sterile burn sheets
+Adhesive tape in several widths
+Self-adhering, soft roller bandages, 4 in. × 5 yd (10 cm × 5 m)
+Self-adhering, soft roller bandages, 2 in. × 5 yd (5 cm × 5 m)
+Sterile dressings, gauze, 4 × 4 in. (10 × 10 cm)
+Sterile dressings, abdominal or laparotomy pads, usually 6 × 9 in. (15 × 23 cm) or 8 × 10 in. (20 × 25 cm)
+Sterile universal trauma dressings, usually 10 × 36 in. (25 × 91 cm), folded into 9 × 10 in. (23 × 25 cm) packages
+Sterile, occlusive, nonadherent dressings (aluminum foil sterilized in original package)
+Occlusive dressings or chest seals
+Assortment of adhesive bandages
+Wound packing
+Tourniquets
+
+
+Splinting Supplies
+
+
+Adult-size traction splint
+Child-size traction splint
+A variety of arm and leg splints, such as vacuum, cardboard, plastic, foam-covered wire-ladder or aluminum alloy, or padded board (the number and type of splints should be determined by state regulations and your medical director)
+A variety of triangular bandages and roller bandages
+Short backboard/short immobilization device
+Long backboard
+Cervical collars in an adjustable size or a variety of sizes
+Head immobilization devices
+
+
+Childbirth Supplies
+
+
+Emergency obstetric kit, including:
+
+Surgical scissors
+Hemostats or special cord clamps
+Umbilical tape or sterilized cord
+Small rubber bulb syringe
+Towels
+Gauze sponges
+Sterile gloves
+Sanitary napkins
+Plastic bag
+Baby blanket
+Baby stocking cap
+
+
+Automated External Defibrillator
+
+
+Semiautomated defibrillation equipment
+
+
+Patient Transfer Equipment
+
+
+Wheeled ambulance stretcher
+Wheeled stair chair
+Other devices also carried on ambulances include:
+Scoop stretcher
+Binder Lift
+Portable/folding stretcher
+Flexible stretcher
+Transfer tarp or slide board
+Basket stretcher
+
+
+Medications and Other Supplies
+
+
+Activated charcoal (in some areas)
+Drinkable water and cups
+Oral glucose
+Oxygen
+Supplies for irrigating the skin and eyes
+Aspirin and epinephrine (in some areas)
+DuoDote or other regional equipment, depending on the area and local protocol
+Inhaled beta agonist/bronchodilator/anticholinergic (in some areas)
+Naloxone (Narcan) (in some areas)
+Portable radio or cell phone
+
+
+© Jones & Bartlett Learning.
+
+Airway and Ventilation Equipment
+
+As listed in Table 38-3, the following airway management equipment should be carried on ambulances:
+
+Oropharyngeal airways for adults, children, and infants
+Nasopharyngeal airways for adults and children
+CPAP equipment
+Equipment for advanced airway procedures if your service is authorized by state regulation and the medical director to perform these procedures
+
+It is important that two portable artificial ventilation devices that operate independently of an oxygen supply be carried on the ambulance: one for use in the ambulance and one for use outside the ambulance or as a spare. These devices include disposable pocket masks and bag-mask devices. In addition, bag-mask devices capable of oxygen enrichment and, when attached to an oxygen supply with the oxygen reservoir in place, able to supply almost 100% oxygen should also be carried on the ambulance. Masks for these devices come in a variety of sizes, from neonatal to adult, and are necessary materials to carry on the ambulance. Oxygen-powered devices are also available to provide ventilation to a patient but may quickly deplete available oxygen sources. You should follow local guidelines to identify the specific ventilation equipment carried on the ambulance.
+
+The National EMS Scope of Practice Model 2019 includes EMT administration of beta agonists and anticholinergic agents for patients who are wheezing. This administration requires use of a nebulizer mask. The use of CPAP is also included and can be administered using a variety of devices.
+
+The ambulance should carry portable and mounted suctioning units (FIGURE 38-9). These units must be powerful enough to generate a vacuum of 300 mm Hg when the tube is clamped. The suctioning force must be adjustable for use on infants and children. The units should include large-bore suction tubing with semirigid tips available. The installed unit should include a suction yoke, a durable collection canister, suction catheters, sterile water for rinsing the suction tips, and suction tubing. As mentioned earlier, this equipment should be easily accessible when you are sitting at the head of the stretcher. The tubing must reach the patient’s airway, regardless of the patient’s position. All components of the suctioning unit must be disposable or made of material that is easy to clean and decontaminate.
+
+FIGURE 38-9 The ambulance should carry both a mounted suctioning unit (A) and a portable unit (B).
+
+A, B: © Jones & Bartlett Learning.
+
+YOU are the Provider
+
+Law enforcement officials have arrived on scene and it is safe for you to enter. On arrival, you are led to the back porch of a house where a 42-year-old woman is lying at the base of a set of three steps, holding her left knee. She tells you that her neighbor struck her in the left leg with a baseball bat following a verbal disagreement. You see obvious swelling and deformity to the patient’s left knee.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Appears healthy; holding left leg; grimacing in pain
+
+
+Level of consciousness
+
+	
+
+Alert and oriented
+
+
+Airway
+
+	
+
+Open; clear of secretions or foreign bodies
+
+
+Breathing
+
+	
+
+Normal rate; adequate depth
+
+
+Circulation
+
+	
+
+Increased pulse rate, but strong and regular; skin pink, warm, and dry
+
+Based on the mechanism of injury (MOI) and patient presentation, what equipment do you anticipate needing?
+
+The ambulance should carry at least two oxygen supply units: one portable and one installed on board. The portable unit should be located near a door or in the jump kit, for easy use outside the ambulance. It should have a minimum capacity of 425 L of oxygen and be equipped with a yoke, pressure gauge, flowmeter, oxygen supply tubing, nonrebreathing mask, and nasal cannula. This unit must be able to deliver oxygen at a variable rate between 1 and 15 L/min. At least one extra portable 500-L cylinder should be kept on the ambulance. Many services equip the backup cylinder with its own yoke, gauge, regulator, and tubing so it can be used for a second patient.
+
+The mounted oxygen unit should have a capacity of 3,000 L of oxygen (FIGURE 38-10). It should also be equipped with visible flowmeters that are capable of delivering 1 to 15 L/min that are accessible when you are at the head of the stretcher. Oxygen masks, with and without nonrebreathing bags, should be transparent, disposable, and in sizes for adults, children, and infants.
+
+FIGURE 38-10 An oxygen unit with a capacity of 3,000 L of oxygen should be mounted on the ambulance.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Ambulance services that often transport patients on runs lasting longer than 1 hour should consider using a disposable, single-use humidifier for the mounted oxygen system. On runs of less than 1 hour, humidification is not usually necessary. Humidification equipment is disposable and should be used only on a single patient to prevent the spread of infection. Humidification is less desirable in the context of a pandemic as it may increase droplet burden in the passenger compartment of the ambulance when it is in use.
+
+Words of Wisdom
+
+Regardless of their location, portable oxygen tanks must always be secured by fixed clasps or housings to prevent accidental damage and to prevent the cylinder from becoming a projectile.
+
+CPR Equipment
+
+A CPR board provides a firm surface under the patient’s torso so you can give effective chest compressions (FIGURE 38-11A). It also assists in establishing an appropriate degree of head tilt (FIGURE 38-11B). Only a few ambulances across the country carry this item. Use a tightly rolled sheet or towel to raise the patient’s shoulders 3 to 4 inches (8 to 10 cm); this will also keep the patient’s head in a position of maximum backward tilt and keep the shoulders and chest in a straight position. Caution: Do not use this roll to hyperextend the neck if you suspect a spinal injury.
+
+FIGURE 38-11 A. A CPR board may be carried on the ambulance. B. A patient on a CPR board has the appropriate degree of head tilt for effective artificial ventilation.
+
+A: © Courtesy of Ferno Washington, Inc.; B: © Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Mechanical devices that operate on compressed gas or battery power and deliver chest compressions and ventilations are also available. These devices may be helpful to provide chest compressions during transport in selected circumstances.
+
+Basic Wound Care Supplies
+
+Basic supplies for dressing open wounds should be carried on the ambulance. These include a pair of trauma shears; sterile sheets; sterile burn sheets; adhesive tape in several widths; self-adhering, soft roller bandages; sterile dressings; gauze; abdominal or laparotomy pads; sterile universal trauma dressings; sterile, occlusive, nonadherent dressings (aluminum foil sterilized in original package); an assortment of adhesive bandages; and tourniquets.
+
+Splinting Supplies
+
+Examples of supplies for splinting fractures and dislocations that may be carried on ambulances are shown in FIGURE 38-12. These include an adult-size and a child-size traction splint; a variety of arm and leg splints, such as inflatable, vacuum, cardboard, plastic, foam wire-ladder, or padded board; a variety of triangular bandages and roller bandages; a short backboard; a long backboard; head immobilization devices; and cervical collars in an adjustable size or a variety of sizes.
+
+FIGURE 38-12 Supplies for splinting fractures and dislocations should be carried on the ambulance.
+
+© Jones & Bartlett Learning.
+
+Childbirth Supplies
+
+You must carry at least one sterile emergency obstetric kit (FIGURE 38-13) that includes the supplies listed in Table 38-3, including a pair of surgical scissors, hemostats or special cord clamps, umbilical tape or sterilized cord, a small rubber bulb syringe, towels, gauze sponges, pairs of sterile gloves, plastic wrap, sanitary napkins, a plastic bag, a baby stocking cap, and a baby blanket.
+
+FIGURE 38-13 A sterile emergency obstetric kit must be carried on the ambulance.
+
+© Mark C. Ide.
+
+Automated External Defibrillator
+
+Modern-day EMS was ushered in by the first-ever prehospital use of the defibrillator by a St. Vincent’s Hospital ambulance in New York City under the direction of Dr. William Grace in the early 1970s. Now a prehospital standard of care, semiautomated defibrillation equipment or manual monitor/defibrillators that have AED capability, as permitted by regulation and the local medical director, should always be carried on the ambulance (FIGURE 38-14).
+
+FIGURE 38-14 Every ambulance should carry an automated external defibrillator.
+
+© ihooyahphoto/Stock/Getty Images Plus/Getty Images.
+
+Patient Transfer Equipment
+
+Each ambulance should carry the following patient transfer equipment:
+
+A primary wheeled ambulance stretcher
+A wheeled stair chair for use in narrow spaces
+A long backboard
+A short backboard or short immobilization device
+
+You should be able to tilt the head of the stretcher upward to at least a 60° angle, placing the patient in a semi-sitting position. Stretchers must be provided with fasteners to secure them firmly to the floor or side of the ambulance during transport. Locking mechanisms should be capable of holding the stretcher in place in case the vehicle rolls over. Make certain that the wheeled stretcher is properly locked into position, because injuries can occur to the patient and you if the stretcher becomes loose while the ambulance is in motion (FIGURE 38-15). Make sure there are at least three restraining devices for the patient, with deceleration or stopping straps over the shoulders, to prevent the patient from continuing to move forward in case the ambulance suddenly slows or stops. Regardless of the equipment used, it is important to use proper lifting techniques to avoid injuries. Chapter 8, Lifting and Moving, discusses proper lifting and moving of patients.
+
+FIGURE 38-15 The wheeled ambulance stretcher should be locked into place at an appropriate height.
+
+Courtesy of Angulo, Raul A.
+
+Street Smarts
+
+In some cases, it may seem inconvenient or time consuming to apply shoulder straps when securing the patient to the ambulance stretcher. While you are securing the patient, explain how important it is for his or her safety. Using all straps to secure the patient is an essential habit, much like applying your own seat belt when riding in the cab.
+
+Other patient transfer devices that can be used include the following:
+
+A scoop stretcher
+A vacuum mattress
+A portable/folding stretcher
+A flexible stretcher
+A basket stretcher
+A Binder Lift
+Medications
+
+It is important that the ambulance carry valid and appropriate medications. Keep the telephone number and radio frequency of online medical control or the local poison control center with you on the ambulance. The back of your clipboard is a good place to keep this information.
+
+The Jump Kit
+
+The ambulance must be equipped with a portable, durable, and waterproof jump kit that you can carry to the patient (FIGURE 38-16). Think of the jump kit as the 5-minute kit, containing anything you might need in the first 5 minutes with the patient except for the semiautomated external defibrillator, possibly the oxygen cylinder, and portable suctioning unit. The jump kit must be easy to open and secure.
+
+FIGURE 38-16 A portable jump kit should contain practically anything you will need during the first 5 minutes with the patient.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+TABLE 38-4 lists the items that are typically contained in a jump kit.
+
+TABLE 38-4 Items Carried in a Jump Kit
+
+Nitrile, vinyl, or other disposable gloves
+Face shield or mask with goggles
+Triangular bandages
+Tourniquet
+Trauma shears
+Adhesive tape in various widths
+Universal trauma dressings
+Self-adhering soft roller bandages, 4 in. × 5 yd (10 cm × 5 m) and 2 in. × 5 yd (5 cm × 5 m)
+Oropharyngeal airways in adult, child, and infant sizes*
+Bag masks for adults, children, and infants*
+Blood pressure cuff
+Stethoscope
+Penlight
+Sterile gauze dressings, 4 × 4 in. (10 × 10 cm)
+Sterile dressings (abdominal pads), 6 × 9 in. (15 × 23 cm) or 8 × 10 in. (20 × 25 cm)
+Adhesive strips
+Oral glucose
+Naloxone
+Other medications allowed by local protocols
+Oxygen saturation monitor*
+
+
+*These might be carried in a separate airway kit, along with the portable oxygen cylinder.
+
+© Jones & Bartlett Learning.
+
+Safety and Operations Equipment
+
+In addition to medical equipment, a properly stocked ambulance carries several kinds of equipment for responder safety, rescue operations, and locating emergency scenes. To do the job effectively, your team will need the following equipment:
+
+PPE
+Equipment for work areas
+Preplanning/navigation guides
+Extrication equipment
+Personal Safety Equipment
+
+Along with your ANSI Class 2 reflective vest, you should always carry PPE that allows you to work safely in a limited variety of hazardous or contaminated situations. These situations include the edges of a structural fire or explosion, vehicle extrication, and in crowds. The equipment should protect you from exposure to blood and other potentially infectious body fluids. You will not be equipped to face all hazardous materials (hazmat) and other exposure situations that you may encounter; this is the job of specifically trained hazmat technicians and response teams. Your equipment might include the following:
+
+Face shields
+N95 masks
+Gowns, shoe covers, caps
+Turnout gear
+Helmets with face shields or safety goggles
+Safety shoes or boots
+Tactical vest
+Equipment for Work Areas
+
+A weatherproof compartment that you can reach from outside the patient compartment should hold equipment for safeguarding patients and EMTs, controlling traffic and bystanders, and illuminating work areas (FIGURE 38-17). The following items are recommended:
+
+FIGURE 38-17 The ambulance should have a weatherproof compartment that can be reached from outside the patient compartment. It should hold equipment for safeguarding patients and EMTs, controlling traffic, and illuminating work areas.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Warning devices that flash intermittently or have reflectors (Road flares can pose an additional hazard, such as ignition of flammable liquids or gases.)
+Two high-intensity halogen, 20,000-candle power flashlights of the recharging battery-powered, standup type
+Fire extinguisher, type ABC, dry chemical, 5-lb (2.3 kg) minimum
+Hard hats or helmets with face shields or safety goggles
+Portable floodlights
+Preplanning and Navigation Equipment
+
+GPS devices and MDTs are standard equipment in modern ambulances. The addresses of area hospitals and nursing homes should be stored for easy access. Enter the location of the hospital into the GPS device before initiating transport to the hospital and review the route that you plan to take. You should never turn your attention away from driving to use a device of any type. Your partner should assist with providing updates from the MDT or GPS devices when responding to a call, especially when using lights and siren. Make sure you also have detailed street and area maps in the driver’s compartment of the ambulance. Maps can serve as a backup if there are any technical issues with the GPS device or data transmission.
+
+Familiarize yourself with the roads and traffic patterns in your town or city so you can plan alternate routes to frequent destinations. Pay particular attention to alternate routes that may provide you with ways around frequently raised bridges, congested traffic, and blocked railroad crossings. Often, switching to an alternate route will save more time than driving faster. You should be familiar with special facilities and locations within your regional operating area, such as other medical facilities, airports, arenas and stadiums, detention facilities, and chemical or research facilities that might pose unusual problems (staging areas may be predefined for emergency operations).
+
+Extrication Equipment
+
+A weatherproof compartment outside the patient compartment should contain equipment that is needed for simple, light extrication, even if an extrication and rescue unit is readily available. TABLE 38-5 lists the items that may be included in the compartment.
+
+TABLE 38-5 Extrication Equipment
+
+12-in. (30.5-cm) wrench, adjustable, open-end
+12-in. (30.5-cm) screwdriver, standard square bar
+8-in. (20-cm) screwdriver, Phillips head #2
+Hacksaw with 12-in. (30.5-cm) carbide wire blades
+Vise-grip pliers, 10 in. (25 cm)
+5-lb. (2.3-kg) hammer with 15-in. (38-cm) handle
+Fire axe, butt, 24-in. (61-cm) handle
+Wrecking bar with 24-in. (61-cm) handle. This may be a combination tool with a hammer and axe.
+51-in. (130-cm) crowbar, pinch point
+Bolt cutter with 1- to 1.25-in. (25- to 32-mm) jaw opening
+Folding shovel, pointed blade
+Tin snips, double action, 8 in. (15-cm) minimum
+Gauntlets (reinforced leather covering past midforearm), one pair per crew member
+Rescue blanket
+Ropes, 5,400-lb. (2,449-kg) tensile strength in 50-ft. (15-m) lengths in protective bags
+Mastic knife (able to cut seat belt webbing)
+Spring-loaded center punch
+Roll of duct tape (for window application prior to center punch use)
+Pruning saw
+Heavy-duty 2 × 4–in. (5 × 10–cm) and 4 × 4–in. (10 × 10–cm) shoring (cribbing) blocks, various lengths
+
+
+© Jones & Bartlett Learning.
+
+If rescue and extrication services are not readily available, additional equipment may be needed.
+
+Personnel
+
+Every ambulance must be staffed with at least one EMT in the patient compartment whenever a patient is being transported. Certain situations may require more assistance, such as performing CPR. Some EMS systems may allow non-EMT drivers to operate the ambulance when warranted by patient condition with two EMTs in the patient compartment. In these instances, the driver is usually a firefighter or law enforcement official who is properly trained to operate the vehicle in emergency situations.
+
+Daily Inspections
+
+Being fully prepared means you and your team must inspect both the ambulance and equipment daily to ensure all items are in proper working order. Because your vehicle may be required to operate during bad weather or during emergency situations, you must ensure it is in proper working condition at all times. There is no margin for error when it comes to vehicle performance in an emergency. Inspections can help to minimize the risk that your ambulance experiences a preventable mechanical failure. The ambulance inspection should include the following:
+
+Fuel level
+Oil level
+Transmission fluid level
+Engine cooling system and fluid levels
+Batteries
+Brake fluid
+Engine belts
+Wheels and tires, including the spare, if there is one. Check inflation pressure and look for signs of unusual or uneven wear.
+All interior and exterior lights
+Windshield wipers and fluid
+Horn
+Siren
+Air conditioners and heaters
+Ventilating system
+Doors. Make sure they open, close, latch, and lock properly.
+Communication systems, vehicle and portable
+All windows and mirrors. Check for cleanliness and position.
+
+Check all medical equipment and supplies daily, including all the oxygen supplies; the jump kit; splints, dressings and bandages; backboards and other immobilization equipment; and the emergency obstetrics kit. Is the equipment functioning properly? Are the supplies clean? Are there enough of them? All battery-operated equipment, including the defibrillator, should be operated and checked each day (FIGURE 38-18). Rotate the batteries according to an established schedule and ensure that any charging cables are connected.
+
+FIGURE 38-18 Always check the defibrillator at the beginning of each day.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Safety Precautions
+
+A final part of the preparation phase is reviewing safety precautions. These precautions, which include standard traffic safety rules and regulations, should be followed on every call. Check safety devices, such as seat belts (in the cab and patient compartment), to ensure they are in proper working order. All equipment in the cab and in the patient compartment needs to be secured appropriately. Regardless of their location, portable oxygen tanks must always be secured by fixed clasps or housings. Never attempt to secure a tank to the stretcher or bench, unless you are using a commercially manufactured device specifically designed for this purpose. All equipment, including oxygen tanks, may become projectiles if the ambulance is involved in a motor vehicle crash.
+
+Words of Wisdom
+
+Because mechanical aspects of emergency work such as driving and moving patients strongly affect your safety and that of others, your service should have specific procedures for daily inspections. Following them protects you physically, and documenting your compliance is an important legal protection. Procedures should call for dating and either signing or initialing the check sheets and for storing them where they can be found later if needed.
+
+The Dispatch Phase
+
+Dispatch must be easy to access and in service 24 hours a day (FIGURE 38-19). It may be operated by the local EMS or by a shared service that also covers law enforcement and the fire department. The dispatch center might serve only one jurisdiction, such as a single city or town, or it might be an area or regional center serving several communities or an entire county. In either case, it should be staffed by trained personnel who are familiar with the agencies they are dispatching and the geography of the service area. For every emergency request, the dispatcher should gather and record the following minimum information:
+
+FIGURE 38-19 The dispatcher is the key communications link throughout all phases of the ambulance run.
+
+© Marvin Joseph/The Washington Post/Getty Images.
+
+The nature of the call
+The name, current location, and call-back telephone number of the caller
+The location of the patient or patients
+The number of patients and some idea of the severity of their conditions
+Any other special problems or pertinent information about hazards or weather conditions
+
+YOU are the Provider
+
+After assessing the patient, you determine that she is hemodynamically stable. She did not have a loss of consciousness. She has deformity to her left knee with severe pain and tenderness on palpation. She has a history of hypertension and is allergic to penicillin. There was no fall associated with the event, and she was struck only once on the knee. There is no need for spinal motion restriction.
+
+Recording Time: 5 Minutes
+
+
+Respirations
+
+	
+
+20 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+98 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and dry
+
+
+Blood pressure
+
+	
+
+138/86 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+99% (on room air)
+
+What assessment and treatment should be performed on scene and what should be delayed until you are in the ambulance and en route to the hospital?
+How would you determine whether to use lights and siren during transport of this patient?
+
+Many areas implement emergency medical dispatching, which provides the caller with prearrival instructions for patient care before the ambulance arrives. The emergency medical dispatcher follows a set of guidelines to determine the type of information given and then guides the caller through basic care such as bleeding control or initiating CPR.
+
+Words of Wisdom
+
+Your local telecommunicators and dispatchers are a valuable resource. They work hard to determine the exact circumstances of the incident to which you are responding and relay that information to you. However, their ability to provide useful information is limited by the person calling 9-1-1. Irrelevant or inaccurate information may be obtained and relayed to emergency responders. Take note of all information provided to you, but do not allow yourself to develop tunnel vision or decrease your level of situational awareness. There may be more patients than originally reported or the medical patient could have also suffered a traumatic injury. There is no replacement for your critical thinking skills and situational awareness on scene.
+
+En Route to the Scene
+
+In many ways, the en route or response phase of the call is the most dangerous for responders. Crashes between motor vehicles and emergency vehicles cause many serious injuries among EMS personnel. As you and your partner prepare to respond to the scene, make sure you fasten your seat belts and shoulder harnesses before you move the ambulance. Quickly review the most appropriate route that you intend to travel while responding to the call. You should also consider what alternate routes are available if your ambulance should encounter a raised bridge or traffic congestion. You should inform dispatch that your unit is responding and confirm the nature and location of the call. This is also an excellent time to ask for any other available information about the location. For example, you might learn that the patient is on the third floor or that the best door to use is around the side of the house.
+
+In the event that you are responding to a violent crime or your dispatcher has detected the possibility that the scene is not safe for you to enter, you may be requested to stage your ambulance away from the scene while law enforcement officers respond to secure the scene. If you are requested to stage your ambulance, make sure it is a safe distance away from the scene. Bystanders or family members who see your ambulance stopped and not proceeding immediately to the scene may become agitated or violent because they want you to respond and render immediate care, even if the scene is not safe. Consider staging out of sight of the scene, even a few streets away. If there is only one road into or out of the neighborhood to which you are responding, do not stage on that road. If the person who originally assaulted a patient is fleeing the scene, you do not want to provide this person with the opportunity to delay or harm emergency responders. Follow local protocols and be aware of how your agency responds to possible unsafe scenes.
+
+While en route to the call, the team should prepare to assess and care for the patient. Review dispatch information about the nature of the call and the location of the patient. Assign specific initial duties and scene management tasks to each team member and determine what type of equipment you will take with you when you first arrive on scene. Depending on the location of the patient, you may choose to take your primary stretcher or another patient transfer device with you immediately if access to the patient is limited. Make sure you follow your local operating procedures regarding the minimum equipment required for every call.
+
+If the location of the patient changes or there are obstacles along your primary response route that could cause a significant delay, the person who is not operating the ambulance should be responsible for using the GPS or a map book to help determine an alternate route. Arriving at the scene safely and safely transporting the patient are two of the most challenging aspects of being an EMT. Refer to the Defensive Ambulance Driving Techniques section in this chapter for techniques on safely driving and operating an ambulance.
+
+Arrival at the Scene
+
+On arrival at the incident, you will perform a scene size-up. This scene size-up begins from inside the ambulance. You begin by evaluating the safety and stability of the scene. Do you see any hazards, or is the scene safe? Is this a medical call with only one patient, who is sitting in clear view on the front porch? Is this a traffic accident with people entrapped in a vehicle? Is there a fight erupting on scene? As you gather more information, provide a brief report to your dispatch center with an update of the incident to which you have responded. This update will help to ensure that the appropriate resources are responding to the incident or possibly cancel additional resources that are not needed.
+
+Report any unexpected situations, such as the need for specialized units, a heavy rescue unit, or a hazmat team (FIGURE 38-20). Do not enter the scene if there are any hazards to you. If there are hazards at the scene, the patient should be moved somewhere safe before you begin care. The patient may have to be moved by others if you are not appropriately equipped.
+
+FIGURE 38-20 If you are the first to arrive on the scene of a mass-casualty incident, you should report to dispatch and ask for additional units, such as heavy rescue or hazmat units as needed.
+
+© Mark Terrill/AP Photos.
+
+Immediately size up the scene by using the following guidelines:
+
+Look for safety hazards to yourself, your partner, bystanders, and your patient or patients.
+Evaluate the need for additional units or other assistance.
+Determine the MOI in trauma patients or the nature of the illness on medical calls.
+Evaluate the need to immobilize the spine.
+Follow standard precautions. The type of care that you expect to give will dictate the PPE you should wear.
+
+If you are the first EMT at the scene of a mass-casualty incident, quickly estimate the number of patients, and communicate with your dispatch center or the incident commander if this person has arrived simultaneously (FIGURE 38-21). An accurate estimation of the number of patients will help to mobilize the appropriate number of resources to the scene. Remember that your initial estimation will be revised throughout the evolution of the incident. Mass-casualty incidents involve complex organization of personnel under the incident command system (see Chapter 40, Incident Management). In this system, individual EMTs may be assigned roles, such as beginning the triage process, assisting in treating patients, and loading patients for transport to a hospital.
+
+FIGURE 38-21 At a mass-casualty incident, follow instructions from the incident commander assigning your roles, which may include assisting with triage, treating patients, or loading patients for transport to the hospital.
+
+© John Sartin/ShutterStock.
+
+Safe Parking
+
+In assessing the situation, you must decide where to park the ambulance. When parking, always use your parking brake. Pick a position that will allow for safe operations on scene, efficient traffic control, and a clear path for departing the scene. Always remember to leave yourself an exit. Whether initiating transport or retreating from a violent scene, you should park your vehicle with a clear departure path. It is best to park uphill and/or upwind of the scene if smoke or hazardous materials are present. Always leave your warning lights or devices engaged, and use extra caution if you must park on the back side of a hill or curve.
+
+When operating on a roadway, if other responders, such as firefighters or law enforcement officers, are on scene first, they should position their vehicles before the scene. The first emergency vehicle should create a barrier between the scene and traffic traveling in the same direction as the lane of traffic you are occupying. If arriving after other emergency vehicles, the ambulance should be positioned about 100 ft (30 m) beyond the scene, thereby preventing your vehicle from being blocked in when transporting a patient. If the street has not been completely closed and there is a driveway or parking lot adjacent to the scene, consider parking the ambulance there.
+
+If you are the first vehicle to arrive on scene, you should park about 100 ft (30 m) before the scene on the same side of the road in the fend-off position (FIGURE 38-22). In the fend-off position, the ambulance is parked at a diagonal angle with the front wheels turned away from the scene. This position helps to block the scene and create a safety barrier within which you can operate. If a vehicle strikes the rear of an ambulance parked in the fend-off position, it is more likely to be deflected outward than directly into the area of the crash, where emergency personnel are working. Distracted drivers or poor weather conditions may create dangerous scenarios in which a vehicle may inadvertently drive into the scene at full speed. Assume someone may collide with your vehicle and strike personnel on the scene. Having a large emergency vehicle as a safety barrier may provide you with a cushion of space that could save your life.
+
+FIGURE 38-22 If other responders, such as firefighters or law enforcement officers, are on scene first, park the ambulance about 100 feet (30 m) past the scene on the same side of the road so as to allow an unobstructed departure path.
+
+© Jones & Bartlett Learning.
+
+Stay away from any fires, explosive hazards, downed wires, and structures that might collapse. Be sure to set the parking brake. If your vehicle is blocking part of the roadway, leave on the emergency warning lights. Some motorists tend to drive toward emergency vehicles with flashing red or red and white lights. When possible, turn off headlights and fog lights at night scenes to prevent impairing the vision of oncoming traffic, but leave on other warning devices, especially amber lighting, until good traffic control is established surrounding the incident. Within these safety guidelines, you should try to park your ambulance as close to the scene as possible to facilitate emergency medical care. If necessary, you can temporarily block traffic to unload equipment and to load patients quickly and safely. If you must do this, try to do it quickly so traffic is not blocked any longer than necessary. Depending on the incident, lock the ambulance doors and ensure the designated driver has the keys. Doing so may prevent someone from stealing items from the ambulance or theft of the vehicle itself.
+
+Safety Tips
+
+When operating at an incident on any roadway, use caution when exiting the ambulance, wear protective equipment, and maintain a high level of situational awareness. Even with all of the emergency vehicles parked appropriately on a scene, distracted drivers may still drive straight into an emergency vehicle. Try to operate primarily within safe areas that use signage and large vehicles as barriers from the flow of traffic. Minimize your time on the scene. Whenever you are on a roadway, it is important to wear reflective safety vests or turnout gear. If you are retrieving equipment from the side compartment of your ambulance, you may be virtually invisible if you do not have a reflective vest on. Even attentive drivers may have difficulty seeing areas around the emergency vehicles that have all warning lights on.
+
+Traffic Control
+
+After you ensure your safety, your next responsibility at a crash scene is to care for the patients. Only after all the patients have been treated and the emergency situation is under control should you be concerned with restoring the flow of traffic. If the police have a delayed response to the scene, you might then need to take action to control the scene and limit access by other vehicles. It is important to ensure a safe environment for your crew and your patients.
+
+The purposes of traffic control are to ensure an orderly traffic flow and to prevent a secondary crash. Under ordinary circumstances, traffic control is difficult. A crash or disaster scene presents serious additional problems. Passing motorists often slow down and stare, paying little attention to the roadway in front of them. Some curiosity seekers may park down the road and return on foot, creating additional hazards. As soon as possible, place appropriate warning devices, such as reflectors, on both sides of the crash.
+
+Remember, the main objectives in directing traffic are to warn other drivers, to prevent secondary crashes, and to keep vehicles moving in an orderly manner so care of injured people is not interrupted.
+
+The Transfer Phase
+
+During the transfer phase, you must package the patient for transport, safely securing him or her to the wheeled ambulance stretcher. Then move to the ambulance, and properly lift the patient into the patient compartment.
+
+No matter how careful the ambulance driver may be, riding to the hospital while lying down on a stretcher can be uncomfortable and even dangerous. Be sure to secure the patient with all manufacturer-approved straps (FIGURE 38-23). Use deceleration or stopping straps over the shoulders to prevent the patient from continuing to move forward in case the ambulance suddenly slows or stops. This is especially important if the patient is supine.
+
+FIGURE 38-23 Secure the patient appropriately for protection during transport.
+
+© Jim Craigmyle/Corbis/Getty Images.
+
+The Transport Phase
+
+Inform dispatch when you are ready to leave with the patient. Report the number of patients you have, the name of the receiving hospital, and, in some jurisdictions, the beginning mileage of the ambulance. Even though you have already assessed and treated the patient, you should continue to monitor the patient’s condition en route. These ongoing assessments may reveal changes in the patient’s vital signs and overall condition. Recheck the patient’s vital signs en route. The frequency of checking vital signs depends on the patient’s acuity, but checking them every 15 minutes for a stable patient and every 5 minutes for an unstable patient is a practice that many services use. In addition, it is important that you continually reassess the patient’s clinical situation, address new problems, and note the patient’s responses to earlier treatment.
+
+During the transport phase, contact the receiving hospital. Inform online medical control about the patient or patients and the nature of the problem or problems. Depending on the number of EMTs and how much care the patient needs, you may be able to begin documenting your patient care report (PCR) while en route.
+
+Most important, do not abandon the patient emotionally. Do not become so involved in paperwork and ongoing assessments that you ignore the patient. The prehospital phase may be the only time that the patient will have one provider dedicated solely to his or her care. Remember that you may be caring for the patient immediately after a tragic event or during life-threatening illness. Do not ignore how important compassion and caring can be during this phase. You are there to help the patient, so use this time to reassure him or her. Sometimes small talk and conversation are appropriate, while other times just a quiet presence may be appreciated. Some patients, such as very young or older people, may benefit from added attention during transport. Be aware of your patient’s level of need.
+
+The use of lights and siren when transporting a patient to the hospital has been debated in recent years and has evolved as a result. Anecdotally, people believed in the past that transporting with lights and siren saved a significant amount of time and offered patients the best chance of survival. Rarely, however, is such a ride lifesaving or even close. Research suggests that there is no significant improvement in patient outcomes, and this practice may be a detriment to the patient because the quality of clinical care provided may be worse when transported with lights and siren and the overall environment for the patient is clearly less safe. Mode of transport is often not at the discretion of the crew operating the ambulance. Many jurisdictions and medical directors specifically define which situations warrant use of emergency lights and sirens for transport. Ignoring those directives could result in penalties or liability for any injuries caused.
+
+Use common sense and defensive driving techniques at all times. In almost every case, you will provide lifesaving care right where you find the patient. You may perform less critical measures, such as bandaging and splinting, en route to the hospital.
+
+The Delivery Phase
+
+Inform dispatch as soon as you arrive at the hospital and, depending on your jurisdiction, identify your ending mileage as well. Then follow these steps to transfer the patient to the receiving hospital:
+
+Report your arrival to the triage nurse or other arrival personnel.
+Physically transfer the patient from the stretcher to the bed directed for your patient.
+Present a complete verbal report at the bedside to the nurse or physician who is taking over the patient’s care. Include all pertinent information regarding your assessment and treatment. Answer any questions from the receiving staff.
+Complete a detailed written report, obtain the required signatures, and leave a copy with an appropriate staff member. Electronic reports are commonly used. Your service should have a method for printing or sending electronic reports as well as obtaining electronic signatures.
+
+The PCR should include a summary of the history of the patient’s current illness or injury with pertinent positives and negatives, MOI, and findings on your arrival. In addition, list vital signs, relevant past medical or surgical history, and information regarding medication and allergies. Also, be sure to document any treatment and the patient’s response to treatment during the prehospital setting.
+
+While at the hospital, you may be able to restock any items that were used during the call, such as oxygen masks or dressings and bandages (FIGURE 38-24). Remember that your priority is transfer of the patient and patient information to the hospital staff; restocking the ambulance comes second.
+
+FIGURE 38-24 After transferring the patient and relating patient information to the hospital staff, you should restock any items that were used during the run.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Street Smarts
+
+As a prehospital emergency provider, your verbal report and written documentation provide a vital portion of the patient’s story. You hold the key to unlocking details of everything that occurred prior to the patient arriving at the hospital. You are the only one who can help provide details from the prehospital environment that can have a significant effect on the patient’s course of care at the hospital. Never forget the importance of your role in the continuum of care.
+
+En Route to the Station
+
+Once you leave the hospital, inform dispatch whether you are in service and your intended destination. Depending on the call you just completed, your ambulance may not be prepared for another call until you return to your station. As soon as you are back at the station, you should do the following:
+
+Clean and disinfect the ambulance and any equipment that was used, if you did not do so before leaving the hospital (FIGURE 38-25).
+
+FIGURE 38-25 Clean and disinfect the ambulance and equipment at the station if you did not do so at the hospital.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Restock any supplies you did not get at the hospital.
+The Postrun Phase
+
+During the postrun phase, complete and file any additional reports and again inform dispatch of the unit status, location, and availability. This is also the appropriate time to debrief following the call. You should discuss the initial situation encountered on scene, strengths identified by the team’s performance during the call, and opportunities for improvement regarding clinical knowledge, assessment, and skill proficiency. This debriefing process ideally should occur following every call in a professional, nonjudgmental manner while respecting each team member’s input.
+
+Each crew member is responsible for maintaining the ambulance so it is available at a moment’s notice. This means you should perform routine inspections and refuel the vehicle. Use a written checklist to document needed repairs or replacement of equipment and supplies.
+
+You should know the meanings of the terms cleaning, disinfection, high-level disinfection, and sterilization, as follows:
+
+Cleaning. The process of removing dirt, dust, blood, or other visible contaminants from a surface or equipment
+Disinfection. The killing of pathogenic agents by directly applying a chemical made for that purpose to a surface or equipment
+High-level disinfection. The killing of pathogenic agents by using potent means of disinfection and use of thorough application processes
+Sterilization. A process, such as the use of heat, which removes all microbial contamination
+
+A basic rule is to do the following after every call:
+
+Immediately strip used linens from the stretcher after use, and place them in a plastic bag or in the designated receptacle in the ED.
+Discard in an appropriate receptacle all disposable equipment used for care of the patient that meets your state’s definition of medical waste. Most items will be considered general trash. Discard disposable equipment that is bloody or contaminated by body fluids in an OSHA-approved biohazard container. Discard noncontaminated disposable equipment used for care of the patient following OSHA and local guidelines.
+Wash contaminated areas with soap and water. For disinfection to be effective, cleaning must be done first.
+Disinfect all nondisposable equipment used in the care of the patient. For example, properly clean and disinfect stethoscopes, nondisposable blood pressure cuffs, pulse oximetry probes, and other reusable equipment.
+Clean the stretcher with an EPA-registered germicidal/virucidal solution or bleach and water at 1:100 dilution. Follow manufacturer recommendations on minimum contact time, as most will require the surface to remain visibly wet with a solution for a specified amount of time.
+Clean up any spillage or other contamination that occurred in the ambulance, with the same germicidal/virucidal or bleach/water solution.
+
+Words of Wisdom
+
+Complete your daily duties, such as cleaning quarters, after the ambulance has been checked, cleaned, and restocked. Once these tasks are completed there is usually downtime between calls. This is an excellent time to review local protocols, become familiar with your local response area, or train with ancillary services. Many EMTs also use this time to study for upcoming skills assessments or other courses required for recertification.
+
+Air Medical Operations
+
+Air ambulances are used to evacuate medical and trauma patients. They are capable of landing at or near the scene to provide rapid transport of patients to an appropriate hospital, including trauma centers, stroke centers, or cardiac centers. There are two basic types of air medical units: fixed-wing and rotary-wing, otherwise known as helicopters (FIGURE 38-29). Fixed-wing aircraft generally are used for interhospital patient transfers over distances greater than 200 to 250 miles. For shorter distances, rotary-wing aircraft are more efficient.
+
+FIGURE 38-29 A. Fixed-wing aircraft are generally used to transfer patients from one hospital to another over distances greater than 200 to 250 miles. B. A rotary-wing aircraft, or helicopter, is used to help provide emergency medical care to patients who need to be transported quickly over shorter distances.
+
+A: © Ralph Duenas/www.jetwashimages.com; B: Courtesy of Ed Edahl/FEMA.
+
+Specifically trained medical flight crews accompany all air ambulance flights. Your role in fixed-wing aircraft transfers probably will be limited to providing ground transport for the patient and medical flight crew between the hospital and the airport.
+
+Rotary-wing aircraft have become an important tool in providing emergency medical care. In most cases, they are capable of bringing a higher level of care or specialized supplies, such as blood products, to the patient. Trauma patient survival is directly related to the time that elapses between injury and definitive treatment. Most helicopters that are used for emergency medical operations fly well in excess of 100 mph in a straight line, without road or traffic hazards, straight to a hospital helipad. The crew may include flight paramedics, flight nurses, specialty providers such as respiratory therapists, perfusionists, or physicians.
+
+Familiarize yourself with the capabilities, protocols, and methods for accessing helicopters in your area. Helicopter services provide training in ground operations and safety for EMS systems, fire services, and first responders. The following discussion is an introduction to safe operations and is not intended to be substituted for the more extensive courses available locally.
+
+Helicopter Medical Evacuation Operations
+
+A medical evacuation is commonly known as a medevac and is generally performed exclusively by helicopters. Most rural and suburban EMS jurisdictions and many urban systems have the capability to perform helicopter medevacs or have a mutual aid agreement with another agency such as police or hospital-based medevac service to provide such service. Familiarize yourself with the medevac capabilities, protocols, and procedures of your particular EMS system because they vary by agency. The following are some general guidelines that you should be familiar with when considering whether to initiate a medevac operation.
+
+Calling for a Medevac
+
+Every agency has specific criteria for the type of patient who may receive medical evacuation and how and when to call for a medevac. These basic guidelines will help you understand the process better.
+
+Why call for a medevac?
+The transport time to the hospital by ground ambulance is too long considering the patient’s condition. This benefit in transport time could be greater in mountainous areas or other difficult terrain.
+The patient requires urgent initiation of specialized treatment that is not locally available. Road, traffic, or environmental conditions limit or completely prohibit the use of a ground ambulance.
+The patient requires advanced care that you are unable to provide, such as inserting advanced airways or placing a chest tube. There are multiple patients who will overwhelm local prehospital resources or the resources at the hospital reachable by ground transport. The helicopter may respond directly to the scene or it may be called to the hospital to transfer a patient to a facility with the capacity to provide definitive care for the patient’s condition.
+Who receives a medevac?
+Medical evacuations should be used for patients with time-dependent injuries or illnesses. Patients suspected of having a stroke, heart attack, or serious traumatic injuries may benefit from evacuation via helicopter.
+Serious conditions that may require the use of helicopter medevacs may be found in remote areas and involve scuba diving accidents, near drownings, or skiing and wilderness accidents.
+Other patients who may require medical evacuation are high-risk obstetric patients, candidates for limb replantation (for amputations), and patients requiring air transport to a burn center, a hyperbaric chamber center, or a venomous bite center. Because specific criteria vary by service, familiarize yourself with the criteria in your system used to call for this lifesaving service.
+Whom do you call?
+Generally, your dispatcher must be notified first.
+In some regions, after the medevac has been initiated, the ground EMS crew may be able to access the flight crew on a specifically designated radio frequency for one-on-one communications. If available, it is important to keep this frequency clear of chatter and lengthy communications. You may be asked to give a brief report including the patient’s weight, clinical condition, and an update on the patient’s condition. In this case, you should gather your thoughts and speak clearly and concisely, avoiding information that is not pertinent. Another important topic of communication between the ground and flight EMS crews will be where to land the helicopter. This will be covered in the next section.
+
+Safety Tips
+
+The most dangerous phases of air transport are the takeoff and landing. It is essential that at least one person be dedicated to tasks associated with these phases of flight. This person should have access to the channel being used for radio communications and should not have patient care responsibilities.
+
+Establishing a Landing Zone
+
+A benefit of helicopter medevac is that helicopters do not need an airport to land. An important part of conducting a medevac is choosing the best location to establish a landing zone. Establishing a landing zone is the responsibility of either the ground EMS crew or a local fire department. It involves more than simply looking for a clear space. You must be prepared to take action to ensure the flight crew is able to land and take off safely. Similar to an airplane, a helicopter’s approach and departure involve the aircraft descending or climbing at a consistent rate at a slight angle. Keeping in mind that the helicopter is unlikely to fly straight down or straight up, you should consider the following when selecting and establishing a landing zone:
+
+Ensure the area is a hard or grassy level surface that measures 100 × 100 ft (30 × 30 m) (recommended) and no less than 60 × 60 ft (18 × 18 m) (FIGURE 38-30). If the site is not level, notify the flight crew of the steepness and direction of the slope. The slope should not exceed 5 to 7 degrees.
+
+FIGURE 38-30 A landing area for an EMS helicopter should be a level surface measuring 100 ft × 100 ft (30 m × 30 m).
+
+© Mark C. Ide.
+
+Ensure the area is clear of any loose debris that could become airborne and strike the helicopter, the patient, bystanders, or the EMS crew. This includes branches, trash bins, flares, sheets, caution tape, and medical equipment.
+Examine the immediate area for any overhead or tall hazards such as power lines, telephone cables, antennas, and tall or leaning trees. If you see any of these hazards, immediately inform the flight crew because an alternative landing site may be required. It is imperative to communicate what you can see from the ground. At altitude, the flight crew may not be able to see hazards that you can see easily from the ground, especially at night. The flight crew may request that the hazard be marked or illuminated by weighted cones or that an emergency vehicle with its lights turned on be positioned next to or under the potential hazard.
+To mark the landing site, use weighted cones or position emergency vehicles at the corners of the landing zone with the headlights facing inward to form an “X.” This procedure may be valuable during night landings as well. It is common for fire suppression personnel to help mark the landing site because they are often called to the scene to stand by. Never use caution tape or people to mark the site. Flares should not be used because they can become airborne, and they have the potential to start a fire or cause an explosion.
+Move all nonessential people and vehicles to a safe distance outside of the landing zone.
+Both the approach and departure will be performed into the wind. If the wind is strong, communicate the direction of the wind to the flight crew. They may request that you create some form of wind directional device to aid their approach.
+
+Words of Wisdom
+
+Consider working with local helicopter programs to establish predesignated landing zones. Requesting a helicopter for an emergency medevac can be much less stressful if your service has already identified several places that are suitable for a helicopter landing zone.
+
+Landing Zone Safety and Patient Transfer
+
+Helicopter safety is a combination of using good sense and maintaining a constant awareness of the need for personal safety. You should stay away from the helicopter and go only where the pilot or flight crew member directs you. The most important rule is to keep a safe distance from the aircraft whenever it is on the ground and hot, which means when the helicopter blades are spinning. The engines will usually stay on and the rotor blades remain spinning because the flight crew does not generally expect to remain on the ground for a long time. This means all EMTs should stay outside the landing zone perimeter unless directed to come to the aircraft by the pilot or a member of the flight crew. Usually, the flight crew will come to the EMTs; they will carry their own equipment and do not require any assistance inside the landing zone. If you are asked to enter the landing zone, stay away from the rear of the aircraft, where the tail rotor is located; the tips of its blades move so rapidly that they are essentially invisible. Remove any loose items from yourself or the stretcher, including baseball hats, sheets, or loose medical supplies. Always approach a helicopter from the front, even if it is not running, and you should approach only after the pilot or a flight crew member signals it is clear to do so. If you imagine the front of the helicopter as the number 12 on a clock, then you should enter only the area between the 10 o’clock and 2 o’clock positions. If you must move from one side of the helicopter to another, go around the front. Never duck under the body, the tail boom, or the rear section of the helicopter. The pilot cannot see you in these areas.
+
+Another area of concern is the height of the main rotor blade. On many aircraft, it is flexible and may dip as low as 4 ft (1.2 m) off the ground (FIGURE 38-31). When you approach the aircraft, walk in a crouched position. Wind gusts can alter the blade height without warning, so protect yourself and your equipment as you carry it under the blades.
+
+FIGURE 38-31 The main rotor blade of the helicopter is flexible and may dip as low as 4 feet (1.2 m) off the ground depending on the type of helicopter.
+
+© Jones & Bartlett Learning.
+
+When accompanying a flight crew member, you must follow directions exactly. Never open any aircraft door or move equipment unless instructed by a crew member. When told to approach the aircraft, use extreme caution and pay constant attention to hazards.
+
+Keep the following guidelines in mind when operating at a landing zone:
+
+Familiarize yourself with helicopter hand signals used within your jurisdiction (FIGURE 38-32).
+
+FIGURE 38-32 Some examples of helicopter hand signals. Be familiar with those used within your jurisdiction.
+
+© Jones & Bartlett Learning.
+
+Do not approach the helicopter unless instructed and accompanied by flight crew.
+Ensure all patient care equipment is properly secured to the stretcher and that the patient is fastened as well. This includes oxygen tanks, cervical collars, and head stabilizers. Any loose articles or belongings such as hats, coats, or bags that belong to the patient or crew should not be brought into the landing zone and will likely need to be transported to the hospital by ground.
+Be aware that some helicopters may load patients from the side, whereas others have rear-loading doors. Regardless of where the patient is being loaded, always approach the aircraft from the front unless otherwise instructed by the flight crew. It is very important that the pilot be able to see anyone who comes near the aircraft. Always take the same path when exiting and moving away from the helicopter, and move the patient headfirst.
+Smoking, open flames, and flares are prohibited within 50 ft (15 m) of the aircraft at all times.
+Wear eye protection during approach and takeoff.
+Communication Issues
+
+When interacting with other agencies, there is always the possibility of communication issues. Medevacs are no exception. Although the typical EMS system has a specific and well-defined jurisdiction, medevacs respond to service requests throughout a large, multijurisdictional area. Because of this large area with numerous jurisdictions, the medevac interacts with many services on a multitude of different radio frequencies.
+
+YOU are the Provider
+
+After turning around and determining a new route, your partner advises you there is now a 25-minute transport time. Your partner also warns that you are approaching a stopped school bus with its stop sign out, and children are exiting the bus.
+
+Recording Time: 22 Minutes
+
+
+Level of consciousness
+
+	
+
+Alert and oriented
+
+
+Respirations
+
+	
+
+20 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+94 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and dry
+
+
+Blood pressure
+
+	
+
+142/90 mm Hg
+
+
+SpO2
+
+	
+
+97% (on room air)
+
+When traveling in the emergency mode, how do you respond to a stopped school bus?
+Where do most serious ambulance crashes occur, and what should you do to help avoid a crash?
+
+To prevent miscommunication, when the request is made for a medevac response, the request should include a ground contact radio channel (typically a preestablished mutual aid channel), as well as a call sign of the unit with which the medevac should make contact.
+
+Special Considerations
+Night Landings
+
+Nighttime operations are considerably more hazardous than daytime operations because of the darkness. Always make certain the flight crew is aware of any overhead hazards or obstructions and illuminate these if possible. Remember that what is easy for you to see from the ground may not be visible at all from the aircraft. The pilot will generally fly over the area at least twice at varying altitudes with the helicopter’s lights on in order to confirm potential obstacles and overhead wires. Medevac pilots and flight crew members often use night-vision goggles during nighttime landing zone operations. Do not shine spotlights, flashlights, or any other lights in the air; they may temporarily blind the pilot. Instead, direct low-intensity headlights or lanterns toward the ground at the landing site from opposite corners to form an “X” at the center of the landing zone.
+
+Landing on Uneven Ground
+
+If the helicopter must land on a grade (uneven surface), extra caution is advised. The slope should not exceed 5 to 7 degrees. The main rotor blade will be closer to the ground on the uphill side. In this situation, approach the aircraft only from the downhill side or as directed by the flight crew (FIGURE 38-33). Do not move the patient to the helicopter until the crew has signaled that they are ready to receive you.
+
+FIGURE 38-33 Approach a helicopter on a grade only from the downhill side.
+
+© Jones & Bartlett Learning.
+
+Medevacs at Hazmat Incidents
+
+Notify the flight crew immediately of the presence of hazmat at the scene. The aircraft generates tremendous wind and may easily spread any hazmat vapors present. Always consult the flight crew and incident commander about where the landing zone should be set up, the best approach, and the minimum safe distance from the scene. The landing zone should be established upwind and uphill from the hazmat scene. Any patients who have been exposed to a hazmat must be properly decontaminated before you load them into the aircraft. For proper procedures at hazmat incidents, refer to Chapter 40, Incident Management.
+
+Medevac Issues
+
+When making the decision to request medevac, several important factors need to be taken into consideration. These factors are weather, the environment/terrain, altitude, airspeed limitations, cabin size, and cost. Helicopters are unable to operate in severe weather conditions such as thunderstorms, blizzards, and heavy rain. The environment may pose a risk as well. In mountainous or desert terrain, there may be too many hazards in the immediate vicinity to safely land the helicopter in the desired location.
+
+As elevation increases, the air thins, which makes it more difficult for pilots and patients to breathe. Because of this danger, helicopters have a maximum limit on flight elevations. Most helicopter services are limited to flying at 10,000 feet above sea level. This could create a problem if your patient is located at 13,500 feet above sea level. Remember that medevac helicopters are not jets, so it takes time for them to arrive on the scene, because of limitations in airspeed. Typically, medevac helicopters fly between 130 and 150 mph.
+
+Because of the helicopter cabin’s confined space, helicopters are limited in the number of patients who can be safely transported and by the size of the patient whom they can safely transport. Although a helicopter may be able to safely lift off with a 500-lb (227-kg) patient, because of his or her size and girth, it may be impossible to safely fit and secure the patient into the cabin area.
+
+Typical medevac flights are extremely expensive compared to local ambulance transports. However, they can provide a truly lifesaving service if utilized correctly. The decision to request a medevac should not be based on the perceived ability of the patient to pay the bill, but rather on the medical necessity.
+
+YOU are the Provider SUMMARY
+
+What attributes should an emergency vehicle operator possess?
+
+The EMT who is serving as an emergency vehicle operator should possess good situational awareness, be able to make reasonable decisions, and maintain a calm demeanor in stressful situations. Operating an emergency vehicle requires the driver’s undivided attention and constant awareness of possible dangers. From deteriorating weather conditions to inattentive drivers on the roadway, many threats may be encountered while responding to an emergency. The driver will have to account for all of these factors while ensuring safe operation of the vehicle. Emergency vehicle operator courses are often required before personnel are cleared to operate an emergency vehicle. These courses are beneficial in teaching best practices specific to ambulance operation, including maintaining a safe distance from other vehicles, passing through an intersection, and driving with lights and siren activated. You must always operate the vehicle in a safe fashion. Remember, you will be unable to help anyone if you do not reach the scene or the hospital safely.
+
+What factors should you consider before responding to the scene?
+
+Before you begin your response, you need to consider several factors to ensure a safe, quick response. First, you must identify the location of the scene and the route you intend to take. Notify your dispatch center that you are responding. Given that the nature of the call involves the potential for violence (assault), you should ask your dispatch center if the scene has been secured by law enforcement officers and is safe for you to enter. With the scene being close to your station, you want to take the time to make sure the scene is safe. You do not want to rush into the scene only to realize you are in imminent danger. Stage your ambulance in a safe location that is close to the scene, but far enough away from any danger, until law enforcement has secured the scene.
+
+You must also consider the weather conditions and traffic when deciding how you will respond to the scene. When there are poor weather conditions or heavy traffic, you will need to be extra vigilant and cautious when responding. It may be most appropriate to respond without lights and siren due to the weather conditions and the need to wait for law enforcement to secure the scene. It may be appropriate to respond cautiously with lights and siren if the scene has already been secured by law enforcement and there is heavy traffic through which you will need to travel. You must make a reasonable decision after looking at the specific circumstances and factors involved in the call. Remember that safety should always remain at the forefront.
+
+Based on the MOI and patient presentation, what equipment do you anticipate needing?
+
+For this patient, you would need the jump kit, which should contain anything you might need within the first 5 minutes after making contact with any patient, including splinting and bandaging supplies. If she were unstable, splinting and bandaging would be delayed until you are en route and all other necessary assessments and treatments are completed.
+
+What assessment and treatment should be performed on scene and what should be delayed until you are in the ambulance and en route to the hospital?
+
+This patient is stable, with only an isolated injury to the left lower extremity. There was no loss of consciousness, and vital signs are within normal limits. Because this is not a priority load-and-go patient, you should complete your secondary assessment on scene and take the time to splint her leg.
+
+Once you are en route to the hospital, repeat the primary assessment, including taking vital signs, and reassess the effectiveness of any interventions. Now would also be the time to manage any minor secondary injuries. Remember that stable patients should be reassessed every 15 minutes, and critical or unstable patients should be reassessed every 5 minutes.
+
+How would you determine whether to use lights and siren during transport of this patient?
+
+The transport mode (ie, lights and siren [emergency mode] versus no lights and siren [nonemergency mode]) is determined by the patient’s current condition and his or her anticipated clinical outcome. In this case, the patient is stable; she is alert and oriented, her vital signs are stable, and she has no life-threatening conditions (ie, airway problems, uncontrolled bleeding). Therefore, the use of lights and siren during transport is not indicated.
+
+What should you consider when deciding whether it is appropriate to turn on the lights and siren to maneuver through traffic?
+
+Regulations regarding vehicle operations vary by state and by city, but some regulations are the same regardless of location. Emergency vehicle operators have certain limited privileges in every state. However, these privileges do not reduce your liability in the event of a crash.
+
+Three basic principles govern the use of warning lights and siren on an ambulance:
+
+The unit must be, to the best of your knowledge, on a true emergency call.
+The use of lights and sirens must be authorized by your agency and medical director for the category and condition of the patient you are transporting.
+Audible and visual warning devices must be used simultaneously.
+
+The unit must be operated with due regard for the safety of all others, on and off the roadway.
+
+In this situation, the patient’s condition clearly does not warrant the use of lights and siren. If you choose to use an emergency transport, you will put yourself, your partner, your patient, and other motorists at risk. You could also face possible litigation. You have time to take an alternate route and avoid creating more hazards as other drivers try to move out of the way.
+
+If you are in an unfamiliar area and do not know an alternate route, what are your options?
+
+The best option would be to use a GPS device to navigate through an unfamiliar area. Another option is to call the dispatcher via radio and ask for street-by-street directions. As a last resort, you can wait for the traffic to clear.
+
+When traveling in the emergency mode, how do you respond to a stopped school bus?
+
+Although state motor vehicle statutes or codes often grant an emergency vehicle certain privileges when responding to an emergency, special privileges are not given to emergency vehicles when driving through a school zone or approaching a stopped school bus that is loading or unloading children. In these situations, the emergency vehicle operator is required to obey the law like any other motorist.
+
+An emergency vehicle operator is never allowed to pass a school bus that has stopped to load or unload children and is displaying its red warning lights and extended stop arm. If you approach a school bus that is loading or unloading children, you should stop before you reach the bus and turn off your siren. Wait for the bus driver to make sure the children are safe, the bus door has been closed, and its red warning lights are turned off. Only then may you cautiously proceed past the stopped school bus.
+
+Where do most serious ambulance crashes occur, and what should you do to help avoid a crash?
+
+Intersection crashes are the most common and usually the most serious type of crash involving ambulances. Therefore, the emergency vehicle operator must be especially careful and alert when approaching an intersection. If you are operating the vehicle in emergency mode and cannot wait for traffic lights to change, you should still come to a complete stop, look around for other motorists and pedestrians, and then cautiously proceed. The same applies if you approach an intersection with stop signs.
+
+ 
+
+Dispatched to a residence for an “assault.”
+
+Chief Complaint: Left knee pain
+
+History: Arrived on scene to find a 42-year-old female with isolated knee injury and no other complaints voiced. Patient states she was struck in the left knee with a baseball bat. Patient reports left knee pain. Pt. denies falling.
+
+Assessment: The patient is alert and oriented and denies any loss of consciousness. Swelling and deformity to the left knee noted on exam. Vital signs are within normal limits, and other secondary assessment was normal. Patient has good pulse, movement, and sensation in left lower leg. Breath sounds are clear and equal bilaterally, and pupils are equal and reactive to light.
+
+Treatment (Rx): Splinted left leg, immobilizing the leg above and below the knee, and reassessed pulse, motor, and sensory functions.
+
+Transport: Patient was lifted onto the stretcher and loaded into the ambulance. En route monitored vital signs and level of consciousness. Prior to reaching the destination, medic unit was forced to detour due to a motor vehicle crash, and transport time was extended by 25 minutes. Closely monitored the patient’s condition for the duration of the transport and provided emotional support as needed. Her condition remained unchanged. Arrived at the hospital, gave verbal report to the staff nurse Smith, and transferred patient care.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+Today’s ambulances are designed according to strict government regulations based on national standards.
+The six-pointed Star of Life emblem identifies vehicles that meet federal specifications as licensed or certified ambulances.
+An ambulance call has nine phases:
+Preparation for the call
+Dispatch
+En route
+Arrival at scene
+Transfer of the patient to the ambulance
+En route to the receiving facility (transport)
+At the receiving facility (delivery)
+En route to the station
+Postrun
+Certain items, such as sterile gloves, must be available on the ambulance at all times, as dictated by state and jurisdictional requirements.
+Every ambulance must be staffed with at least one EMT in the patient compartment whenever a patient is being transported. However, two EMTs are strongly recommended. Some services may operate with a non-EMT driver and a single EMT in the patient compartment.
+Check all medical equipment and supplies daily, including all the oxygen supplies, the jump kit, splints, dressings and bandages, backboards and other immobilization equipment, and the emergency obstetric kit.
+During the postrun phase, you should complete and file any additional written reports and inform dispatch of your status, location, and availability. Perform a routine inspection to ensure the ambulance is ready to respond to the next call.
+Learning how to properly operate your vehicle is just as important as learning how to care for patients when you arrive on the scene.
+The first rule of safe driving in an emergency vehicle is that speed does not save lives; good care does.
+The second rule is that the operator and all passengers must wear seat belts and shoulder restraints at all times.
+Air ambulances are used to evacuate medical and trauma patients.
+There are two basic types of air medical units: fixed-wing and rotary-wing, otherwise known as helicopters.
+A medical evacuation is commonly known as a medevac and is generally performed exclusively by helicopters.
+
+Vital Vocabulary
+
+air ambulances Fixed-wing and rotary-wing (known as helicopters) aircraft that have been modified for medical care; used to evacuate and transport patients with life-threatening injuries to treatment facilities.
+
+ambulance A specialized vehicle for treating and transporting sick and injured patients.
+
+blind spots Areas of the road that are blocked from your view by your vehicle or mirrors.
+
+cleaning The process of removing dirt, dust, blood, or other visible contaminants from a surface.
+
+CPR board A device that provides a firm surface under the patient’s torso.
+
+cushion of safety A safe distance between your vehicle and any vehicles around you.
+
+decontaminate To remove or neutralize radiation, chemical, or other hazardous material from clothing, equipment, vehicles, and personnel.
+
+disinfection The killing of pathogenic agents by direct application of chemicals.
+
+first-responder vehicles Specialized vehicles used to transport EMS equipment and personnel to the scenes of medical emergencies.
+
+high-level disinfection The killing of pathogenic agents by using potent means of disinfection.
+
+hydroplaning Occurs when the tires of a vehicle are lifted off the road surface as a result of water piling up underneath them, making the vehicle feel as though it is floating.
+
+jump kit A portable kit containing items that are used in the initial care of the patient.
+
+medevac Medical evacuation of a patient by helicopter.
+
+spotter A person who assists a driver in backing up an ambulance to help adjust for blind spots at the back of the vehicle.
+
+Star of Life The six-pointed star emblem that identifies vehicles that meet federal specifications as licensed or certified ambulances.
+
+sterilization A process, such as heating, that removes microbial contamination.
+
+References
+
+1.
+Kupas DF. Lights and Siren Use by Emergency Medical Services (EMS): Above All Do No Harm. US Department of Transportation, National Highway Traffic Safety Administration, Office of Emergency Medical Services. www.ems.gov/pdf/Lights_and_Sirens_Use_by_EMS_May_2017.pdf. Published May 2017. Accessed February 21, 2020.
+
+2.
+Murray B, Kue R. The use of emergency lights and sirens by ambulances and their effect on patient outcomes and public safety: a comprehensive review of the literature. Prehosp Disaster Med. 2017;32(2):209-216.
+
+3.
+National Association of State EMS Officials. National EMS Scope of Practice Model 2019. DOT HS 812-666. https://www.ems.gov/pdf/National_EMS_Scope_of_Practice_Model_2019.pdf. Accessed February 15, 2020.
+
+4.
+National Fire Protection Association. NFPA 1917: Standard for Automotive Ambulances. Quincy, MA: NFPA; 2019.
+
+5.
+National Highway Traffic Safety Administration. Fatality Analysis Reporting System (FARS). https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars. Accessed February 21, 2020.
+
+6.
+National Highway Traffic Safety Administration. The National Highway Traffic Safety Administration and Ground Ambulance Crashes. Washington, DC: National Highway Traffic Safety Administration; 2014.
+
+7.
+Poole K, Couper K, Smyth MA, Yeung J, Perkins GD. Mechanical CPR: Who? When? How? Crit Care. 2018;22(1):140.
+
+8.
+US Fire Administration. Traffic Incident Management Systems. FA 330. https://www.usfa.fema.gov/downloads/pdf/publications/fa_330.pdf. Published March 2012. Accessed February 21, 2020.
+
+Introduction
+
+As an EMT, you will usually not be responsible for rescue, though you may assist with extrication. Rescue involves many different processes and environments, including vehicle, water, and wilderness rescue. These incidents require training beyond the level of the EMT. You must understand the basic concepts of extrication in order to function effectively as part of a team during a rescue incident. In some cases, you may be the first emergency unit to arrive at the scene, and your initial actions may determine how efficiently the rescue is completed.
+
+The chapter begins with a discussion of safety at the scene of a rescue incident, followed by the 10 phases of extrication. This includes how to gain access to patients and how to keep yourself, your partner, patients, and bystanders safe in the process. In most cases, once you have reached the patient, extrication will occur around you and the patient. Communication between you and the personnel performing the extrication is vital.
+
+Safety
+
+You must always be prepared, mentally and physically, for any incident that requires rescue or extrication. Your priority as an EMT is to provide patient care. However, your personal safety and the safety of your team are paramount and must be addressed before patient care is initiated. Safety begins with the proper mindset and the proper protective equipment.
+
+The equipment that you use and the gear that you wear will depend on the hazards you expect to encounter, as well as what you observe during your scene size-up (FIGURE 39-1). Such protective gear may include turnout gear, a helmet, hearing protection, and a fire extinguisher. However, the importance of wearing blood- and fluid-impermeable gloves at all times during patient contact cannot be overemphasized. If you will be involved with extrication, wear a pair of leather gloves over your disposable gloves to protect you from injury when handling ropes, tools, broken glass, hot or cold objects, or sharp metal.
+
+FIGURE 39-1 Proper protective equipment varies depending on the anticipated hazards.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+YOU are the Provider
+
+It is 1400 hours and your unit is dispatched to a local beach access where callers have reported an aircraft has crashed. A small ultralight with two passengers onboard was flying over a popular tourist attraction when it began to experience a loss of power and crashed near a beach access. On your arrival, the local fire department has already completed a 360° assessment of the scene, and the captain advises you that the scene is safe for you to approach. You find that the pilot has sustained massive trauma to the head and chest that is incompatible with life. You note that firefighters are attempting to access a female who is entangled in the wreckage located just behind the pilot’s seat.
+
+What information is obtained from a 360° assessment of an aircraft crash?
+How would your approach change if leaking fuel were present?
+
+Fundamentals of Extrication
+
+As an EMT, your primary concern during all phases of a rescue is safety, and your primary roles are to provide emergency medical care and prevent further injury to the patient. You will provide care to the patient as extrication goes on around you unless this proves to be too dangerous for you or the patient. Extrication is the removal from entrapment or from a dangerous situation or position (also called disentanglement).
+
+Entrapment is a condition in which a person is caught within a closed area with no way out or has a limb or other body part trapped. In the context of this chapter, extrication means removal of a patient from a wrecked vehicle. However, the same principles and concepts apply to other situations, such as a collapsed building.
+
+Words of Wisdom
+
+Extended entrapment of a limb or other body part can lead to crush syndrome in a patient. Crush syndrome requires specific and specialized care. This is discussed in greater detail in Chapter 27, Soft-Tissue Injuries.
+
+Each emergency responder has a distinct role at a vehicle extrication scene. EMS providers assess patients, provide immediate medical care, 
+triage and package patients, provide additional assessment and care as needed once patients are removed, and provide transport to the emergency department.
+
+The rescue team secures and stabilizes the vehicle, provides safe entrance and access to the patients (the ability to reach the patients), safely extricates patients, and provides adequate room so that patients can be removed properly.
+
+Law enforcement officers control traffic, maintain order at the scene, establish and maintain a perimeter so that bystanders are kept at a safe distance, and ultimately investigate the crash or crime scene. Firefighters extinguish fire, prevent additional ignition, ensure that the scene is safe, and remove spilled fuel (FIGURE 39-2).
+
+FIGURE 39-2 EMS providers, the rescue team, law enforcement officers, and firefighters have distinct responsibilities at a rescue scene and must cooperate to manage the incident.
+
+© Brian Logan Photography/Shutterstock.
+
+Roles and responsibilities often vary based on jurisdiction and the available agencies. For example, the fire department may take primary responsibility for traffic control in certain situations. An incident commander (discussed later in the chapter) should take command of the scene and coordinate the response, ensuring the agencies work seamlessly together. Good communication among team members and clear leadership are essential to safe, efficient provision of proper emergency care.
+
+There are 10 phases of the extrication process (TABLE 39-1). Many are similar to the phases of an ambulance call (discussed in Chapter 38, Transport Operations). Each will be discussed, with emphasis on the phases in which you will participate.
+
+TABLE 39-1 Ten Phases of Extrication
+
+1.
+Preparation
+
+
+2.
+En route to the scene
+
+
+3.
+Arrival and scene size-up
+
+
+4.
+Hazard control
+
+
+5.
+Support operations
+
+
+6.
+Gaining access
+
+
+7.
+Emergency care
+
+
+8.
+Removal of the patient
+
+
+9.
+Transfer of the patient
+
+
+10.
+Termination
+
+
+© Jones & Bartlett Learning.
+
+Safety Tips
+
+Just as in patient care, the first priority in rescue is personal safety. The scene of an extrication is dynamic, meaning it constantly changes. Be alert to new dangers, and plan an escape route.
+
+Preparation
+
+Preparing for an incident requiring extrication involves preincident training with rescue personnel for the various types of rescue situations to which you might respond. Tabletop discussions and mock scenarios conducted during training evolutions offer valuable insight and practice so that all personnel understand the operational capabilities and tactics that may be used during a real rescue. Just as they must check the equipment carried on the ambulance, rescue personnel must also check their extrication tools and response vehicles to ensure proper operation on a daily basis. If you notice that any of the extrication equipment on your ambulance is damaged or nonfunctional, find an appropriate replacement or request one from your service. Such preparations reduce the possibility of equipment failure at an emergency scene.
+
+En Route to the Scene
+
+Procedures and safety precautions similar to those discussed in the phases of an ambulance call are used 
+when responding to a rescue incident. Review dispatch information about the nature of the call and the location of the patient. If initial dispatch information includes keys that specialized resources may be necessary, ensure with your dispatcher that those resources have been assigned to the incident. Assign specific initial duties and scene management tasks to each team member and determine what type of equipment you will take with you when you first arrive on scene.
+
+Words of Wisdom
+
+Your dispatcher may be busy fielding multiple calls and assigning resources to separate events. If you identify the need for additional resources early in your response, ensure that those resources are en route. This is a team sport, and your vigilance can help identify information that may have slipped through the cracks. Early recognition and mobilization of resources can make a huge difference for the patient.
+
+Arrival and Scene Size-up
+
+If you are the first unit to arrive on the scene, position the ambulance to block traffic and create a safety barrier within which you can safely begin to assess the scene. Use only essential warning lights, because too many lights tend to distract or confuse motorists. Many emergency responders have been injured on scenes when they were struck by passing vehicles. In some areas, policies indicate that emergency lighting for stationary vehicles can be reduced or turned off after the scene is secured, leaving only the first vehicle parked before the incident with emergency lighting activated; this practice may reduce the risk of a secondary crash.
+
+If you are not the first to arrive, choose a location that will allow safe access to the scene while leaving a way to drive your ambulance out. This area is typically located at the very front of the accident scene in the same lane of traffic as the accident. Do not park in an area where you will be blocked in. If law enforcement or fire units have blocked the roadway, position your unit so that the back of the ambulance is pointing toward the scene to facilitate patient transport. Avoid parking alongside the incident on an active roadway; doing so could increase the risk of your vehicle or responders being struck.
+
+Sometimes the scene at a crash is complicated by the presence of hazardous materials. A hazardous material is any substance that is toxic, poisonous, radioactive, flammable, or explosive and can cause injury or death with exposure. If there is a hazardous material present at the scene, always park uphill and upwind from the hazard.
+
+Before exiting your vehicle at an emergency scene, put on proper protective gear. At a minimum, this should include a high-visibility reflective safety vest. Be alert for any vehicles that might cause injury to you. Do not assume that motorists will always see you or heed the warning lights. Even during daylight hours, drivers may be distracted by the warning lights or trying to catch a glimpse of the scene. Inattentive drivers pose a serious threat to you, your partner, the patients, and all emergency responders working the scene.
+
+Before proceeding, make sure that the scene is properly marked and protected. Request assistance from law enforcement and/or fire personnel (FIGURE 39-3), who should close the road or divert traffic safely around the scene with cones, flares, or barricade tape. Remember, your job is to provide patient care. You may be forced to direct traffic until other units arrive, but ultimately, traffic control is usually handled by other public safety units.
+
+FIGURE 39-3 The scene of a crash should be marked properly, and traffic should be diverted so that responders have enough room to work.
+
+© Mike Legeros. Used with permission.
+
+Words of Wisdom
+
+When responding to incidents at night, use your headlights and spotlights to illuminate the scene. Wear a high-visibility reflective safety vest so that you will be seen by fellow emergency responders and motorists.
+
+Size-up is the ongoing process of information gathering and scene evaluation to determine appropriate strategies and tactics to manage an emergency, while paying attention to hazards such as downed power lines, leaking fluids, fire, and broken glass. One of the important responsibilities of scene size-up is to determine what, if any, additional resources will be needed. If you are first on the scene, you may need to initiate a rescue response or call for additional EMS units, law enforcement, utility departments, or specialized crews such as hazardous materials (hazmat) personnel.
+
+A 360° walk around the scene will allow you to evaluate the hazards and potential injuries and determine the number of patients. If there is a large group of patients, implement local mass-casualty incident protocols as necessary. During your walk, look for the following:
+
+The mechanism of injury
+Downed power lines
+Leaking fuels or fluids
+Smoke or fire
+Broken glass
+Trapped or ejected patients
+The number of patients and vehicles involved
+
+Words of Wisdom
+
+Practice situational awareness. Situational awareness is the ability to understand and react to the threats around you. Remember that scenes are dynamic; you always should be alert for changing situations. Consider weather and environmental conditions, and be aware of traffic, patients, and bystanders.
+
+On the scene of a motor vehicle crash, it is important to note the physical damage to the structure of the vehicle or vehicles. A bent steering wheel is a mechanism of injury for significant face and/or thoracic trauma. Imprints in the dashboard, which are usually the result of the knees striking it, indicate the potential for serious lower extremity injuries such as hip dislocations and fractures. Always lift deployed airbags to see if there is deformity to the steering wheel or dashboard, which indicates that the patient struck the structure after the airbag deflated. Determine if the patient was restrained or not. An unrestrained patient may have contact injuries as well as secondary injuries. If the unrestrained patient is thrown forward, he or she may strike the windshield with the head, resulting in a spiderweb pattern of shattered glass and possible head, face, or neck injuries. Include any findings in your documentation and maintain a high index of suspicion, even if the patient does not present with significant obvious injuries. For a detailed discussion of the kinematics of trauma, see Chapter 25, Trauma Overview.
+
+Use the information you have gathered to evaluate the need for additional resources such as the following:
+
+Extrication equipment
+Fire department
+Law enforcement
+Hazmat unit
+Utility company
+Advanced life support unit or units
+Air transport
+
+Look for spilled fuel and other flammable substances. Motor vehicles carry a variety of fuels and lubricants that pose a fire hazard. Sometimes postcrash fires are started when sparks created during the crash ignite spilled fuel. A short in a vehicle’s electric system or a damaged battery may also cause a postcrash fire. These fires may trap the occupants of the vehicle and require fire suppression. Rescue operations may also create sparks that could ignite spilled fuel. It is important to recognize these hazards as soon as possible during your scene size-up.
+
+Environmental conditions can lead to unique hazards at a crash scene. Crashes that occur in rain, sleet, or snow, for example, present an added hazard for rescue personnel and patients. Crashes that occur on hills are harder to handle than those that occur on level ground. Uneven terrain increases the potential for the vehicle to roll over, requiring stabilization of the vehicle prior to gaining access. Remember that the conditions responsible for the crash may also cause other motorists to lose control of their vehicles and injure you.
+
+Some crash scenes may present threats of violence if the vehicle’s occupants are intoxicated, have an altered mental status, or are upset with other motorists. If they suddenly regain consciousness or are significantly confused, patients may perceive a threat during rescue operations. This may pose a threat to you or to others on the scene. Be alert for weapons that are carried in civilian vehicles.
+
+You will need to coordinate your efforts with the rescue teams and with law enforcement officials. If you respect their jobs, they will respect yours. You should communicate with members of the rescue team throughout the extrication process. Report to the incident commander as soon as you arrive at the scene. Under the incident command system (described in Chapter 40, Incident Management), rescue operations are integrated as a separate group. You become a member of this group and will enter the vehicle and provide care for the patient or patients when approved by the incident commander.
+
+Hazard Control
+
+A variety of hazards may be present at the extrication scene. Downed power lines are a common example. Never attempt to move downed power lines. If power lines are touching or located in proximity to a vehicle involved in the crash, patients should be instructed to remain in the vehicle until power is shut off by a utility company representative.
+
+YOU are the Provider
+
+As you approach the wreckage of the aircraft, you see a badly damaged aluminum body with a twisted tubular frame protruding through sections of the body. There is a single small door at the front of the aircraft with additional aluminum bars over the top of the passenger compartment. The door is bent and cannot be opened manually. A rescue team member is able to cut through the bars with bolt cutters and use a hydraulic cutter to allow better access to the patient. Your partner is able to reach through the bars and manually stabilize the patient’s head. You access the patient through the opposite side and perform a primary assessment. The woman is approximately 55 years old and is unresponsive but breathing. Her legs and chest are pinned by twisted aluminum bars, and she has large lacerations to her left temple and right arm. The bones at the elbow are exposed.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Unresponsive with snoring respirations
+
+
+Level of consciousness
+
+	
+
+Unresponsive
+
+
+Airway
+
+	
+
+Open with a modified jaw thrust; clear of secretions or foreign bodies
+
+
+Breathing
+
+	
+
+Decreased rate; shallow depth
+
+
+Circulation
+
+	
+
+Radial pulses weak and rapid; skin cool, clammy, and pale; laceration to the forehead from the temple through the left orbit with minimal bleeding; laceration to right arm with the bones of the elbow exposed and bleeding controlled
+
+Because of the mechanism of injury, the patient’s clinical condition, and the possibility of a prolonged extrication, you request air transport to respond to the scene and to transport the patient to a trauma center located 35 miles away. You apply high-flow oxygen via nonrebreathing mask, cover the laceration on her forehead, apply a cervical collar, and attempt to shield the patient from debris during the extrication process.
+
+How should you initially attempt to gain access to a crash victim?
+What treatment should you provide to a patient who is entrapped in wreckage?
+
+If you are not the first on scene, in most incidents, there will be an area designated as the safe zone. You and the ambulance should remain in that area, outside of the danger zone (FIGURE 39-4). A danger zone (hot zone) is an area where people can be exposed to sharp metal edges, broken glass, toxic substances, radiation, or explosion of hazardous materials.
+
+FIGURE 39-4 Remain outside the danger zone (hot zone).
+
+© Jones & Bartlett Learning.
+
+Bystanders and family members can also create hazards. If they are allowed to get too close, they are at risk of injury and may also interfere with the overall management of the incident. For these reasons, the danger zone is off-limits to bystanders (FIGURE 39-5). You should help to set up and enforce this zone. If you arrive before the rescue team, coordinate crowd control with law enforcement officials.
+
+FIGURE 39-5 Establish a danger zone to prevent bystanders from entering the incident area.
+
+© Boston Globe/Contributor/Getty Images.
+
+The vehicle itself can be a hazard. A vehicle that came to rest on its side or roof is unstable and can 
+be dangerous to you. Rescue personnel can stabilize the vehicle with a variety of jacks or cribbing (wooden blocks). Prior to attempting to gain access to the vehicle, the vehicle gear should be set in park with the parking brake set and the ignition turned off. Both battery cables should be disconnected, negative side first, to minimize the possibility of sparks or fire.
+
+Safety Tips
+
+Always assume that oncoming traffic cannot see you and take appropriate steps to keep yourself safe. Rubberneckers are gawking at the crash, not looking at you!
+
+Alternative Fuel Vehicles
+
+Currently, with advances in automotive technology, some vehicles on the road use alternative fuel. Vehicles may be powered by electricity or electricity/gasoline hybrids, or fuels such as propane, natural gas, methanol, or hydrogen. One feature is common throughout all alternative vehicles—the need for rescue personnel to disconnect the battery to prevent further fire or explosion. In many of the currently available alternate fuel vehicles, the batteries are not located in the engine compartment, but in other areas, such as the trunk or under the seats. Furthermore, there may be more than one battery or capacitor present used to store energy. Be aware that tanks used to store alternative fuel may also be located in different places than in traditional gas-powered vehicles. You must remain vigilant when presented with alternative fuel vehicles and be aware of their inherent dangers. For example, hybrid batteries have a higher voltage than traditional automotive batteries, and it may take up to 10 minutes for a high-voltage system to deenergize after the main battery is turned off. Avoid contact with high-voltage cables (typically orange) and components throughout the rescue. Damaged high-voltage batteries may also give off toxic fumes. Do not approach the vehicle if you detect an unusual odor, and retreat if you experience burning in your eyes or throat until the scene is safe. If not previously notified, call dispatch to request additional assistance from the fire department and/or hazmat team.
+
+Support Operations
+
+Support operations include lighting the scene, establishing tool and equipment staging areas, and marking helicopter landing zones. Fire and rescue personnel will work together on these functions.
+
+Gaining Access
+
+A critical phase of extrication is gaining access to the patient. Remember, do not attempt to gain 
+access to the patient or enter the vehicle until you are sure that the vehicle is stable and that any hazards have been identified and properly controlled or eliminated. When an incident commander is present, you will be authorized to enter the scene or the vehicle only when these conditions have been met.
+
+The safest, most efficient way to reach the patient or patients depends on the situation. It is up to you and the team to identify the best way to gain access. Darkness, uneven terrain, tall grass, shrubbery, and wreckage may make patients hard to find (FIGURE 39-6). Multiple vehicles with multiple patients may be involved. If this is the situation, you should locate and rapidly triage each patient to determine who needs urgent care before you proceed with any treatment and patient packaging. Triage is discussed in Chapter 40, Incident Management.
+
+FIGURE 39-6 The exact way to gain access depends on many factors, including the terrain, the way in which the vehicle is situated, and the weather.
+
+© ZUMA Press Inc/Alamy Stock Photo.
+
+Words of Wisdom
+
+Remember that scene size-up is a dynamic and ongoing process, because the situation often changes. As a result, you may need to change your plans for gaining access and providing treatment.
+
+To determine the exact location and position of the patient, consider the following questions:
+
+Is the patient in a vehicle or in some other structure?
+Is the vehicle or structure severely damaged?
+What hazards exist that pose a risk to the patient and responders?
+In what position is the vehicle? On what type of surface? Is the vehicle stable or is it likely to roll over?
+
+You must also consider the severity of the patient’s injuries and change your course of action as you learn more about the patient’s condition. What if you have to quickly remove a patient from a vehicle because the environment is threatening or you need to perform CPR? Chest compressions and airway management may be ineffective if the patient is upside down or pinned to the seat by the dashboard. Depending on the patient’s condition and scene safety, you and your team may have to use the rapid extrication technique (discussed in Chapter 8, Lifting and Moving Patients) to move a patient who is not entrapped from a sitting position inside a vehicle to a supine position on a long backboard. A team of experienced EMTs should be able to perform rapid extrication of an untrapped patient in 1 minute or less.
+
+During the access and extrication phases, make sure that the patient remains safe. For example, cover the patient with a heavy, fire-resistant blanket or place a backboard between the windshield and the patient to protect the patient from breaking glass, flying particles, tools, or other hazards. In addition, maintain good communication with the patient. Reassure the patient that everything possible is being done to remove him or her from the situation. Always describe what you are going to do before you do it and as you are doing it, even if you think the patient is unresponsive (FIGURE 39-7).
+
+FIGURE 39-7 Always explain to the patient why you are there and what you are doing.
+
+© Norte Photo/Getty Images News/Getty Images.
+
+In many cases, you or your partner may need to provide cervical spine stabilization or other care 
+during extrication. The rescue team should try to keep heat, noise, and force to a minimum and use only what is necessary to extricate the patient safely.
+
+Simple Access
+
+The first step is simple access, trying to get to the patient as quickly and simply as possible without using any tools or force. Motor vehicles are built for easy entry and exit; however, it may be necessary to use forcible entry methods. The rescue team is responsible for providing the entrance you need to gain access to the patient. In situations where the rescue team has not yet arrived and delayed access to the patient could be life threatening, simple hand tools, such as hammers, center punches (to break side or rear windows), pry bars, and hacksaws, are usually stored on the ambulance for you to use. Whenever possible, you should first try to unlock the doors (or ask the patient to unlock them) or roll down the windows. Try to open every door using the door handles to gain access before breaking any windows or using other methods of forced entry (FIGURE 39-8).
+
+FIGURE 39-8 Get to the patient as quickly and simply as possible by opening the door without using tools or breaking any glass.
+
+© TFoxFoto/Shutterstock.
+
+Street Smarts
+
+Always try before you pry. Just like when resuscitating a patient, start with the basics. Try to open the door before resigning to the idea that it must be removed using large hydraulic devices.
+
+Complex Access
+
+Complex access requires the use of special tools, such as pneumatic and/or hydraulic devices, and special training that includes breaking the windshield or removing the roof (FIGURE 39-9). These advanced skills are typically performed by a specialized team rather than EMS providers and are listed in TABLE 39-2.
+
+FIGURE 39-9 Complex access often requires the use of pneumatic and/or hydraulic devices.
+
+© Keith D. Cullom.
+
+TABLE 39-2 Vehicle Extrication Techniques (Complex Access)
+
+Brake and gas pedal displacement
+
+
+Dashboard roll-up
+
+
+Door removal
+
+
+Roof opening and removal
+
+
+Seat displacement
+
+
+Steering column displacement
+
+
+Steering wheel cutting
+
+
+© Jones & Bartlett Learning.
+
+Emergency Care
+
+Providing medical care to a patient who is trapped in a vehicle is essentially the same as for any other patient. Unless there is an immediate threat of fire, explosion, or other danger, once entrance and access to the patient have been provided and the 
+scene is safe, you should perform a primary assessment and provide care before further extrication begins, as follows:
+
+Address any exsanguinating hemorrhage with direct pressure or a tourniquet if appropriate.
+Provide manual stabilization to protect the cervical spine, as needed.
+Open the airway.
+Provide high-flow oxygen, if indicated.
+Assist or provide for adequate ventilation.
+Control any significant external bleeding.
+Treat all critical injuries.
+
+If the patient has obvious, life-threatening external hemorrhage, address it first (even before airway and breathing) and control it quickly.
+
+Removal of the Patient
+
+In the case of a vehicle extrication, work with rescue personnel to determine the best route to remove the patient from the vehicle. This should be a collaborative effort with consideration given to the specific details of the entrapment, the patient’s condition, and the expertise of the crews on scene. Whereas one crash may require removal of the patient through the driver’s door, a similar crash may require complete removal of the vehicle’s roof. Removal of a patient from a motor vehicle is a multistep process that is intensive in the number of rescue personnel involved, the equipment used, and the effort required to prevent further injury or harm.
+
+YOU are the Provider
+
+As your partner continues to manually stabilize the patient’s head, she begins to respond to voice and moans loudly. As the rescue team prepares to remove enough wreckage to allow her to be pulled free, you quickly assess the patient’s vital signs.
+
+Recording Time: 7 Minutes
+
+
+Respirations
+
+	
+
+15 breaths/min; shallow
+
+
+Pulse
+
+	
+
+138 beats/min; weak at the radial artery
+
+
+Skin
+
+	
+
+Cool, clammy, and pale
+
+
+Blood pressure
+
+	
+
+98/40 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+93% (on oxygen)
+
+A rescue team member informs you that the medical helicopter will arrive in approximately 4 minutes. A landing zone has been established about 500 yards (457 m) away.
+
+Is it appropriate to obtain the vital signs of a patient who is entrapped? Why or why not?
+What should you do as the patient is being extricated from the wreckage?
+
+As a part of your assessment, participate in the preparation for patient removal. Determine how urgently the patient must be extricated, where you should be positioned to best protect the patient during extrication, and, once the patient has been freed, how you will best move the patient from within the vehicle onto the backboard and onto the stretcher. Carefully examine the exposed area of the limb or other part of the patient that is trapped to determine the extent of injury and whether there is a possibility of hidden bleeding. If you have concerns about significant hemorrhage from a peripheral vascular injury, work swiftly to control the hemorrhage. Consider placing a tourniquet on the entrapped limb or limbs. Tourniquet use is independently associated with a sixfold decrease in overall mortality of patients with peripheral vascular injury. If possible, evaluate sensation in the trapped area so that you will know whether increased pain indicates that an object is pressing on or has impaled the patient during extrication.
+
+During this time, the rescue team assesses exactly how the patient is trapped and determines the safest, easiest way to extricate him or her. Your input is essential so that the rescue team plans an extrication that protects the patient from further harm. 
+Reevaluate whether the patient needs to be immediately removed by using manual stabilization and the rapid extrication technique, or whether a spinal motion restriction device (such as a vest-style extrication device or short backboard) can be applied before he or she is moved further. In most cases, it is impractical and difficult to properly apply extremity splints within the vehicle. Extremity injuries can generally be rapidly supported and stabilized while the patient is being removed by securing an injured arm to the body and, if a leg is injured, securing one leg to the other. This will be adequate until the patient is placed on the stretcher or until time permits a more detailed assessment and splinting of each injury.
+
+Once the extrication plan has been devised and everyone understands what will be done, determine how best to protect the patient. Often, you or your partner will be placed in the vehicle alongside the patient to monitor his or her condition as the vehicle is being forcibly cut, bent, or disassembled. Be sure to wear proper protective clothing. You should have a helmet on with an impact-resistant visor down to protect your face.
+
+Remember, your safety and that of the patient are paramount during this process. Extrication is often extremely noisy, and appropriate hearing protection should be worn by you and the patient. Be sure that you can communicate effectively with the patient and the rescue team so that you can instantly let the rescue personnel know if they need to stop.
+
+Transfer of the Patient
+
+Once the patient has been freed, rapidly assess any other patients who were previously inaccessible, and then perform a complete primary assessment. Provide critical interventions, if required. Make sure the patient’s spine is manually stabilized and apply a cervical collar if this was not previously done (FIGURE 39-10).
+
+FIGURE 39-10 Once the patient has been accessed, rapidly assess the patient and make sure that the spine is manually stabilized. Apply a cervical collar if this was not previously done.
+
+© Keith D. Cullom.
+
+To avoid injuring yourself, your team members, or the patient, ensure that each EMT is positioned so that he or she can lift and carry properly at all times. Move the patient in a series of smooth, slow, controlled steps, with designated stops to allow for repositioning and adjustments. Make sure that sufficient team members are available for the move. One EMT should be in charge; this EMT will plan and verbalize the exact steps that you will follow to move the patient from a sitting position in the vehicle to lying supine on the backboard or stretcher. Choose a path that requires the least manipulation of the patient and equipment. Once you are sure that everyone understands the steps and is ready, you can safely transfer the patient. Move only on the team leader’s command and move the patient as a unit. While transferring the patient, continue to protect the patient from any hazards.
+
+Street Smarts
+
+There are often several different ways a patient can be extricated from a vehicle or other entrapment. The team leader must determine the appropriate method. Team members should listen to determine their individual roles; offer closed-loop communication, acknowledging they understand their roles; and bring to the team leader’s attention any circumstance that could injure the team or further injure the patient.
+
+Once the patient has been placed on the stretcher, continue with any additional assessment and treatment that was deferred. If it is extremely cold or hot, raining, or snowing, load the stretcher and patient into the climate-controlled ambulance before continuing assessment and treatment. If the patient’s condition requires immediate transport, 
+provide only the additional care that is necessary to package the patient. Perform the remaining steps en route to the hospital.
+
+Street Smarts
+
+Remember, bystanders may use the cameras on their phones to record the extrication. Be respectful of your patient’s privacy as you transfer the patient from the entrapment into the back of the ambulance.
+
+Termination
+
+Termination involves returning the emergency units to service. For rescue units, this process may be time-consuming. All equipment used on the scene, including hydraulic, electric, and hand tools, must be cleaned, repacked, and checked before reloading them on the vehicle.
+
+You will also be required to check the ambulance thoroughly, replacing used supplies and decontaminating the unit as required by bloodborne pathogen standards.
+
+Finally, rescue units and medical units will be required to complete all necessary reports.

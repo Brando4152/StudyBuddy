@@ -1,0 +1,842 @@
+Vehicle Extrication and Special Rescue
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+EMS Operations
+
+Knowledge of operational roles and responsibilities to ensure patient, public, and personnel safety.
+
+Vehicle Extrication
+
+Safe vehicle extrication (pp 1464–1475)
+Use of simple hand tools (p 1472)
+
+KNOWLEDGE OBJECTIVES
+
+Explain the responsibilities of an EMT in patient rescue and vehicle extrication. (p 1464)
+Discuss how to ensure safety at the scene of a rescue incident, including scene size-up and the selection of the proper personal protective equipment and additional necessary gear. (pp 1464–1469)
+Describe examples of vehicle safety components that may be hazardous to both EMTs and patients following a collision and how to mitigate their dangers. (pp 1464–1465)
+Define the terms extrication and entrapment. (p 1465)
+Describe the 10 phases of vehicle extrication and the role of the EMT during each one. (pp 1466–1475)
+Discuss the various factors related to ensuring situational safety at the site of a vehicle extrication, including controlling traffic flow, performing a 360° assessment, stabilizing the vehicle, dealing with unique hazards, and evaluating the need for additional resources. (pp 1469–1470)
+Describe the special precautions the EMT should follow to protect the patient during a vehicle extrication. (pp 1470–1472)
+Explain the different factors that must be considered before attempting to gain access to the patient during an incident that requires extrication. (pp 1470–1472)
+Explain the difference between simple access and complex access in vehicle extrication. (p 1472)
+Discuss patient care considerations related to assisting with rapid extrication, providing emergency care to a trapped patient, and removing and transferring a patient. (pp 1473–1475)
+Describe examples of situations that would require special technical rescue teams and the EMT’s role in these situations. (pp 1475–1479)
+
+SKILLS OBJECTIVES
+
+There are no skills objectives for this chapter.
+
+Introduction
+
+As an EMT, you will usually not be responsible for rescue, though you may assist with extrication. Rescue involves many different processes and environments, including vehicle, water, and wilderness rescue. These incidents require training beyond the level of the EMT. You must understand the basic concepts of extrication in order to function effectively as part of a team during a rescue incident. In some cases, you may be the first emergency unit to arrive at the scene, and your initial actions may determine how efficiently the rescue is completed.
+
+The chapter begins with a discussion of safety at the scene of a rescue incident, followed by the 10 phases of extrication. This includes how to gain access to patients and how to keep yourself, your partner, patients, and bystanders safe in the process. In most cases, once you have reached the patient, extrication will occur around you and the patient. Communication between you and the personnel performing the extrication is vital.
+
+Safety
+
+You must always be prepared, mentally and physically, for any incident that requires rescue or extrication. Your priority as an EMT is to provide patient care. However, your personal safety and the safety of your team are paramount and must be addressed before patient care is initiated. Safety begins with the proper mindset and the proper protective equipment.
+
+The equipment that you use and the gear that you wear will depend on the hazards you expect to encounter, as well as what you observe during your scene size-up (FIGURE 39-1). Such protective gear may include turnout gear, a helmet, hearing protection, and a fire extinguisher. However, the importance of wearing blood- and fluid-impermeable gloves at all times during patient contact cannot be overemphasized. If you will be involved with extrication, wear a pair of leather gloves over your disposable gloves to protect you from injury when handling ropes, tools, broken glass, hot or cold objects, or sharp metal.
+
+FIGURE 39-1 Proper protective equipment varies depending on the anticipated hazards.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+YOU are the Provider
+
+It is 1400 hours and your unit is dispatched to a local beach access where callers have reported an aircraft has crashed. A small ultralight with two passengers onboard was flying over a popular tourist attraction when it began to experience a loss of power and crashed near a beach access. On your arrival, the local fire department has already completed a 360° assessment of the scene, and the captain advises you that the scene is safe for you to approach. You find that the pilot has sustained massive trauma to the head and chest that is incompatible with life. You note that firefighters are attempting to access a female who is entangled in the wreckage located just behind the pilot’s seat.
+
+What information is obtained from a 360° assessment of an aircraft crash?
+How would your approach change if leaking fuel were present?
+
+Vehicle Safety Systems
+
+A variety of safety systems are used in modern vehicles. Although many of these devices are useful when the vehicle is in motion, they can become hazards after the vehicle has been involved in a crash.
+
+Shock-absorbing bumpers provide vehicle protection from low-speed impact. Following a frontal or rear-end crash, the shock absorbers within these 
+bumpers may be compressed or loaded. Avoid standing directly in front of such bumpers, and always approach vehicles from the side, because the shock absorbers can release and injure your knees and legs.
+
+Manufacturers are now mandated to incorporate supplemental restraint systems, or airbags, into all vehicles. These airbags fill with a nonharmful gas on impact and quickly deflate after the crash. Although they were present in some older vehicles, federal legislation mandated in 1998 that newly manufactured cars and light trucks be equipped with front airbags. Since that time, additional airbags have been added as standard or optional equipment on passenger vehicles. In addition to the standard front airbags located in the steering wheel and upper dashboard, it is important to remember that there may be airbags located at multiple points inside of the passenger compartment. Side airbags may be located in the door or the roof rail with the intention of protecting occupants in the event of a side-impact collision with another vehicle or a tree. The lower portion of the dashboard may have airbags designed to lessen the extent of injury to the patient’s lower extremities and pelvis. Some vehicles even have airbags located in the seat belts or the front middle area to lessen seat belt injuries or injuries occurring when two front occupants strike one another.
+
+Airbags should normally deploy and deflate before your arrival on the scene. However, airbags that have not deployed may spontaneously inflate while you or other rescue personnel are in the vehicle, causing injury. Use caution when working in damaged vehicles in which airbags have not inflated. Generally, you should maintain at least a 5-inch (13-cm) clearance around side-impact airbags, a 10-inch (25-cm) clearance around driver-side airbags, and a 20-inch (51-cm) clearance around passenger-side airbags.
+
+Words of Wisdom
+
+A vehicle crash scene can present many hazards to emergency responders and patients, including fuel spills that pose fire and explosion risks, downed power lines that pose electric hazards, broken glass and torn metal, and exposure to potentially infectious body fluids. Your safety at every type of emergency scene begins with, and depends on, your scene size-up. What you see at the scene helps you determine which personal protective equipment to use and whether to call for additional resources or specialized assistance.
+
+You may notice a haze similar to smoke inside vehicles in which airbags have deployed. This haze is caused by the cornstarch or talcum powder that manufacturers used to place on the airbags to prevent minor skin irritations by reducing the friction between the occupant’s skin and the airbag. Appropriate protective gear, including eye protection, will reduce the risk of eye or lung irritation from this substance.
+
+Street Smarts
+
+After an airbag deploys, the powder from the airbag may trigger medical conditions such as asthma. Patients may also be anxious, mistaking the powder from the bag for smoke and thinking their vehicle is on fire. Be thorough in your assessment, and reassure patients.
+
+Fundamentals of Extrication
+
+As an EMT, your primary concern during all phases of a rescue is safety, and your primary roles are to provide emergency medical care and prevent further injury to the patient. You will provide care to the patient as extrication goes on around you unless this proves to be too dangerous for you or the patient. Extrication is the removal from entrapment or from a dangerous situation or position (also called disentanglement).
+
+Entrapment is a condition in which a person is caught within a closed area with no way out or has a limb or other body part trapped. In the context of this chapter, extrication means removal of a patient from a wrecked vehicle. However, the same principles and concepts apply to other situations, such as a collapsed building.
+
+Words of Wisdom
+
+Extended entrapment of a limb or other body part can lead to crush syndrome in a patient. Crush syndrome requires specific and specialized care. This is discussed in greater detail in Chapter 27, Soft-Tissue Injuries.
+
+Each emergency responder has a distinct role at a vehicle extrication scene. EMS providers assess patients, provide immediate medical care, 
+triage and package patients, provide additional assessment and care as needed once patients are removed, and provide transport to the emergency department.
+
+The rescue team secures and stabilizes the vehicle, provides safe entrance and access to the patients (the ability to reach the patients), safely extricates patients, and provides adequate room so that patients can be removed properly.
+
+Law enforcement officers control traffic, maintain order at the scene, establish and maintain a perimeter so that bystanders are kept at a safe distance, and ultimately investigate the crash or crime scene. Firefighters extinguish fire, prevent additional ignition, ensure that the scene is safe, and remove spilled fuel (FIGURE 39-2).
+
+FIGURE 39-2 EMS providers, the rescue team, law enforcement officers, and firefighters have distinct responsibilities at a rescue scene and must cooperate to manage the incident.
+
+© Brian Logan Photography/Shutterstock.
+
+Roles and responsibilities often vary based on jurisdiction and the available agencies. For example, the fire department may take primary responsibility for traffic control in certain situations. An incident commander (discussed later in the chapter) should take command of the scene and coordinate the response, ensuring the agencies work seamlessly together. Good communication among team members and clear leadership are essential to safe, efficient provision of proper emergency care.
+
+There are 10 phases of the extrication process (TABLE 39-1). Many are similar to the phases of an ambulance call (discussed in Chapter 38, Transport Operations). Each will be discussed, with emphasis on the phases in which you will participate.
+
+TABLE 39-1 Ten Phases of Extrication
+
+1.
+Preparation
+
+
+2.
+En route to the scene
+
+
+3.
+Arrival and scene size-up
+
+
+4.
+Hazard control
+
+
+5.
+Support operations
+
+
+6.
+Gaining access
+
+
+7.
+Emergency care
+
+
+8.
+Removal of the patient
+
+
+9.
+Transfer of the patient
+
+
+10.
+Termination
+
+
+© Jones & Bartlett Learning.
+
+Safety Tips
+
+Just as in patient care, the first priority in rescue is personal safety. The scene of an extrication is dynamic, meaning it constantly changes. Be alert to new dangers, and plan an escape route.
+
+Preparation
+
+Preparing for an incident requiring extrication involves preincident training with rescue personnel for the various types of rescue situations to which you might respond. Tabletop discussions and mock scenarios conducted during training evolutions offer valuable insight and practice so that all personnel understand the operational capabilities and tactics that may be used during a real rescue. Just as they must check the equipment carried on the ambulance, rescue personnel must also check their extrication tools and response vehicles to ensure proper operation on a daily basis. If you notice that any of the extrication equipment on your ambulance is damaged or nonfunctional, find an appropriate replacement or request one from your service. Such preparations reduce the possibility of equipment failure at an emergency scene.
+
+En Route to the Scene
+
+Procedures and safety precautions similar to those discussed in the phases of an ambulance call are used 
+when responding to a rescue incident. Review dispatch information about the nature of the call and the location of the patient. If initial dispatch information includes keys that specialized resources may be necessary, ensure with your dispatcher that those resources have been assigned to the incident. Assign specific initial duties and scene management tasks to each team member and determine what type of equipment you will take with you when you first arrive on scene.
+
+Words of Wisdom
+
+Your dispatcher may be busy fielding multiple calls and assigning resources to separate events. If you identify the need for additional resources early in your response, ensure that those resources are en route. This is a team sport, and your vigilance can help identify information that may have slipped through the cracks. Early recognition and mobilization of resources can make a huge difference for the patient.
+
+Arrival and Scene Size-up
+
+If you are the first unit to arrive on the scene, position the ambulance to block traffic and create a safety barrier within which you can safely begin to assess the scene. Use only essential warning lights, because too many lights tend to distract or confuse motorists. Many emergency responders have been injured on scenes when they were struck by passing vehicles. In some areas, policies indicate that emergency lighting for stationary vehicles can be reduced or turned off after the scene is secured, leaving only the first vehicle parked before the incident with emergency lighting activated; this practice may reduce the risk of a secondary crash.
+
+If you are not the first to arrive, choose a location that will allow safe access to the scene while leaving a way to drive your ambulance out. This area is typically located at the very front of the accident scene in the same lane of traffic as the accident. Do not park in an area where you will be blocked in. If law enforcement or fire units have blocked the roadway, position your unit so that the back of the ambulance is pointing toward the scene to facilitate patient transport. Avoid parking alongside the incident on an active roadway; doing so could increase the risk of your vehicle or responders being struck.
+
+Sometimes the scene at a crash is complicated by the presence of hazardous materials. A hazardous material is any substance that is toxic, poisonous, radioactive, flammable, or explosive and can cause injury or death with exposure. If there is a hazardous material present at the scene, always park uphill and upwind from the hazard.
+
+Before exiting your vehicle at an emergency scene, put on proper protective gear. At a minimum, this should include a high-visibility reflective safety vest. Be alert for any vehicles that might cause injury to you. Do not assume that motorists will always see you or heed the warning lights. Even during daylight hours, drivers may be distracted by the warning lights or trying to catch a glimpse of the scene. Inattentive drivers pose a serious threat to you, your partner, the patients, and all emergency responders working the scene.
+
+Before proceeding, make sure that the scene is properly marked and protected. Request assistance from law enforcement and/or fire personnel (FIGURE 39-3), who should close the road or divert traffic safely around the scene with cones, flares, or barricade tape. Remember, your job is to provide patient care. You may be forced to direct traffic until other units arrive, but ultimately, traffic control is usually handled by other public safety units.
+
+FIGURE 39-3 The scene of a crash should be marked properly, and traffic should be diverted so that responders have enough room to work.
+
+© Mike Legeros. Used with permission.
+
+Words of Wisdom
+
+When responding to incidents at night, use your headlights and spotlights to illuminate the scene. Wear a high-visibility reflective safety vest so that you will be seen by fellow emergency responders and motorists.
+
+Size-up is the ongoing process of information gathering and scene evaluation to determine appropriate strategies and tactics to manage an emergency, while paying attention to hazards such as downed power lines, leaking fluids, fire, and broken glass. One of the important responsibilities of scene size-up is to determine what, if any, additional resources will be needed. If you are first on the scene, you may need to initiate a rescue response or call for additional EMS units, law enforcement, utility departments, or specialized crews such as hazardous materials (hazmat) personnel.
+
+A 360° walk around the scene will allow you to evaluate the hazards and potential injuries and determine the number of patients. If there is a large group of patients, implement local mass-casualty incident protocols as necessary. During your walk, look for the following:
+
+The mechanism of injury
+Downed power lines
+Leaking fuels or fluids
+Smoke or fire
+Broken glass
+Trapped or ejected patients
+The number of patients and vehicles involved
+
+Words of Wisdom
+
+Practice situational awareness. Situational awareness is the ability to understand and react to the threats around you. Remember that scenes are dynamic; you always should be alert for changing situations. Consider weather and environmental conditions, and be aware of traffic, patients, and bystanders.
+
+On the scene of a motor vehicle crash, it is important to note the physical damage to the structure of the vehicle or vehicles. A bent steering wheel is a mechanism of injury for significant face and/or thoracic trauma. Imprints in the dashboard, which are usually the result of the knees striking it, indicate the potential for serious lower extremity injuries such as hip dislocations and fractures. Always lift deployed airbags to see if there is deformity to the steering wheel or dashboard, which indicates that the patient struck the structure after the airbag deflated. Determine if the patient was restrained or not. An unrestrained patient may have contact injuries as well as secondary injuries. If the unrestrained patient is thrown forward, he or she may strike the windshield with the head, resulting in a spiderweb pattern of shattered glass and possible head, face, or neck injuries. Include any findings in your documentation and maintain a high index of suspicion, even if the patient does not present with significant obvious injuries. For a detailed discussion of the kinematics of trauma, see Chapter 25, Trauma Overview.
+
+Use the information you have gathered to evaluate the need for additional resources such as the following:
+
+Extrication equipment
+Fire department
+Law enforcement
+Hazmat unit
+Utility company
+Advanced life support unit or units
+Air transport
+
+Look for spilled fuel and other flammable substances. Motor vehicles carry a variety of fuels and lubricants that pose a fire hazard. Sometimes postcrash fires are started when sparks created during the crash ignite spilled fuel. A short in a vehicle’s electric system or a damaged battery may also cause a postcrash fire. These fires may trap the occupants of the vehicle and require fire suppression. Rescue operations may also create sparks that could ignite spilled fuel. It is important to recognize these hazards as soon as possible during your scene size-up.
+
+Environmental conditions can lead to unique hazards at a crash scene. Crashes that occur in rain, sleet, or snow, for example, present an added hazard for rescue personnel and patients. Crashes that occur on hills are harder to handle than those that occur on level ground. Uneven terrain increases the potential for the vehicle to roll over, requiring stabilization of the vehicle prior to gaining access. Remember that the conditions responsible for the crash may also cause other motorists to lose control of their vehicles and injure you.
+
+Some crash scenes may present threats of violence if the vehicle’s occupants are intoxicated, have an altered mental status, or are upset with other motorists. If they suddenly regain consciousness or are significantly confused, patients may perceive a threat during rescue operations. This may pose a threat to you or to others on the scene. Be alert for weapons that are carried in civilian vehicles.
+
+You will need to coordinate your efforts with the rescue teams and with law enforcement officials. If you respect their jobs, they will respect yours. You should communicate with members of the rescue team throughout the extrication process. Report to the incident commander as soon as you arrive at the scene. Under the incident command system (described in Chapter 40, Incident Management), rescue operations are integrated as a separate group. You become a member of this group and will enter the vehicle and provide care for the patient or patients when approved by the incident commander.
+
+Hazard Control
+
+A variety of hazards may be present at the extrication scene. Downed power lines are a common example. Never attempt to move downed power lines. If power lines are touching or located in proximity to a vehicle involved in the crash, patients should be instructed to remain in the vehicle until power is shut off by a utility company representative.
+
+YOU are the Provider
+
+As you approach the wreckage of the aircraft, you see a badly damaged aluminum body with a twisted tubular frame protruding through sections of the body. There is a single small door at the front of the aircraft with additional aluminum bars over the top of the passenger compartment. The door is bent and cannot be opened manually. A rescue team member is able to cut through the bars with bolt cutters and use a hydraulic cutter to allow better access to the patient. Your partner is able to reach through the bars and manually stabilize the patient’s head. You access the patient through the opposite side and perform a primary assessment. The woman is approximately 55 years old and is unresponsive but breathing. Her legs and chest are pinned by twisted aluminum bars, and she has large lacerations to her left temple and right arm. The bones at the elbow are exposed.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Unresponsive with snoring respirations
+
+
+Level of consciousness
+
+	
+
+Unresponsive
+
+
+Airway
+
+	
+
+Open with a modified jaw thrust; clear of secretions or foreign bodies
+
+
+Breathing
+
+	
+
+Decreased rate; shallow depth
+
+
+Circulation
+
+	
+
+Radial pulses weak and rapid; skin cool, clammy, and pale; laceration to the forehead from the temple through the left orbit with minimal bleeding; laceration to right arm with the bones of the elbow exposed and bleeding controlled
+
+Because of the mechanism of injury, the patient’s clinical condition, and the possibility of a prolonged extrication, you request air transport to respond to the scene and to transport the patient to a trauma center located 35 miles away. You apply high-flow oxygen via nonrebreathing mask, cover the laceration on her forehead, apply a cervical collar, and attempt to shield the patient from debris during the extrication process.
+
+How should you initially attempt to gain access to a crash victim?
+What treatment should you provide to a patient who is entrapped in wreckage?
+
+If you are not the first on scene, in most incidents, there will be an area designated as the safe zone. You and the ambulance should remain in that area, outside of the danger zone (FIGURE 39-4). A danger zone (hot zone) is an area where people can be exposed to sharp metal edges, broken glass, toxic substances, radiation, or explosion of hazardous materials.
+
+FIGURE 39-4 Remain outside the danger zone (hot zone).
+
+© Jones & Bartlett Learning.
+
+Bystanders and family members can also create hazards. If they are allowed to get too close, they are at risk of injury and may also interfere with the overall management of the incident. For these reasons, the danger zone is off-limits to bystanders (FIGURE 39-5). You should help to set up and enforce this zone. If you arrive before the rescue team, coordinate crowd control with law enforcement officials.
+
+FIGURE 39-5 Establish a danger zone to prevent bystanders from entering the incident area.
+
+© Boston Globe/Contributor/Getty Images.
+
+The vehicle itself can be a hazard. A vehicle that came to rest on its side or roof is unstable and can 
+be dangerous to you. Rescue personnel can stabilize the vehicle with a variety of jacks or cribbing (wooden blocks). Prior to attempting to gain access to the vehicle, the vehicle gear should be set in park with the parking brake set and the ignition turned off. Both battery cables should be disconnected, negative side first, to minimize the possibility of sparks or fire.
+
+Safety Tips
+
+Always assume that oncoming traffic cannot see you and take appropriate steps to keep yourself safe. Rubberneckers are gawking at the crash, not looking at you!
+
+Alternative Fuel Vehicles
+
+Currently, with advances in automotive technology, some vehicles on the road use alternative fuel. Vehicles may be powered by electricity or electricity/gasoline hybrids, or fuels such as propane, natural gas, methanol, or hydrogen. One feature is common throughout all alternative vehicles—the need for rescue personnel to disconnect the battery to prevent further fire or explosion. In many of the currently available alternate fuel vehicles, the batteries are not located in the engine compartment, but in other areas, such as the trunk or under the seats. Furthermore, there may be more than one battery or capacitor present used to store energy. Be aware that tanks used to store alternative fuel may also be located in different places than in traditional gas-powered vehicles. You must remain vigilant when presented with alternative fuel vehicles and be aware of their inherent dangers. For example, hybrid batteries have a higher voltage than traditional automotive batteries, and it may take up to 10 minutes for a high-voltage system to deenergize after the main battery is turned off. Avoid contact with high-voltage cables (typically orange) and components throughout the rescue. Damaged high-voltage batteries may also give off toxic fumes. Do not approach the vehicle if you detect an unusual odor, and retreat if you experience burning in your eyes or throat until the scene is safe. If not previously notified, call dispatch to request additional assistance from the fire department and/or hazmat team.
+
+Support Operations
+
+Support operations include lighting the scene, establishing tool and equipment staging areas, and marking helicopter landing zones. Fire and rescue personnel will work together on these functions.
+
+Gaining Access
+
+A critical phase of extrication is gaining access to the patient. Remember, do not attempt to gain 
+access to the patient or enter the vehicle until you are sure that the vehicle is stable and that any hazards have been identified and properly controlled or eliminated. When an incident commander is present, you will be authorized to enter the scene or the vehicle only when these conditions have been met.
+
+The safest, most efficient way to reach the patient or patients depends on the situation. It is up to you and the team to identify the best way to gain access. Darkness, uneven terrain, tall grass, shrubbery, and wreckage may make patients hard to find (FIGURE 39-6). Multiple vehicles with multiple patients may be involved. If this is the situation, you should locate and rapidly triage each patient to determine who needs urgent care before you proceed with any treatment and patient packaging. Triage is discussed in Chapter 40, Incident Management.
+
+FIGURE 39-6 The exact way to gain access depends on many factors, including the terrain, the way in which the vehicle is situated, and the weather.
+
+© ZUMA Press Inc/Alamy Stock Photo.
+
+Words of Wisdom
+
+Remember that scene size-up is a dynamic and ongoing process, because the situation often changes. As a result, you may need to change your plans for gaining access and providing treatment.
+
+To determine the exact location and position of the patient, consider the following questions:
+
+Is the patient in a vehicle or in some other structure?
+Is the vehicle or structure severely damaged?
+What hazards exist that pose a risk to the patient and responders?
+In what position is the vehicle? On what type of surface? Is the vehicle stable or is it likely to roll over?
+
+You must also consider the severity of the patient’s injuries and change your course of action as you learn more about the patient’s condition. What if you have to quickly remove a patient from a vehicle because the environment is threatening or you need to perform CPR? Chest compressions and airway management may be ineffective if the patient is upside down or pinned to the seat by the dashboard. Depending on the patient’s condition and scene safety, you and your team may have to use the rapid extrication technique (discussed in Chapter 8, Lifting and Moving Patients) to move a patient who is not entrapped from a sitting position inside a vehicle to a supine position on a long backboard. A team of experienced EMTs should be able to perform rapid extrication of an untrapped patient in 1 minute or less.
+
+During the access and extrication phases, make sure that the patient remains safe. For example, cover the patient with a heavy, fire-resistant blanket or place a backboard between the windshield and the patient to protect the patient from breaking glass, flying particles, tools, or other hazards. In addition, maintain good communication with the patient. Reassure the patient that everything possible is being done to remove him or her from the situation. Always describe what you are going to do before you do it and as you are doing it, even if you think the patient is unresponsive (FIGURE 39-7).
+
+FIGURE 39-7 Always explain to the patient why you are there and what you are doing.
+
+© Norte Photo/Getty Images News/Getty Images.
+
+In many cases, you or your partner may need to provide cervical spine stabilization or other care 
+during extrication. The rescue team should try to keep heat, noise, and force to a minimum and use only what is necessary to extricate the patient safely.
+
+Simple Access
+
+The first step is simple access, trying to get to the patient as quickly and simply as possible without using any tools or force. Motor vehicles are built for easy entry and exit; however, it may be necessary to use forcible entry methods. The rescue team is responsible for providing the entrance you need to gain access to the patient. In situations where the rescue team has not yet arrived and delayed access to the patient could be life threatening, simple hand tools, such as hammers, center punches (to break side or rear windows), pry bars, and hacksaws, are usually stored on the ambulance for you to use. Whenever possible, you should first try to unlock the doors (or ask the patient to unlock them) or roll down the windows. Try to open every door using the door handles to gain access before breaking any windows or using other methods of forced entry (FIGURE 39-8).
+
+FIGURE 39-8 Get to the patient as quickly and simply as possible by opening the door without using tools or breaking any glass.
+
+© TFoxFoto/Shutterstock.
+
+Street Smarts
+
+Always try before you pry. Just like when resuscitating a patient, start with the basics. Try to open the door before resigning to the idea that it must be removed using large hydraulic devices.
+
+Complex Access
+
+Complex access requires the use of special tools, such as pneumatic and/or hydraulic devices, and special training that includes breaking the windshield or removing the roof (FIGURE 39-9). These advanced skills are typically performed by a specialized team rather than EMS providers and are listed in TABLE 39-2.
+
+FIGURE 39-9 Complex access often requires the use of pneumatic and/or hydraulic devices.
+
+© Keith D. Cullom.
+
+TABLE 39-2 Vehicle Extrication Techniques (Complex Access)
+
+Brake and gas pedal displacement
+
+
+Dashboard roll-up
+
+
+Door removal
+
+
+Roof opening and removal
+
+
+Seat displacement
+
+
+Steering column displacement
+
+
+Steering wheel cutting
+
+
+© Jones & Bartlett Learning.
+
+Emergency Care
+
+Providing medical care to a patient who is trapped in a vehicle is essentially the same as for any other patient. Unless there is an immediate threat of fire, explosion, or other danger, once entrance and access to the patient have been provided and the 
+scene is safe, you should perform a primary assessment and provide care before further extrication begins, as follows:
+
+Address any exsanguinating hemorrhage with direct pressure or a tourniquet if appropriate.
+Provide manual stabilization to protect the cervical spine, as needed.
+Open the airway.
+Provide high-flow oxygen, if indicated.
+Assist or provide for adequate ventilation.
+Control any significant external bleeding.
+Treat all critical injuries.
+
+If the patient has obvious, life-threatening external hemorrhage, address it first (even before airway and breathing) and control it quickly.
+
+Removal of the Patient
+
+In the case of a vehicle extrication, work with rescue personnel to determine the best route to remove the patient from the vehicle. This should be a collaborative effort with consideration given to the specific details of the entrapment, the patient’s condition, and the expertise of the crews on scene. Whereas one crash may require removal of the patient through the driver’s door, a similar crash may require complete removal of the vehicle’s roof. Removal of a patient from a motor vehicle is a multistep process that is intensive in the number of rescue personnel involved, the equipment used, and the effort required to prevent further injury or harm.
+
+YOU are the Provider
+
+As your partner continues to manually stabilize the patient’s head, she begins to respond to voice and moans loudly. As the rescue team prepares to remove enough wreckage to allow her to be pulled free, you quickly assess the patient’s vital signs.
+
+Recording Time: 7 Minutes
+
+
+Respirations
+
+	
+
+15 breaths/min; shallow
+
+
+Pulse
+
+	
+
+138 beats/min; weak at the radial artery
+
+
+Skin
+
+	
+
+Cool, clammy, and pale
+
+
+Blood pressure
+
+	
+
+98/40 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+93% (on oxygen)
+
+A rescue team member informs you that the medical helicopter will arrive in approximately 4 minutes. A landing zone has been established about 500 yards (457 m) away.
+
+Is it appropriate to obtain the vital signs of a patient who is entrapped? Why or why not?
+What should you do as the patient is being extricated from the wreckage?
+
+As a part of your assessment, participate in the preparation for patient removal. Determine how urgently the patient must be extricated, where you should be positioned to best protect the patient during extrication, and, once the patient has been freed, how you will best move the patient from within the vehicle onto the backboard and onto the stretcher. Carefully examine the exposed area of the limb or other part of the patient that is trapped to determine the extent of injury and whether there is a possibility of hidden bleeding. If you have concerns about significant hemorrhage from a peripheral vascular injury, work swiftly to control the hemorrhage. Consider placing a tourniquet on the entrapped limb or limbs. Tourniquet use is independently associated with a sixfold decrease in overall mortality of patients with peripheral vascular injury. If possible, evaluate sensation in the trapped area so that you will know whether increased pain indicates that an object is pressing on or has impaled the patient during extrication.
+
+During this time, the rescue team assesses exactly how the patient is trapped and determines the safest, easiest way to extricate him or her. Your input is essential so that the rescue team plans an extrication that protects the patient from further harm. 
+Reevaluate whether the patient needs to be immediately removed by using manual stabilization and the rapid extrication technique, or whether a spinal motion restriction device (such as a vest-style extrication device or short backboard) can be applied before he or she is moved further. In most cases, it is impractical and difficult to properly apply extremity splints within the vehicle. Extremity injuries can generally be rapidly supported and stabilized while the patient is being removed by securing an injured arm to the body and, if a leg is injured, securing one leg to the other. This will be adequate until the patient is placed on the stretcher or until time permits a more detailed assessment and splinting of each injury.
+
+Once the extrication plan has been devised and everyone understands what will be done, determine how best to protect the patient. Often, you or your partner will be placed in the vehicle alongside the patient to monitor his or her condition as the vehicle is being forcibly cut, bent, or disassembled. Be sure to wear proper protective clothing. You should have a helmet on with an impact-resistant visor down to protect your face.
+
+Remember, your safety and that of the patient are paramount during this process. Extrication is often extremely noisy, and appropriate hearing protection should be worn by you and the patient. Be sure that you can communicate effectively with the patient and the rescue team so that you can instantly let the rescue personnel know if they need to stop.
+
+Transfer of the Patient
+
+Once the patient has been freed, rapidly assess any other patients who were previously inaccessible, and then perform a complete primary assessment. Provide critical interventions, if required. Make sure the patient’s spine is manually stabilized and apply a cervical collar if this was not previously done (FIGURE 39-10).
+
+FIGURE 39-10 Once the patient has been accessed, rapidly assess the patient and make sure that the spine is manually stabilized. Apply a cervical collar if this was not previously done.
+
+© Keith D. Cullom.
+
+To avoid injuring yourself, your team members, or the patient, ensure that each EMT is positioned so that he or she can lift and carry properly at all times. Move the patient in a series of smooth, slow, controlled steps, with designated stops to allow for repositioning and adjustments. Make sure that sufficient team members are available for the move. One EMT should be in charge; this EMT will plan and verbalize the exact steps that you will follow to move the patient from a sitting position in the vehicle to lying supine on the backboard or stretcher. Choose a path that requires the least manipulation of the patient and equipment. Once you are sure that everyone understands the steps and is ready, you can safely transfer the patient. Move only on the team leader’s command and move the patient as a unit. While transferring the patient, continue to protect the patient from any hazards.
+
+Street Smarts
+
+There are often several different ways a patient can be extricated from a vehicle or other entrapment. The team leader must determine the appropriate method. Team members should listen to determine their individual roles; offer closed-loop communication, acknowledging they understand their roles; and bring to the team leader’s attention any circumstance that could injure the team or further injure the patient.
+
+Once the patient has been placed on the stretcher, continue with any additional assessment and treatment that was deferred. If it is extremely cold or hot, raining, or snowing, load the stretcher and patient into the climate-controlled ambulance before continuing assessment and treatment. If the patient’s condition requires immediate transport, 
+provide only the additional care that is necessary to package the patient. Perform the remaining steps en route to the hospital.
+
+Street Smarts
+
+Remember, bystanders may use the cameras on their phones to record the extrication. Be respectful of your patient’s privacy as you transfer the patient from the entrapment into the back of the ambulance.
+
+Termination
+
+Termination involves returning the emergency units to service. For rescue units, this process may be time-consuming. All equipment used on the scene, including hydraulic, electric, and hand tools, must be cleaned, repacked, and checked before reloading them on the vehicle.
+
+You will also be required to check the ambulance thoroughly, replacing used supplies and decontaminating the unit as required by bloodborne pathogen standards.
+
+Finally, rescue units and medical units will be required to complete all necessary reports.
+
+Specialized Rescue Situations
+
+On most calls, you can drive the ambulance to or within a short distance of the patient’s location. However, in some situations, the patient can be reached only by teams trained in special technical rescues. Specialized skills of these teams include the following:
+
+Cave rescue
+Confined space rescue
+Cross-field and trail rescue (park rangers)
+Dive rescue
+Missing person search and rescue
+Mine rescue
+Mountain-, rock-, and ice-climbing rescue
+Ski slope and cross-country or trail snow rescue (ski patrol)
+Structural collapse rescue
+Special weapons and tactics (SWAT) team
+Technical rope rescue (low- and high-angle rescue)
+Trench rescue
+Water and small craft rescue
+White water rescue
+Technical Rescue Situations
+
+A technical rescue situation requires specialized skills and equipment to safely enter and move around. These situations may contain hidden dangers, and it is unsafe to include personnel who do not have the necessary training and experience. A technical rescue group is made up of people from one or more departments in a region who are trained and on call for certain types of technical rescues. Many members of a technical rescue group are also trained as emergency medical responders (EMRs) or EMTs so that they can provide the necessary immediate care when they safely reach the patient. Even when the technical rescue group includes a paramedic or physician, generally only essential care is provided until the group members can bring the patient to the nearest safe and stable setting, known as the staging area.
+
+If a technical rescue group is necessary but is not present when you arrive, immediately check with the incident commander to make sure that the group has been summoned and is en route to your location. The incident commander is the individual who has overall command of the scene in the field (FIGURE 39-11). Although every team member’s input at the scene is important, one person must be clearly in charge. A lack of identifiable leadership at the scene hinders the rescue effort and patient care. The incident commander’s assessment of the patient and the scene will dictate how medical care, packaging, and transport will proceed. Usually, the 
+senior medical official is responsible for this role. If no incident commander is present, follow local guidelines. (Chapter 40, Incident Management, discusses this in more detail.)
+
+FIGURE 39-11 The incident commander is the individual who has overall command of the scene. On February 24, 2019, command strategy is discussed at a large fire in an apartment building.
+
+© Ted Pendergast/Shutterstock.
+
+When you arrive at a scene where a technical rescue is in progress, you will usually be met by a member of the technical rescue group and directed or led to the staging area. If the staging area is some distance from the road, you may need to leave the ambulance on the road. The use of the ambulance stretcher is impractical in these situations; instead take a backboard and/or basket stretcher (or similar rescue stretcher) to carry the patient back to the ambulance. Be sure that you take all of the jump kits and other equipment you may need to treat and stabilize the patient at the staging area.
+
+When you arrive at the rescue site, identify the designated staging area and set up your equipment there. As soon as the technical rescue group brings the patient to the staging area, perform a primary assessment and, after providing the treatment indicated, package the patient without delay. Although you are responsible for the patient’s care, it usually requires a cooperative effort by the technical rescue group and the EMTs to carry the patient to the waiting ambulance. Consider using air transport if the patient will need to be carried or transported an extensive distance.
+
+YOU are the Provider
+
+The side of the ultralight has been cut away using hydraulic tools, and the patient’s seat has been cut to allow access. The patient’s legs are freed by moving the back of the seat. You remove the patient from the wreckage using the rapid extrication technique and perform a rapid secondary assessment as your partner reassesses her vital signs.
+
+Recording Time: 18 Minutes
+
+
+Level of consciousness
+
+	
+
+Responsive to voice
+
+
+Respirations
+
+	
+
+14 breaths/min
+
+
+Pulse
+
+	
+
+148 beats/min; weak radial pulses
+
+
+Skin
+
+	
+
+Cool, clammy, and pale
+
+
+Blood pressure
+
+	
+
+80/58 mm Hg
+
+
+SpO2
+
+	
+
+94% (on oxygen)
+
+You note a large, open wound just distal to her right knee with obvious deformity of the tibia. There is no active bleeding. After securing the patient to the long spine board, you cover her with a blanket.
+
+How does the rapid extrication technique differ from other methods of patient removal? When is it indicated?
+
+Safety Tips
+
+Do not endanger yourself, your partner, or the patient by attempting a technical rescue if you do not have the appropriate training. Await the arrival of appropriately trained resources to implement the rescue. You are not helping the patient by getting yourself into danger (and potentially needing to be rescued yourself).
+
+Search and Rescue
+
+When someone is missing outdoors and a search effort is initiated, an ambulance is usually summoned to the incident command post (location of the incident commander) or staging area. Each search team will be organized to include a member who is trained at the EMR or EMT level and who carries the essential equipment to provide essential, immediate care. Your role, and that of the other EMTs who arrive with the ambulance, is to stand by at the command post until the missing person or people have been found.
+
+As soon as you arrive at the scene and have been briefed on the situation, you should isolate and prepare the equipment you will need to carry to the patient’s location; this will save time once the patient has been found or if a member of the search team is 
+injured. The carry-in equipment, including a backboard or other devices you will need to immobilize the patient, should be left in the back of the ambulance until it is needed, so that it is protected from the weather. In addition, if the ambulance should need to be relocated, the equipment will not need to be reloaded and will not be left behind. You will usually be given a portable radio that is tuned to the search frequency so that you can monitor the progress of the search and communicate with those in charge of the search operation.
+
+Sometimes, you may be asked to stay with relatives of the missing individual who are at the scene. Find out from relatives whether the missing person has any medical history that may need to be addressed and pass this information on to those who are in charge of the search. Unless you have been instructed otherwise, only the incident commander should communicate any news or progress of the search to the family. For this reason, be sure that your radio is set at a discreet volume.
+
+Once the missing person has been found, you will be guided by search personnel to that location or to a prearranged meeting point where the patient will be carried, which allows you to begin treatment more quickly. Consider relocating the ambulance or, if one is available, using a four-wheel drive, all-terrain vehicle (ATV), or snowmobile to decrease the time and effort needed to reach and carry out the patient. In some cases, helicopter rescue may be the best method of removing the patient to a safe location. Be sure that equipment is evenly distributed among personnel and that the pace is such that all can stay together easily. Remember that although EMS will assume the responsibility for patient care once they are at the patient’s side, a cooperative effort between the EMS and search teams is necessary to safely carry the patient to the staging area and waiting ambulance.
+
+Trench Rescue
+
+Because of the physical forces involved, many cave-ins and trench collapses have poor outcomes for victims. Collapses usually involve large areas of falling dirt that weigh approximately 100 pounds per cubic foot (1,602 kg per cubic meter). Victims with thousands of pounds of dirt resting on their chests cannot fully expand their lungs and will become hypoxic.
+
+The risk of a secondary collapse during the rescue operation is a concern for rescue personnel and EMTs. Safety measures can reduce the potential for injury from this and other hazards. When arriving on the scene of a cave-in or trench collapse, response vehicles should park at least 500 feet (150 m) from the scene. Because vibration is a primary cause of secondary collapse, all vehicles, including on-scene construction equipment, should be turned off. In addition, all road traffic should be diverted from the 500-foot (150-m) safety area. Other hazards include exposed or downed electric wires and broken gas or water lines. In addition, construction equipment at the collapse may be unstable and could fall into the cave-in or trench site.
+
+Identify any witnesses to the incident. They may provide valuable information on the number of victims and their location within the collapsed area. Assist all uninjured people and nonessential personnel away from the area. At no time should medical or rescue personnel enter a trench deeper than 4 feet (1 m) without proper shoring (temporary supports to prevent collapse) in place.
+
+During the extrication of any survivors from a cave-in or trench collapse site, trained medical personnel will provide most medical care. Be prepared to receive patients once they have been extricated from the site.
+
+Tactical Emergency Medical Support
+
+A steady increase in violence throughout the country has resulted in EMTs taking precautions to ensure personal safety. Normally, when the potential for violence exists—as in shootings, stabbings, and attempted suicides—responding units should wait until the scene is secured by law enforcement officers. However, some incidents pose an increased risk to emergency responders. Hostage incidents, barricaded subjects, and snipers require the use of specialized law enforcement tactical units or the special weapons and tactics (SWAT) team.
+
+Because of the high potential for injuries at these volatile incidents, many communities have incorporated specially trained EMTs, paramedics, nurses, and even physicians into their SWAT units. These EMS providers provide a special level of care to the sick and injured, and their training goes well beyond the practices seen in standard emergency 
+medical care. Thus, the techniques used may seem inappropriate or inadequate. For example, spinal motion restriction is not used within an unsecured area where gunfire is a risk. The time and manpower necessary to completely secure a victim to a backboard may expose EMS providers and SWAT officers to injury or death from gunfire (FIGURE 39-12). Such altered standards of care are similar to those used by military EMS providers on the battlefield and are not used in the standard situations you will encounter as an EMT.
+
+FIGURE 39-12 Tactical EMS providers move a downed officer; only the most basic medical care is provided in an unsecured area.
+
+© Rachel D’Oro/AP Photo.
+
+YOU are the Provider
+
+A rescue team member drives the ambulance to the landing zone as your partner applies a rigid splint to the patient’s right leg and covers the open wounds with a bulky dressing. You continue to attempt to obtain a brief medical history while you reassess her vital signs.
+
+Recording Time: 40 Minutes
+
+
+Level of consciousness
+
+	
+
+Responsive to voice
+
+
+Respirations
+
+	
+
+16 breaths/min; adequate
+
+
+Pulse
+
+	
+
+128 beats/min; weak radial pulse
+
+
+Skin
+
+	
+
+Cool, clammy, and pale
+
+
+Blood pressure
+
+	
+
+84/60 mm Hg
+
+
+SpO2
+
+	
+
+96% (on oxygen)
+
+The medical helicopter is waiting, and you give a verbal report to the flight paramedic. You assist in the loading of the patient onto the helicopter. You then return to the scene to retrieve any equipment you may have left and to assist with removal of the pilot’s body from the wreckage.
+
+What are your considerations when calling for air transport?
+
+When called to the scene of a law enforcement tactical situation, determine the location of the command post and report to the incident commander for instructions. Lights and siren should be turned off when nearing the scene, and outside radio speakers should not be used. The command post is usually located in an area that cannot be seen by the suspect and is out of range of possible gunfire. Remain in this area and do not roam beyond this site. Nearby areas may be visible to the suspect, and you could be injured.
+
+Several planning measures will reduce the potential for chaos should a mass-casualty incident occur at the scene. First, have the incident commander identify the specific location of the incident, including the street address and the side of the street on which the house or building is located. The incident commander should determine a safe location (staging area) where you can meet SWAT team members or tactical EMS providers should an injury occur. The incident commander should also determine a safe route to this point. Tactical EMS providers or officers will remove the patient to this area for continued treatment and transport to a medical facility.
+
+To save valuable time in critical situations, designate primary and secondary helicopter landing zones if your region uses aeromedical evacuation. The closest hospital, burn center, and trauma center should be identified. The route of travel to 
+these facilities should also be noted. Many of these measures are incorporated into the operational plan used by tactical EMS providers. If tactical EMS providers are used in your jurisdiction, coordinate with them on your arrival at the command post.
+
+Words of Wisdom
+
+The topic of active shooter and mass-casualty incidents has received a great deal of attention in recent years. In response, some EMS providers are being trained to enter the area directly around the hazard (the warm zone) with appropriate law enforcement cover. Their role is to identify patients, provide targeted lifesaving interventions, and perform extraction. Because it is impractical for EMS providers to carry large bags or heavy equipment, they generally provide only essential, specific care, including applying a tourniquet for hemorrhage control or maintaining an open airway with basic airway adjuncts and maneuvers.
+
+Such policies should only be implemented in collaboration with local law enforcement and must include appropriate training. Training related to shooting incidents is an excellent resource for you; take advantage of these opportunities. However, traditional continuing education that focuses on high-quality CPR and other skills that have the greatest potential to save lives on a regular basis should receive the highest emphasis.
+
+Words of Wisdom
+
+F-A-I-L-U-R-E
+
+The reasons for rescue failure can be summarized by the mnemonic FAILURE:
+
+F Failure to understand the environment or underestimating it
+A Additional medical problems not considered
+I Inadequate rescue skills
+L Lack of teamwork or experience
+U Underestimating the logistics of the incident
+R Rescue versus recovery mode not considered
+E Equipment not mastered
+Structure Fires
+
+In most areas, an ambulance is dispatched with the fire department to any structure fire, whether or not injuries are reported. A fire in a house or other building is considered a structure fire. When responding to a major fire scene, determine whether any special route will be necessary to reach the scene. Once you arrive at the scene, ask the incident commander where the ambulance should be staged. It is essential that the ambulance be staged in a visible location but parked far enough from the active scene to be safe from the fire itself or a collapsing building. You must also ensure that the ambulance will not block other arriving units or be blocked in by other equipment or hose lines. The fire officer who is the incident commander will help to determine this location.
+
+After parking your ambulance, your next step is to determine whether there are any injured patients at the scene or whether you have been called to stand by. When you check in with the incident commander, you should be able to obtain this information. It is common for multiple ambulances to be dispatched to a structure fire. This practice allows for transport of any patients who are immediately found to require medical attention, as well as a resource to stand by during the firefighting operations. An ambulance should be available to assist with any rehabilitation efforts for firefighters. For further discussion of scene management, such as rehabilitation considerations for providers, see Chapter 40, Incident Management.
+
+As with other specialized rescue situations, search and rescue in a burning building requires special training and equipment. Search and rescue operations are performed by teams of firefighters wearing full turnout gear and self-contained breathing apparatus (SCBA) and carrying tools and fully charged hose lines. These teams will bring patients out of the burning building to the area where the ambulance is staged. Therefore, unless otherwise ordered, you should always stay with the ambulance. Do not leave the scene even after the fire is out because you may need to treat a firefighter who has been injured during salvage and overhaul. The ambulance should leave the scene only if transporting a patient or if the incident commander has released it.
+
+Sometimes the scene at a fire is complicated by the presence of hazardous materials. In addition to posing a threat to you and others at the immediate scene, hazardous materials may pose a threat to a larger population. Whenever there is a possibility that a hazardous material is involved, you will have to follow several additional special procedures. Chapter 40, Incident Management, covers the specifics of hazardous material procedures.
+
+YOU are the Provider SUMMARY
+
+What information is obtained from a 360° assessment of an aircraft crash?
+
+The 360° assessment of an aircraft crash focuses on hazards unique to this type of incident. Common safety hazards include leaking fuels or other fluids, smoke or fire, broken glass, twisted metal, and aircraft instability. Safety issues must be addressed by the appropriate personnel before anyone attempts to gain access to the patient or patients.
+
+Other information obtained during the 360° assessment of a plane crash includes the mechanism of injury, the position of the patient or patients in the aircraft, and whether patients are entrapped or have been ejected.
+
+How would your approach change if leaking fuel were present?
+
+A scene with leaking fuel cannot be made 100% safe unless the plane’s fuel tank can be emptied. Safely emptying a fuel tank may not be possible before the patient’s condition deteriorates. Therefore, it is imperative that you understand the capabilities of the fire department and rescue team and that all efforts be efficiently coordinated. The approach to extricating the patient and the speed with which this is accomplished may change based on the hazards present and the capabilities of the resources. Your safety and the safety of fellow responders comes first. Understand the risks of attempting such a rescue and plan an exit route in the event the scene becomes more unstable. Fuel spills must also be handled appropriately by qualified personnel. Rescue attempts may ignite the fuel. If the fuel spills onto the patient, he or she will have to be decontaminated prior to transport. Avoid walking through fuel spills, which will contaminate your own boots and then the ambulance.
+
+How should you initially attempt to gain access to a crash victim?
+
+Do not attempt to gain access to the patient until you are sure that the wreckage is stable and that any hazards have been identified and properly controlled or eliminated. The incident commander will inform you when it is safe to gain access to the patient.
+
+Whenever possible, you should use simple access techniques to get to the patient. Try to unlock and open all of the doors, starting with the least damaged door. Using simple techniques can often save you valuable time, as extrication with hydraulic tools can take several minutes or longer. If the patient’s condition requires immediate care and you cannot access the passenger compartment, attempt to provide basic care through windows or openings as the extrication is performed. Be on constant alert for dangers to yourself, your partner, and the patient.
+
+If you must break a window to gain access, try to break one that is farthest away from the patient. However, if the patient’s condition warrants immediate entry (ie, airway compromise, severe bleeding), do not hesitate to break the closest window. If you cannot gain access to the patient by opening a door or breaking a window, pneumatic and/or hydraulic rescue tools will be necessary to gain access to the patient and allow extrication of the patient from the vehicle.
+
+What treatment should you provide to a patient who is entrapped in wreckage?
+
+Treatment should occur only if there is no immediate threat of fire, explosion, or other danger. Once entry and access to the patient have been provided, perform a primary assessment and begin immediate emergency care before the process of extrication begins. Focus on identifying and correcting immediate life threats. A lengthy, detailed assessment is inappropriate because this delays the process of patient extrication. Pass on any information that you obtain about the type or degree of entrapment to the extrication team.
+
+In the case of this patient, you can access only her head and upper extremities. Her legs and torso are pinned by the wreckage. Your partner is manually stabilizing the patient’s head and maintaining an open airway with a modified jaw thrust. The airway is clear, and she is breathing, although the rate is a little slow and shallow. There is not enough room to ventilate the patient with a bag-mask device, but you can apply a nonrebreathing mask to facilitate oxygenation until you have full access to her airway. You have already determined that her pulse is weak and rapid, and her skin is cool, clammy, and pale. You note lacerations to her forehead and right arm.
+
+On the basis of your findings, you should apply high-flow oxygen, control the bleeding from her forehead and arm, and control any other bleeding to the areas of her body that you can access. It would be appropriate to apply a cervical collar―after assessing the back of the neck for any deformities―to help maintain cervical spine alignment and stability. Cover as much of the patient as you can with a blanket to preserve body heat and to protect the patient from broken glass or metal fragments during the extrication process.
+
+The patient is showing signs of shock; therefore, after correcting problems with airway, breathing, and circulation, she must be extricated so that you can complete your assessment and provide additional treatment including spinal motion restriction.
+
+Is it appropriate to obtain the vital signs of a patient who is entrapped? Why or why not?
+
+It is not always appropriate or practical to obtain a complete set of vital signs while a patient is 
+entrapped. Your primary focus should be to provide immediate lifesaving care and then have the patient extricated as quickly and safely as possible. While providing lifesaving care or if extrication is delayed, it is reasonable to obtain pertinent vital signs to help you determine the patient’s status and overall acuity. For example, you may be able to palpate a radial pulse or note whether the patient is breathing slowly or rapidly as well as the quality of the respirations and presence of any respiratory distress. Noting a weak, rapid pulse in this scenario may help strengthen your suspicions of hemorrhagic shock. This check will not constitute a complete set of vital signs; however, it may help to identify acute changes in the patient’s condition throughout extrication.
+
+Do not delay extrication to assess the patient’s vital signs. The longer the patient remains trapped in the vehicle, the longer the delay to definitive care.
+
+What should you do as the patient is being extricated from the wreckage?
+
+During the coordinated extrication process, your input is essential. Communication with the patient and fellow rescuers is extremely important. If you notice that the patient has life-threatening hemorrhage after her legs are freed from underneath the wreckage, you should communicate the need for immediate treatment before allowing further efforts at removing the patient. If the patient suddenly screams in pain, instruct the rescue team to stop extrication if possible while you determine where the patient is hurting; it may be necessary for the rescue team to take a different extrication approach.
+
+Once a plan has been devised and all team members understand what will be done, you have a role in protecting the patient. Be sure you are all wearing the appropriate protective clothing (ie, a bunker coat, heavy-duty gloves [over your exam gloves], a rescue helmet with goggles and mask or full face shield, and hearing protection). You may also be able to shield the patient with a fire safety blanket. When possible, position yourself alongside the patient to monitor his or her condition as the wreckage is being cut, bent, or disassembled. In the case of this patient, you and your partner are positioned on opposite sides of the aircraft. Your partner should continue to provide manual stabilization of the cervical spine if it can be managed safely while you continue assessment and treatment of life-threatening injuries.
+
+How does the rapid extrication technique differ from other methods of patient removal? When is it indicated?
+
+The main difference between the rapid extrication technique and other methods of patient removal (ie, short backboard, vest-style extrication device) is that it is fast and requires minimal preparation of the patient in the vehicle before he or she is removed. For example, it takes between 6 and 8 minutes―and in some cases, even longer―to properly apply a spinal immobilization device. This is clearly too long when your patient is critically injured and needs immediate treatment and transport. The rapid extrication technique can be performed in 1 minute or less, but should be done carefully with as little spinal motion as possible while moving the patient onto a backboard for transfer to the ambulance stretcher.
+
+What are your considerations when calling for air transport?
+
+Air transport is an excellent consideration when a patient is in critical condition. Patients with time-sensitive conditions or who require a higher level of care, such as advanced airway management or blood product administration in trauma, may benefit from the expertise and available resources that can be provided by a critical care flight team. Medical helicopters can quickly access remote locations and provide rapid transport to definitive care. You must locate an area that is large enough and obstacle-free to allow for a landing zone. If the rescue site is not accessible as a landing zone, identify the nearest safe location and transport the patient by ambulance to the alternative location. To save valuable time in critical situations, designate primary and secondary helicopter landing zones.
+
+ 
+
+EMS was dispatched to beach access at 24 Palm Blvd for an ultralight aircraft crash involving two passengers.
+
+Chief Complaint: Altered mental status and multiple traumatic injuries
+
+History: Medical history unknown. Passenger in an ultralite airplane that crashed.
+
+Assessment: On arrival, fire rescue on scene advised that the scene was safe. The aircraft was stabilized, and fire personnel were preparing equipment for extrication. A 360° assessment of the victims showed that the pilot had massive trauma to the head and chest that was incompatible with life. An unresponsive female passenger, approximately 55 years, occupied the second seat. There were no windows in the aircraft, only the windshield in front of the pilot. The patient’s head and upper extremities were accessible through bars along the portion of the plane next to the patient, but her lower extremities were not visible under the wreckage. Laceration to the forehead from the temple through the left orbit with minimal bleeding; laceration to right arm with the bones of the elbow exposed.
+
+Treatment (Rx): Cervical spine immobilization was established, and the patient’s airway opened using the jaw thrust. Respirations were shallow, radial pulses were present but weak, and her skin was pale, cool, and diaphoretic. Unable to use a bag-mask device to ventilate the patient because of space restrictions, so she was placed on a nonrebreathing mask at 15 L/min. Patient had a large laceration superior to her left orbit and laceration to her right arm; both were bandaged, and the patient was covered with a blanket to preserve heat and provide protection. Side bars were removed, and a side flap was created by rescue team to allow access to the patient. Patient responding to voice at this time. Seat was disassembled, and the patient was extricated onto a backboard. The patient’s clothing was removed, and she was covered with blankets.
+
+Transport: Patient fully immobilized and moved to ambulance on a backboard for transport to the helicopter landing zone. Reassessed vital signs and splinted fracture of right lower extremity in the ambulance with long board splints. Transferred to air transport team, and gave verbal report to flight paramedic. Medic 8 returned to service at 1530.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+You must always be prepared, mentally and physically, for any incident that requires rescue or extrication.
+As an EMT, your first priority in a rescue incident is personal safety.
+EMS personnel are responsible for the assessment, care, triage, packaging, and transport of patients.
+The rescue team secures and stabilizes the vehicle, provides safe access to patients, and safely extricates patients.
+Law enforcement officers control traffic, maintain order at the scene, establish and maintain a perimeter, and ultimately investigate the crash or crime scene.
+Firefighters extinguish fire, prevent additional ignition, ensure scene safety, and remove spilled fuel. Variations in responsibilities are possible, depending on jurisdictional protocols.
+Vehicle safety systems, such as shock-absorbing bumpers and airbags, protect your patients but also have the potential to injure you.
+Simple access is easily achieved without the use of tools or force. Complex access requires heavy-duty tools and special training.
+The 10 phases of extrication are:
+Preparation
+En route to the scene
+Arrival and scene size-up
+Hazard control
+Support operations
+Gaining access
+Emergency care
+Removal of the patient
+Transfer of the patient
+Termination
+In some situations, the patient can only be reached by teams trained in special technical rescues. Situations requiring specialized teams include:
+Cave rescue
+Confined space rescue
+Cross-field and trail rescue (park rangers)
+Dive rescue
+Missing person search and rescue
+Mine rescue
+Mountain-, rock-, and ice-climbing rescue
+Ski slope and cross-country or trail snow rescue (ski patrol)
+Structural collapse rescue
+Special weapons and tactics (SWAT) team
+Technical rope rescue (low- and high-angle rescue)
+Trench rescue
+Water and small craft rescue
+White water rescue
+
+Vital Vocabulary
+
+access Gaining entry to an enclosed area and reaching a patient.
+
+command post The location of the incident commander at the scene of an emergency and where command, coordination, control, and communication are centralized.
+
+complex access Entry that requires special tools and training and includes the use of force.
+
+danger zone (hot zone) An area where people can be exposed to hazards such as electric wires, sharp metal edges, broken glass, toxic substances, radiation, or fire.
+
+entrapment To be caught (trapped) within a vehicle, room, or container with no way out or to have a limb or other body part trapped.
+
+extrication Removal of a patient from entrapment or a dangerous situation or position, such as removal from a wrecked vehicle, industrial incident, or collapsed building.
+
+hazardous materials Any substances that are toxic, poisonous, radioactive, flammable, or explosive and cause injury or death with exposure.
+
+incident commander The individual who has overall command of the incident in the field.
+
+safe zone An area of protection providing safety from the danger zone (hot zone).
+
+self-contained breathing apparatus (SCBA) Respirator with independent air supply used by firefighters to enter toxic and otherwise dangerous atmospheres.
+
+simple access Access that is easily achieved without the use of tools or force.
+
+size-up The ongoing process of information gathering and scene evaluation to determine appropriate strategies and tactics to manage an emergency.
+
+special weapons and tactics (SWAT) team A specialized law enforcement tactical unit.
+
+structure fire A fire in a house, apartment building, office, school, plant, warehouse, or other building.
+
+tactical situation A hostage, robbery, or other situation in which armed conflict is threatened or shots have been fired and the threat of violence remains.
+
+technical rescue group A team of emergency responders from one or more departments in a region who are trained and on call for certain types of technical rescue.
+
+technical rescue situation A rescue that requires special technical skills and equipment in one of many specialized rescue areas, such as technical rope rescue, cave rescue, and dive rescue.
+
+References
+
+1.
+Long RT Jr, Blum AF, Bress TJ, Cotts BRT. Best Practices for Emergency Response to Incidents Involving Electric Vehicles Battery Hazards: A Report on Full-Scale Testing Results. Bowie, MD: Fire Protection Research Foundation; 2013.
+
+2.
+National Highway Traffic Safety Administration. Air bag deployment. http://www.safercar.gov/Vehicle+Shoppers/Air+Bags/Air+Bag+Deployment. Accessed March 2, 2020.
+
+3.
+National Highway Traffic Safety Administration. National Emergency Medical Services Education Standards. DOT HS 811 077A. www.ems.gov/pdf/811077a.pdf. Published January 2009. Accessed March 2, 2020.
+
+4.
+National Highway Traffic Safety Administration. National Emergency Medical Services Education Standards. Emergency Medical Technician Instructional Guidelines. DOT HS 811 077C. www.ems.gov/pdf/811077c.pdf. Published January 2009. Accessed March 2, 2020.
+
+5.
+Teixeira PGR, Brown CVR, Emigh B, et al. Civilian prehospital tourniquet use is associated with improved survival in patients with peripheral vascular injury. J Am Coll Surg. 226(5);2018:769–776.

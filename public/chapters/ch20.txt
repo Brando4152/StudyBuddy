@@ -1,0 +1,469 @@
+Endocrine and Hematologic Emergencies
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Medicine
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely ill patient.
+
+Endocrine Disorders
+
+Awareness that
+
+Diabetic emergencies cause altered mental status (pp 780–781, 787–789, 790–792)
+
+Anatomy, physiology, pathophysiology, assessment, and management of
+
+Acute diabetic emergencies (pp 778–793)
+
+Hematology
+
+Anatomy, physiology, pathophysiology, assessment, and management of
+
+Sickle cell crisis (pp 793–797)
+Clotting disorders (pp 793, 797)
+
+KNOWLEDGE OBJECTIVES
+
+Describe the anatomy and physiology of the endocrine system and its main function in the body. (pp 778–780)
+Discuss the role of glucose as a major source of energy for the body and its relationship to insulin. (pp 778–780)
+Define the terms diabetes mellitus, hyperglycemia, and hypoglycemia (pp 780–781)
+Describe the differences and similarities between hyperglycemic and hypoglycemic diabetic emergencies, including their onset, signs and symptoms, and management considerations. (pp 780–781)
+Distinguish between the individual types of diabetes and how their onset and presentations are different. (pp 782–784)
+Describe the interventions for providing emergency medical care to both a conscious and unconscious patient with an altered mental status and a history of diabetes who is having symptomatic hyperglycemia. (pp 784–785)
+Describe the interventions for providing emergency medical care to both a conscious and unconscious patient with an altered mental status and a history of diabetes who is having symptomatic hypoglycemia. (pp 785–786)
+Explain the process for assessing and managing the airway of a patient with an altered mental status, including ways to differentiate a hyperglycemic patient from a hypoglycemic patient. (pp 784–786, 792)
+Explain some age-related considerations when managing a pediatric patient who is experiencing symptomatic hypoglycemia. (p 786)
+Discuss the steps the EMT should follow when conducting a primary and secondary assessment of a patient with an altered mental status who is suspected of having diabetes. (pp 786–788)
+Explain when it is appropriate to obtain medical direction when providing emergency medical care to a patient with diabetes. (pp 788–791)
+Explain some age-related considerations when managing an older patient who has undiagnosed diabetes. (p 790)
+Provide the forms, dose, administration, indications, and contraindications for giving oral glucose to a patient with a decreased level of consciousness who has a history of diabetes. (p 791)
+Discuss the composition and functions of blood. (p 793)
+Describe the pathophysiology, complications, and management of sickle cell disease. (pp 793–794, 797)
+Describe two types of blood clotting disorders, and the risk factors, characteristics, and management of each. (pp 794–797)
+
+SKILLS OBJECTIVES
+
+Demonstrate the assessment and care of a patient with hypoglycemia and a decreased level of consciousness. (pp 780–781, 786–793)
+
+Patient Assessment of Diabetes
+Scene Size-up
+
+Evaluate scene safety as you arrive on scene and as you approach the patient. Make sure that all hazards are addressed. Remember that patients with diabetes often use syringes to administer insulin. It is possible you may be stuck by a used needle that was not disposed of properly. Insulin syringes on the nightstand, insulin bottles in the refrigerator, a plate of food, or a glass of orange juice are important clues that may help you decide what is possibly wrong with your patient. Evaluate each situation quickly, and make sure necessary personal protective equipment is readily available. Use standard precautions. As you approach, question bystanders on events leading to your arrival.
+
+Although your report from dispatch may be for a patient with an altered mental status, keep open the possibility that trauma may have occurred because of a medical incident. Determine the mechanism of injury and/or nature of illness. Do not let your guard down, even on what appears to be a routine call.
+
+Primary Assessment
+
+Perform a primary assessment to form a general impression of the patient. How does the patient look? Does the patient appear anxious, restless, or 
+listless? Is the patient apathetic or irritable? Is the patient interacting appropriately with his or her environment? These initial observations may lead you to suspect high or low blood glucose values. Identify life threats, and provide life-saving interventions, particularly airway management. Determine the patient’s level of consciousness using the AVPU scale. If a patient whom you suspect has diabetes is unresponsive, call for ALS immediately. An unconscious patient may have undiagnosed diabetes. In patients with altered mental status, you may be able to determine whether a diabetic emergency exists by assessing the patient’s blood glucose level. At the emergency department (ED), diabetes and its complications can be quickly diagnosed.
+
+Remember that even though a person has diabetes, the diabetes may not be causing the current problem; heart attack, stroke, or another medical emergency may be the cause. For this reason, you must always carry out a thorough, careful primary assessment, paying attention to the ABCs.
+
+While you are forming your general impression, assess the patient’s airway and breathing. Patients showing signs of inadequate breathing, a pulse oximetry level less than or equal to 94% on room air, or altered mental status should receive high-flow oxygen at 12 to 15 L/min via nonrebreathing mask. A patient who is hyperglycemic may have rapid, deep respirations (Kussmaul respirations) and sweet, fruity breath. A patient who is hypoglycemic will have normal or shallow to rapid respirations. If the patient is not breathing or is having difficulty breathing, open the airway and insert an airway adjunct, administer oxygen, and assist ventilations. Continue to monitor the airway while you provide care.
+
+Once you have assessed the airway and breathing and have performed the necessary life-saving interventions, check the patient’s circulatory status. Dry and warm skin indicates hyperglycemia, whereas moist and pale skin indicates hypoglycemia. Because skin paleness can be difficult to detect in patients with dark skin, instead check for pale mucous membranes inside the inner lower eyelid or slow capillary refill. The patient with symptomatic hypoglycemia will have a rapid, weak pulse.
+
+Whether you decide to transport at this stage of the assessment will depend on the patient’s level of consciousness and the ability to swallow. Patients with an altered mental status and impaired ability to swallow should be transported promptly. Patients who have the ability to swallow and are conscious enough to maintain their own airway may be further evaluated on scene and interventions performed if appropriate.
+
+History Taking
+
+Investigate the chief complaint or the history of the present illness. Responsive patients usually are able to provide their own medical history. If the patient has eaten but has not taken insulin, it is more likely that hyperglycemia is developing. If the patient has taken insulin but has not eaten, the problem is more likely to be hypoglycemia. A patient with diabetes will often know (or strongly suspect) what is wrong. If the patient is not thinking or speaking clearly (or is unconscious), ask a family member or bystander the same questions.
+
+Physical signs such as tremors, abdominal cramps, vomiting, a fruity breath odor, or a dry mouth may guide you in determining whether the patient is hypoglycemic or hyperglycemic.
+
+You will need to obtain a SAMPLE history from your patient or the family or bystanders if the patient is unable to speak. In addition, be sure to ask the following questions of a patient known to have diabetes:
+
+Do you take insulin or any pills that lower your blood sugar?
+Do you wear an insulin pump? Is it working properly?
+Have you taken your usual dose of insulin (or pills) today?
+Have you eaten normally today?
+Have you had any illness, unusual amount of activity, or stress?
+
+When you are assessing a patient who might have diabetes, check to see whether the patient has an emergency medical identification device—a wallet card, necklace, or bracelet—or ask the patient or a family member. Remember that the environment, bystanders, and medical identification devices may provide important clues about your patient’s condition.
+
+Secondary Assessment
+
+In some instances where the patient is critically ill or injured or the transport time is short, you may not have time to conduct a secondary assessment. 
+In other instances, the secondary assessment may occur on scene or en route to the ED.
+
+First, assess unresponsive patients from head to toe with a secondary assessment of the entire body, looking for clues to their condition. The patient may have experienced trauma resulting from dizziness or from changes in level of consciousness.
+
+As with every call, you should perform a secondary assessment when time permits. With unconscious patients or patients with an altered mental status, you must assume the role of detective and look for problems or injuries that are not obvious because the patient is unable to communicate these to you. Although an altered mental status may be caused by a blood glucose level that is too high or too low, the patient may have sustained trauma or have another metabolic problem. An altered mental status may also be caused by something else, such as intoxication, poisoning, or a head injury. A systematic examination of the patient may provide you with information essential to proper patient care.
+
+When you suspect a diabetes-related problem, a secondary assessment should focus on the patient’s mental status and ability to swallow and protect the airway. Obtain a Glasgow Coma Scale score to track the patient’s neurologic status.
+
+Obtain a complete set of vital signs, including a measurement of the patient’s blood glucose level using a glucometer. The portable blood glucose monitor measures the glucose level in whole blood using either capillary or venous samples. Advances in technology now allow patients to track their blood glucose in real time using wearable sensors such as Dexcom and FreeStyle that send information via Bluetooth to the patient’s phone (FIGURE 20-6). In hypoglycemia, respirations are normal to rapid, pulse is weak and rapid, and skin is typically pale and clammy with a low blood pressure. Although paleness, or a decrease in blood flow, can be difficult to detect in dark-skinned people, it may be observed by examining mucous membranes inside the inner lower eyelid and capillary refill. On general observation, the patient may appear ashen or gray. In hyperglycemia, respirations may be deep and rapid; pulse may be rapid, weak, and thready; and skin may be warm and dry with a normal blood pressure. At times the blood pressure may be low. It should be easier for you to identify abnormal vital signs when you know the blood glucose level is too high or too low. Remember, the patient may have abnormal vital signs and a normal blood glucose value. When this is the case, something else may be causing the patient’s altered mental status, vomiting, or other complaints.
+
+FIGURE 20-6 Patients can track their blood glucose in real time by wearing a sensor that sends information via Bluetooth to their phone.
+
+© Lukasz Pawel Szczepanski/Shutterstock.
+
+It is important to read and understand the operator’s manual before using a portable glucometer because the specifications of the device may vary depending on the manufacturer. Some glucometers indicate low (“Lo”) when they detect a glucose reading less than 20 mg/dL, whereas others display Lo when they detect a reading less than 30 mg/dL. The same is true with a high (“Hi”) reading; some glucometers read Hi at 550 mg/dL and some at 600 mg/dL; therefore, it is important to know both the upper and lower ranges at which your glucometer functions.
+
+The normal range for glucose levels in blood in nonfasting adults and children is 80 to 120 mg/dL; the blood glucose level in neonates should be above 70 mg/dL.
+
+Reassessment
+
+It is important to reassess the patient with diabetes frequently to assess changes. Is there an improvement in the patient’s mental status? Are the ABCs still intact? How is the patient responding to the interventions performed? How must you adjust or change the interventions? In many patients with diabetes, you will note marked improvement with appropriate treatment. Document each assessment, your findings, the time of the interventions, and any changes in the patient’s condition. Base your administration of glucose on serial glucometer readings. If a glucometer is not available, a deteriorating level of consciousness indicates that you need to provide more glucose.
+
+If your patient is hypoglycemic, conscious, and able to swallow without the risk of aspiration, encourage him or her to take glucose tablets. If those are not available, household sources of glucose may be used, such as juice or other drinks that contain sugar. Do not be afraid to give too much sugar. Do not give sugar-free drinks that are sweetened with saccharin or other synthetic sweetening compounds, because they will have little or no effect. If you are permitted by local protocol, you may also assist the patient in administering a gel preparation or sugar drink. If your patient with hypoglycemia is unconscious, or if there is any risk of aspiration, the patient will need intravenous (IV) glucose, or intramuscular (IM) or intranasal (IN) glucagon, which most EMTs are not authorized to give. Your responsibility is to provide prompt transport to the hospital, where the proper care can be given. If you are working in a tiered system, AEMTs and paramedics are able to start an IV line and administer IV glucose.
+
+A patient with symptomatic hypoglycemia (rapid onset of altered mental status, hypoglycemia) needs glucose immediately. A patient with symptomatic hyperglycemia (acidosis, dehydration, hyperglycemia) needs insulin and IV fluid therapy. These patients need prompt transport to the hospital for appropriate medical care.
+
+When there is any doubt about whether a conscious patient with diabetes is going into symptomatic hypoglycemia or symptomatic hyperglycemia, most protocols will err on the side of giving glucose, even though the patient may have hyperglycemia or DKA. Untreated hypoglycemia will result in loss of consciousness and can quickly cause significant brain damage or death. The condition of a patient with symptomatic hypoglycemia is far more critical and far more likely to cause permanent problems than the condition of a patient with hyperglycemia or DKA. Furthermore, the amount of sugar that is typically given to a patient with symptomatic hypoglycemia is unlikely to make a patient with DKA significantly worse. When in doubt, consult medical control.
+
+Words of Wisdom
+
+Intranasal glucagon is now available for use in some areas of the country to treat symptomatic hypoglycemia. This has the advantage of not requiring injection yet still achieving rapid absorption even in patients with markedly decreased levels of consciousness. Be aware of this medication and understand your local protocols regarding its use and indications.
+
+Safety Tips
+
+Before you give a conscious patient glucose tablets, anything to eat or drink, or instant glucose, you must ensure that there is no danger of aspiration. As a general rule, if patients can lift the cup or squirt the glucose into their own mouths, they are most likely not in danger of aspiration. Watch them carefully!
+
+YOU are the Provider
+
+Your partner reports that the patient’s blood glucose reading on the glucometer is 456 mg/dL. You continue to assess the patient while your partner obtains his vital signs. The patient’s wife calls his doctor, who requests that you transport him to the closest hospital. A community hospital is located about 15 miles away.
+
+Recording Time: 5 Minutes
+
+
+Respirations
+
+	
+
+30 breaths/min; deep
+
+
+Pulse
+
+	
+
+120 beats/min; weak radial pulses
+
+
+Skin
+
+	
+
+Pink, warm, and dry; poor turgor
+
+
+Blood pressure
+
+	
+
+112/54 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+97% (on room air)
+
+What other factors can cause hyperglycemia in patients with diabetes?
+How can you distinguish symptomatic hyperglycemia from symptomatic hypoglycemia?
+
+Determining whether the blood glucose level is too high or too low in a patient in whom diabetes is diagnosed can be difficult when signs and symptoms are confusing and you have no way to test for a blood glucose value. In these situations, perform a thorough assessment and contact the hospital to help sort out the signs and symptoms. The hospital should be a resource for you to help problem-solve situations and provide guidance on how to manage your patient.
+
+Safety Tips
+
+Managing problems related to diabetes and altered mental status poses minimal risk to you because exposure to body fluids is generally very limited. However, some patients can become confused and even aggressive at times. Follow standard precautions, as you would with any other patient. Always use gloves, a mask, and appropriate eye protection and carefully wash your hands after obtaining and checking a blood sample or coming in contact with any airway secretions.
+
+Communication with hospital staff is important for continuity of care. Hospital personnel need to be informed about the patient’s history, the present situation, your assessment findings, and your interventions and their results.
+
+YOU are the Provider
+
+Because of the patient’s signs and symptoms, history, and a glucometer reading that indicates a high blood glucose level, you determine that oral glucose is not indicated. The patient is moved onto the stretcher and loaded into the ambulance. Shortly after departing the scene, you reassess his mental status and vital signs.
+
+Recording Time: 11 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious but confused
+
+
+Respirations
+
+	
+
+30 breaths/min; deep
+
+
+Pulse
+
+	
+
+124 beats/min; weak radial pulses
+
+
+Skin
+
+	
+
+Pink, warm, and dry; poor turgor
+
+
+Blood pressure
+
+	
+
+108/56 mm Hg
+
+
+SpO2
+
+	
+
+97% (on room air)
+
+What additional treatment should you provide to this patient?
+
+Document your assessment findings clearly, because they represent the basis for your treatment. Patients who refuse transport because their symptoms improve after taking oral glucose may require even more thorough documentation. Patients who receive treatment in the field for hypoglycemia are 
+at great risk for development of symptomatic hypoglycemia in the near future and should be strongly discouraged from refusing further treatment or transportation to the hospital. Many long-acting forms of insulin and most oral diabetic medications remain in the bloodstream far longer than the glucose used to treat these patients. Follow your local protocols for patients who refuse treatment or transport.
+
+Special Populations
+
+You may encounter an older patient who has undiagnosed diabetes. The patient is likely to report that he or she has not been feeling well for a while but has not seen a physician. A patient with undiagnosed diabetes or one who is in denial or ignores the advice of his or her physician may call 9-1-1 when the signs and symptoms become pronounced. Nonhealing wounds (which can lead to infection), blindness, renal failure, atypical (silent) myocardial infarction presentation, and other complications are associated with longstanding poorly controlled or uncontrolled diabetes. As an EMT, you may be the first to recognize and suggest medical treatment to an older patient. It is important that you recognize the signs and symptoms of diabetes.
+
+Street Smarts
+
+Just as you are learning about the signs and symptoms of diabetes, your patient may not be aware of the long-term effects of the disease. Take a moment and share information with your patient. Your patient’s life may one day depend on it!
+
+Emergency Medical Care for Diabetic Emergencies
+Giving Oral Glucose
+
+There are three types of oral glucose preparations available commercially. The most common for EMS providers is a rapidly dissolving gel (FIGURE 20-7). The second preparation comes in a large chewable tablet. The third preparation is a liquid formulation. Glucose gel acts to increase a patient’s blood glucose levels. If authorized by your system, you should administer glucose gel to any patient with a decreased level of consciousness who has a history of diabetes. The only contraindications to oral glucose are an inability to swallow and unconsciousness, because aspiration (inhalation of the substance) can occur. Oral glucose itself has no side effects if it is administered properly; however, the risk of aspiration in a patient who does not have a gag reflex is substantial. A conscious patient (even if confused) who does not really need glucose will not be harmed by it. Therefore, do not hesitate to give glucose under these circumstances.
+
+FIGURE 20-7 Oral glucose is commercially available in gel and tablet form. One tube of gel equals one 15-gram dose.
+
+Courtesy of Paddock Laboratories, Inc.
+
+Be sure to wear gloves before placing anything into a patient’s mouth. After you have confirmed that the patient is conscious and able to swallow and have obtained an online or offline order, open the glucose pouch, and either the EMT or the patient can squeeze the glucose into the mouth either under the tongue or into the buccal space and then swallow.
+
+As an EMT, you know the importance of reassessment. The patient with diabetes experiencing an altered mental status event that you treat with a glucose product is one of the most important patients to reassess frequently. As rapidly as you may see a response to your treatment, you can see a deterioration. Be mindful of the airway when giving an oral medication such as a glucose product—not only from the standpoint of placing something into the mouth but for resultant regurgitation of that product, which can be aspirated. Anytime you change a patient’s mental status with a drug, follow-up must be provided. Therefore, it is always best to provide transport to the next level of care.
+
+Street Smarts
+
+If the patient’s mental status, vital signs, and blood glucose level become normal after administering glucose, encourage the patient to eat a meal or snack containing carbohydrates and protein such as eggs or a peanut butter sandwich. Although the oral glucose is essential to quickly raise the patient’s blood glucose level, the snack will help to prevent the glucose level from dropping again.
+
+Words of Wisdom
+
+Diabetes is a systemic disease affecting all tissues of the body, especially the kidneys, eyes, small arteries, and peripheral nerves. Therefore, you are likely to be called to treat patients with a variety of complications of diabetes, such as heart disease, visual disturbances, renal failure, stroke, and ulcers or infections of the feet or toes. Except for heart attack and stroke, most of these will not be acute emergencies. Considering that diabetes is a major risk factor for cardiovascular disease, patients with diabetes should always be suspected of having a potential for heart attack, particularly older patients, even when they do not present with classic symptoms such as chest pain and shortness of breath.
+
+Hematologic Emergencies
+
+Hematology is the study of blood-related diseases. This section begins by explaining the composition of blood. It then focuses on four disorders that may be seen in a prehospital emergency:
+
+Sickle cell disease (also called hemoglobin S disease)
+Hemophilia A (also called classic hemophilia or factor VIII deficiency)
+Thrombophilia
+Anemia
+Anatomy and Physiology
+Blood and Its Parts
+
+Blood is made up of four components:
+
+Erythrocytes (red blood cells)
+Leukocytes (white blood cells)
+Platelets
+Plasma
+
+Each of the components of the blood serves a purpose in maintaining a person’s homeostatic balance. Each of the body’s other systems provides for and utilizes the blood in a specific way. In turn, the blood transports oxygen and carbon dioxide into and out of tissues to sustain the function of the organ system and tissues.
+
+Red blood cells (RBCs) make up 42% to 47% of a person’s total blood volume. RBCs contain an important protein, hemoglobin, which carries 97% of the oxygen in the blood and some of the carbon dioxide.
+
+White blood cells (WBCs) make up 0.1% to 0.2% of a person’s blood cell volume. In a healthy person, WBCs collect dead cells and provide for their correct disposal. In times of health, WBC levels are low. When an infection develops, WBCs and all of their complementary defense systems are activated and their numbers grow.
+
+Platelets make up 4% to 7% of a person’s blood cell volume and are essential for clot formation. When damage occurs to your skin or to a blood vessel, platelets are sent to the site of injury to assist in forming a blood clot to stop the bleeding. Without this protective response, bleeding from a simple cut could be uncontrollable.
+
+Plasma serves as the transportation medium for all blood components as well as proteins and minerals.
+
+Pathophysiology
+Sickle Cell Disease
+
+Sickle cell disease, also called hemoglobin S disease, is an inherited blood disorder that affects the RBCs. The name sickle cell comes from the first case report of the disease in 1910, when Dr. James Herrick wrote that the RBCs looked like a sickle (FIGURE 20-8). The odd-shaped cells protect the individual from contracting malaria. This protection is useful to people who live in sub-Saharan Africa where malaria is common, but it is not useful to people who do not live in regions endemic for malaria.
+
+FIGURE 20-8 A. Normal red blood cells. B. Sickle cells.
+
+A: © Sebastian Kaulitzki/Shutterstock; B: © Science Picture Co/Science Source.
+
+Description
+
+There are several variants that make up this genetic disease. It is sufficient to simply understand that the issues of sickle cell can happen with any of the variants. This disease is common among people of African, Caribbean, and South American ancestry. It is present but less common in Mediterranean and 
+Middle Eastern people. All newborns in the United States are tested for sickle cell disease shortly after birth, regardless of their race or ethnic background.
+
+The sharp and misshapen cells lead to dysfunction in oxygen binding and unintentional clot formation. These unintentional clots may result in a blockage known as vasoocclusive crisis.
+
+People with sickle cell disease can experience hypoxia, or a lack of oxygen in the body’s cells and tissues. The blockages that result from sickle cell crises or vasoocclusive crises can result in substantial pain and organ damage, which can trigger calls to EMS for help.
+
+The life span of normal RBCs is approximately 110 to 120 days; sickled cells have a much shorter life span. This results in more cellular waste products in the bloodstream, which can contribute to sludging (clumping) of the blood. Maintaining hydration status is important to these patients, as is maintaining their general health, because insufficient hydration leads to increased clumping of cells.
+
+Complications associated with sickle cell disease include the following:
+
+Anemia
+Gallstones
+Jaundice
+Splenic dysfunction
+Vascular occlusion with ischemia:
+Acute chest syndrome (hypoxia, dyspnea, chest discomfort, and fever)
+Stroke
+Bone necrosis (avascular necrosis; specifically the head of the femur and the humerus)
+Pain crises
+Acute and chronic organ dysfunction/failure
+Retinal hemorrhages
+Increased risk of infection
+
+Many of these complications are very painful and potentially life threatening. In the face of these complications the patient with sickle cell anemia is also more susceptible to infections.
+
+Hemophilia
+
+Hemophilia is rare; according to the Hemophilia Federation of America, there are only approximately 20,000 Americans who have the disorder.
+
+Hemophilia A mostly affects males. Males inherit the condition from a mother who is a carrier but does not have the disease; females only inherit the condition if their mother is a carrier and their father has the disease.
+
+People with hemophilia A have a decreased ability to create a clot after an injury. The blood of a healthy individual will clot in as little as 13 seconds after a paper cut and not longer than approximately 7 minutes following a more serious injury that requires direct pressure. Having an extended bleeding time from the inability to clot can be life threatening.
+
+A patient who is otherwise healthy but has hemophilia A can have a serious reaction to a minor trauma, such as a simple ankle sprain while playing soccer. Most people would ignore the sprain and simply continue to play the game. The patient with hemophilia A would begin to experience swelling from uncontrolled bleeding in the region of the injury and continue to do so, making the seemingly minor injury a significant problem.
+
+Acute bleeding from any source may be life threatening, depending on where the bleeding occurs. Patients with hemophilia A can be prescribed medications to replace the missing clotting factors, release the clotting factors that are stored in the patient’s body, or prevent the breakdown of blood clots.
+
+Common complications of hemophilia A include the following:
+
+Long-term joint problems, which may require a joint replacement
+Bleeding in the brain (intracerebral hemorrhage)
+Thrombosis due to treatment
+Thrombophilia
+
+Thrombophilia is a disorder in the body’s ability to maintain the viscosity and smooth flow of blood through the venous and arterial systems. In thrombophilia, the concentration of particular elements in the blood creates what amounts to clogging or blockage issues.
+
+Thrombophilia is a general term for many different conditions that result in the blood clotting more easily than normal. This results from either inherited (genetic) disorders, medications, or other factors. Patients with cancer are at increased risk of forming life-threatening blood clots. Whatever the risk factors, the common theme is that clots can spontaneously develop in the blood of the patient.
+
+YOU are the Provider
+
+You reassess the patient and then call your radio report to the receiving hospital. The patient is still conscious, but confused. Your estimated time of arrival at the hospital is 8 minutes.
+
+Recording Time: 17 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious, but confused
+
+
+Respirations
+
+	
+
+28 breaths/min; deep
+
+
+Pulse
+
+	
+
+118 beats/min; weak radial pulses
+
+
+Skin
+
+	
+
+Pink, warm, and dry; poor turgor
+
+
+Blood pressure
+
+	
+
+110/58 mm Hg
+
+
+SpO2
+
+	
+
+97% (on room air)
+
+You arrive at the hospital and transfer patient care to the attending physician. After further assessment and treatment in the ED, the patient is admitted to the medical intensive care unit.
+
+What treatment is provided at the hospital for patients with symptomatic hyperglycemia that cannot be provided in the prehospital setting?
+Deep Vein Thrombosis
+
+Deep vein thrombosis (DVT) is a common medical problem in sedentary patients and in patients who have had recent injury or surgery. Although several risk factors increase the chance that a DVT will develop, there are several methods to prevent blood clot formation, including blood-thinning medications, compression stockings, and mechanical devices—all of which you may encounter in the field.
+
+DVT is a particularly worrisome risk for patients who have had joint replacement surgery. Be suspicious of this in a patient with a recent history of joint replacement who complains of leg swelling. Travelers, truck and long-distance bus drivers, and bedridden nursing home patients all are at higher risk for DVT because they are sedentary for long periods of time.
+
+If DVT develops in an individual, anticoagulation therapy may be administered. A patient with DVT may be treated in the hospital with IV medications and then transitioned to oral medications or self-administered subcutaneous injectable medications to treat or prevent DVT. Patients who have been prescribed medications such as heparin, 
+warfarin (Coumadin), dabigatran (Pradaxa), or rivaroxaban (Xarelto) to treat DVT are at increased risk of bleeding complications (ie, gastrointestinal bleeding or stroke), and minor trauma is more likely to produce severe internal or external hemorrhage.
+
+A life threat can develop if the clot from the DVT travels from the patient’s lower extremity to the lung, causing a pulmonary embolus. Pulmonary emboli can cause chest pain, difficulty breathing, or, if the clots are large, sudden cardiac arrest. Pulmonary embolism is discussed in Chapter 16, Respiratory Emergencies.
+
+Anemia
+
+Anemia is an abnormally low number of RBCs. RBCs contain hemoglobin, an iron-containing pigment that is responsible for 97% of the transport of oxygen from the lungs to the cells of the body. Each hemoglobin molecule is able to bind to and carry four molecules of oxygen. Anemia may be the result of either chronic or acute bleeding, a deficiency in certain vitamins or minerals, or an underlying disease process. If anemia is present, tissues may become hypoxic because the blood is unable to deliver adequate amounts of oxygen to the tissues, even though the available hemoglobin is fully saturated with oxygen and the lungs are delivering enough oxygen to the blood. In this situation, a pulse oximeter may indicate that there is adequate saturation, even though the tissues are hypoxic. This type of hypoxia is known as hypoxemic hypoxia.
+
+Patient Assessment of Hematologic Disorders
+Scene Size-up
+
+Although your report from dispatch may be for a patient with an unknown medical problem, most patients presenting with a sickle cell crisis have had a crisis before and will relay that information to the dispatcher. As you approach the scene, ensure your safety by assessing for hazards. Standard precautions should consist of gloves, mask, and eye protection at a minimum.
+
+Determine whether this is your only patient and whether trauma was involved. Decide whether you will need any additional resources. Patients experiencing a vasoocclusive crisis are often in extreme pain and would benefit from ALS providers being able to administer analgesics.
+
+Remember that trauma may have occurred because of a medical incident. Determine the mechanism of injury and/or nature of illness.
+
+Primary Assessment
+
+An African American patient or any patient of Mediterranean descent who reports severe pain may have undiagnosed sickle cell disease.
+
+Perform a primary assessment to form an initial general impression of the patient. How does the patient look? Does the patient appear anxious, restless, or listless? Is the patient apathetic or irritable? Determine the patient’s level of consciousness.
+
+While you are forming your general impression, assess the patient’s airway and breathing. Patients showing signs of inadequate breathing or altered mental status should receive high-flow oxygen at 12 to 15 L/min via nonrebreathing mask. A patient who is experiencing a sickle cell crisis may have increased respirations as a result of severe pain or exhibit signs of pneumonia. If the patient is having difficulty breathing, open the airway and insert an airway adjunct, administer oxygen, and assist ventilations. Continue to monitor the airway as you provide care.
+
+Once you have assessed the airway and breathing and have performed the necessary interventions, check the patient’s circulatory status. An increased heart rate represents a compensatory mechanism to force the sickled cells through smaller blood vessels.
+
+In patients with suspected hemophilia, be alert for signs of acute blood loss such as pallor, weak pulse, and hypotension. Note any bleeding, such as nosebleeds, bloody sputum, swollen joints, and blood in the urine or stool. Because of blood loss, patients with hemophilia may exhibit signs of hypoxia.
+
+Whether you decide to rapidly transport the patient will depend on the severity of the patient’s pain and the patient’s wishes. Patients with a history of sickle cell disease, but those who have not had a crisis in some time, may require emotional support and refuse transport. However, transport to an ED should always be recommended to any patient who is experiencing a sickle cell crisis or hemophilia.
+
+History Taking
+
+If the patient is conscious, what is the chief complaint or history of present illness?
+
+Responsive medical patients are able to provide their own medical history to help you identify a cause for their severe pain. Physical signs, such as swelling of the fingers and toes, priapism, and jaundice, may guide you in determining whether the patient is experiencing a sickle cell crisis. It is also important to ascertain whether the pain is isolated to a single location or if pain is felt throughout the entire body. Is the patient having any visual disturbances? Is the patient experiencing any gastrointestinal problems, such as nausea, vomiting, or abdominal cramping? Is the patient reporting any chest pain or shortness of breath?
+
+In a patient with known sickle cell disease, ask the following questions in addition to obtaining a SAMPLE history:
+
+Have you had a crisis before?
+When was the last time you had a crisis?
+How did your last crisis resolve?
+Have you had any illness, unusual amount of activity, or stress lately?
+Secondary Assessment
+
+Next, systematically examine the patient, focusing on major joints at which cells congregate. Evaluate and document mental status using the AVPU scale.
+
+Obtain a complete set of vital signs, including a measurement of the patient’s oxygen saturation level. In patients experiencing a sickle cell crisis, respirations are normal to rapid, pulse is weak and rapid, and skin is typically pale and clammy with a low blood pressure.
+
+Use pulse oximetry, if available. However, keep in mind that the oxygen saturation reading you obtain may be inaccurate as a result of the patient’s anemic state.
+
+Reassessment
+
+Reassess the patient frequently to determine if there have been changes in the patient’s condition. For example, are there changes in the patient’s mental status? Are the ABCs still intact? How is the patient responding to the interventions performed? Should you adjust or change the interventions? Document each assessment, your findings, the time of the interventions, and any changes in the patient’s condition.
+
+Administer supplemental oxygen via nonrebreathing mask at 12 to 15 L/min to attempt to compensate for decreased cellular oxygenation related to the sickled cells or hemophilia.
+
+At the hospital, care for patients with sickle cell disease can include analgesics for pain, penicillin to treat infection, IV fluid for hydration, and, depending on the severity of the crisis, a blood transfusion.
+
+Distinguishing a true sickle cell crisis from other nonspecific causes of pain can be difficult. Remember to perform a thorough assessment and consult with medical control as soon as feasible.
+
+Hospital care for a patient with hemophilia may include IV therapy to treat hypotension and a transfusion of plasma. Analgesics may also be appropriate.
+
+Communication with hospital staff is important for continuity of care. Inform hospital personnel about the patient’s history, the current situation, your assessment findings, and your interventions and their results.
+
+Document your assessment findings clearly, as they represent the basis for your treatment. Follow your local protocols for patients who refuse treatment or transport.

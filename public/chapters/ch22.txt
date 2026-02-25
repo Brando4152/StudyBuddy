@@ -1,0 +1,878 @@
+Toxicology
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Medicine
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely ill patient.
+
+Toxicology
+
+Recognition and management of
+Carbon monoxide poisoning (pp 826–827)
+Nerve agent poisoning (pp 842–843)
+How and when to contact a poison control center (p 826)
+Anatomy, physiology, pathophysiology, assessment, and management of
+Inhaled poisons (pp 826–827, 830–833)
+Ingested poisons (pp 828–829, 830–833)
+Injected poisons (pp 829–833)
+Absorbed poisons (pp 827–828, 830–833)
+Alcohol intoxication and withdrawal (pp 834–836)
+
+KNOWLEDGE OBJECTIVES
+
+Define toxicology, poison, toxin, and overdose. (p 822)
+Identify the common signs and symptoms of poisoning or toxic exposure. (pp 823–824)
+Describe how poisons and toxins can enter the body. (pp 824–830)
+Describe the assessment and treatment of a patient with a suspected poisoning or toxic exposure. (pp 830–846)
+Describe the assessment and treatment of a patient with a suspected overdose. (pp 830–843)
+Discuss scene safety considerations for working at a scene with a potentially hazardous material or violent patient. (p 830)
+Understand the role of airway management in a patient suffering from poisoning or overdose. (pp 830–845)
+Explain the use of activated charcoal, including indications, contraindications, and the need to obtain approval from medical control before administration. (pp 829–834)
+Identify the main types of toxins and poisons and their effects, including alcohol, opiates and opioids, sedative-hypnotic drugs, inhalants, hydrogen sulfide, sympathomimetics, synthetic cathinones, marijuana, hallucinogens, anticholinergic agents, and cholinergic agents. (pp 834–843)
+Discuss how to manage a patient who has overdosed on an opioid or opiate and who has gone into cardiac or respiratory arrest. (pp 836–837)
+Describe the assessment and treatment of a patient with suspected food poisoning. (pp 843–845)
+Describe the assessment and treatment of a patient with suspected plant poisoning. (pp 846–847)
+
+SKILLS OBJECTIVES
+
+Demonstrate how to assess and treat a patient with a suspected poisoning. (pp 830–833)
+Demonstrate how to assess and treat a patient with a suspected overdose. (pp 831–833)
+Demonstrate how to administer activated charcoal. (pp 833–834)
+
+Identifying the Patient and the Poison
+
+Toxicology is the study of toxic or poisonous substances. A poison is any substance whose chemical action can damage body structures or impair body function. A toxin is a poisonous substance produced by bacteria, animals, or plants that acts by changing the normal metabolism of cells or by destroying them. Toxins can have acute effects (for example, an injection of heroin may cause respiratory arrest) and chronic effects (for example, years of substance abuse may lead to a weakened immune system). Substance abuse is the misuse of any substance to produce a desired effect (for example, heroin—intoxication). A common complication of substance abuse is overdose, when a patient takes a toxic or lethal dose of a substance.
+
+Your primary responsibility to the patient who has been poisoned is to recognize that a poisoning has occurred. Your own safety plays a key role here as well; pay attention to your surroundings (FIGURE 22-1).
+
+FIGURE 22-1 Never open a door or approach a scene until you have ascertained that the area is safe to enter. Keep in mind that very small amounts of some poisons or toxins can cause considerable harm or death.
+
+Courtesy of Darin Dowe/Law and Order Magazine/Hedon Media Group.
+
+The where, what, and how of the exposure is important. Keep in mind that very small amounts of some poisons or toxins can cause considerable harm or death. Never let your guard down and allow yourself to become exposed to the same substance. If you have even the slightest suspicion that an ingestion (swallowing) or exposure to a toxic substance has occurred, notify medical control and begin emergency treatment immediately. A discussion of issues relating to suicide is presented in Chapter 23, Behavioral Health Emergencies.
+
+Symptoms and signs of poisoning or overdose vary according to the specific agent, as shown in TABLE 22-1. Some poisons cause the pulse to speed up, whereas others cause it to slow down; some poisons cause the pupils to dilate, whereas others cause the pupils to constrict. If respiration is depressed or difficult, cyanosis may occur. Some chemical compounds will irritate or burn the skin or mucous membranes, resulting in burning or blistering. The presence of such injuries at the patient’s mouth strongly suggests the ingestion of a poison, such as lye. If possible, ask the patient the following questions while you obtain the SAMPLE history (Signs and symptoms; Allergies; Medications; Pertinent past medical history; Last oral intake; Events leading up to the injury or illness):
+
+TABLE 22-1 Typical Signs and Symptoms of Specific Overdoses
+
+Agent
+
+	
+
+Signs and Symptoms
+
+
+Opiates (Examples: morphine, codeine)
+
+Opioids (Examples: heroin, fentanyl, methadone, oxycodone)
+
+	
+Hypoventilation or respiratory arrest
+Pinpoint pupils
+Sedation or coma
+Hypotension
+
+
+Sympathomimetics (Examples: mephedrone, cocaine, methamphetamine)
+
+	
+Hypertension
+Tachycardia
+Dilated pupils
+Agitation or seizures
+Hyperthermia
+
+
+Sedative-hypnotics (Examples: diazepam, secobarbital, temazepam, midazolam)
+
+	
+Slurred speech
+Sedation or coma
+Hypoventilation
+Hypotension
+
+
+Anticholinergics (Examples: atropine, diphenhydramine, chlorpheniramine, doxylamine, Datura stramonium [jimsonweed])
+
+	
+Tachycardia
+Hyperthermia
+Hypertension
+Dilated pupils
+Dry skin and mucous membranes
+Sedation, agitation, seizures, coma, or delirium
+Decreased bowel sounds
+
+
+Cholinergics (Examples: organophosphates, pilocarpine, nerve gas)
+
+	
+Airway compromise
+SLUDGEM:
+S Salivation, sweating
+L Lacrimation (excessive tearing of the eyes)
+U Urination
+D Defecation, drooling, diarrhea
+G Gastric upset and cramps
+E Emesis (vomiting)
+M Muscle twitching/miosis (pinpoint pupils)
+
+© Jones & Bartlett Learning.
+
+What substance did you take?
+When did you take it (or become exposed to it)?
+How much did you ingest?
+Did you have anything to eat or drink before or after you took it?
+Has anyone given you an antidote or any substance orally since you ingested it?
+How much do you weigh?
+
+Be extremely careful in dealing with a child who has ingested a poisonous substance. Although such incidents usually do not lead to death, family members may be distraught, and your calm, professional attitude will help to ease the tension. Remember, however, that a single swallow or single pill of some substances can kill a child.
+
+Street Smarts
+
+Do not judge the patient for becoming exposed to a poisonous substance, especially if the exposure was an incident of self-harm. Similarly, do not judge a parent or caregiver if the victim was a child. Always treat the patient and others with respect and compassion.
+
+Try to determine the nature of the poison. Look around the immediate area for objects that may provide clues: an overturned bottle, a needle or syringe, scattered pills, chemicals, the remains of food or drink items, or even an overturned or damaged plant. Place any suspicious material in a plastic bag and take it with you to the hospital, along with any containers you find.
+
+Drug containers at the scene can provide critical information. In addition to the name and concentration of the drug, a pill bottle label may list specific ingredients, the number of pills that were originally in the bottle, the name of the manufacturer, and the dose that was prescribed. This information can help emergency department (ED) physicians determine how much has been ingested and what specific treatment may be required. For certain food poisonings, a food container that lists the name and location of the restaurant or vendor may help save the life of the patient and possibly other customers.
+
+If the patient vomits, examine the contents for pill fragments. Wear proper personal protective equipment (PPE) for this activity. Note and document anything unusual that you see.
+
+How Poisons Enter the Body
+
+Emergency care for a patient who has been poisoned may range from reassuring an anxious parent or caregiver to performing CPR. For these patients, definitive treatment can only be provided at the ED, so transport promptly whenever poisoning is involved. Often, you will not administer a specific antidote (a substance that will counteract the effects of a particular poison) because most poisons do not have one. Depending on local protocols, the antidote most commonly available to EMTs is naloxone (Narcan), which is used to reverse the effects of an opioid overdose. Naloxone is discussed later in the chapter. If you work in a tiered system, advanced life support (ALS) backup may also be appropriate, because these providers can administer additional medications and therapies.
+
+In general, the most important treatment you can perform for a poisoning is to dilute and/or physically remove the poisonous agent. How you do this depends on how the poison entered the patient’s body in the first place. The four routes to consider are as follows:
+
+Inhalation (FIGURE 22-2A)
+
+FIGURE 22-2 There are four routes by which a poison can enter the body. A. Inhalation. B. Absorption (surface contact). C. Ingestion. D. Injection.
+
+A: © Jones & Bartlett Learning. Photographed by Kimberly Potvin; B: © Jones & Bartlett Learning; C: © Jaimie Duplass/ShutterStock; D: © Cate Frost/ShutterStock.
+
+Absorption (surface contact) (FIGURE 22-2B)
+Ingestion (FIGURE 22-2C)
+Injection (FIGURE 22-2D)
+
+YOU are the Provider
+
+It is 0220 hours. Your unit is dispatched to a prominent gated community. A security guard meets you and fire department personnel at the gate and escorts you to 1968 Holly Creek Place. Dispatch advises you the patient is female with acute onset of “flulike symptoms.” As you arrive, you notice several police cars on scene as well. You and your EMT partner enter the home and find a 17-year-old girl slouched on the couch. There is a strong odor of vomit on her clothing and she appears sleepy.
+
+The patient’s mother is by her side and there is a basin with vomit on the floor beside them. The father reports he was awakened when the teenager and her friends came home from a party and were making a lot of noise. He found his daughter on the front porch and brought her inside.
+
+In addition to providing immediate life-saving treatment, what else should you do when you arrive at this scene?
+How can knowledge of various signs and symptoms caused by different types of medications improve the care you provide to a patient?
+
+Words of Wisdom
+
+Poison Centers
+
+The American Association of Poison Control Centers (AAPCC) supports the nation’s 55 poison control centers in their efforts to prevent and treat poison exposures. The phone number of your regional poison center is on the AAPCC website (www.aapcc.org). The telephone number for the Poison Help hotline is 1-800-222-1222 (available 24 hours per day, 7 days per week, 365 days a year), or visit an interactive online tool, www.poisonhelp.org, to receive confidential expert medical advice. Staff members at every center have access to information about virtually all of the commonly used medications, chemicals, and substances that could possibly be poisonous. These experts know the appropriate emergency treatment for each, including the antidote, if there is one.
+
+If you believe a patient has been poisoned, immediately provide the poison center with all relevant information: when the poisoning occurred; evidence found at the scene; a description of the suspected poison, including the amount involved; and the patient’s size, weight, and age. If necessary, medical control can contact the regional poison center for you and relay specific instructions back to you. Follow your local protocols.
+
+A medical toxicologist is a physician who specializes in caring for patients who have been poisoned. These specialists work in special facilities called medical toxicology treatment centers, located throughout the United States. At times, your medical control may divert a patient who meets certain poisoning criteria to one of these centers instead of to the closest hospital.
+
+You and your medical control center should know the telephone number of your regional poison center and have it available in the event you encounter an unexpected case of poisoning.
+
+All four routes of poisoning can lead to serious and possibly life-threatening conditions. Take care to treat these patients appropriately and to keep yourself safe from harm. If you are uncertain how to treat a patient who has been poisoned or exposed to a specific substance, find the container if possible, and contact medical control and/or the poison control center before you proceed. Always assess the situation and determine whether the scene is safe before you approach the patient.
+
+Inhaled Poisons
+
+Patients who have inhaled poison—including natural gas, sewer gas, certain pesticides, carbon monoxide, and chlorine—should be moved to fresh air immediately. Depending on how long the patient was exposed, he or she may require supplemental oxygen (FIGURE 22-3). During the scene size-up, if you suspect the presence of a toxic gas, call for specialized resources such as the hazardous materials (hazmat) team. Never approach a contaminated patient unless you have specialized hazmat training and are using the appropriate PPE (not all patients exposed to toxic gases will have contaminants on them). It will be necessary to use a self-contained breathing apparatus for protection from poisonous fumes if they are present. If you are not specifically trained in the use of this apparatus or do not have appropriately fit-tested equipment available, defer to appropriately trained and equipped personnel. Some patients may need to be decontaminated by the hazmat team after they are removed from the toxic environment. The patient’s clothing should be removed in this process because it may contain trapped gases that can be released, exposing you to the substance. You cannot administer emergency care until this step has been completed and there is no danger of the poison contaminating you.
+
+FIGURE 22-3 Patients who have inhaled poisons may need supplemental oxygen and prompt transport to the emergency department.
+
+© Jochen Sand/DigitalVision/Getty Images.
+
+Some inhaled poisons, such as carbon monoxide, are colorless and odorless and produce severe hypoxia without damaging or even irritating the lungs. Others, such as chlorine, are very irritating to the tissues and cause airway obstruction and pulmonary edema. The patient may have the following signs and symptoms: burning eyes, sore throat, cough, chest pain, hoarseness, wheezing, respiratory distress, dizziness, confusion, headache, or stridor in severe cases. The patient may also have seizures or an altered mental status. Most inhaled toxins can be treated by removing the patient from the exposure and applying oxygen. However, some inhaled agents cause progressive lung damage, even after the patient has been removed from direct exposure; this damage may not be evident for several hours. Meanwhile, it may take 2 or 3 days or more of intensive care to restore normal lung function. Therefore, all patients who have inhaled poison require prompt transport to an ED. Be prepared to use supplemental oxygen via a nonrebreathing mask and/or ventilatory support with a bag-mask device, if necessary. Remember that pulse oximetry readings may be inaccurate with some inhaled poisons. Make sure a suction unit is available in case the patient vomits.
+
+Words of Wisdom
+
+According to the Centers for Disease Control and Prevention, during the winter months, the increased use of alternative heating systems in poorly ventilated spaces is associated with an increase in carbon monoxide poisonings.
+
+Some patients use inhaled poisons to commit suicide. A common method is for the patient to sit inside a vehicle with the engine running in an enclosed garage. The exhaust fumes from the vehicle contain high levels of carbon monoxide that will cause the patient to become unconscious and eventually stop breathing.
+
+Words of Wisdom
+
+Anytime there is more than one patient and no evidence of the mechanism of injury (MOI) or nature of illness (NOI), be suspicious. This is especially true when you encounter patients with changes in level of consciousness, especially at an industrial site or in an enclosed space. Toxic fumes may be odorless and colorless or may seem harmless, such as in the case of sewer gas. If the substance is in the atmosphere, it will affect the emergency providers as well as the patients. An EMT who is incapacitated is no help to anyone.
+
+Absorbed and Surface Contact Poisons
+
+Poisons that come in contact with the surface of the body can affect the patient in many ways. Many corrosive substances will damage the skin, mucous membranes, or eyes, causing chemical burns, rashes, or lesions. Acids, alkalis, and some petroleum (hydrocarbon) products are very destructive. Other substances are absorbed into the bloodstream through the skin and have systemic effects, just like medications or drugs taken via the oral or injectable routes. Other substances, such as poison ivy or poison oak, may cause an itchy rash without being dangerous to the patient’s health. It is important, therefore, to distinguish between contact burns and contact absorption.
+
+Words of Wisdom
+
+Absorption of toxic substances through the skin is a common problem in the agriculture and manufacturing industries. Most solvents, insecticides, herbicides, and pesticides are toxic and can be readily absorbed through the skin.
+
+Signs and symptoms of absorbed poisons include a history of exposure, liquid or powder on a patient’s skin, burns, itching, irritation, redness of the skin in light-skinned people, or typical odors of the substance.
+
+Emergency treatment for a typical contact poisoning includes the following two steps:
+
+Avoid contaminating yourself or others.
+While protecting yourself from exposure, remove the irritating or corrosive substance from the patient as rapidly as possible.
+
+Remove all clothing that has been contaminated with poisons or irritating substances. If a dry powder has been spilled, thoroughly brush off the chemical (avoid creating a dust cloud), flush the skin with clean water for 15 to 20 minutes, and then wash the skin with soap and water. If liquid material has been spilled on a patient, flood the affected part for 15 to 20 minutes. If the patient has a chemical agent in the eyes, irrigate them quickly and thoroughly. To avoid contaminating the other eye as you irrigate the affected eye, make sure the fluid runs from the bridge of the nose outward (FIGURE 22-4). Initiate this action on the scene and continue it during transport. Keep in mind that you may have to help the patient keep his or her eyes open.
+
+FIGURE 22-4 If chemical agents are in the patient’s eyes, irrigate the eyes quickly and thoroughly, ensuring that the irrigation fluid runs from the bridge of the nose outward. (Use of a nasal cannula is shown.).
+
+© American Academy of Orthopaedic Surgeons.
+
+Many chemical burns occur in industrial settings, where safety showers and specific protocols for handling surface burns are available. If you are called to such a scene, a hazmat team should be available to assist you. Always ensure you, your team members, and the exposed patient are thoroughly decontaminated prior to transport. Failure to do so will result in the risk of contaminating the entire ED and staff. After effective decontamination has occurred, promptly transport to the ED for definitive care. Obtain a material safety data sheet (MSDS) (or safety data sheet [SDS]) from industrial sites and transport it with the patient. If it is not immediately available, ask the company to send it to the receiving hospital while you are en route. This will help to identify and quickly make available specific interventions and potential antidotes. Chapter 40, Incident Management, discusses hazardous materials and decontamination in detail.
+
+YOU are the Provider
+
+You approach the patient, and the mother tells you she vomited up some pills. You glance down at the basin of vomit on the floor and note several different colors of pill fragments. You also notice a vomit stain on the patient’s shirt is speckled with different colors. As you begin your assessment of the patient, you note her respirations are very slow.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Slouched into the couch with her head down, motionless
+
+
+Level of consciousness
+
+	
+
+Sleepy and not responding without stimulation; constricted pupils
+
+
+Airway
+
+	
+
+Oral secretions; snoring respirations
+
+
+Breathing
+
+	
+
+Slow rate; shallow depth; breath sounds diminished to absent
+
+
+Circulation
+
+	
+
+Radial pulses rapid and weak; skin cool, pale, and wet; no gross bleeding
+
+On the basis of your initial assessment, what is the most appropriate treatment for this patient?
+On the basis of the patient’s initial presentation, what type of drug should you suspect she overdosed on?
+Ingested Poisons
+
+According to the AAPCC, over 80% of all poisonings are by mouth (ingestion). Ingested poisons include liquids, household cleaners, contaminated food, plants, and, in most cases, drugs. Ingested poisoning is usually accidental in children and, except for contaminated food, deliberate in adults. Plant poisonings are common among children, who like to explore and often bite the leaves of various bushes or shrubs.
+
+The signs and symptoms of ingested poisons vary greatly with the type of poison, the age of the patient, and the time that has passed since the ingestion. Small children may respond by crying if the poison is an acid or alkaline, and these types of poisons often cause burns around the mouth. Gastrointestinal pain may be present in some cases, and patients may vomit before or after your arrival. If the patient has an altered mental status, it is critical that you protect the patient from aspirating if he or she vomits. Other signs and symptoms depend on the substance involved; for example, some poisons may cause cardiac dysrhythmias, whereas others may cause seizures. It is important to treat these signs and symptoms and notify the poison center and medical control of the patient’s condition. Consider whether there is unabsorbed poison remaining in the gastrointestinal tract and whether you can safely and effectively prevent its absorption.
+
+Words of Wisdom
+
+Be aware that some chemicals react with water. Although small amounts can usually be flushed safely with large quantities of water, larger amounts of such chemicals can give off toxic fumes or explode when wet. Be sure to check the relevant warnings and placards, and avoid potential injury to your patient and yourself by calling for additional resources (hazmat team) when in doubt.
+
+YOU are the Provider
+
+The patient’s respirations continue to slow and then stop completely. You, your partner, and the fire crew begin to treat the patient. She is placed on the floor supine. One of the firefighters inserts an oropharyngeal airway and begins ventilation with a bag-mask device and oxygen.
+
+Recording Time: 6 Minutes
+
+
+Respirations
+
+	
+
+Apneic; assisted ventilations
+
+
+Pulse
+
+	
+
+116 beats/min; weak and regular
+
+
+Skin
+
+	
+
+Cool, pale, and wet
+
+
+Blood pressure
+
+	
+
+96/50 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+99% (on oxygen)
+
+As you treat the patient, a law enforcement officer brings inside one of the friends who brought the patient home. He reports they went to a “Skittles party” earlier that night. He explains the teenagers took prescription pills from their parents’ medicine cabinets, mixed them up in a bowl, and then took turns selecting pills to get high. They were also drinking beer and liquor.
+
+You check the patient’s pupils. You and your partner agree they are pinpoint. Your partner prepares a preloaded syringe of naloxone to be administered nasally to the patient. You hand the syringe to your partner, then check the patient’s blood glucose level. The glucometer registers a fingerstick glucose level of 112 mg/dL.
+
+Would activated charcoal benefit this patient? Why or why not?
+Why is naloxone being given to this patient?
+
+When the patient has ingested a toxin, some EMS systems allow EMTs to administer activated charcoal by mouth. Activated charcoal is discussed later in the chapter.
+
+Although every poison will result in a specific set of symptoms and signs, always immediately assess the XABCs of every patient who has been poisoned. Many patients have died as a result of conditions related to the XABCs that might have been managed easily. Be prepared to provide aggressive ventilatory support and CPR, if necessary, to a patient who has ingested an opioid, a sedative, or a barbiturate, each of which can depress the central nervous system (CNS) and slow breathing.
+
+Injected Poisons
+
+Exposure by injection includes intravenous (IV) drug abuse and envenomation by insects, arachnids, and reptiles. (These injuries are covered in Chapter 21, Endocrine and Hematologic Emergencies, and Chapter 33, Environmental Emergencies, respectively.) Injected poisons cannot be diluted or removed from the body in the field because they are usually absorbed quickly into the body or cause intense local tissue destruction. When people become ill from an injected poison, their condition can be life threatening and you must act quickly (FIGURE 22-5).
+
+FIGURE 22-5 Injected poisons are impossible to dilute or remove from the body in the field; therefore, prompt transport to the emergency department is critical.
+
+© Oscar Knott/FogStock/Alamy Stock Photo.
+
+Words of Wisdom
+
+Take time at the scene to make thorough notes about the nature of the poisoning. You can then use this information to state the type and amount of substance and the time and route of exposure in your radio, verbal, and written reports. The busy ED staff will also appreciate clear notes that can quickly be handed over on arrival.
+
+Signs and symptoms of poisoning by injection depend on the toxin that was injected. They include weakness, dizziness, fever, chills, slow breathing, and unresponsiveness, or the patient may be easily excited.
+
+If you suspect that rapid absorption has occurred, monitor the patient’s airway, provide high-flow oxygen for any patient with respiratory distress or signs of hypoxia (ie, oxygen saturation level of less than 94%, cyanosis), and be alert for nausea and vomiting. Remove rings, watches, and bracelets from areas around the injection site if swelling occurs. Prompt transport to the ED is essential. Take all containers, bottles, and labels with the patient to the hospital.
+
+Patient Assessment
+Scene Size-up
+
+When you have a situation that involves a toxicologic emergency, a well-trained dispatcher can obtain important information pertaining to a poisoning call that will help you anticipate the proper protection needed to ensure your safety. The dispatcher may be able to obtain information pertaining to the MOI/NOI, the number of patients involved, whether additional resources are needed, and whether trauma is involved. If this information has been obtained before your arrival, you must assess the scene nevertheless to ensure your safety and to determine the accuracy of the dispatcher’s information.
+
+Because of the risk of possible cross-contamination by poisons that can be inhaled, absorbed, ingested, and injected, you must take appropriate standard precautions. As you approach the scene, think like a detective and look for clues that might indicate the substance involved. Ask yourself the following questions:
+
+Is there an unpleasant or odd odor in the room? If so, is the scene safe? (This could indicate an inhaled poison.)
+Are there medication bottles near the patient or at the scene? If so, is there medication missing that might indicate an overdose?
+Are there alcoholic beverage containers present?
+Are there syringes or other drug paraphernalia on the scene?
+Is there a suspicious odor and/or drug paraphernalia present that may indicate the presence of an illegal drug laboratory? Drug laboratories can be volatile, so ensure scene safety (FIGURE 22-6).
+
+FIGURE 22-6 An illegal laboratory capable of producing large quantities of methamphetamine.
+
+Courtesy of DEA.
+
+The location of the patient may help contribute to identifying a suspected poisoning, and other clues such as empty pill bottles or open bottles of household cleaners near the patient may provide further information to help you determine what happened. Keep a constant eye on the surroundings, and keep an open mind when questioning the patient or bystanders to avoid mistaken conclusions.
+
+Primary Assessment
+
+To best determine the severity of the patient’s condition, first obtain a general impression of the patient, assess his or her level of consciousness, and determine any life threats. With substance abuse and poisonings, do not assume a conscious, alert, and oriented patient is in stable condition and has no apparent life threats. The patient may have a harmful or even lethal amount of poison in his or her system that has not had time to produce systemic reactions. A primary assessment that reveals a patient with signs of distress and/or altered mental status gives you early confirmation that the poisonous substance is causing systemic reactions.
+
+Quickly ensure that the patient has an open airway and adequate ventilation. If the patient is hypoxic, begin oxygen therapy. In situations where a patient may have an inhalation injury (typically carbon monoxide and/or cyanide poisoning), place the patient on high-flow oxygen regardless of the pulse oximetry reading. If the patient is unresponsive to painful stimuli, consider inserting an airway adjunct to ensure an open airway. Have suction available; these patients are susceptible to vomiting. You may also have to assist a patient’s ventilations with a bag-mask device because some substances act as depressants on the body’s systems.
+
+Once the airway and breathing have been assessed and appropriate interventions performed, assess the patient’s circulatory status. You will find variations in a patient’s circulatory status depending on the substance involved. Assess the pulse and skin condition. Although paleness, or a decrease in blood flow, can be difficult to detect in dark-skinned people, it may be observed by examining mucous membranes inside the inner lower eyelid and capillary refill. On general observation, the patient may appear ashen or gray.
+
+Some poisons are stimulants, and others are depressants. Some poisons will cause vasoconstriction and others vasodilation. Although bleeding may not be obvious, alterations in consciousness may have contributed to trauma and bleeding.
+
+Street Smarts
+
+Do not rule out the possibility of an overdose or an exposure when assessing a patient who has sustained trauma. Medications that promote vasodilation or bleeding can speed up the development of shock due to hypovolemia. Also, identifying an overdose or exposure can help the medical team prepare for unforeseen complications.
+
+Consider prompt transport for patients with obvious alterations in the XABCs or for patients you have determined have a poor general impression. Some industrial settings may have specific decontamination stations and antidotes available at the site. Remember, everyone who is exposed to the hazardous material must be thoroughly decontaminated by the hazmat team before leaving the scene.
+
+History Taking
+
+After you have managed the life threats during the primary assessment, investigate the chief complaint or history of present illness. Obtain the patient’s medical history. In many situations, you can perform this in the ambulance en route to the hospital. If your patient is responsive and can answer questions, begin with an evaluation of the exposure and the SAMPLE history. If the patient is unresponsive, attempt to obtain the history from coworkers, bystanders, friends, or family members. Medical identification jewelry and wallet cards may also provide information about the patient’s medical history.
+
+In these situations, the SAMPLE history guides you in what to focus on as you continue to assess the patient’s complaints, and the physical examination 
+and vital signs tell you what is happening to the patient’s body. These three assessments give you direction in the interventions your patient might need.
+
+In addition to the SAMPLE history, ask the following questions:
+
+What is the substance involved? If you know the substance involved, you will be better able to access the appropriate resource, such as the poison center, to determine lethal doses, time before adverse effects begin, effects of the substance at toxic levels, and appropriate interventions.
+When did the patient ingest or become exposed to the substance? This will let you know if and when the adverse effects will begin. This will also let the emergency physician know what adverse effects can be reversed and which ones cannot because of the length of time the patient has been exposed to the substance.
+How much did the patient ingest or what was the level of exposure? With this information, the poison center will be able to inform you whether the patient has had a harmful or lethal dose.
+Over what period did the patient take or was the patient exposed to the substance? Did the exposure occur all at once or over minutes or hours?
+Has the patient or a bystander performed any intervention on the patient? Has the intervention helped? The patient’s or bystander’s intervention may cause complications. The emergency physician will need to know this information to be able to adjust interventions accordingly.
+How much does the patient weigh? If activated charcoal is indicated and permitted by local protocols, you will need to determine the dose based on the patient’s weight. The antidote or neutralizing agent given by the emergency physician may be based on the patient’s weight as well.
+Secondary Assessment
+
+In some instances, such as a critically ill patient or a short transport time, you may not have time to conduct a secondary assessment.
+
+Your physical examination should focus on the area of the body involved with the route of exposure and the particular drug or chemical the patient was exposed to. For example, if you suspect a person has ingested a poison, inspect the mouth for indications of poisoning. Are there burns from caustic chemicals? Are there plant or pill fragments? If the person’s skin came in contact with a poison, is there a rash or burns? How large an area is involved? If a respiratory exposure occurred, auscultate the lungs. Is there good air movement in and out of the lungs? Do you hear any wheezing or crackles? Learn about the effects of general classes of drugs and chemicals so that you will be familiar with specific and common poisons.
+
+Your priority is to manage the XABCs during the primary assessment. These interventions take precedence over a thorough physical examination. However, once the XABCs have been addressed and managed, conducting a thorough physical examination will often provide additional information on the exposure the patient experienced. A general review of all body systems may help to identify systemic problems. Perform this review, at a minimum, on patients with extensive chemical burns or other significant trauma and on patients who are unresponsive.
+
+A complete set of baseline vital signs is important. Many poisons have no outward indications of the seriousness of the exposure. Alterations in the level of consciousness, pulse, respirations, blood pressure, and skin are more sensitive indicators that something serious is wrong.
+
+Reassessment
+
+The condition of patients exposed to poisons may change suddenly and without warning. Continually reassess the adequacy of the patient’s XABCs. Repeat the vital signs, and compare them with the baseline set obtained earlier in your assessment. Evaluate the effectiveness of interventions you have provided. If your assessment has provided necessary information about the poisonous substance, you may be able to anticipate changes in the patient’s condition. If the patient has consumed a harmful or lethal dose of a poisonous substance, reassess the vital signs at least every 5 minutes. If the patient is in stable condition and there are no life threats, reassess every 15 minutes. If the poison or the level of exposure (eg, the number and type of pills taken) is unknown, careful and frequent reassessment is mandatory.
+
+The treatment you provide for poisoned patients depends a great deal on what they were exposed to, how they were exposed, and other signs and symptoms found in your assessment. Remember, supporting the XABCs is your most important task. Contact your medical control or a poison center to discuss treatment options for particular poisonings. Manage airborne exposures with oxygen if indicated, remove contact exposures with large amounts of water unless contraindicated, and consider activated charcoal for ingested poisons (if permitted by local protocol).
+
+Once you have completed your primary assessment, history taking, and secondary assessment, contact medical control to request necessary interventions. Report to the hospital as much information as you have about the poison or chemical to which the patient was exposed. If a material safety data sheet is immediately available in a work setting, take it with you to the hospital.
+
+Emergency Medical Care
+
+First, ensure scene safety by following standard precautions and performing external decontamination. Suction tablet or pill fragments from the patient’s mouth, and wash or brush dry poison from the patient’s skin. Treatment focuses on support. Assess and maintain the patient’s XABCs. Provide oxygen to the patient, and assist ventilations if necessary. Keep the patient warm, treat for shock as necessary, and transport promptly to the nearest appropriate hospital.
+
+In certain cases, some EMS systems allow EMTs to give activated charcoal by mouth. Activated charcoal binds to specific toxins—for example, pills that have been ingested—and prevents their absorption by the body. The toxins are then carried out of the body in the stool.
+
+Activated charcoal is not indicated, nor will it be effective, for patients who have ingested alkali poisons, cyanide, ethanol, iron, lithium, methanol, mineral acids, or organic solvents. If the patient has a decreased level of consciousness and cannot protect his or her airway, do not give activated charcoal.
+
+If local protocol permits, your ambulance will likely carry plastic bottles of premixed suspension, each containing up to 50 g of activated charcoal (FIGURE 22-7). Some common trade names for the suspension form are InstaChar, Actidose, and LiquiChar. The usual dose for an adult or child is 1 g of activated charcoal per kilogram of body weight (more if food is present). The usual adult dose is 30 to 100 g, and the usual pediatric dose is 15 to 30 g for children younger than age 13 years.
+
+FIGURE 22-7 Activated charcoal comes as a premixed suspension.
+
+© American Academy of Orthopaedic Surgeons.
+
+Before you give a patient charcoal, obtain approval from medical control. Consider the amount and type of the toxin and the patient’s condition. In most cases, the activated charcoal should be used within 1 hour of ingestion. Next, shake the bottle vigorously to mix the suspension. The medication looks like mud, so it is best to cover the outside of the container so that the fluid is not visible and ask the patient to drink it with a straw. Some patients may not tolerate the medication due to its gritty texture. You might need to convince the patient why this intervention is important, particularly if the patient is a child, but never force the patient. If the patient takes a long time to drink the mixture, you will have to shake the container frequently to keep the medication mixed. Once the patient has finished, discard the container from which the charcoal was administered. Be sure to record the time when you administered the activated charcoal. If the patient refuses the activated charcoal, document the refusal and your attempts to counsel the patient, and transport the patient for further evaluation.
+
+The adverse effects of ingesting activated charcoal include constipation and black stools. If the patient has ingested a poison that causes nausea, he or she may vomit after taking activated charcoal, and the dose will have to be repeated. As you reassess the patient, be prepared for vomiting, nausea, and possible airway conditions.
+
+Words of Wisdom
+
+While one EMT explains the activated charcoal treatment to the patient, the other EMT can prepare a large plastic garbage bag to hang on the patient as a bib. This will help contain the charcoal suspension if the patient vomits.
+
+Food Poisoning
+
+The term ptomaine poisoning was coined in 1870 to indicate poisoning by a class of chemicals found in rotting food. It is still used currently in many news accounts of food poisoning. Food poisoning is almost always caused by eating food that is contaminated by bacteria. The food may appear normal, with little or no decay or odor to suggest danger.
+
+There are two main types of food poisoning. In one, the organism itself causes disease; in the other, 
+the organism produces toxins that cause disease (TABLE 22-7).
+
+TABLE 22-7 Common Causes of Food Poisoning
+
+Campylobacter
+Clostridium botulinum toxin
+Clostridium perfringens
+Cryptosporidium
+Cyclospora
+Escherichia coli
+Giardia lamblia
+Listeria monocytogenes
+Norovirus
+Rotavirus
+Salmonella
+Shigella
+Staphylococcus toxin
+Vibrio parahaemolyticus
+Yersinia enterocolitica
+
+
+© Jones & Bartlett Learning.
+
+One organism that produces direct effects of food poisoning is the Salmonella bacterium. Salmonellosis is a condition characterized by severe gastrointestinal symptoms within 72 hours of ingestion, including nausea, vomiting, abdominal pain, and diarrhea. In addition, patients with salmonellosis may be systemically ill with fever and generalized weakness. Some people are carriers of certain bacteria; although they may not become ill themselves, they may transmit diseases, particularly if they work in the food services industry. Usually, proper cooking kills bacteria, and proper cleanliness in the kitchen prevents the contamination of uncooked foods.
+
+YOU are the Provider
+
+You begin transport to the hospital, which is located a short distance away. You and your partner watch the patient closely because she has been retching and her airway may become compromised if she vomits. You reassess the patient and her vital signs remain normal. You call in your radio report to the hospital. The estimated time of arrival is 6 minutes.
+
+Recording Time: 17 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious, but sleepy
+
+
+Respirations
+
+	
+
+14 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+72 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and dry
+
+
+Blood pressure
+
+	
+
+108/60 mm Hg
+
+
+SpO2
+
+	
+
+100% (on oxygen)
+
+What additional treatment is required for this patient?
+What information should you relay to the hospital staff during your verbal report?
+
+The more common cause of food poisoning is the ingestion of powerful toxins produced by 
+bacteria, often in leftovers. The bacterium Staphylococcus, a common culprit, is quick to grow and produce toxins in foods that have been prepared in advance and kept too long, even in the refrigerator. Foods left unrefrigerated are a common vehicle for the development of staphylococcal toxins. Usually, staphylococcal food poisoning results in sudden gastrointestinal symptoms, including nausea, vomiting, and diarrhea. Although time frames may vary from person to person, these symptoms usually start within 2 to 3 hours after ingestion or as long as 8 to 12 hours after ingestion.
+
+The most severe form of toxin ingestion is botulism. This often-fatal disease usually results from eating improperly canned food, in which the spores of Clostridium bacteria have grown and produced a toxin. The symptoms of botulism are neurologic: blurring of vision, weakness, and difficulty in speaking and breathing. Botulism can also cause muscle paralysis and is typically fatal when it reaches the muscles of respiration. Symptoms of botulism may develop as long as 4 days after ingestion or as early as the first 24 hours.
+
+Special Populations
+
+Geriatric patients are susceptible to toxicity for several reasons. Consider the case of an accidental overdose or poisoning. The older patient may have forgotten that the medication had been taken and take repeated doses. Alcohol abuse can make a patient more likely to make medication mistakes. Many older patients take multiple prescriptions that may negatively interfere with each other, resulting in increased effects or unwanted drug interactions. The aging process may also impair the older patient’s ability to metabolize or excrete the poison. The drug could quickly accumulate to toxic levels and become fatal in lesser doses than in a younger person. Chapter 36, Geriatric Emergencies, discusses these risk factors in more detail.
+
+If an older person inhales a poison, even in tiny quantities, lung damage can be severe. Consider the decreased lung capacity and ability to exchange oxygen and carbon dioxide in an older patient’s lungs. Pulmonary function could be worsened to potentially fatal levels with the inhalation of minute amounts of poison. For poisons that are absorbed by or injected into the skin, reduced circulation to the skin can decrease or delay absorption into the body. Watch for an increased reaction or irritation at the skin site.
+
+A geriatric patient may also intentionally overdose in an attempt to commit suicide. Be alert for any indication of an intentional overdose or poisoning, even though the patient might deny an attempted suicide.
+
+In general, do not try to determine the specific cause of acute gastrointestinal conditions. After all, severe vomiting may be a sign of food poisoning, a bowel obstruction requiring surgery, or poisoning by substances such as copper, arsenic, zinc, cadmium, scombrotoxin (fish poison), or Clitocybe or Inocybe mushrooms. Instead, gather as much history as possible from the patient and transport him or her promptly to the hospital. When two or more people in one group have the same illness, take along some of the suspected food to the hospital. In advanced cases of botulism, you may have to assist ventilation and give basic life support.
+
+Special Populations
+
+Small children or toddlers may experience accidental poisoning due to their natural curiosity. Children at this age commonly put objects in their mouth as a means to learn about them. When they gain access to toxic substances, they will almost always ingest them. Most parents and caregivers are aware of these dangers and properly secure cabinets or store substances out of reach, but often grandparents or older adults without children will store household chemicals in easy-to-reach, lower cabinets without locks. This creates a serious hazard when young children visit. It is fortunate that most accidental poisonings of children are not fatal. Avoid blaming the adults and focus instead on treating the child in the most appropriate manner.
+
+Street Smarts
+
+Consider initiating a community program to help make homes safer for children. Identifying cleaning agents that resemble children’s drinks and placing them out of reach, placing child locks on cabinets, identifying poisonous plants, and educating parents about the potential for accidental poisoning or exposure could save a life.
+
+Plant Poisoning
+
+According to the National Poison Data System, tens of thousands of cases of poisoning from plants occur each year, some severe. Many household plants are poisonous if ingested; children have been known to nibble on the leaves (TABLE 22-8). Some poisonous plants cause local irritation of the skin; others can affect the circulatory system, the gastrointestinal tract, or the CNS. It is impossible for you to memorize every plant and poison, let alone their effects (FIGURE 22-10). You can and should do the following:
+
+ 
+
+FIGURE 22-10 The toxins in these common poisonous plants are often ingested or absorbed through the skin. A. Dieffenbachia. B. Mistletoe. C. Castor bean. D. Nightshade. E. Foxglove. F. Rhododendron. G. Jimsonweed. H. Death camas. I. Poison ivy. J. Poison oak. K. Pokeweed. L. Rosary pea. M. Poison sumac.
+
+A: © Andriy Doriy/ShutterStock; B: © Robert Johnson/ShutterStock; C: Courtesy of Brian Prechtel/USDA. D: © H. Brauer/ShutterStock; E: © Jean Ann Fitzhugh/ShutterStock; F: © Kateryna Khyzhnyak/Dreamstime.com; G: © Travis Klein/ShutterStock; H: Courtesy of Walter Siegmund; I: © LianeM/ShutterStock; J: © Forest & Kim Starr [http://www.hear.org/starr/plants/]. Used with permission; K: © Thomas Photography LLC/Alamy Stock Photo; L: © Thomas J. Peterson/Alamy; M: Courtesy of U.S. Fish & Wildlife Service.
+
+TABLE 22-8 Common Toxic Plants
+
+Scientific Name
+
+	
+
+Common Name
+
+
+Abrus precatorius
+
+	
+
+Jequirity bean/rosary pea
+
+
+Cicuta species
+
+	
+
+Water hemlock/wild carrot
+
+
+Colchicum autumnale
+
+	
+
+Autumn crocus
+
+
+Conium maculatum
+
+	
+
+Poison hemlock
+
+
+Convallaria majalis
+
+	
+
+Lily of the valley
+
+
+Datura species
+
+	
+
+Jimsonweed/stinkweed
+
+
+Dieffenbachia
+
+	
+
+Dumbcane
+
+
+Digitalis purpurea
+
+	
+
+Foxglove
+
+
+Nerium oleander
+
+	
+
+Oleander or rose laurel
+
+
+Nicotiana glauca
+
+	
+
+Tree tobacco
+
+
+Phoradendron
+
+	
+
+Mistletoe
+
+
+Phytolacca americana
+
+	
+
+Pokeweed
+
+
+Rheum rhabarbarum
+
+	
+
+Rhubarb
+
+
+Rhododendron
+
+	
+
+Rhododendron or azalea
+
+
+Ricinus communis
+
+	
+
+Castor bean
+
+
+Solarium nigrum
+
+	
+
+Nightshade
+
+
+Zygadenus species
+
+	
+
+Death camas
+
+
+© Jones & Bartlett Learning.
+
+Assess the patient’s airway and vital signs.
+Notify the regional poison center for assistance in identifying the plant.
+Take the plant to the ED.
+Provide prompt transport.
+
+Irritation of the skin and/or mucous membranes is a problem with the common houseplant called dieffenbachia, which resembles elephant ears. When chewed, a single leaf may irritate the lining of the upper airway enough to cause difficulty swallowing, breathing, and speaking. For this reason, dieffenbachia has been called “dumb cane.” In rare circumstances, the airway may be completely obstructed. Emergency medical treatment of dieffenbachia poisoning includes maintaining an open airway, giving oxygen when necessary, and transporting the patient promptly to the hospital for respiratory support. Assess the patient for airway difficulties throughout transport. If necessary, provide positive pressure ventilation.
+
+YOU are the Provider SUMMARY
+
+In addition to providing immediate life-saving treatment, what else should you do when you arrive at this scene?
+
+Never make assumptions about the scene. Although the home is located in an affluent neighborhood with law enforcement officers available at the scene, always remember that your safety is of the utmost importance. If possible, obtain information from family members or bystanders at the scene. This information is essential to the proper treatment of your patient. In this case, the father reported that he was awakened when the patient and her friends came home from a party and were making a lot of noise. A full secondary assessment may reveal injuries or symptoms that are not immediately apparent. It may also be useful to ask if others are having the same symptoms: Could there be an environmental exposure risk or other group exposure? Because both patients are available, obtain a full SAMPLE history.
+
+How can knowledge of various signs and symptoms caused by different types of medications improve the care you provide to a patient?
+
+When you assess a patient who has overdosed on a medication or other substance, a careful assessment may help you identify a series of signs and symptoms that indicate a particular type of toxic exposure—thereby allowing you to direct your treatment accordingly. For some toxins (eg, barbiturate-type sedative drug overdose), only supportive treatment such as oxygen or ventilation might be done, whereas for others, an antidote (eg, oral glucose for an insulin or oral diabetes medication overdose) may be available. In some cases, activated charcoal may be useful, if permitted by local protocols. Knowing that a patient has taken or been exposed to certain types of overdoses (eg, stimulant-type drugs) may make you better prepared if agitation, hallucinations, or even seizures develop.
+
+On the basis of your initial assessment, what is the most appropriate treatment for this patient?
+
+Your patient is sleepy and not responding without stimulation. She has vomited but her airway is currently patent. Her ventilation status is inadequate and requires immediate attention.
+
+With the help of your partner and the members of the fire crew, position the patient supine. Ensure the patient and other providers are not injured in the process. You have assigned a firefighter to manage her airway with a bag-mask device and an airway adjunct as she does not have a gag reflex. Blood glucose level should be determined. This patient requires aggressive treatment and monitoring.
+
+On the basis of the patient’s initial presentation, what type of drug should you suspect she overdosed on?
+
+On the basis of the patient’s initial presentation—unconsciousness, hypoventilation, and pinpoint pupils—you should suspect that she has overdosed on an opiate or opioid.
+
+As an EMT, your job is to recognize the signs and symptoms that are associated with these types of drugs, begin immediate treatment to support the XABCs, administer naloxone, and transport the patient to the hospital without delay.
+
+Would activated charcoal benefit this patient? Why or why not?
+
+There are several reasons why activated charcoal is not indicated for this patient. First, the patient is unconscious, is unable to protect her own airway, and clearly cannot swallow. Pouring anything into her mouth would lead to aspiration, thus substantially increasing her chance of death.
+
+On the basis of the patient’s clinical presentation, it is clear that at least some of the medications she ingested are no longer in her stomach. Therefore, it may be too late for charcoal, even if she was alert enough to safely swallow it. She is now experiencing systemic effects that are causing compromise of her breathing and circulatory status. Activated charcoal can only absorb toxins in the gastrointestinal tract, so it has no effect on the drug(s) already absorbed into the system. There are also many drugs/toxins that are not neutralized by charcoal.
+
+Why is naloxone being given to this patient?
+
+Naloxone blocks opiate receptors in the body and reverses the effects of an opioid overdose. The patient’s presentation indicates that one (or many) of the unknown medications she ingested is a narcotic, based on the patient’s pinpoint pupils, level of sedation, and decreased ventilation; therefore, naloxone is indicated.
+
+What other issues about this patient should concern you?
+
+Although the patient’s condition has improved following the administration of naloxone, the fact remains that she also ingested an unknown quantity of unknown medications. Because the drugs were taken orally, they may be absorbed or metabolized over a longer period of time and she could have symptoms return. Also, other drugs she may have ingested that take longer to be absorbed and have maximum effect, or that had their effects decreased by the opiates (eg, stimulants), may begin to produce symptoms as time passes. By no means is she out of danger.
+
+How would this patient’s presentation have differed had she overdosed on a sympathomimetic?
+
+Unlike CNS depressants, sympathomimetics are CNS stimulants. A sympathomimetic is any substance that mimics the effects of the sympathetic (fight-or-flight) nervous system. When the sympathetic nervous system is stimulated, it releases epinephrine and norepinephrine, resulting in hypertension, tachycardia, and restlessness or agitation.
+
+Had the patient overdosed on a sympathomimetic, her clinical presentation would have been the exact opposite. Her vital functions, such as breathing, heart rate, and blood pressure, would have significantly increased. Furthermore, she would likely have experienced paranoia, delusions, and disorganized behavior. She may even have experienced heart dysrhythmias or seizures.
+
+What additional treatment is required for this patient?
+
+Further treatment for this patient is mainly supportive; closely monitor her XABCs and be alert for the recurrence of CNS depression (eg, decreased level of consciousness, hypoventilation, hypotension). Monitor her vital signs at regular intervals.
+
+Naloxone is a short-acting reversal agent compared with most opiate/narcotics. Assisted ventilation and additional naloxone may be required if the patient lapses back into CNS depression.
+
+What information should you relay to the hospital staff during your verbal report?
+
+Your verbal (hand-off) report at the hospital should be more in-depth than what was provided over the radio. Advise the receiving nurse or physician of how you found the patient and the suspected circumstances leading up to the onset of her symptoms, what you initially did to treat her, and how she responded to your treatment.
+
+Inform the hospital staff of the patient’s condition en route to the hospital, and advise them of any changes—good or bad—that may have occurred after you gave your radio report.
+
+Narrative
+
+Dispatched to a single-family home for “flulike symptoms.”
+
+Chief Complaint: Patient unconscious; mother reports one episode of vomiting
+
+History: Patient’s mother reported she was “sleepy” and had vomited once. Vomit contained colored pill fragments. A bystander stated he and the patient went to a “Skittles party,” where the teenagers brought an assortment of pills from home and took as many as they wanted to get high. Bystander also stated they were drinking beer and liquor.
+
+Assessment: Accessed community through security gate and was escorted to scene with Engine 11 by community security guard. Law enforcement was also on scene.
+
+Found the patient, a 17-year-old girl, sitting slouched on a couch with her mother. Assessment of the patient revealed she was unresponsive; her airway was clear of emesis. She had snoring respirations as we entered the home. Subsequently, all respirations ceased.
+
+Treatment (Rx): Patient was moved to floor, her airway was secured manually, and an oral airway was inserted. Ventilation was provided via bag mask and high-flow oxygen. Patient’s pulse was weak.
+
+Secondary assessment revealed pinpoint pupils but was otherwise unremarkable. No medical alert bracelets were found on the patient. Blood glucose level was assessed and was noted to read 112 mg/dL. Administered naloxone 2 mg intranasal.
+
+Reassessment of patient revealed that her level of consciousness, heart rate, blood pressure, and oxygen saturation had improved. She no longer tolerated the oral airway or assisted ventilation with a bag-mask device. The patient was placed on high-flow oxygen via nonrebreathing mask.
+
+Transport: Patient was loaded into the ambulance gurney and moved into the ambulance. Departed the scene and continued treatment en route. Reassessment revealed the patient remained conscious but sleepy. Her airway was patent, and her breathing and pulse were adequate. We continued oxygen therapy and monitored patient’s vital signs for the duration of the transport.
+
+Patient was delivered to the ED staff without incident; her condition was improving. Gave verbal report to charge nurse. Cleared the hospital and returned to service at 0301.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+Poisons act acutely or chronically to destroy or impair body cells.
+If you believe a patient may have taken a poisonous substance, support the XABCs and notify medical control.
+Management of the patient also entails collecting any evidence of the type of poison that was used and taking it to the hospital; diluting and physically removing the poisonous agent; providing respiratory support; and transporting the patient promptly to the hospital.
+Emergency treatment may include administration of an antidote, usually at the hospital, if an antidote exists.
+A poison can be introduced into the body in one of four ways:
+Inhalation
+Absorption (surface contact)
+Ingestion
+Injection
+It is impossible to remove or dilute injected poisons from the body, a fact that makes these cases especially urgent.
+Always consult medical control before you proceed with the treatment of a patient who has been poisoned.
+Move patients who have inhaled poison to fresh air; be prepared to use supplemental oxygen via a nonrebreathing mask and/or ventilatory support via a bag-mask device if necessary.
+With absorbed or surface contact poisons, be sure to avoid contaminating yourself. Remove all contaminated substances and clothing from the patient, and flood the affected part.
+Approximately 80% of all poisonings are by ingestion, including plants, contaminated food, and most drugs. If permitted by local protocol, give activated charcoal to these patients.
+People who abuse a substance can develop a tolerance to it or can develop an addiction.
+One of the most commonly abused drugs in the United States is alcohol. It can depress the CNS and can cause respiratory depression. You must support the airway in such cases, and be prepared for the patient to vomit.
+Opioids, opiates, sedative-hypnotic drugs, and abused inhalants can also depress the CNS and can cause respiratory depression.
+Naloxone is an antidote that reverses the effects of opiate or opioid overdose. Indications for this drug include agonal respirations or apnea. Ventilate the patient prior to administration to minimize hypoxia.
+Take special care with patients who have used inhalants because the drugs may cause seizures or sudden death.
+Sympathomimetics, including cocaine, stimulate the CNS, causing hypertension, tachycardia, seizures, and dilated pupils. Patients who have taken these drugs may be paranoid, as may patients who have taken hallucinogens.
+Anticholinergic medications, often taken in suicide attempts, can cause a person to become hot, dry, blind, red-faced, and mentally unbalanced. An overdose of tricyclic antidepressants can lead to cardiac dysrhythmias.
+The symptoms of cholinergic medications, which include organophosphate insecticides, can be remembered by the mnemonic DUMBELS, for excessive Diarrhea, Urination, Miosis/muscle weakness, Bradycardia/bronchospasm/bronchorrhea, Emesis, Lacrimation, and Seizures/salivation/sweating; or SLUDGEM, for Salivation/sweating, Lacrimation, Urination, Defecation/drooling/diarrhea, Gastric upset and cramps, Emesis, and Muscle twitching/miosis.
+Two main types of food poisoning cause gastrointestinal symptoms.
+In one type, bacteria in the food directly cause disease, such as salmonellosis.
+In the other type, bacteria such as Staphylococcus produce powerful toxins, often in leftover food.
+The most severe form of toxin ingestion is botulism; the first neurologic symptoms may appear as late as 4 days after ingestion.
+Plant poisoning can affect the circulatory system, the gastrointestinal system, and the CNS. Some plants, such as dieffenbachia, irritate the skin or mucous membranes and may cause obstruction of the airway.
+Always remember the importance of scene safety.
+
+Vital Vocabulary
+
+addiction A state of overwhelming obsession or physical need to continue the use of a substance.
+
+antidote A substance that is used to neutralize or counteract a poison.
+
+delirium tremens (DTs) A severe withdrawal syndrome seen in alcoholics who are deprived of ethyl alcohol; characterized by restlessness, fever, sweating, disorientation, agitation, and seizures; can be fatal if untreated.
+
+emesis Vomiting.
+
+hallucinogen An agent that produce false perceptions in any one of the five senses.
+
+hematemesis Vomiting blood.
+
+hypnotic A sleep-inducing effect or agent.
+
+ingestion Swallowing; taking a substance by mouth.
+
+material safety data sheet (MSDS) A form, provided by manufacturers and compounders (blenders) of chemicals, containing information about chemical composition, physical and chemical properties, health and safety hazards, emergency response, and waste disposal of a specific material; also known as a safety data sheet (SDS).
+
+narcotic A drug that produces sleep or altered mental consciousness.
+
+opiate A subset of the opioid family, referring to natural, nonsynthetic opioids.
+
+opioid A synthetically produced narcotic medication, drug, or agent similar to the opiate morphine, but not derived from opium; used to relieve pain.
+
+overdose An excessive quantity of a drug that, when taken or administered, can have toxic or lethal consequences.
+
+poison A substance whose chemical action could damage structures or impair function when introduced into the body.
+
+sedative A substance that decreases activity and excitement.
+
+stimulant An agent that produces an excited state.
+
+substance abuse The misuse of any substance to produce a desired effect.
+
+tolerance The need for increasing amounts of a drug to obtain the same effect.
+
+toxicology The study of toxic or poisonous substances.
+
+toxin A poison or harmful substance.
+
+References
+
+1.
+Acetaminophen information. US Food and Drug Administration website. http://www.fda.gov/Drugs/DrugSafety/InformationbyDrugClass/ucm165107.htm. Updated November 14, 2017. Accessed April 15, 2020.
+
+2.
+Alcohol facts and statistics. National Institute on Alcohol Abuse and Alcoholism website. https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/alcohol-facts-and-statistics. Updated February 2020. Accessed April 16, 2020.
+
+3.
+All manufacturers of prescription combination drug products with more than 325 mg of acetaminophen have discontinued marketing. US Food and Drug Administration website. http://www.fda.gov/Drugs/DrugSafety/InformationbyDrugClass/ucm390509.htm. Published December 11, 2014. Accessed April 15, 2020.
+
+4.
+American Heart Association. Highlights of the 2015 American Heart Association Guidelines Update for CPR and ECC. Dallas, TX: American Heart Association; 2015:1–29.
+
+5.
+Aspirin overdose. Medline Plus website. https://www.nlm.nih.gov/medlineplus/ency/article/002542.htm. Updated April 9, 2020. Accessed April 15, 2020.
+
+6.
+Chemical suicides: the risk to emergency responders. Chemical Hazards Emergency Medical Management website. http://chemm.nlm.nih.gov/chemicalsuicide.htm. Updated March 10, 2020. Accessed April 15, 2020.
+
+7.
+Cicero TJ, Ellis MS, Surratt HL, Kurtz SP. The changing face of heroin use in the United States: a retrospective analysis of the past 50 Years. JAMA Psychiatry 2014;71(7):821–826.
+
+8.
+Fletcher H. Carbon monoxide poisoning risk rises as temperatures drop. Tennessean website. http://www.tennessean.com/story/news/2015/02/18/carbon-monoxide-poisoning-risk-rises-temps-drop/23624783/. Published February 18, 2015. Accessed April 15, 2020.
+
+9.
+Gummin DD, Mowry JB, Spyker DA, et al. 2018 annual report of the American Association of Poison Control Centers’ National Poison Data System (NPDS): 36th annual report. Clin Toxicol (Phila) 2019;57(12):1220–1413.
+
+10.
+Hampden County Sheriff’s Department. Chemical and detergent suicides. Public Intelligence website. https://info.publicintelligence.net/MAchemicalsuicide.pdf. Accessed April 15, 2020.
+
+11.
+Heroin. National Institute on Drug Abuse website. http://www.drugabuse.gov/publications/drugfacts/heroin. Updated November 2019. Accessed April 15, 2020.
+
+12.
+MDPV effects. https://www.erowid.org/chemicals/mdpv/mdpv_effects.shtml. The Vaults of Erowid website. Published March 11, 2010. Accessed April 15, 2020.
+
+13.
+Overdose death rates. National Institute on Drug Abuse website. https://www.drugabuse.gov/related-topics/trends-statistics/overdose-death-rates. Updated March 2020. Accessed April 16, 2020.

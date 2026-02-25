@@ -1,0 +1,1611 @@
+Orthopaedic Injuries
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Trauma
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely injured patient.
+
+Orthopaedic Trauma
+
+Recognition and management of
+Open fractures (pp 1152–1151, 1163–1191)
+Closed fractures (pp 1152–1155, 1163–1191)
+Dislocations (pp 1155–1156, 1155–1191)
+Amputations (pp 1158, 1176, 1191)
+Pathophysiology, assessment, and management of
+Upper and lower extremity orthopaedic trauma (pp 1151–1152)
+Open fractures (pp 1152–1155, 1159–1191)
+Closed fractures (pp 1152–1153, 1163–1191)
+Dislocations (pp 1155–1156, 1159–1190)
+Sprains/strains (pp 1156–1157, 1159–1193)
+Pelvic fractures (pp 1152–1155, 1158–1163, 1168–1169, 1178–1179)
+Amputations/replantation (pp 1158, 1176, 1191)
+
+Medicine
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely ill patient.
+
+Nontraumatic Musculoskeletal Disorders
+
+Anatomy, physiology, pathophysiology, assessment, and management of
+
+Nontraumatic fractures (pp 1152–1155, 1159–1191)
+
+KNOWLEDGE OBJECTIVES
+
+Describe the anatomy and physiology of the musculoskeletal system. (pp 1146–1151)
+Name the four mechanisms of injury. (pp 1151–1152)
+Describe the different types of musculoskeletal injuries, including fractures, dislocations, amputations, sprains, and strains. (pp 1151–1158)
+Recognize the characteristics of specific types of musculoskeletal injuries. (pp 1151–1158, 1169–1191)
+Differentiate between open and closed fractures. (pp 1152–1153)
+Explain how to assess the severity of an injury. (p 1158)
+Describe the emergency medical care of the patient with an orthopaedic injury. (pp 1163–1192)
+Describe the emergency medical care of the patient with a swollen, painful, deformed extremity (fracture). (pp 1163–1191)
+Discuss the need for, general rules of, and possible complications of splinting. (pp 1164–1165)
+Explain the reasons for splinting fractures, dislocations, and sprains at the scene versus transporting the patient immediately. (pp 1164–1165)
+Describe the emergency medical care of the patient with an amputation. (p 1191)
+
+SKILLS OBJECTIVES
+
+Demonstrate the care of musculoskeletal injuries. (pp 1163–1164, Skill Drill 32-1)
+Demonstrate how to apply a rigid splint. (pp 1165–1167, Skill Drill 32-2)
+Demonstrate how to apply a vacuum splint. (pp 1167–1168, Skill Drill 32-3)
+Demonstrate how to splint the hand and wrist. (pp 1176–1177, Skill Drill 32-4)
+Demonstrate how to apply a Hare traction splint. (pp 1183–1185, Skill Drill 32-5)
+Demonstrate how to apply a Sager traction splint. (pp 1185–1186, Skill Drill 32-6)
+Demonstrate how to splint the clavicle, the scapula, the shoulder, the humerus, the elbow, and the forearm. (pp 1169–1176)
+Demonstrate how to care for a patient with an amputation. (p 1191)
+
+Introduction
+
+The human body is a well-designed system in which form, upright posture, and movement are provided by the musculoskeletal system. This system also protects the vital internal organs of the body. The term musculoskeletal refers to the bones and voluntary muscles of the body. However, the bones and muscles are susceptible to external forces that can cause injury. Also at risk are the tendons, cartilage, and ligaments.
+
+Musculoskeletal injuries are among the most common reasons why patients seek medical attention. Complaints related to the musculoskeletal system result in almost 60 million visits to physicians annually in the United States. Approximately one in seven Americans will experience some type of musculoskeletal impairment, leading to millions of missed days of work or school and costing hundreds of billions of dollars yearly. An estimated 70% to 80% of all patients with multisystem trauma have one or more musculoskeletal injuries.
+
+Musculoskeletal system injuries are often easily identified because of pain, swelling, and deformity. Although these injuries are less frequently fatal, they often result in short- and long-term disability. By providing prompt assessment and treatment such as splinting, EMTs may help reduce disability. Although these injuries can appear dramatic, do not focus solely on a musculoskeletal injury without first determining that no life-threatening injuries exist. Never forget the XABCs!
+
+As an EMT, you must be familiar with the basic anatomy of the musculoskeletal system. Although muscles are technically soft tissue, they are discussed in this chapter because of their close relationship with the skeleton. Therefore, the chapter begins with a review of the musculoskeletal anatomy. Various types and causes of musculoskeletal injuries in general are identified, and the assessment and treatment process for each is explained, followed by a detailed discussion of splinting. The chapter then focuses on specific musculoskeletal injuries, beginning at the clavicle and ending at the feet.
+
+Anatomy and Physiology of the Musculoskeletal System
+Muscles
+
+The muscular system includes three types of muscles: skeletal, smooth, and cardiac. Skeletal muscle, also called striated muscle because of its characteristic stripes, attaches to the bones and usually crosses at least one joint. This type of muscle is also called voluntary muscle because it is under direct voluntary control of the brain, responding to commands to move specific body parts (FIGURE 32-1). Usually, movement is the result of several muscles contracting and relaxing simultaneously. Skeletal muscle makes up the largest portion of the body’s muscle mass. Its primary functions are movement and posture. Cardiac muscle contributes to the cardiovascular system, and smooth muscle is a component of other body systems, including the digestive system and the cardiovascular system.
+
+FIGURE 32-1 For musculoskeletal injuries, the major muscle type involved is skeletal muscle.
+
+© Jones & Bartlett Learning.
+
+All skeletal muscles are supplied with arteries, veins, and nerves. Blood from the arteries brings oxygen, glucose, and nutrients to the muscles (FIGURE 32-2). Waste products, including carbon dioxide and lactic acid, are carried away in the veins. Disease or trauma can result in the loss of a muscle’s nervous supply; this, in turn, can lead to weakness and eventually atrophy, or a decrease in the size of the muscle and its inherent ability to function. Skeletal muscle tissue is directly attached to the bone by tough, ropelike structures known as tendons, which are extensions of the fascia (fibrous tissue) that covers all skeletal muscle. Fascia surrounds and supports the muscles and neurovascular structures.
+
+FIGURE 32-2 Skeletal muscles are supplied by arteries, veins, and nerves that bring oxygen and nutrients, carry away waste products, and conduct nervous stimuli.
+
+© Jones & Bartlett Learning.
+
+Smooth muscle, also called involuntary muscle because it is not under voluntary control of the brain, performs much of the automatic work of the body. This type of muscle is found in the walls of most tubular structures of the body, such as the gastrointestinal tract and the blood vessels. Smooth muscle contracts and relaxes to control the movement of the contents within these structures (FIGURE 32-3).
+
+FIGURE 32-3 Smooth muscle is found in the walls of most tubular structures in the body. These muscles contract and relax to control the movement of the contents within these structures.
+
+© Jones & Bartlett Learning.
+
+YOU are the Provider
+
+At 1620 hours, you are dispatched to a soccer field for a player with a possible broken leg. You and your partner proceed to the scene, with a response time of about 5 minutes. En route, dispatch advises you that the patient is conscious, alert, and breathing. The weather is overcast, the temperature is 88°F (31°C), and the traffic is moderate.
+
+Under which circumstances can orthopaedic injuries pose a threat to a patient’s life?
+Given the information you have, can you rule out a critical injury?
+
+The heart neither looks nor acts like skeletal or smooth muscle. It is composed largely of cardiac muscle, a specifically adapted involuntary muscle with its own regulatory system. The remainder of this chapter is concerned exclusively with skeletal muscle.
+
+The Skeleton
+
+The skeleton, which gives us our recognizable human form, protects our vital internal organs, and allows us to move, is composed of approximately 206 bones (FIGURE 32-4). The bones in the skeleton also produce blood cells (in the bone marrow) and serve as a reservoir for important minerals and electrolytes.
+
+FIGURE 32-4 The human skeleton, consisting of approximately 206 bones, gives us our form and protects our vital organs.
+
+© Jones & Bartlett Learning.
+
+The skull is a solid, vaultlike structure that surrounds and protects the brain. The thoracic cage protects the heart, lungs, and great vessels; the lower ribs protect the liver and spleen. The bony spinal canal encases and protects the spinal cord.
+
+The pectoral girdle, also referred to as the shoulder girdle, consists of two scapulae and two clavicles (FIGURE 32-5). The scapula (shoulder blade) is a flat, triangular bone held to the rib cage by powerful muscles that buffer it against injury. The clavicle (collarbone) is a slender, S-shaped bone attached by ligaments to the sternum on one end and to the acromion process on the other. The clavicle acts as a strut to keep the shoulder propped up; however, because it is slender and very exposed, this bone is vulnerable to injury.
+
+FIGURE 32-5 The pectoral girdle. A. Anterior view, including the clavicle. B. Posterior view, including the scapula.
+
+A, B: © Jones & Bartlett Learning.
+
+The upper extremity extends from the shoulder to the fingertips. The arm is composed of the upper arm (humerus), elbow, and forearm (radius and ulna) (FIGURE 32-6). The upper extremity joins the shoulder girdle at the glenohumeral joint. The upper extremity begins with the humerus. The humerus connects with the bones of the forearm at the elbow—the radius and ulna—to form the hinged elbow joint.
+
+FIGURE 32-6 The anatomy of the arm.
+
+© Jones & Bartlett Learning.
+
+The radius and ulna make up the forearm. The radius, the larger of the two forearm bones, lies on the thumb side of the forearm. The ulna is narrow and is on the little finger side of the forearm. Because the radius and the ulna are connected by relatively stiff ligaments at both ends, when one is broken, the other is often broken as well.
+
+The hand contains three sets of bones: carpals (wrist bones), metacarpals (hand bones), and phalanges (finger bones) (FIGURE 32-7). The carpals are vulnerable to fracture when a person falls on an outstretched hand. Phalanges are more apt to be injured by a crush injury, such as being slammed in a door.
+
+FIGURE 32-7 The anatomy of the wrist and hand.
+
+© Jones & Bartlett Learning.
+
+The pelvis supports the body weight and protects the structures within the pelvis: the bladder, rectum, and female reproductive organs. The pelvic girdle is three separate bones—the ischium, ilium, and pubis—fused together to form the innominate (or hip) bone. The two iliac bones are joined posteriorly by tough ligaments to the sacrum at the sacroiliac joints; the two pubic bones are connected anteriorly by equally tough ligaments to one another at the pubic symphysis. These joints allow very little motion, so the pelvic ring is strong and stable.
+
+The lower extremity consists of the bones of the thigh, leg, and foot (FIGURE 32-8). The femur (thighbone) is a long, powerful bone that connects in the ball-and-socket joint of the hip and in the hinge joint of the knee. The femoral head is the ball-shaped part that fits into the acetabulum (hip socket). It is connected to the shaft (diaphysis), or long tubular portion of the femur, by the femoral neck. The femoral neck is a common site for fractures, generally referred to as hip fractures, especially in the older population. The greater trochanter and lesser trochanter are the names given to lateral and medial bony protuberances below the femoral neck and just above the shaft of the femur.
+
+FIGURE 32-8 The bones of the thigh, leg, and foot.
+
+© Jones & Bartlett Learning.
+
+The lower leg consists of two bones, the tibia and the fibula. The tibia (shinbone) is the larger of the two leg bones and is responsible for supporting the major weight-bearing surfaces of the knee and ankle. The tibia connects to the patella (kneecap) via the patellar tendon just below the knee joint and runs down the front of the lower leg. The tibia is vulnerable to direct blows and can be felt just beneath the skin. The much smaller fibula runs along the lateral side of the tibia and slightly posterior to it. The fibula is an important anchor for ligaments surrounding the knee joint, and it forms the lateral side of the ankle joint.
+
+The foot consists of three classes of bones: tarsals (ankle and hindfoot bones), metatarsals (foot and forefoot bones), and phalanges (toe bones) (FIGURE 32-9). The largest of the tarsal bones is the heel bone, or calcaneus, which is subject to injury with axial loading, such as when a person jumps from a height and lands on the feet.
+
+FIGURE 32-9 The bones of the foot and ankle.
+
+© Jones & Bartlett Learning.
+
+The bones of the skeleton provide a framework to which the muscles and tendons are attached. Bone is a living tissue that contains nerves and receives oxygen and nutrients from the arterial system. Therefore, when a bone breaks, a patient typically experiences severe pain and bleeding. Bone marrow, located in the center of each bone, produces red and white blood cells and platelets.
+
+A joint is formed wherever two bones come into contact. The sternoclavicular joint, for example, is where the sternum and the clavicle come together. Joints are held together in a tough, fibrous structure known as a capsule, which is supported and strengthened in certain key areas by bands of fibrous tissue called ligaments. In moving joints, the ends of the bones are covered with a thin layer of cartilage known as articular cartilage. This cartilage is a pearly white substance that allows the ends of the bones to glide easily. Joints are bathed and lubricated by synovial (joint) fluid.
+
+Some joints, such as the shoulder, allow motion to occur in a circular manner. Other joints, such as the knee and elbow, act as hinges. Still other joints, including the sacroiliac joint in the lower back and the sternoclavicular joints, allow only a minimum amount of motion. Certain joints, such as the sutures in the skull (present until about 18 months of age), fuse together during growth to create a solid, immobile, bony structure (FIGURE 32-10).
+
+FIGURE 32-10 Joints have many functions. Some joints allow for motion to occur in a circular manner; others act as hinges. Still others allow only minimal motion or none at all.
+
+© Jones & Bartlett Learning.
+
+Musculoskeletal Injuries
+
+Injury to bones and joints is often associated with injury to the surrounding soft tissues, especially to the adjacent nerves and blood vessels. The entire area is known as the zone of injury (FIGURE 32-11). Depending on the amount of kinetic energy the tissues absorb from forces acting on the body, the zone may extend to a distant point. For this reason, you should not become distracted by a patient’s obvious injury; you must first complete a primary assessment to check for life-threatening injuries. This is especially true in assessing damage from high-energy trauma, which is discussed next.
+
+FIGURE 32-11 The zone of injury is the area of soft tissue, including the adjacent nerves and blood vessels, that surrounds the obvious injury of a bone or joint.
+
+© Jones & Bartlett Learning.
+
+Mechanism of Injury
+
+Significant force is generally required to cause fractures and dislocations. This force may be applied to the limb in any of the following ways (FIGURE 32-12):
+
+FIGURE 32-12 Significant force is required to cause fractures or dislocations. Among these are (A) direct blows and indirect forces, (B) twisting forces, and (C) high-energy crush injuries.
+
+A, B, C: © Jones & Bartlett Learning.
+
+Direct blows
+Indirect forces
+Twisting forces
+High-energy injuries
+
+A direct blow can result in fracture of the bone at the point of impact. An example is the patella (kneecap) that fractures when it strikes the dashboard in a motor vehicle crash.
+
+Alternatively, the resultant force may cause a fracture or dislocation at a distant point, as when a person falls and lands on an outstretched hand. The direct impact may cause a wrist fracture, but the resultant force can also cause dislocation of the elbow or a fracture of the forearm, humerus, or even clavicle. Therefore, when you are caring for patients who have fallen, immediately identify the point of contact and the mechanism of injury (MOI) so that you decrease the chance of overlooking any associated injuries.
+
+Twisting forces are a common cause of musculoskeletal injury, especially to the anterior cruciate ligament (ACL) or the medial cruciate ligament (MCL) in the knee. Skiing injuries often happen because of twisting: A ski becomes caught, and the skier falls, applying a twisting force to the lower extremity.
+
+High-energy injuries, such as those that result from motor vehicle crashes, falls from heights, gunshot wounds, and other extreme forces, produce severe damage to the skeleton, surrounding soft tissues, and vital internal organs. A patient may have multiple injuries to many body parts, including more than one fracture or dislocation in a single limb.
+
+A significant MOI is not always necessary to fracture a bone. A slight force can easily fracture a bone that is weakened by a tumor, infection, or osteoporosis, a generalized bone disease that is common among postmenopausal women. In geriatric patients with osteoporosis, minor falls or simple twisting injuries can cause a fracture, most often of the wrist, spine, or hip. You should suspect the presence of a fracture in any older patient who reports pain and has sustained even a mild injury.
+
+Fractures
+
+A fracture is a broken bone. More precisely, it is a break in the continuity of the bone, often occurring as a result of an external force (FIGURE 32-13). The break can occur anywhere on the surface of the bone and in many different types of patterns. Contrary to a common misconception, there is no difference between a broken bone and a fractured bone. A potential complication of fractures is compartment syndrome (discussed later in the chapter), which refers to elevated pressure within a fascial compartment.
+
+FIGURE 32-13 A fracture can occur anywhere on the surface of a bone and may or may not break the skin.
+
+© Courtesy of Andrew N. Pollak, MD, FAAOS.
+
+Fractures are classified as either closed or open. In assessing and treating patients with possible fractures or dislocations, your first priority is to determine whether the overlying skin is damaged. If it is not, the patient has a closed fracture. However, making this determination is not always as easy as it sounds. With an open fracture, there is an external wound, caused either by the same blow that fractured the bone or by the broken bone ends lacerating the skin. The wound may vary in size from a small puncture to a gaping tear that exposes bone and soft tissue. Regardless of the extent and severity of the damage to the skin, you should treat any injury that breaks the skin as a possible open fracture. Complications of open fractures include increased blood loss and a higher likelihood of infection. Be sure to wear gloves if there are any open wounds.
+
+Words of Wisdom
+
+The terms fracture and break mean the same thing. You may often hear that a limb was both fractured and broken. As an EMT, you should understand that there is no difference. If a bone is fractured, it is by definition broken, and if it is broken, it is by definition fractured. Don’t get stuck in the semantics of trying to find a difference between these terms as there is none.
+
+Fractures are also described by whether the bone is moved from its normal position. A nondisplaced fracture (sometimes called a hairline fracture) is a simple crack of the bone that may be difficult to distinguish from a sprain or simple contusion. Radiographic examinations are required for physicians to diagnose a nondisplaced fracture. A displaced fracture produces actual deformity, or distortion, of the limb by shortening, rotating, or angulating it. Often, the deformity is obvious and can be associated with crepitus. However, in some cases the deformity is minimal. Be sure to look for differences between the injured limb and the opposite uninjured limb in any patient with a suspected fracture of an extremity (FIGURE 32-14).
+
+FIGURE 32-14 Always compare the injured limb with the uninjured limb when checking for deformity.
+
+© Courtesy of Andrew N. Pollak, MD, FAAOS.
+
+Medical personnel use special terms to describe specific types of fractures (FIGURE 32-15):
+
+FIGURE 32-15 Special terms to describe fractures. A. Greenstick fracture. B. Oblique fracture. C. Pathologic fracture. D. Incomplete fracture.
+
+A-D: © Jones & Bartlett Learning.
+
+Comminuted. A fracture in which the bone is broken into more than two fragments.
+Epiphyseal. A fracture that occurs in a growth section of a child’s bone and may result in growth abnormalities.
+Greenstick. An incomplete fracture that passes only partway through the shaft of a bone but may still cause substantial angulation; occurs in children.
+Incomplete. A fracture that does not run completely through the bone; a nondisplaced partial crack.
+Oblique. A fracture in which the bone is broken at an angle across the bone. This is usually the result of a sharp, angled blow to the bone.
+Pathologic. A fracture of weakened or diseased bone, seen in patients with osteoporosis, infection, or cancer; often produced by minimal force.
+Spiral. A fracture caused by a twisting or spinning force, causing a long, spiral-shaped break in the bone. This is sometimes the result of abuse in young children.
+Transverse. A fracture that occurs straight across the bone. This is usually the result of a direct and relatively high-energy blow.
+
+Suspect a fracture if one or more of the following signs is present in any patient who has a history of injury and reports pain.
+
+Deformity
+
+The limb may appear to be shortened, rotated, or angulated at a point where there is no joint (FIGURE 32-16). Always use the opposite, uninjured limb as a mirror image for comparison.
+
+FIGURE 32-16 Obvious deformity, shortening, rotation, or angulation should increase your index of suspicion for a fracture.
+
+© Charles Stewart MD, EMDM MPH.
+
+Tenderness
+
+Point tenderness on palpation in the zone of injury is the most reliable indicator of an underlying fracture, although it does not tell you the type of fracture (FIGURE 32-17).
+
+FIGURE 32-17 Point tenderness is pain elicited by palpation with a finger at the site of an injury.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Guarding
+
+An inability to use the extremity is the patient’s way of immobilizing it to minimize pain. The muscles around the fracture contract to prevent any movement of the broken bone. Guarding does not occur with all fractures; some patients may continue to use the injured part for a time. Occasionally, nondisplaced fractures are less painful, and there is minimal soft-tissue damage.
+
+Swelling
+
+Rapid swelling usually indicates bleeding from a fracture and is typically followed by substantial pain. Often, if the swelling is severe, it may mask deformity of the limb (FIGURE 32-18). Generalized swelling from fluid buildup may occur several hours after an injury.
+
+FIGURE 32-18 Swelling that occurs in association with a fracture can often mask deformity of the limb.
+
+© Dr. P. Marazzi/Science Source.
+
+Bruising
+
+Fractures are almost always associated with ecchymosis (discoloration) of the surrounding soft tissues (FIGURE 32-19). Bruising may be present after almost any injury and may take hours to develop; it is not specific to bone or joint injuries. The discoloration associated with acute injuries is usually redness, as you may have seen with someone who has been punched. Within hours or days, blue, purple, and black discoloration will appear, followed by yellow and green.
+
+FIGURE 32-19 Fractures almost always have associated bruising into the surrounding soft tissue.
+
+© fotokostic/iStockphoto.
+
+Crepitus
+
+A grating or grinding sensation known as crepitus can be felt and sometimes even heard when fractured bone ends rub together.
+
+False Motion
+
+Also called free movement, false motion is any motion at a point in the limb where there is no joint and therefore motion is not expected to occur. It is an indication of a fracture.
+
+Exposed Fragments
+
+In open fractures, bone ends may protrude through the skin or be visible within the wound (FIGURE 32-20). Never attempt to push the end of a protruding bone back into place. This could increase the risk for infection.
+
+FIGURE 32-20 Bone ends may protrude through the skin or be visible within the wound of an open fracture.
+
+© Charles Stewart MD, EMDM MPH.
+
+Pain
+
+Pain, along with tenderness, bruising, and bleeding, commonly occurs in association with fractures. Remember to use the OPQRST mnemonic to assess pain: Onset; Provocation/palliation; Quality; Region/Radiation; Severity; and Time (duration).
+
+Locked Joint
+
+A joint that is locked into position is difficult and painful to move. Keep in mind that crepitus and false motion appear only when a limb is moved or manipulated and are associated with injuries that are extremely painful. Do not manipulate the limb excessively in an effort to elicit these signs. This sign is more commonly the result of a soft-tissue injury within the joint (typically the knee or elbow), but the presence of a locked joint should alert you to the possibility of an underlying fracture or cartilage injury.
+
+Dislocations
+
+A dislocation is a disruption of a joint in which the bone ends are no longer in contact. The supporting ligaments are often torn, usually completely, allowing the bone ends to separate from each other (FIGURE 32-21). A fracture-dislocation is a combination injury at the joint, in which the joint is dislocated and there is a fracture of the end of one or more of the bones.
+
+FIGURE 32-21 A dislocation is a disruption of a joint in which the bone ends are no longer in contact. A. The clinical appearance of an elbow dislocation. B. Radiographic appearance of the same elbow.
+
+A: © E. M. Singletary, M.D. Used with permission; B: © Medical Body Scans/Science Source.
+
+A dislocated joint may sometimes spontaneously reduce, or return to its normal position before your assessment. In this situation, you will be able to confirm the dislocation only by taking a patient history. However, the joint surfaces often remain completely separated from one another. A dislocation that does not spontaneously reduce is a serious problem. The ends of the bone can be locked in a displaced position, making any motion of the joint difficult and painful. Commonly dislocated joints include the fingers, shoulder, elbow, hip, and knee.
+
+The signs and symptoms of a dislocated joint are similar to those of a fracture (FIGURE 32-22):
+
+FIGURE 32-22 Joint dislocations, such as this finger, are characterized by deformity, swelling, pain with any movement, tenderness, locking, and impaired circulation.
+
+© Dr. P. Marazzi/Science Source.
+
+Marked deformity
+Swelling
+Pain that is aggravated by any attempt at movement
+Tenderness on palpation
+Loss of normal joint motion
+Numbness or impaired circulation to the limb or digit
+Sprains
+
+A sprain occurs when a joint is twisted or stretched beyond its normal range of motion. As a result, the supporting capsule and ligaments are stretched or torn, resulting in injury to the ligaments, articular capsule, synovial membrane, and tendons crossing the joint. A sprain can be thought of as a partial dislocation.
+
+Sprains can range from mild to severe, depending on the amount of damage done to the supporting ligaments. The most severe sprains involve actual tearing of the ligament and may allow transient joint dislocation. Mild sprains are caused by ligament stretching rather than tearing. A sprain can occur in any joint, but sprains most often occur in the knee, shoulder, and ankle. Many sprains occur after a person misjudges a step or landing. Evasive moves, such as those done during a sporting event, commonly cause sprains in athletes. Some patients might report hearing a “snap” when the injury occurred.
+
+After the injury, the joint alignment generally returns to a somewhat normal position, so the joint is not significantly displaced. In contrast with fractures and dislocations, sprains usually do not involve deformity, and joint mobility is usually limited by pain, not by joint incongruity. The following signs and symptoms often indicate that the patient may have a sprain (FIGURE 32-23):
+
+FIGURE 32-23 Sprains often occur in the knee or ankle and are characterized by swelling, bruising, point tenderness, pain, and joint instability.
+
+© Sean Gladwell/Dreamstime.com.
+
+The patient is unwilling to use the limb (guarding).
+Swelling and ecchymosis are present at the injured joint as a result of torn blood vessels.
+Pain prevents the patient from moving or using the limb normally.
+Instability of the joint is indicated by increased motion, especially at the knee; however, this may be masked by severe swelling and guarding.
+
+YOU are the Provider
+
+When you arrive at the scene, you find the patient, a 21-year-old woman, sitting on the ground with an ice pack over her left tibia. She is conscious and alert and tells you that another player fell against her leg.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Anxious; in obvious pain; no sign of severe bleeding
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Airway
+
+	
+
+Open; clear of secretions and foreign bodies
+
+
+Breathing
+
+	
+
+Increased rate; adequate depth
+
+
+Circulation
+
+	
+
+Radial pulses increased rate, strong and regular
+
+The patient denies having any other injuries and tells you that she heard a “snap” when the other player fell against her leg. She is in severe pain.
+
+What initial treatment should you provide to this patient?
+What are some indicators of a fractured bone?
+
+A fracture can look like a sprain, and vice versa. You will frequently not be able to distinguish a nondisplaced fracture from a sprain. Therefore, it is important to document the MOI, because certain sprains and fractures occur more consistently with certain mechanisms. Your approach should always be to determine the MOI. The basic principles of prehospital management for sprains, dislocations, and fractures are essentially the same and are discussed later in the chapter.
+
+Strain
+
+A strain (pulled muscle) is a stretching or tearing of the muscle and/or tendon, causing pain, swelling, and bruising of the soft tissues in the area. It occurs because of an abnormal contraction or from excessive stretching. Strains may range from minute separation to complete rupture. Unlike with a sprain, no ligament or joint damage typically occurs.
+
+Often, no deformity is present and only minor swelling is noted at the site of the injury. Some patients may report a “snap” when a muscle tears. Some may report increased sharp pain with passive movement of the injured extremity. Patients may report severe weakness of the muscle. Many patients also have some tenderness. The general treatment of strains is similar to the prehospital management for sprains, dislocations, and fractures.
+
+Amputations
+
+A limb amputation is an injury in which an extremity is completely severed from the body. This injury is associated with every aspect of the musculoskeletal system—from bone to ligament to muscle. Amputations can occur as a result of trauma or a surgical intervention.
+
+Complications
+
+Orthopaedic injuries can lead to numerous complications—not just those involving the skeletal system, but also systemic changes or illness. It is essential that you do not focus all of your attention on the skeletal injury. Keep in mind that there is a patient attached to the injured extremity! For example, pregnant women who sustain pelvic fractures tend to have higher mortality rates. Therefore, it is imperative to treat not only the fracture, but also the other needs of the woman and fetus.
+
+The likelihood of a complication is often related to the strength of the force that caused the injury, the injury’s location, and the patient’s overall health. Any injury to a bony structure is likely to be accompanied by bleeding. In general, the greater the force that caused the injury, the greater the hemorrhage will be. Following a fracture, the sharp ends of the bone may damage muscles, blood vessels, arteries, and nerves, or the ends may penetrate the skin and produce an open fracture. A significant loss of tissue may occur at the fracture site if the muscle is severely damaged or if the penetration of the bone through the skin results in a large open wound.
+
+To prevent contamination following an open fracture, brush away any obvious debris on the skin surrounding an open fracture before applying a dressing. Do not enter or probe the open fracture site to retrieve debris because this may lead to further contamination.
+
+Long-term disability is one of the most devastating consequences of an orthopaedic injury. In many cases, a severely injured limb can be repaired and made to look almost normal. Unfortunately, many patients cannot return to work for long periods because of the extensive rehabilitation required and because of pain. As an EMT, you have a critical role in mitigating the risk of long-term disability. You can help reduce the risk or duration of long-term disability by preventing further injury, reducing the risk of wound infection, and transporting patients with orthopaedic injuries to an appropriate hospital.
+
+Assessing the Severity of Injury
+
+You must become skilled at quickly and accurately assessing the severity of an injury. The Golden Period (the time from injury to definitive care) is critical not only for life, but also for preserving limb viability. In an extremity with anything less than complete circulation, prolonged hypoperfusion can cause significant damage. For this reason, any suspected open fracture or vascular injury is considered an emergency. In a patient who has multisystem trauma, any additional bleeding can increase problems with underlying injuries or overall perfusion.
+
+Remember that most injuries are not critical; you can identify critical injuries by using the musculoskeletal injury grading system shown in TABLE 32-1 as a guideline.
+
+TABLE 32-1 Musculoskeletal Injury Grading System
+
+Minor Injuries
+
+Minor sprains
+Fractures or dislocations of digits
+
+
+Moderate Injuries
+
+Open fractures of digits
+Nondisplaced long bone fractures
+Nondisplaced pelvic fractures
+Major sprains of a major joint
+
+
+Serious Injuries
+
+Displaced long bone fractures
+Multiple hand and foot fractures
+Open long bone fractures
+Displaced pelvic fractures
+Dislocations of major joints
+Multiple digit amputations
+Laceration of major nerves or blood vessels
+
+
+Severe, Life-Threatening Injuries (Survival Is Probable)
+
+Multiple closed fractures
+Limb amputations
+Fractures of both long bones of the legs (bilateral femur fractures)
+
+
+Critical Injuries (Survival Is Uncertain)
+
+Multiple open fractures of the limbs
+Suspected pelvic fractures with hemodynamic instability
+
+
+© Jones & Bartlett Learning.
+
+Patient Assessment
+
+As an EMT, your assessments, attempts to splint, and efforts to stabilize the patient’s condition are very important. However, always look at the big picture, evaluating the overall complexity of the situation to determine and treat any life threats. For example, overlooking an obstructed airway to splint a lower leg fracture could be deadly for the patient. Always carefully assess the MOI to try to determine the amount of kinetic energy that an injured limb has absorbed, and maintain a high index of suspicion for associated injuries.
+
+It is not important to distinguish among fractures, dislocations, sprains, and contusions. In most cases, your assessment will be reported as an extremity injury. However, you must be able to distinguish mild injuries from severe injuries because some severe injuries may compromise neurovascular function, which could threaten long-term function.
+
+Scene Size-up
+
+Information from dispatch may indicate the MOI, the number of patients involved, and any first aid procedures used prior to your arrival. This will be useful information for you to think about as you travel to the scene. Remember, the information given by the dispatcher is only as accurate as the patient’s or bystander’s report. In addition, the situation may change prior to your arrival at the incident. Dispatch information can still be used to help you consider whether spinal immobilization will be needed, the equipment you may need, and whether hazards might be present.
+
+As you arrive at the scene, try to identify the forces associated with the MOI. Could they have produced injuries other than the musculoskeletal injuries reported by dispatch? Consider the possibility of hidden bleeding; internal injuries that you cannot see and closed fractures of the femur are examples. Standard precautions may be as simple as wearing gloves. With a severe MOI or other risk factors, a mask and gown may be necessary. Eye protection may also be indicated. Evaluate the need for law enforcement support, advanced life support (ALS), or additional ambulances, and request them early based on your initial scene assessment.
+
+When you assess a patient who has experienced a significant MOI, look for indicators of the MOI and be alert for both primary and secondary injuries. Primary injuries occur as a result of the MOI, whereas secondary injuries are the result of what happens after the initial injury. For example, being hit by a motor vehicle will often result in a primary pelvic injury and often a secondary head injury when the patient rolls onto the hood of the car. As you put together information from dispatch and your observations of the scene, consider what injuries the MOI would lead you to expect. For example, when you approach a rear-end motor vehicle crash, you should suspect head, neck, and chest injuries.
+
+Primary Assessment
+
+The primary assessment should focus on identifying and managing life threats. Treating the patient according to his or her level of consciousness and XABCs is always the priority. Exsanguinating hemorrhage as well as threats to airway, breathing, and circulation are considered life threatening and must be treated immediately to prevent mortality. Significant bleeding, internal or external, is an immediate life threat. If the patient has obvious life-threatening external hemorrhage, it should be addressed first (even before airway and breathing), and then begin treating the patient for shock as quickly as possible. For example, if you are unable to control arterial bleeding from extremities by using direct pressure, apply a tourniquet (if possible). Arterial bleeding from an open fracture should be treated prior to giving oxygen.
+
+When evaluating the patient’s level of consciousness and orientation, check for responsiveness using the AVPU scale, and assess mental status by asking the patient about his or her chief complaint. If the patient is alert, this should help direct you to any apparent life threats. An unresponsive patient may have an underlying life-threatening condition. You should administer high-flow oxygen via a nonrebreathing mask (or a bag-mask device, if indicated) to all patients whose level of consciousness is less than alert and oriented, and provide rapid transport to the emergency department (ED).
+
+Perform a primary assessment of the patient and ask about the MOI. Was it a direct blow, indirect force, twisting force, or high-energy injury? In many situations, the musculoskeletal complaints will be simple and usually not life threatening; however, some situations, such as those with a significant 
+MOI, will include multiple problems that include musculoskeletal injuries. The initial interaction with your patient will provide you with a starting point and help you to distinguish the simple from the complex injuries. If there was significant trauma and multiple body systems were affected, the musculoskeletal injuries may be a lower priority. Scene time should not be wasted on prolonged musculoskeletal assessment or splinting fractures that are otherwise not life threatening. The expression “splinting to death” is used to describe such a situation; you are so involved in splinting fractures that the patient dies from other injuries.
+
+Words of Wisdom
+
+Medical emergencies can result in falls and fractures. For example, a cardiac event or stroke can cause a fall and fractured hip in an older person.
+
+Fractures and sprains usually do not create airway and breathing problems. Other problems, such as injuries to the head, intoxication, or other related illnesses and injuries, may cause inadequate breathing. Evaluating the chief complaint and MOI will help you to identify whether the patient has an open airway and whether breathing is present and adequate. In a conscious patient, this is as simple as noting whether the patient can speak normally. In an unconscious patient, it is as simple as opening the airway using the appropriate technique to check for breathing. Remember, little else matters if the patient’s airway and breathing are inadequate.
+
+Your circulatory assessment should focus on determining whether the patient has a pulse, has adequate perfusion, or is bleeding. If your patient is conscious, he or she will have a pulse. If the patient is unconscious, make sure there is a pulse by palpating the carotid artery. Hypoperfusion (shock) and bleeding problems will most likely be your primary concern. If the skin is pale, cool, or clammy and capillary refill time is slow, immediately treat your patient for shock. Maintain a normal body temperature, because trauma patients can rapidly become hypothermic even in warm environments. If musculoskeletal injuries in the extremities are suspected, they must be at least initially stabilized, if not splinted, prior to moving. This cause of shock may need to be eliminated later in your assessment.
+
+If the patient has an airway or breathing problem, or significant bleeding, provide rapid transport to the hospital after quickly treating these life threats. A patient who has a significant MOI but whose condition appears otherwise stable should also be transported promptly to the closest appropriate hospital. Patients with bilateral fractures of the long bones (humerus, femur, or tibia) have been subjected to a high amount of kinetic energy, which should dramatically increase your index of suspicion for serious unseen injuries. When a decision for rapid transport is made, you can use a long backboard as a splinting device to splint the whole body rather than splinting each extremity individually. If you take time to splint the patient’s arms and legs individually, you may delay the prompt surgical intervention that may be needed for other injuries when a significant MOI has occurred. Individual splints should be applied en route if the XABCs are stable and time permits.
+
+Patients with a simple MOI, such as twisting of an ankle or dislocating a shoulder, may be further assessed and their condition stabilized on scene prior to transport if no other problems exist.
+
+Handling Injured Extremities During Assessment and Transport
+
+Recall that fractures can break through the skin and cause external bleeding. This may occur during the initial injury or during manipulation of the extremity while preparing for splinting or transport. Careful handling of the extremity minimizes this risk. If external bleeding is present, bandage the extremity quickly to control bleeding. The dressings that cover the wound and bone should be kept clean to reduce the potential for bone infection. The bandage should be secure enough to control bleeding without restricting circulation distal to the injury. Monitor bandage tightness by assessing the circulation, sensation, and movement distal to the bandage. Swelling from fractures and internal bleeding may cause bandages to become too tight. If bleeding cannot be controlled, quickly apply a tourniquet.
+
+Also handle fractures carefully while preparing for transport. Careful handling is necessary to limit pain and prevent sharp bone ends from breaking through the skin or damaging nerves and blood vessels in the extremity.
+
+History Taking
+
+After the life threats have been managed during the primary assessment, investigate the chief complaint. Obtain a medical history and be alert for injury-specific signs and symptoms and for any pertinent negatives, such as no pain or loss of sensation.
+
+Obtain a SAMPLE history for all trauma patients. How much and in what detail you explore this history depends on the patient’s condition and how quickly you need to transport the patient to the hospital. For patients with simple fractures, dislocations, or sprains, it is easier to obtain a SAMPLE history. At the scene you may have access to family members and others who have information about the patient’s history. Attempt to obtain this history without delaying time to definitive care.
+
+OPQRST can be of limited use in cases of severe injury and is usually too lengthy when matters of exsanguinating hemorrhage, airway, breathing, circulation, and rapid transport require immediate attention. However, OPQRST may be useful when the MOI is unclear, the patient’s condition is stable, or details of the injury are uncertain. This more detailed questioning for simple trauma may help you and the hospital staff to better understand the specific injury.
+
+Secondary Assessment
+
+If significant trauma has likely affected multiple systems, start with a secondary assessment of the entire body to be sure that you have identified all problems and injuries. Begin with the head and work systematically toward the feet, checking the head, chest, abdomen, extremities, and back. The goal is to identify hidden and potentially life-threatening injuries. This secondary assessment will also help you to prepare for packaging and rapid transport. Knowing if an arm or leg is broken will be important when log rolling and securing the patient prior to transport.
+
+Use the DCAP-BTLS approach to assess the musculoskeletal system. Identify any extremity deformities that likely represent significant musculoskeletal injury, and stabilize them appropriately. Contusions and abrasions may overlie more subtle injuries and should prompt you to carefully evaluate the stability and neurovascular status of the limb. The presence of puncture wounds or other signs of penetrating injury should alert you to the possibility of an open fracture. Associated burns must be identified and treated appropriately. Palpate for tenderness, which, like contusions or abrasions, may be the only significant sign of an underlying musculoskeletal injury.
+
+When lacerations are present in an extremity, an open fracture must be considered, bleeding controlled, and dressings applied. Careful inspection for swelling and comparison with the opposite limb may also reveal otherwise occult musculoskeletal injury. You may find a hematoma in the zone of injury during the assessment.
+
+If your assessment reveals no external signs of injury, ask the patient to move each limb carefully, stopping immediately if a movement causes pain. Skip this step in your evaluation if the patient reports neck or back pain; excess motion could cause permanent damage to the spinal cord.
+
+When nonsignificant trauma has occurred and you suspect that your patient has a simple strain, sprain, dislocation, or fracture, take the time to focus your secondary assessment on that specific injury. Look for DCAP-BTLS. Be sure to assess the entire zone of injury by removing clothing from the area and looking and palpating for injuries. In musculoskeletal injuries, this zone generally extends from the joint above (proximal) to the joint below (distal), front and back.
+
+Words of Wisdom
+
+If the patient has two or more injured extremities, treat the patient as a significant trauma patient and provide rapid transport to the hospital. The likelihood of other more severe injuries is greater when two or more bones have been broken.
+
+Remember to evaluate the circulation, motor function, and sensation distal to the injury. Many important blood vessels and nerves lie close to the bone, especially around the major joints. Therefore, any injury or deformity of the bone may be associated with vessel or nerve injury. For this reason, you must assess neurovascular function every 5 to 10 minutes during the assessment, depending on the patient’s condition, until the patient is at the hospital. Always recheck the neurovascular function before and after you splint or otherwise manipulate the limb. Manipulation can cause a bone fragment 
+to press against or compress a nerve or vessel. Failure to restore circulation in this situation can lead to death of the limb. Always give priority to patients with impaired circulation that develops or remains present after a manipulation.
+
+Because many of the steps require patient cooperation, you will not be able to assess sensory and motor functions in an unconscious patient, but you can evaluate the limb for deformity, swelling, ecchymosis, false motion, and crepitus.
+
+Evaluation of the injured limb should include the 6 Ps of musculoskeletal assessment—pain, paralysis, paresthesia (numbness or tingling), pulselessness, pallor, and pressure. Assess neurovascular status as described in Chapter 10, Patient Assessment.
+
+Words of Wisdom
+
+Extremity injuries that impair circulation or nerve function in distal tissues are urgent conditions. Patients with these injuries need careful assessment, prompt transport, and frequent reassessment of distal functions. It is also valuable to report this information in your initial radio contact with the hospital to allow personnel to prepare.
+
+Determine a baseline set of vital signs, including pulse rate, rhythm, and quality; respiratory rate, rhythm, and quality; blood pressure; skin condition; and pupil size and reaction to light. These need to be obtained as soon as possible. Your patient may appear to be tolerating the injury well until you reassess these vital signs and they indicate otherwise. Trending these vital signs helps you to understand whether your patient’s condition is improving or worsening over time, particularly during long transports. Shock or hypoperfusion is common in musculoskeletal injuries; therefore, this baseline information is a very important part of your initial assessment.
+
+Reassessment
+
+Repeat the primary assessment to ensure your interventions are working as they should. Perform a reassessment every 5 minutes for an unstable patient and every 15 minutes for a stable patient.
+
+Because trauma patients often have multiple injuries, you must assess their overall condition, stabilize the XABCs, and control any serious bleeding before further treating the injured area. In a critically injured patient, secure the patient to a backboard to immobilize the spine, pelvis, and extremities, and provide prompt transport to a trauma center. In this situation, a secondary assessment with extensive evaluation and splinting of limb injuries in the field is a waste of valuable time. Perform the primary assessment and transport, reassessing the patient en route to the ED.
+
+If the patient has no life-threatening injuries, you may take extra time at the scene to stabilize the patient’s overall condition and more completely evaluate the injury. If time permits, remove or cut away the patient’s clothing to look for open fractures or dislocations, severe deformity, swelling, and/or ecchymosis.
+
+When you have finished assessing the extremity, apply a secure splint to stabilize the injury prior to transport. The joints above and below the site of injury should be included in the splint. To minimize the potential for complications, the splint should be well padded. A comfortable and secure splint will reduce pain, reduce shock, and minimize compromised circulation. A good rule is to check the patient’s circulation, motor function, and sensation before and after splinting. Splint application will be discussed later in the chapter.
+
+The main goal in providing care for musculoskeletal injuries is stabilization in the most comfortable position that allows for maintenance of good circulation distal to the injury. This should be done whether you are preparing the patient for rapid transport or you have as much time as you need to assess and treat the patient.
+
+Your radio report to the hospital should include a description of the problems found during your assessment. Particularly, you should report problems with the patient’s XABCs, open fractures, and compromised circulation that occurred before or after splinting. Often, the hospital staff can arrange for specialists or consider antibiotics early if they are aware of problems. How much information you include in your radio report will depend on your local protocols. Additional details, such as the mandated reporting of situations involving elder or child abuse, can be given during your verbal report at the hospital when you transfer care to the nursing staff or physician.
+
+It is important to document the presence or absence of circulation, motor function, and sensation distal to the injury before you move an extremity, after manipulation or splinting of the injury, and 
+on arrival at the hospital. Hospital staff may refer to your notes to clarify confusing situations or communication problems. Your careful documentation becomes part of the patient’s permanent medical record and may protect you from legal action that the patient may pursue later. Do not rely on your memory for details about situations; your memory is unreliable. Always document your findings.
+
+Emergency Medical Care
+
+Your first steps in providing care for any patient are the primary assessment and stabilizing the patient’s XABCs. If needed, perform a secondary assessment of either the entire body or the specific area of injury. Always follow standard precautions and be alert for signs and symptoms of internal bleeding. Internal bleeding should be suspected whenever the MOI suggests that severe forces have impacted the body.
+
+Follow the steps in SKILL DRILL 32-1 when caring for patients with musculoskeletal injuries:
+
+Skill Drill 32-1 Caring for Musculoskeletal Injuries
+
+Step 1
+
+Cover open wounds with dry, sterile dressings, and apply pressure to control bleeding. Assess distal pulse and motor and sensory function. If bleeding cannot be controlled, quickly apply a tourniquet.
+
+Step 2
+
+Apply a splint, and elevate the extremity approximately 6 inches (15 cm) (slightly above the level of the heart). Assess distal pulse and motor and sensory function.
+
+Step 3
+
+Apply cold packs if there is swelling, but do not place them directly on the skin.
+
+Step 4
+
+Position the patient for transport, and secure the injured area.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Remove jewelry. Expose the entire zone of injury by removing or cutting away clothing. Cover open wounds with dry, sterile dressings, and apply direct pressure to control bleeding. If bleeding cannot be controlled, quickly apply 
+a tourniquet. Assess distal motor, sensory, and circulatory function. Once dressed, open fractures may be managed in the same manner as a closed fracture (Step 1).
+Apply the appropriate splint and elevate the extremity. For fractures, it is essential to splint the joints above and below the injury to ensure adequate stabilization. Position injured limbs slightly above the level of the heart. Patients with lower extremity injuries should lie supine with the affected limb elevated about 6 inches (15 cm) to minimize swelling. Never allow the injured limb to flop about or dangle from the edge of the backboard. Always reassess distal motor, sensory, and circulatory function following the application of splints. Evaluate motor function by asking the patient to move his or her fingers and toes. Assess sensation by having the patient close his or her eyes and state which finger or toe you are touching. Examine circulatory status by palpating the distal pulse and checking capillary refill time. Additionally, note the color and condition of the patient’s skin (Step 2).
+If swelling is present, apply cold packs to the affected area. However, cold packs should never be placed directly on exposed skin or other tissues (Step 3).
+Prepare for transport. A patient with an isolated upper extremity injury will likely prefer to sit in the semi-Fowler position rather than lie supine on the stretcher. Assuming there is no risk of spinal injury, either position is acceptable. Continue to keep the extremity elevated above the level of the heart, and secure it so that it does not dangle from the edge of the backboard or stretcher (Step 4).
+Transport your patient to the most appropriate facility and consider the need to request advanced life support for pain management.
+Advise hospital personnel of the patient’s injuries and all interventions performed.
+Splinting
+
+A splint is any flexible or rigid device used to prevent motion in an injured bone or joint (FIGURE 32-24). Unless the patient’s life is in immediate danger, the EMT should splint all fractures, dislocations, and sprains prior to moving the patient. By preventing movement of bone fragments, joint dislocations, and soft-tissue trauma, splinting reduces pain and makes it easier to transfer and transport the patient. In addition, splinting will help to prevent the following:
+
+FIGURE 32-24 Splinting reduces pain and prevents additional damage to the injured extremity.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Further damage to muscles, the spinal cord, peripheral nerves, and blood vessels from broken bone ends
+Laceration of the skin by broken bone ends. One of the primary indications for splinting is to prevent a closed fracture from becoming an open fracture (conversion).
+Restriction of distal blood flow resulting from compression of blood vessels
+Excessive bleeding of the tissues at the injury site caused by broken bone ends
+Increased pain from movement of bone ends
+General Principles of Splinting
+
+The following principles of splinting apply to most situations:
+
+Remove clothing from the area of any suspected fracture or dislocation so that you can inspect the extremity for DCAP-BTLS.
+Note and record the patient’s neurovascular status distal to the site of the injury, including pulse, sensation, and movement. Continue to monitor the neurovascular status until the patient reaches the hospital.
+Cover open wounds with a dry, sterile dressing before splinting. Be sure to follow standard 
+precautions. Do not intentionally replace protruding bones. Notify the receiving hospital of all open wounds.
+Do not move the patient before splinting an extremity unless there is an immediate danger to the patient or you or unless there are threats defined in the primary assessment of XABCDE that you are unable to correct.
+In a suspected fracture of the shaft of any bone, be sure to stabilize the joints above and below the fracture.
+With injuries in and around the joint, be sure to stabilize the bones above and below the injured joint.
+Pad all rigid splints to prevent local pressure and patient discomfort.
+While applying the splint, maintain manual stabilization to minimize movement of the limb and to support the injury site.
+If fracture of a long bone shaft has resulted in severe deformity, use constant, gentle manual traction to align the limb so that it can be splinted. This is especially important if the distal part of the extremity is cyanotic or pulseless.
+If you encounter resistance to limb alignment, splint the limb in its deformed position.
+Immobilize all suspected spinal injuries in a neutral in-line position on a backboard or other spinal motion restriction device such as a vacuum mattress.
+If the patient has signs of shock (hypoperfusion), align the limb in the normal anatomic position, and provide transport (total body immobilization).
+When in doubt, splint.
+
+YOU are the Provider
+
+A nurse present at the scene assists by stabilizing the leg above the ankle and below the knee while you expose the injury. The patient has an obvious deformity in the midshaft area of her tibia/fibula; however, there are no open wounds. As you further assess the injury, your partner obtains the patient’s vital signs.
+
+Recording Time: 5 Minutes
+
+
+Respirations
+
+	
+
+22 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+112 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and moist
+
+
+Blood pressure
+
+	
+
+130/78 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+98% (on ambient air)
+
+How should you proceed with your assessment of this patient’s injury?
+How should you treat an injured extremity in which distal perfusion is absent?
+
+Words of Wisdom
+
+Straightening or splinting an injured limb can compromise distal functions, as can the initial injury. Record the status of distal circulation and nervous function (neurovascular status) before and after straightening or splinting. At a minimum, your written record should describe these functions before splinting and confirm whether they were normal immediately after splinting and on hospital arrival. For all but the shortest transports, also indicate the results of reassessments while en route.
+
+Types of Splints
+
+Although a splint can be improvised using a variety of materials, the EMT must be competent in utilizing the commercial devices on the ambulance that are frequently used. The basic types of splints are rigid splints, formable splints, traction splints, and pelvic binders.
+
+Rigid Splints
+
+Rigid (nonformable) splints are made from firm material and are applied to the sides, front, and/or 
+back of an injured extremity to prevent motion at the injury site. Common examples of rigid splints include padded board splints, molded plastic and metal splints, padded wire ladder splints, and folded cardboard splints. As always, be sure to follow standard precautions. It takes two people to apply a rigid splint. Follow the steps in SKILL DRILL 32-2:
+
+Skill Drill 32-2 Applying a Rigid Splint
+
+Step 1
+
+Provide gentle support and in-line traction for the limb. Assess distal pulse and motor and sensory function.
+
+Step 2
+
+Place the splint alongside or under the limb. Pad between the limb and the splint as needed to ensure even pressure and contact.
+
+Step 3
+
+Secure the splint to the limb with bindings.
+
+Step 4
+
+Assess and record distal neurovascular function.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Gently support the limb at the site of injury as your partner prepares and begins to position the equipment. Apply steady, in-line traction if necessary. Maintain this support until the splint is completely applied (Step 1). Assess distal pulse and motor and sensory function.
+Place the rigid splint under or alongside the limb.
+Place padding between the limb and the splint to make sure there is even pressure and even contact. Look for bony prominences, and pad them (Step 2).
+Apply bindings to hold the splint securely to the limb (Step 3).
+Check and record the distal nervous and circulatory (neurovascular) function (Step 4).
+
+There are two situations in which you must splint the limb in the position of deformity—when the deformity is severe, as is the case with many dislocations, and when you encounter resistance or extreme pain when applying gentle traction to the fracture of a shaft of a long bone. In either situation, apply padded board splints to each side of the limb and secure them with soft roller bandages (FIGURE 32-25). Most dislocations should be splinted as found, but follow local protocols. Attempts to realign or reduce dislocations may lead to more damage.
+
+FIGURE 32-25 If you encounter resistance or extreme pain when applying traction to a long bone, apply padded board splints to each side of the limb, and secure them with soft roller bandages, stabilizing the limb in its deformed position.
+
+© American Academy of Orthopaedic Surgeons.
+
+Formable Splints
+
+The formable splints you are most likely to use as an EMT are structural aluminum malleable (SAM) splints and vacuum splints. Other formable splints include air splints, pillow splints, and sling and swathe bandages. Technically, pelvic binders are also a type of formable splint, but are discussed later as a distinct type of splint later in this section.
+
+A SAM splint consists of a moldable aluminum core encased in layers of foam padding. It usually comes packaged in a roll and can quickly be shaped, folded, or cut to serve numerous splinting needs. When curved or molded into a “T” shape, the splint becomes rigid (FIGURE 32-26). It can be molded and remolded as needed. Because there are several ways to use the splint, depending on the area to be stabilized, the EMT must be familiar with its application in a variety of scenarios (FIGURE 32-27).
+
+FIGURE 32-26 A structural aluminum malleable splint becomes rigid when molded into a “T” shape.
+
+© Jones & Bartlett Learning.
+
+FIGURE 32-27 Structural aluminum malleable splints can be used in various ways.
+
+© Jones & Bartlett Learning.
+
+Street Smarts
+
+Test your problem-solving skills. Practice using the SAM splint for a variety of injuries. With a partner, try splinting fractures and dislocations of sites such as a thumb, finger, wrist, forearm, elbow, humerus, shoulder, ankle, lower leg, knee, and cervical spine. Remember to follow the basic rules of splinting discussed earlier in this chapter.
+
+A vacuum splint can be easily shaped to fit around a deformed limb. Instead of pumping air in, however, you can use a hand pump to pull the air out through a valve. Follow the steps in SKILL DRILL 32-3 to apply a vacuum splint:
+
+Skill Drill 32-3 Applying a Vacuum Splint
+
+Step 1
+
+Assess distal pulse and motor and sensory function. Your partner stabilizes and supports the injury.
+
+Step 2
+
+Place the splint, and wrap it around the limb.
+
+Step 3
+
+Draw the air out of the splint through the suction valve, and then seal the valve. Assess distal pulse and motor and sensory function.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Assess distal pulse and motor and sensory function.
+Your partner supports and stabilizes the injured limb, applying traction if needed (Step 1).
+Gently place the injured limb onto the vacuum splint and wrap the splint around the limb (Step 2).
+Draw the air out of the splint through the suction valve, and then seal the valve. Once the air has been drawn out, the vacuum splint becomes rigid, conforming to the shape of the deformed limb and stabilizing it. The splint will remain rigid as long as the valve remains closed (Step 3).
+Check distal circulation and nervous functions and monitor them en route.
+Pelvic Binders
+
+A pelvic binder is used to splint the bony pelvis to reduce hemorrhage from bone ends, venous disruption, and pain (FIGURE 32-28). Generally, pelvic binders are lightweight, made of soft material, easily applied by one EMT, and should allow access to the abdomen, perineum, anus, and groin for examination and diagnostic testing. Because multiple manufacturers produce pelvic binder devices, you should be familiar with the manufacturer’s instructions for your specific device.
+
+FIGURE 32-28 Pelvic binders are meant to provide temporary stabilization until definitive immobilization can be achieved. Note: On a real patient, the clothing would be cut away prior to application of the splint.
+
+© Jones & Bartlett Learning.
+
+Hazards of Improper Splinting
+
+You must be aware of the hazards associated with the improper application of splints, including the following:
+
+Compression of nerves, tissues, and blood vessels
+Delay in transport of a patient with a life-threatening injury
+Reduction of distal circulation
+Aggravation of the injury
+Injury to tissue, nerves, blood vessels, or muscles as a result of excessive movement of the bone or joint
+Transportation
+
+Once an injured limb is adequately splinted, the patient is ready to be transferred to a backboard or stretcher and transported.
+
+Very few, if any, musculoskeletal injuries justify the use of excessive speed during transport. The limb will be stable once a dressing and splint have been applied. However, a patient with a pulseless limb must be given a higher priority. Still, if the hospital is only a few minutes away, speeding to the ED will not make an important difference to the patient’s time to definitive treatment. If the treatment facility is a more substantial distance away, a patient with a pulseless limb should be transported by helicopter or urgent ground transportation. If circulation in the distal limb is impaired, always notify medical control so that proper steps can be taken quickly once the patient arrives in the ED.
+
+Specific Musculoskeletal Injuries
+Injuries of the Clavicle and Scapula
+
+The clavicle, or collarbone, is one of the most commonly fractured bones in the body. Fractures of the clavicle occur commonly in children when they fall on an outstretched hand. They can also occur with crush injuries of the chest. A patient with a fracture of the clavicle will report pain in the shoulder and will usually hold the arm across the front of his or her body (FIGURE 32-29). A young child often reports pain throughout the entire arm and is unwilling to use any part of that limb. These complaints may make it difficult to localize the point of injury, but, generally, swelling and point tenderness occur over the clavicle. Because the clavicle is subcutaneous (just beneath the skin), the skin will occasionally tent over the fracture fragment. The clavicle lies directly over major arteries, veins, and nerves; therefore, fracture of the clavicle may lead to neurovascular compromise.
+
+FIGURE 32-29 A patient with a fracture of the clavicle will usually hold the arm across the front of his or her body.
+
+© American Academy of Orthopaedic Surgeons.
+
+Words of Wisdom
+
+Point tenderness and severe pain with or without gross instability are the most reliable indicators of an underlying fracture.
+
+Fractures of the scapula, or shoulder blade, occur much less frequently because this bone is well protected by many large muscles. Fractures of the scapula are almost always the result of a forceful, direct blow to the back, directly over the scapula, which may also injure the thoracic cage, lungs, and heart. For this reason, you must carefully assess the patient for signs of breathing problems. Provide supplemental oxygen and prompt transport for patients who are having difficulty breathing. Remember, it is the associated chest injuries, not the fractured scapula itself, that pose the greatest threat of long-term disability.
+
+Abrasions, contusions, and significant swelling may also occur, and the patient will often limit use of the arm because of pain at the fracture site. The scapula also has bony projections that may be fractured with less force than required to fracture the body of the scapula.
+
+The joint between the outer end of the clavicle and the acromion process of the scapula is called the acromioclavicular (AC) joint. This joint is frequently separated during sports, such as football or hockey, when a player falls and lands on the point of the shoulder, driving the scapula away from the outer end of the clavicle. This dislocation is often called an AC separation. The distal end of the clavicle will often stick out, and the patient will report pain, including point tenderness over the AC joint (FIGURE 32-30).
+
+FIGURE 32-30 With acromioclavicular separations, the distal end of the clavicle usually sticks out.
+
+© Mike Devlin/Science Source.
+
+Fractures of the clavicle and scapula and AC separations can all be splinted effectively with a sling and swathe. A sling is any bandage or material that helps support the weight of an injured upper extremity, relieving the downward pull of gravity on the injured site. To be effective, a sling must apply gentle upward support to the olecranon process of the ulna. The knot of the sling should be tied to one side of the neck so that it does not press uncomfortably on the cervical spine (FIGURE 32-31A).
+
+FIGURE 32-31 A. Apply a sling so that the knot is tied to one side of the neck. B. Bind the arm to the chest wall with a swathe so that the arm cannot swing freely. Leave the patient’s fingers exposed so that you can assess distal circulation.
+
+A, B: © Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+To fully stabilize the shoulder region, a swathe, a bandage that passes completely around the chest, must be used to bind the arm to the chest wall. The swathe should be tight enough to prevent the arm from swinging freely, but not so tight as to compress the chest and compromise breathing. Leave the patient’s fingers exposed so that you can assess neurovascular function at regular intervals (FIGURE 32-31B).
+
+Commercially available shoulder stabilizers or slings will provide adequate splinting for injuries of the shoulder region, as will triangular bandage slings.
+
+Dislocation of the Shoulder
+
+The glenohumeral joint (shoulder joint) is where the head of the humerus, the supporting bone of the upper arm, meets the glenoid fossa of the scapula. The glenoid fossa joins with the humeral head to form the glenohumeral joint. In shoulder dislocations, the humeral head most commonly dislocates anteriorly, coming to lie in front of the scapula as a result of forced abduction (away from the midline) and external rotation of the arm (FIGURE 32-32).
+
+FIGURE 32-32 Most shoulder dislocations are anterior. Note the absence of the normal rounded appearance of the shoulder.
+
+© E. M. Singletary. Used with permission.
+
+Shoulder dislocations are extremely painful. The patient will guard the shoulder and try to protect it by holding the dislocated arm in a fixed position away from the chest wall (FIGURE 32-33). The shoulder joint will usually be locked, and the shoulder will appear squared off or flattened. The humeral head will protrude anteriorly underneath the pectoralis major on the anterior chest wall. As a result, the axillary nerve may be compressed, causing a numb patch on the outer aspect of the shoulder. Be sure to document this finding. Some patients may also report some numbness in the hand because of either nervous or circulatory compromise.
+
+FIGURE 32-33 A patient with a dislocated shoulder will guard the shoulder, trying to protect it by holding the arm in a fixed position away from the chest wall.
+
+© Jones & Bartlett Learning.
+
+Stabilizing an anterior shoulder dislocation is difficult because any attempt to bring the arm in toward the chest will produce pain. You must splint the joint in whatever position is most comfortable for the patient. If necessary, place a pillow or rolled blankets or towels between the arm and chest to fill up the space between them (FIGURE 32-34). Once the arm has been stabilized in this way, the elbow can usually be flexed to 90° without causing further pain. At this point, you can apply a sling to the forearm and wrist to support the weight of the arm. Finally, secure the arm in the sling to the pillow and chest with a swathe. Transport the patient in a seated or semiseated position.
+
+FIGURE 32-34 Splint the shoulder joint in a position of comfort, and place a pillow or towel between the arm and the chest wall to stabilize the arm, after which the elbow can be flexed to 90°. Apply a sling and secure the arm to the chest with a swathe.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Dislocation of the shoulder disrupts the supporting ligaments. Often, these ligaments fail to heal properly, so dislocation recurs, causing further joint injury with each dislocation. In certain cases, surgical repair may be required. Some patients are able to reduce (set) their own dislocated shoulders. However, this maneuver must be done in a hospital setting and only after radiograph films have been obtained confirming the nature and direction of the dislocation.
+
+Words of Wisdom
+
+When you assess a patient with a possible shoulder dislocation, position yourself behind the patient and compare the shoulders. The dislocated side is often lower than the uninjured side.
+
+Posterior dislocation is less common than anterior shoulder dislocation. Football players, especially linemen, are susceptible to this injury. The arm will often be locked in adduction (toward the midline), so it cannot be rotated. Reducing dislocated shoulders usually requires medical supervision.
+
+Fracture of the Humerus
+
+Fractures of the humerus occur either proximally, in the midshaft, or distally at the elbow (TABLE 32-2). Fractures of the proximal humerus resulting from falls are common among older people. Fractures of the midshaft occur more often in young patients, usually as the result of a violent injury.
+
+TABLE 32-2 Characteristics and Treatment of Fractures of the Humerus
+
+Type
+
+	
+
+Characteristics
+
+	
+
+Treatment
+
+
+Proximal humeral fractures
+
+	
+Significant swelling, but no significant deformity of the upper arm
+Neurovascular compromise uncommon
+If neurologic compromise present, any or all of the brachial plexus may be affected, depending on the degree of displacement
+Concurrent soft-tissue injuries possible
+Possible rotator cuff injury (If radiograph films show no fracture, a tear of the rotator cuff is possible, especially if the patient cannot rotate the arm.)
+	
+Stabilize in a sling and swathe or a shoulder stabilizer.
+Use the chest wall as a splint, and secure the injured arm to the chest wall.
+Place a short, padded board splint on the lateral side of the arm under the sling and swathe for additional support.
+
+
+Midshaft fractures
+
+	
+Gross angulation of the arm
+Marked instability and crepitus of fracture fragments
+Possible neurovascular compromise
+Possible entrapment of the radial nerve (The patient cannot extend or dorsiflex the wrist or fingers and may report numbness on the dorsum of the hand; classic wrist drop.)
+	
+Stabilize with a sling and swathe or a shoulder stabilizer.
+Use the chest wall as a splint, and secure the injured arm to the chest wall.
+Place a short, padded board splint on the lateral side of the arm under the sling and swathe for additional support.
+
+
+Distal humeral fractures
+
+	
+Significant swelling at the elbow
+Possible neurovascular compromise
+Possible injury to the ulnar or median nerve (Document nerve status before and after any attempt to reduce or stabilize the fracture.)
+	
+Stabilize in a splint, in addition to a sling and swathe or a shoulder stabilizer.
+
+
+© Jones & Bartlett Learning.
+
+With any severely angulated fracture, consider applying traction to realign the fracture fragments before splinting them. Check your local protocols for indications and techniques for applying traction to a severely angulated fracture. Support the site of the fracture with one hand, and with the other hand, grasp the two humeral condyles (its lateral and medial protrusions) just above the elbow. Pull gently in line with the normal axis of the limb (FIGURE 32-35). Once you achieve gross realignment of the limb, splint the arm with a sling and swathe, supplemented by a padded board splint on the lateral aspect of the arm (FIGURE 32-36). If the patient reports significant pain or resists gentle traction, splint the fracture in the deformed position with a padded wire ladder or a padded board splint, using pillows to support the injured limb. Note that compartment syndrome, discussed later in this chapter, can develop in the forearm in children with these fractures. When compartment syndrome occurs, it typically begins to develop several hours after injury and can evolve over the course of days. Once present, it represents a surgical emergency requiring emergent operative treatment to avoid catastrophic and permanent muscle and nerve damage in the arm.
+
+FIGURE 32-35 To align a severe deformity associated with a humeral shaft fracture, apply gentle pressure to the humeral condyles, as shown in this uninjured arm.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+FIGURE 32-36 Splint a humeral shaft fracture with a sling and swathe supplemented by a padded board splint on the lateral aspect of the arm.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Elbow Injuries
+
+Fractures and dislocations often occur around the elbow, and the different types of injuries are difficult to distinguish without radiographic examinations. However, they all produce similar limb deformities and require the same emergency care. Injuries to nerves and blood vessels are quite common in this region. Such injuries can be worsened or even caused by inappropriate emergency care, particularly by excessive manipulation of the injured joint.
+
+Fracture of the Distal Humerus
+
+This type of fracture, also known as a supracondylar or intercondylar fracture, depending on its location, is common in children. Frequently, the fracture fragments rotate significantly, producing deformity and causing injuries to nearby vessels and nerves. Swelling occurs rapidly and is often severe.
+
+Dislocation of the Elbow
+
+This type of injury typically occurs in athletes and rarely in young children. The ulna and radius are most often displaced posteriorly relative to the humerus. The ulna, the bone on the little finger side of the forearm, and the radius, the bone on the thumb side of the forearm, both join the distal humerus at the elbow joint. The posterior displacement makes the olecranon process of the ulna much more prominent (FIGURE 32-37). The joint is usually locked, with the forearm moderately flexed on the arm; this position makes any attempt at motion extremely painful. As with a fracture of the distal humerus, there is swelling and significant potential for vessel or nerve injury.
+
+FIGURE 32-37 Posterior dislocation of the elbow makes the olecranon process of the ulna much more prominent.
+
+© JUNG YEON-JE/AFP/Getty Images.
+
+Words of Wisdom
+
+Toddlers can sustain an injury similar to an elbow dislocation when they are lifted or pulled by the arm. This injury, which is sometimes called nursemaid’s elbow, is actually a soft-tissue impingement condition, not a joint dislocation.
+
+Elbow Joint Sprain
+
+This diagnosis is often mistakenly applied to an occult, nondisplaced fracture, because it can be difficult to distinguish between sprains and fractures.
+
+YOU are the Provider
+
+As the nurse continues to manually stabilize the patient’s leg, you retrieve the splinting supplies from the ambulance, and your partner reassesses her vital signs.
+
+Recording Time: 13 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Respirations
+
+	
+
+22 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+110 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Mucous membranes in inner lower eyelid and capillary refill normal; warm and moist
+
+
+Blood pressure
+
+	
+
+134/80 mm Hg
+
+
+SpO2
+
+	
+
+99% (on ambient air)
+
+How should you splint this patient’s injury?
+What are some methods for providing pain relief from orthopaedic trauma?
+Fracture of the Olecranon Process of the Ulna
+
+This fracture can result from direct or indirect forces and is often associated with lacerations and abrasions. The patient will be unable to actively extend the elbow.
+
+Fractures of the Radial Head
+
+Often missed during diagnosis, this fracture generally occurs as a result of a fall on an outstretched arm or a direct blow to the lateral aspect of the elbow. Attempts to rotate the forearm will cause discomfort.
+
+Care of Elbow Injuries
+
+All elbow injuries are potentially serious and require careful management. Always assess distal neurovascular functions periodically in patients with elbow injuries. If you find strong pulses and good capillary refill, splint the elbow injury in the position in which you found it, adding a wrist sling if this seems helpful. Two padded board splints, one applied to each side of the limb and secured with soft roller bandages, usually are enough to stabilize the arm (FIGURE 32-38A). Make sure the board extends from the shoulder joint to the wrist joint, stabilizing the entire bone above and below the injured joint. Alternatively, you can mold a padded wire ladder splint or a SAM splint to the shape of the limb (FIGURE 32-38B). If necessary, you may add further support to the limb with a pillow.
+
+FIGURE 32-38 A. Two padded board splints provide adequate stabilization for an injured elbow. B. A structural aluminum malleable splint can be molded to the shape of the limb so that you can splint it in the position in which it was found.
+
+A, B: © Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+A cold, pale hand or a weak or absent pulse and poor capillary refill indicate that the blood vessels have likely been injured. Further care of this patient must be dictated by a physician. Notify medical control immediately. If you are within 10 to 15 minutes of the hospital, splint the limb in the position in which you found it, and provide prompt transport. Otherwise, medical control may direct you to try to realign the limb to improve circulation in the hand.
+
+If the limb is pulseless and significantly deformed at the elbow, apply gentle manual traction in line with the long axis of the limb to decrease the deformity. This maneuver may restore the pulse. Be careful, because excessive manipulation may only worsen the vascular problem. If no pulse returns after one attempt, splint the limb in the most comfortable position for the patient. If the pulse is restored by gentle longitudinal traction, splint the limb in whatever position allows the strongest pulse. Provide prompt transport for all patients with impaired distal circulation.
+
+Special Populations
+
+Growth plate injuries in children are common, especially around the wrist, elbow, knee, and ankle. Injuries tend to occur through these cartilaginous growth centers because they are inherently weaker than the surrounding bone. Because longitudinal growth of the limb depends on the function of the growth plate, it is extremely important to recognize the possibility of growth plate injuries, stabilize the injured limb, and transport the patient in a timely manner to an appropriate center. Proper functioning of the injured growth plate throughout the remainder of skeletal growth may depend on timely anatomic reduction of the fracture and close follow-up by a pediatric orthopaedic surgeon.
+
+Any deformity close to a joint in children younger than 16 years should be assumed to be a growth plate injury. Treat and transport the patient appropriately.
+
+Fractures of the Forearm
+
+Fractures of the shaft of the radius and ulna are common in people of all age groups but are seen most often in children and older people. Usually, both bones break at the same time when the injury is the result of a fall on an outstretched hand (FIGURE 32-39). An isolated fracture of the shaft of the ulna may occur as the result of a direct blow to it; this is known as a nightstick fracture.
+
+FIGURE 32-39 Fractures of the forearm often occur in children as a result of a fall on an outstretched hand.
+
+© E. M. Singletary. Used with permission.
+
+Fractures of the distal radius, which are especially common in older patients with osteoporosis, are known as Colles fractures. The term “silver fork deformity” is used to describe the distinctive appearance of the patient’s arm (FIGURE 32-40). In children, this fracture may occur through the growth plate and can have long-term consequences.
+
+FIGURE 32-40 A. Fractures of the distal radius produce a characteristic silver fork deformity. B. An artist’s illustration.
+
+A: © Dr. M.A. Ansary/Science Source; B: © Jones & Bartlett Learning.
+
+Special Populations
+
+In the United States, more than 80,000 distal radial fractures occur each year in people older than 65 years.
+
+To stabilize fractures of the forearm or wrist, you can use a padded board, air, vacuum, or pillow splint. If the shaft of the bone has been fractured, be sure to include the elbow joint in the splint. Splinting of the elbow joint is not essential with fractures near the wrist; however, the patient will be more comfortable if you add a sling or pillow for more support. If possible, elevate the injured extremity above the heart to help alleviate swelling.
+
+Injuries of the Wrist and Hand
+
+Injuries of the wrist, ranging from dislocations to sprains, are common after falls. Dislocations are usually associated with a fracture, resulting in a fracture dislocation. Another common wrist injury is the isolated, nondisplaced fracture of a carpal bone, especially the scaphoid. Any questionable wrist sprain or fracture should be splinted and evaluated in the ED or an orthopaedic surgeon’s office.
+
+Hand injuries vary widely, and some may have potentially serious consequences. Industrial, recreational, and home accidents often result in dislocations, fractures, lacerations, burns, and amputations. Because the fingers and hands are required to function in intricate ways, any injury that is not treated properly may result in permanent disability, as well as deformity. For this reason, all injuries to the hand, including simple lacerations, should be evaluated by a physician. For example, do not attempt to “pop” a dislocated finger joint back in place (FIGURE 32-41). Always take any amputated parts to the hospital with the patient. Be sure to wrap the amputated part in a dry or moist sterile dressing, depending on your local protocol, and place it in a dry plastic bag. Put the bag in a cooled container; do not soak the part in water or allow it to freeze.
+
+FIGURE 32-41 Dislocation of the finger joint. Do not try to “pop” the joint back into place.
+
+© E. M. Singletary, MD. Used with permission.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+A bulky forearm dressing makes an effective splint for any hand or wrist injury. Follow the steps in SKILL DRILL 32-4:
+
+Skill Drill 32-4 Splinting the Hand and Wrist
+
+Step 1
+
+Support the injured limb and move the hand into the position of function. Place a soft roller bandage in the palm.
+
+Step 2
+
+Apply a padded board splint on the palmar side with fingers exposed.
+
+Step 3
+
+Secure the splint with a roller bandage.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Follow standard precautions.
+Cover open wounds with a dry, sterile dressing.
+Assess distal pulse and motor and sensory function.
+Supporting the injured limb, form the injured hand into the position of function, with the wrist slightly bent down and all finger joints moderately flexed. This is the position that is used to hold a can most comfortably.
+Place a soft roller bandage into the palm of the hand (Step 1).
+Apply a padded board splint to the palmar side of the wrist, leaving the fingers exposed (Step 2).
+Secure the entire length of the splint with a soft roller bandage (Step 3). Assess distal pulse and motor and sensory function.
+Apply a sling and swathe, or prop the splinted hand and wrist on a pillow or on the patient’s chest during transport to the hospital.
+Fractures of the Pelvis
+
+Fractures of the pelvis often result from direct compression in the form of a heavy blow that literally crushes the pelvis. The blow may be from a motor vehicle crash, a weapon, a falling object, or a fall from a height. Injuries to the pelvis can also be caused by indirect forces. For example, when the knee strikes the dashboard in a motor vehicle crash, the impact of the force is transmitted along the line of the femur (thighbone), which is the longest and largest bone in the body. The head of the femur is driven into the pelvis, causing a fracture of the acetabulum, the portion of the pelvis that forms the socket of the hip joint. However, not all pelvic fractures result from violent trauma. Even a simple fall can produce a fracture of the pelvis, especially in older people with osteoporosis.
+
+Certain types of pelvic fractures may be accompanied by life-threatening loss of blood from the laceration of blood vessels affixed to the pelvis at certain key points. Up to several liters of blood may drain into the pelvic space and the retroperitoneal space, which lies between the abdominal cavity and the posterior abdominal wall. The result is significant hypotension, shock, and sometimes death. For this reason, you must take immediate steps to treat shock, even if there is no visible swelling. Often, there is no evidence of bleeding until severe blood loss has occurred. Be prepared to resuscitate the patient rapidly if this becomes necessary.
+
+YOU are the Provider
+
+After properly splinting the patient’s leg, you place her onto the stretcher, load her into the ambulance, and begin transport to the hospital. You reassess her condition and vital signs en route and note that her condition remains stable. You call your radio report in to the receiving facility; your estimated time of arrival is 8 minutes.
+
+Recording Time: 23 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Respirations
+
+	
+
+20 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+115 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Mucous membranes in inner lower eyelid and capillary refill normal; warm and dry
+
+
+Blood pressure
+
+	
+
+128/76 mm Hg
+
+
+SpO2
+
+	
+
+98% (on ambient air)
+
+During transport, the patient reports numbness and tingling in her left foot. Your reassessment reveals that her pedal pulse is weaker than it was before and that her foot looks pale and feels cool.
+
+What is the most likely cause of the patient’s complaint? What can do to remedy the situation?
+What factors increase the risk of complications following orthopaedic trauma?
+
+Because the pelvis is surrounded by heavy muscle, open fractures of the pelvis are uncommon. However, pelvis fracture fragments can lacerate the rectum and vagina, creating an open fracture that is often overlooked. Once the protective pelvic ring is broken, the structures it is designed to protect, including the urinary bladder, are more susceptible to injury. The bladder may be lacerated by pelvic bone fragments, or it may tear as a result of direct pressure on the bladder itself or tension on the urethra.
+
+You should suspect a fracture of the pelvis in any patient who has sustained a high-velocity injury and reports discomfort in the lower back or abdomen. Because the area is covered by heavy muscle and other soft tissue, deformity or swelling may be difficult to see. The most reliable sign of fracture of the pelvis is simple tenderness or instability on firm compression and palpation. Firm compression on the two iliac crests will produce pain at a fracture site in the pelvic ring. Assess for tenderness by taking the following steps (FIGURE 32-42):
+
+FIGURE 32-42 A. To assess for tenderness or instability in the pelvic region, place your hands over the lateral aspect of each iliac crest, and gently compress the pelvis. B. With the patient in a supine position, place your palms over the anterior aspect of each iliac crest, and apply firm but gentle downward pressure. C. Palpate the pubic symphysis with the palm of your hand.
+
+A, B, C: © Jones & Bartlett Learning.
+
+Place the palms of your hands over the lateral aspect of each iliac crest, and apply firm but gentle inward pressure on the pelvic ring.
+With the patient lying supine, place a palm over the anterior aspect of each iliac crest, and apply firm downward pressure.
+Use the palm of your hand to firmly but gently palpate the pubic symphysis, the firm cartilaginous joint between the two pubic bones. This area will be tender if there is injury to the anterior portion of the pelvic ring.
+
+If there has been injury to the bladder or the urethra, the patient will have lower abdominal tenderness and may have evidence of hematuria (blood in the urine) or blood at the urethral opening.
+
+Perform the primary assessment, and carefully monitor the general condition of any patient whom you suspect has a pelvic fracture, because the patient is at high risk for hypovolemic shock. Patients in stable condition can be secured to a backboard or a scoop stretcher to stabilize isolated fractures of the pelvis.
+
+Dislocation of the Hip
+
+The hip joint is a stable ball-and-socket joint that dislocates only after significant injury. Most dislocations of the hip are posterior. The femoral head is displaced posteriorly to lie in the muscles of the buttock. Posterior dislocation of the hip commonly occurs as a result of a motor vehicle crash in which the knee meets with a direct force, such as the dashboard, and the entire femur is driven posteriorly, dislocating the hip joint (FIGURE 32-43). Thus, you should suspect a hip dislocation in any patient who has been in a motor vehicle crash and has a contusion, laceration, or obvious fracture in the knee region. Very rarely does the femoral head dislocate anteriorly; in this circumstance, the legs are suddenly and forcibly spread wide apart and locked in this position.
+
+FIGURE 32-43 Posterior dislocation of the hip can occur as a result of the knee hitting the dashboard in a motor vehicle crash. The impact drives the femur posteriorly (see arrow), dislocating the joint.
+
+© Jones & Bartlett Learning.
+
+Posterior dislocation of the hip is frequently complicated by injury to the sciatic nerve, which is located directly behind the hip joint. The sciatic nerve is the largest peripheral nerve in the body; it controls the activity of muscles in the posterior thigh and below the knee and the sensation in most of the leg and foot. When the head of the femur is forced out of the hip socket, it may compress or stretch the sciatic nerve, leading to partial or complete paralysis of the nerve. The result is decreased sensation in the leg and foot and frequently weakness in the foot muscles. Generally, only the dorsiflexors, the muscles that raise the toes or foot, are involved, causing the foot drop that is characteristic of damage to the peroneal portion of the sciatic nerve.
+
+Patients with a posterior dislocation of the hip typically lie with the hip joint flexed (the knee joint drawn up toward the chest) and the thigh rotated inward toward the midline of the body over the top of the opposite thigh (FIGURE 32-44A). With the less common anterior dislocation, the limb is in the opposite position, extended straight out, externally rotated, and pointing away from the midline of the body.
+
+FIGURE 32-44 A. The usual position of a patient with a posterior dislocation of the hip. The hip joint is flexed, and the thigh is rotated inward and adducted across the midline of the body. B. Support the affected limb with pillows and blankets, particularly under the flexed knee. Secure the entire limb to a backboard with long straps to prevent movement during transport.
+
+A, B: © Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Dislocation of the hip is associated with distinctive signs. The patient will have severe pain in the hip and will strongly resist any attempt to move the joint. The lateral and posterior aspects of the hip region will be tender on palpation. With some thin patients, you can palpate the femoral head deep within the muscles of the buttock. Check for a sciatic nerve injury by carefully assessing sensation and motor function in the lower extremity. Occasionally, sciatic nerve function will be normal at first and then slowly diminish.
+
+As with any other extremity injury, do not attempt to reduce the dislocated hip in the field. Splint the dislocation in the position of the deformity, and place the patient supine on a backboard. Support the affected limb with pillows and rolled blankets, particularly under the flexed knee (FIGURE 32-44B). Then secure the entire limb to the backboard with long straps so that the hip region will not move, and provide prompt transport.
+
+Fractures of the Proximal Femur
+
+Fractures of the proximal (upper) end of the femur are common, especially in older people and patients with osteoporosis. Although these fractures are usually called hip fractures, they rarely involve the hip joint. Instead, the break goes through the neck of the femur, the intertrochanteric (middle) region, or across the proximal shaft of the femur (subtrochanteric fractures). These three fracture types may also be a result of high-energy injuries in younger patients.
+
+Patients with displaced fractures of the proximal femur display a very characteristic deformity. They lie with the leg externally rotated, and the injured leg is usually shorter than the opposite, uninjured limb. When the fracture is not displaced, this deformity is not present. With any kind of hip fracture, patients typically are unable to walk or move the leg because of pain in the hip region or in the groin or inner aspect of the thigh. The hip region may be tender on palpation, and gentle rolling of the leg will cause pain but will not do further damage. On occasion, the pain is referred to the knee, and it is not uncommon for a geriatric patient with a hip fracture to report knee pain after a fall. Assess the pelvis for any soft-tissue injury and bandage appropriately. In addition, assess pulses and motor and sensory functions, looking for signs of vascular and nerve damage. Once your assessment is complete, splint the lower extremity of an older patient who has fallen and reports pain in either the hip or the knee, even if there is no deformity, and then transport the patient to the ED.
+
+The age of the patient and the severity of the injury will dictate how you splint the fracture. A geriatric patient with an isolated hip fracture does not require a traction splint. You can effectively stabilize such a fracture by placing the patient on a backboard, vacuum mattress, or scoop stretcher, using pillows or rolled blankets to support the injured limb in the deformed position. Then secure the injured limb carefully to the device with long straps.
+
+Patients with hip fractures may have a significant amount of blood loss. Therefore, you should treat with high-flow oxygen, monitor vital signs frequently, and be alert for signs of shock.
+
+Special Populations
+
+As the population of older adults in the United States continues to increase, emergency calls for older adults will constitute an ever-growing proportion of the EMT’s workload.
+
+Femoral Shaft Fractures
+
+Fractures of the femur can occur in any part of the shaft, from the hip region to the femoral condyles just above the knee joint. Following a fracture, the large muscles of the thigh spasm to “splint” the unstable limb. The muscle spasm often produces significant deformity of the limb, with severe angulation or external rotation at the fracture site. Usually, the limb also shortens significantly. Fractures of the femoral shaft may be open, and fragments of bone may protrude through the skin. As with any other open fracture, never attempt to push the bone or bones back into the skin.
+
+There is often a significant amount of blood loss, as much as 500 to 1,000 mL, after a fracture of the shaft of the femur. With open fractures, the amount of blood loss may be even greater. Thus, it is not unusual for hypovolemic shock to develop. Handle patients with these fractures with extreme care because any extra movement or fracture manipulation may increase the amount of blood loss.
+
+Because of the severe deformity that occurs with these fractures, bone fragments may impinge on important nerves and vessels and produce significant damage. For this reason, you must carefully and periodically assess the distal neurovascular function in patients who have sustained a fracture of the femoral shaft. Remove the clothing from the affected limb so that you can adequately inspect the injury site for any open wounds. Remember to follow standard precautions when any blood or body fluids are present. Monitor the patient’s vital signs closely, and continue to watch for the onset of hypovolemic shock. You must provide rapid transport in this situation.
+
+Cover any open wound with a dry, sterile dressing. If the foot or leg below the level of the fracture shows signs of impaired circulation (is pale, cold, or pulseless), apply gentle longitudinal traction to the deformed limb in line with the long axis of the limb. Gradually turn the leg from the deformed position to restore the limb’s overall alignment. Often, this restores or improves circulation to the foot. If it does not, the patient may have sustained a serious vascular injury and may be in need of prompt medical attention.
+
+A fracture of the femoral shaft is best stabilized with a traction splint, such as a Sager splint.
+
+Traction Splints
+
+Application of in-line traction is the act of pulling on a body structure in the direction of its normal alignment. It is the most effective way to realign a fracture of the shaft of a long bone so that the limb can be splinted more effectively. Traction splints are used primarily to secure fractures of the shaft of the femur, which are characterized by pain, swelling, and deformity of the midthigh.
+
+Excessive traction can be harmful to an injured limb. When applied correctly, however, traction stabilizes the bone fragments and improves the overall alignment of the limb. Do not attempt to force the bone fragments back into alignment. In the field, the goals of in-line traction are as follows:
+
+Stabilize the fracture fragments to prevent excessive movement.
+Align the limb sufficiently to allow it to be placed in a splint.
+Avoid potential neurovascular compromise.
+
+Several different types of lower extremity traction splints are commercially available, such as the Hare traction splint, the Sager splint, the Reel splint, and the Kendrick splint (FIGURE 32-45). Each has its own unique method of application; therefore, it is important to practice using the device or devices your agency carries.
+
+FIGURE 32-45 The Kendrick traction splint.
+
+Courtesy of Kendrick EMS. Used with permission.
+
+Traction splints are not suitable for use on the upper extremity because the major nerves and blood vessels in the patient’s axilla cannot tolerate countertraction forces.
+
+Do not use traction splints for, or in the presence of, any of the following conditions:
+
+Injuries of the upper extremity
+Injuries close to or involving the knee
+Injuries of the pelvis
+Partial amputations or avulsions with bone separation
+Lower leg, foot, or ankle injuries
+
+Proper application of a traction splint requires a minimum of two EMTs. Before you apply a traction splint, be sure to control any external bleeding. The amount of traction that is required varies but often does not exceed 15 pounds (7 kg). Use the least amount of force necessary. Grasp the foot or hand at the end of the injured limb firmly; once you start pulling, do not stop until the limb is fully splinted. Releasing manual traction before the limb is secured will allow the muscles to contract, allowing the bone fragments to cause more damage to surrounding tissue. Always apply traction along the long axis of the limb. Imagine where the uninjured limb would lie, and pull gently along the line of that imaginary limb until the injured limb is in approximately that position (FIGURE 32-46). Grasping the foot or hand and the initial pull of traction usually causes the patient some discomfort as the bone fragments move. A second EMT should support the injured limb directly under the site of the fracture. This initial discomfort quickly subsides, and you can then apply further gentle traction. However, if the patient strongly resists the traction or if it causes more pain that persists, stop and splint the limb in the deformed position.
+
+FIGURE 32-46 To apply traction, imagine the position where the uninjured limb would lie, and then gently pull along that line until the injured limb is in that position. Do not release traction once you have applied it.
+
+© Jones & Bartlett Learning.
+
+To apply a Hare traction splint, follow the steps in SKILL DRILL 32-5:
+
+Skill Drill 32-5 Applying a Hare Traction Splint
+
+Step 1
+
+Expose the injured limb and check pulse and motor and sensory function. Place the splint beside the uninjured limb, adjust the splint to the proper length, and prepare the straps.
+
+Step 2
+
+Support the injured limb as your partner fastens the ankle hitch about the foot and ankle.
+
+Step 3
+
+Continue to support the limb as your partner applies gentle in-line traction to the ankle hitch and foot.
+
+Step 4
+
+Slide the splint into position under the injured limb.
+
+Step 5
+
+Pad the groin and fasten the ischial strap.
+
+Step 6
+
+Connect the loops of the ankle hitch to the end of the splint as your partner continues to maintain traction. Carefully tighten the ratchet to the point that the splint holds adequate traction.
+
+Step 7
+
+Secure and check support straps. Assess pulse and motor and sensory functions.
+
+Step 8
+
+Secure the patient and splint to the backboard in a way that will prevent movement of the splint during patient movement and transport.
+
+© Jones & Bartlett Learning.
+
+Cut open the patient’s pant leg, or otherwise expose the injured lower extremity. Remove the patient’s shoe. Follow standard precautions as needed. Be sure to assess and record the pulse and motor function and sensation distal to the injury.
+Place the splint beside the patient’s uninjured leg, and adjust it to the proper length, with the ring at the ischial tuberosity and the splint extending 12 inches (30 cm) beyond the foot. Open and adjust the four Velcro support straps, which should be positioned at the midthigh, above the knee, below the knee, and above the ankle (Step 1).
+Manually support and stabilize the injured limb so that no motion will occur at the fracture site while your partner fastens the appropriate-size ankle hitch about the patient’s ankle and foot (Step 2).
+Support the leg at the site of the suspected injury while your partner manually applies gentle longitudinal traction to the ankle hitch and foot. Use only enough force to align (reposition) the limb so that it will fit into the splint; do not attempt to align the fracture fragments anatomically (Step 3).
+Slide the splint into position under the patient’s injured limb, making certain that the ring is seated well on the ischial tuberosity (Step 4).
+Pad the groin area, and gently apply the ischial strap (Step 5).
+While your partner continues to maintain traction, connect the loops of the ankle hitch to the end of the splint. Then apply gentle traction to the connecting strap between the ankle hitch and the splint, just strongly enough to maintain limb alignment. Use caution. This splint comes with a ratchet mechanism to tighten the strap. Overtightening can theoretically overstretch the limb and further injure the patient. Adequate traction has been applied when the leg is the same length as the other leg and the patient feels relief (Step 6).
+Once proper traction has been applied, fasten the support straps so that the limb is securely held in the splint. Check all proximal and distal support straps to make sure they are secure (Step 7).
+At this point, reassess distal pulses and motor function and sensation.
+Place the patient securely on a backboard or other stabilization device for transport to the ED. You may need to load the patient feetfirst into the ambulance so that you do not shut the door against the splint (Step 8).
+
+Because the traction splint stabilizes the limb by producing countertraction on the ischium and in the groin, pad these areas well. Avoid excessive pressure on the external genitalia. Always use commercially available padded ankle hitches rather than pieces of rope, cord, or tape. Such improvised hitches can sometimes be painful and can potentially impair circulation in the foot.
+
+The Sager splint is lightweight, is easy to store, and applies a measurable amount of traction. Unlike the Hare device, the Sager splint can be applied by a single rescuer when necessary. As with any splint, in addition to knowing the precise sequence of steps to apply the splint properly, you must practice the splinting technique frequently to remain competent. Follow the steps below to apply a Sager splint (SKILL DRILL 32-6):
+
+Skill Drill 32-6 Applying a Sager Traction Splint
+
+Step 1
+
+After exposing the injured area, assess distal motor, sensory, and circulatory function. Position the splint against the medial aspect of the injured leg, with the perineal cushion resting against the ischial tuberosity. Adjust the thigh strap so that it lies anteriorly when secured.
+
+Step 2
+
+Secure the thigh strap.
+
+Step 3
+
+Apply the padded ankle harness just above the ankle. Attach the harness to the crossbar.
+
+Step 4
+
+Extend the splint’s inner shaft to apply traction of about 10% of body weight, up to a maximum of 15 pounds (7 kg).
+
+Step 5
+
+Secure the splint with elasticized cravat bandages.
+
+Step 6
+
+Secure the patient to a backboard. With a figure of eight configuration, use the pedal pinion strap to secure the feet together. Reassess distal motor, sensory, and circulatory function.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Having taken standard precautions, expose the injured extremity. Assess distal motor, sensory, and circulatory function in the injured leg.
+Position the splint against the medial aspect of the injured leg, with the perineal cushion resting against the ischial tuberosity. Note that the shorter, articulating end of the cushion should be oriented toward the ground (Step 1).
+Slip the thigh strap behind the knee, then slide it up the thigh. Once in position, secure the thigh strap (Step 2).
+As needed, raise the spring clip and extend the inner metal shaft so that the crossbar is positioned adjacent to the heel. Note that in contrast to the Hare device, the Sager splint does not require a preapplication measurement that extends the distal end of the device a certain distance beyond the foot.
+Apply the padded ankle harness just above the malleoli (ankle).
+Pull the cable ring snugly up against the bottom of the foot, and attach the harness to the crossbar (Step 3).
+Grasp the padded outer shaft with one hand while using the other to pull the handle of the inner shaft until the appropriate amount of traction is achieved: approximately 10% of the patient’s body weight, up to a maximum of 15 pounds (7 kg) (Step 4).
+Slip the elastic cravats under the leg (behind the knee), slide them to their proper positions, and secure the device to the leg (Step 5).
+Make sure to use the pedal pinion strap to secure the feet together to prevent rotation of the injured leg. This component is often neglected.
+Move the patient to the stretcher.
+Assess distal motor, sensory, and circulatory function in the injured leg (Step 6).
+Injuries of Knee Ligaments
+
+The knee is very vulnerable to injury; therefore, many different types of injuries occur in this region. Ligament injuries, for example, range from mild sprains to complete dislocation of the joint. The patella can also dislocate. In addition, all the bony elements of the knee (distal femur, upper tibia, and patella) can fracture.
+
+The knee is especially susceptible to ligament injuries, which occur when abnormal bending or twisting forces are applied to the joint. Such injuries are often seen in both recreational and competitive athletes. The ligaments on the medial side of the knee are most frequently injured, typically when the foot is fixed to the ground and the lateral aspect of the knee is struck by a heavy object, such as when a football player is tackled from the side.
+
+Usually, a patient with a knee ligament injury will report pain in the joint and be unable to use the extremity normally. When you examine the patient, you will generally find swelling, occasional ecchymosis, point tenderness at the injury site, and a joint effusion (excess fluid in the joint).
+
+Splint all suspected knee ligament injuries. The splint should extend from the hip joint to the foot, stabilizing the bone above the injured joint (the femur) and the bone below it (the tibia). A variety of splints can be used, including a padded rigid long leg splint or two padded board splints securely applied to the medial and lateral aspects of the limb. A backboard, a pillow splint, or simply binding the injured limb to its uninjured mate is an acceptable—but less effective—splinting technique. The patient will usually be able to straighten the knee to allow you to apply the splint. However, if you encounter resistance or pain when trying to straighten the knee, splint it in the flexed position. Then continue to monitor the distal neurovascular function until the patient reaches the hospital.
+
+Dislocation of the Knee
+
+Dislocations of the knee are true emergencies that may be associated with vascular occlusion or injury that may threaten the limb. When the knee is dislocated, the ligaments that provide support to it may be damaged or torn. When this happens, the proximal end of the tibia completely displaces from its juncture with the lower end of the femur, usually producing a significant deformity. Although substantial ligament damage always occurs with a knee dislocation, the more urgent injury is often to the popliteal artery, which is frequently lacerated or compressed by the tibia, which typically displaces posteriorly. When gross deformity, severe pain, and an inability to move the joint cause you to suspect a dislocation of the knee, always check the distal circulation carefully before taking any other step. If the distal pulses are absent, contact medical control immediately for further stabilization and transport instructions.
+
+The direction of dislocation refers to the position of the tibia with respect to the femur. Posterior knee dislocations, which result from extreme hyperextension of the knee, are the most common, occurring in almost one-half of all cases. Commonly, the anterior and posterior cruciate ligaments are damaged, but there is also a high risk of injury to the popliteal artery.
+
+Medial dislocations result from a direct blow to the lateral part of the leg. Because the deforming force causes the medial aspect of the knee to stretch apart, there is a high likelihood of injury to the medial ligaments. When the force is applied from the medial direction, a lateral dislocation occurs and the lateral part of the knee is stretched apart, injuring the lateral ligament. Lateral and medial dislocations happen far less commonly and are less likely to injure the popliteal artery.
+
+Patients with a knee dislocation will typically report pain in the knee and report that the knee “gave out.” If the knee did not spontaneously reduce, there may be evidence of significant deformity and decreased range of motion. Complications may include limb-threatening popliteal artery disruption, injuries to the nerves, and joint instability. Do not confuse this injury with a relatively minor patella dislocation, discussed later.
+
+If adequate distal pulses are present, splint the knee in the position in which you found it, and transport the patient promptly. Do not attempt to manipulate or straighten any severe knee injury if there are good distal pulses. If the limb is straight, apply standard rigid long leg splints to at least two sides of the limb to stabilize it (FIGURE 32-47A). If the knee is bent and the foot has a good pulse, splint the joint in the bent position, using parallel padded board splints secured at the hip and ankle joint to provide a stable A-frame (FIGURE 32-47B). Secure the limb to a backboard or stretcher with pillows and straps to eliminate any motion during transport.
+
+FIGURE 32-47 A. When the injured knee is straight, apply padded board splints extending from the hip to the ankle. B. If the knee is flexed and the foot has good pulses, apply padded board splints with the knee in the flexed position.
+
+A, B: © Jones & Bartlett Learning.
+
+On rare occasions, and depending on local protocol in the context of a very prolonged anticipated transport time to the hospital, medical control may instruct you to attempt to realign a deformed, pulseless limb to reduce compression of the popliteal artery and, thus, restore distal circulation. Only make one attempt to do this. First, straighten the limb by applying gentle longitudinal traction in the axis of the limb. Once you apply manual traction, maintain it until the limb is fully splinted; otherwise, the limb might return to its deformed position. If traction significantly increases the patient’s pain, do not continue. As you apply traction, monitor the posterior tibial pulse to see whether it returns. Splint the limb in the position in which you feel the strongest pulse. If you are unable to restore the distal pulse, splint the limb in the position that is most comfortable for the patient, and then provide prompt transport to the hospital. Notify medical control of the status of the distal pulse so that treatment can be arranged in advance.
+
+Fractures About the Knee
+
+Fractures about the knee may occur at the distal end of the femur, at the proximal end of the tibia, or in the patella. Because of local tenderness and swelling, it is easy to confuse a nondisplaced or minimally displaced fracture about the knee with a ligament injury. Likewise, a displaced fracture about the knee may produce significant deformity that makes it look like a dislocation. Manage these two types of injuries as follows:
+
+If there is an adequate distal pulse and no significant deformity, splint the limb with the knee straight.
+If there is an adequate pulse and significant deformity, splint the joint in the position of deformity.
+If the pulse is absent below the level of the injury, suspect possible vascular damage, and contact medical control immediately for further instructions.
+Never use a traction splint if you suspect a fractured knee.
+Dislocation of the Patella
+
+A dislocated patella most commonly occurs in teenagers and young adults who are engaged in athletic activities. Some patients have recurrent dislocations of the patella. As with recurrent dislocation of the shoulder, a minor twisting may be enough to produce the problem. Usually, the dislocated patella displaces to the lateral side. The displacement of the patella produces a significant deformity in which the knee is held in a moderately flexed position, and the patella is displaced to the lateral side of the knee (FIGURE 32-48).
+
+FIGURE 32-48 Usually, the dislocated patella displaces to the lateral side, and the knee is held in a partially flexed position.
+
+Reprinted from Revista Brasileira de Ortopedia, Volume 51/Issue 5, Jader Joel Machado Junqueira, Camilo Partezani Helito, Marcelo Batista Bonadio, Jose Ricardo, Pécora, Marco Kawamura Demange, “Artroplastia total de joelho por via subvasto em paciente com luxação crônica pós‐traumática de patela”, Pages 614-618., Copyright 2016, with permission from Elsevier.
+
+Splint the knee in the position in which you found it; most often, this is with the knee flexed to a moderate degree. To stabilize the knee, apply padded board splints to the medial and lateral aspects of the joint, extending from the hip to the ankle. Use pillows to support the limb on the stretcher.
+
+Occasionally, as you apply the splint, the patella will return to its normal position spontaneously. If this occurs, stabilize the limb as for a knee ligament injury in a padded long leg splint, and transport the patient to the ED. Report the spontaneous reduction as soon as you arrive at the hospital so that the medical staff is aware of the severity of the injury.
+
+Injuries of the Tibia and Fibula
+
+Fracture of the shaft of the tibia or the fibula may occur at any place between the knee joint and the ankle joint. Often both bones fracture at the same time. Even a single fracture may result in severe deformity, with significant angulation or rotation. Because the tibia is located just beneath the skin, open fractures of this bone are relatively common (FIGURE 32-49).
+
+FIGURE 32-49 Because the tibia is so close to the skin, open fractures are relatively common.
+
+© Courtesy of Andrew N. Pollak, MD, FAAOS.
+
+Fractures of the tibia and fibula should be stabilized with a padded rigid long leg splint or an air splint that extends from the foot to the upper thigh. Once splinted, the affected leg should be secured to the opposite leg. Traction splints are not indicated for isolated tibial fractures. As with most other fractures of the shaft of long bones, you should correct severe deformity before splinting by applying gentle longitudinal traction. The goal is to restore a position that will take a standard splint; it is not necessary to replace the fracture fragments in their anatomic position.
+
+Fractures of the tibia and fibula are sometimes associated with vascular injury as a result of the distorted position of the limb following injury. Realigning the limb frequently restores an adequate blood supply to the foot. If it does not, transport the patient promptly and notify medical control while you are en route.
+
+Ankle Injuries
+
+The ankle is a commonly injured joint. Ankle injuries occur in people of all ages and range in severity from a simple sprain, which heals after a few days of rest, to severe fracture-dislocations that lead to permanent disability. As with other joints, it is sometimes difficult to tell a nondisplaced ankle fracture from a simple sprain without radiograph examination (FIGURE 32-50). Therefore, any ankle injury that produces pain, swelling, localized tenderness, or the inability to bear weight must be evaluated by a physician. The most frequent mechanism of ankle injury is twisting, which stretches or tears the supporting ligaments. A more extensive twisting force may result in fracture of one or both malleoli. Dislocation of the ankle is usually associated with fractures of one or both malleoli.
+
+FIGURE 32-50 Swelling about the ankle is characteristic of sprains and fractures.
+
+© rob_lan/iStockphoto.
+
+You can manage the wide spectrum of injuries to the ankle in the same way, as follows:
+
+Dress all open wounds.
+Assess distal neurovascular function.
+Correct any gross deformity by applying gentle longitudinal traction to the heel.
+Before releasing traction, apply a splint.
+
+You can use a padded rigid splint, an air splint, or a pillow splint. Make sure it includes the entire foot and extends up the leg to the level of the knee joint.
+
+Foot Injuries
+
+Injuries to the foot can result in the dislocation or fracture of one or more of the tarsals, metatarsals, or phalanges of the toes. Toe fractures are especially common.
+
+Of the tarsal bones, the calcaneus, or heel bone, is the most frequently fractured. Injury often occurs when the patient falls or jumps from a height and lands directly on the heel. The force of injury compresses the calcaneus, producing immediate swelling and ecchymosis. If the force of impact is great enough, as from a fall from a roof or tree, there may also be other fractures.
+
+Occasionally, the force of injury is transmitted up the legs to the spine, producing a fracture of the lumbar spine (FIGURE 32-51). When a patient who has jumped or fallen from a height reports heel pain, ask him or her about back pain and carefully check the spine for tenderness and deformity.
+
+FIGURE 32-51 After a fall, the force of injury is transmitted up the legs to the spine, sometimes resulting in a fracture of the lumbar spine.
+
+© Jones & Bartlett Learning.
+
+If you suspect that the foot is dislocated, carefully remove the shoe and immediately assess for pulses and motor and sensory functions. Stabilize the extremity using a commercially available splint or a pillow splint, leaving the toes exposed so that you can periodically assess neurovascular function. Contact medical control and inform them if pulses are absent.
+
+Injuries of the foot are associated with significant swelling but rarely with gross deformity. Vascular injuries are uncommon. As in the hand, lacerations about the ankle and foot may damage important underlying nerves and tendons. Puncture wounds of the foot are common and may cause serious infection if not treated early. All of these injuries must be evaluated and treated by a physician.
+
+To splint the foot, apply a rigid padded board splint, an air splint, or a pillow splint, stabilizing the ankle joint and the foot (FIGURE 32-52). Leave the toes exposed so that you can periodically assess neurovascular function.
+
+FIGURE 32-52 A pillow splint provides excellent stabilization of the foot.
+
+© American Academy of Orthopaedic Surgeons.
+
+When the patient is lying on the stretcher, elevate the foot approximately 6 inches (15 cm) to minimize swelling. All patients with lower extremity injuries should be transported in the supine position to allow for elevation of the limb. Never allow the foot and leg to dangle off the stretcher onto the floor or ground.
+
+If a patient has fallen from a height and reports heel pain, use a backboard to immobilize any suspected spinal injury in addition to splinting the foot.
+
+Sprains and Strains
+
+Because it may be difficult to differentiate among the various types of injuries in the field, it is best to err on the side of caution and treat every severe sprain as if it is a fracture. Therefore, general treatment of sprains and strains is similar to that of fractures and includes RICES (Rest, Ice, Compression, Elevation, and Splinting; this treatment is described in Chapter 27, Soft-Tissue Injuries). In addition, reduce or protect the limb from weight-bearing activity. Manage pain as soon as is practical.
+
+Amputations
+
+You must control bleeding and treat for shock when dealing with traumatic amputations. Complete traumatic amputations may occasionally not bleed much if the cut vessels go into spasm, reducing blood loss.
+
+Currently, surgeons can occasionally reattach amputated parts (FIGURE 32-53). However, correct prehospital care of the amputated part is vital to successful reattachment. With partial amputations, make sure to stabilize the part with bulky compression dressings and a splint to prevent further injury. Do not sever any partial amputations; this may complicate later reattachment. Hemorrhage from complete or incomplete amputations can be severe and life threatening. Control any bleeding from the stump. If bleeding is severe, quickly apply a tourniquet.
+
+FIGURE 32-53 Amputated parts can occasionally be reattached, so make every attempt to find the part and transport it to the emergency department along with the patient.
+
+© American Academy of Orthopaedic Surgeons.
+
+With a complete amputation, make sure to wrap the clean part in a sterile dressing and place it in a plastic bag. Follow your local protocols regarding how to preserve amputated parts. In some areas, dry sterile dressings are recommended for wrapping amputated parts; in other areas, dressings moistened with sterile saline are recommended. Put the bag in a cool container filled with ice. Lay the wrapped part on a bed of ice; do not pack it in ice. The goal is to keep the part cool without allowing it to freeze or for frostbite to develop. The amputated part should be transported with the patient to the appropriate resource hospital. To prevent injury from direct contact with the ice, never lay the part directly on ice without wrapping it first.
+
+Compartment Syndrome
+
+Muscles in the extremities are contained within the fascia, which divides the muscles into numerous compartments. Because fascia’s ability to stretch 
+or expand is limited, anything that increases pressure within the compartment, such as bleeding and swelling, has the potential to impede blood flow through the muscle inside. Compartment syndrome is a limb-threatening condition characterized by localized tissue swelling within a compartment. As blood flow decreases inside a muscle compartment, ischemia results and anaerobic metabolism compensates for the reduction in oxygen. This reduced oxygenation, in turn, damages and eventually kills the muscle cells. Definitive treatment occurs in the hospital, through a surgical procedure called a fasciotomy, which involves an incision through the skin and fascia that allows the swollen muscle to expand, thereby reducing pressure inside the compartment. However, because compartment syndrome can be overlooked, some patients do not receive surgical intervention soon enough. In these unfortunate cases, it may become necessary for the surgeon to amputate the extremity.
+
+Compartment syndrome often develops within 6 to 12 hours after injury, usually as a result of excessive bleeding, a severely crushed extremity, or the rapid return of blood to an ischemic limb. Early signs and symptoms of compartment syndrome include pain that is out of proportion to the injury, pain on passive stretch of muscles within the compartment, and altered sensation (abnormal, reduced, or absent). Additional signs may include pallor (pale skin) and decreased power (ranging from decreased strength and movement of the limb to complete paralysis).
+
+Compartment syndrome can occur with or without an accompanying bone fracture. However, when a fracture is involved, the most commonly occurring fracture site is the tibia for adults, and the forearm in children. If you have a patient with a fracture below the elbow or the knee, be on the lookout for extreme pain; decreased sensation, tingling, or numbness; pain on stretching of affected muscles; and decreased power/paralysis. If you suspect that a patient has compartment syndrome, splint the affected limb, keeping it at the level of the heart (but not above), and provide immediate transport, reassessing neurovascular status frequently during transport.
+
+Be aware that another potential cause of compartment syndrome is a splint that has been applied too tightly. Therefore, after splinting an injured extremity, if signs or symptoms of compartment syndrome appear during transport, try loosening knots or other potentially constricting elements of the splint. Then reassess frequently to determine whether the condition has improved or worsened. It may be easy to dismiss a patient telling you how badly his or her injured extremity hurts as being consistent with a diagnosis of an underlying fracture. Consider the potential for compartment syndrome with all extremity injuries.
+
+YOU are the Provider SUMMARY
+
+Under which circumstances can orthopaedic injuries pose a threat to a patient’s life?
+
+Sprains, strains, and dislocations are rarely life threatening. Dislocations and isolated closed fractures can cause neurovascular damage and permanent disability if not treated promptly, but typically do not pose a threat to life. However, multiple closed long bone fractures, which can cause severe internal bleeding if bone fragments lacerate major blood vessels, can result in hypovolemic shock and death. Open fractures and extremity amputations (excluding fingers and toes) can also result in hypovolemic shock due to severe external bleeding. Amputation of a leg or arm can quickly lead to exsanguination (bleeding to death) if bleeding is not controlled. Contamination of the wound could also lead to an infection of the underlying tissue, even affecting bone. This infection can lead to gangrene or sepsis.
+
+Pelvic fractures are potentially life threatening because the pelvic cavity can accommodate a large volume of blood. Patients can die of pelvic fractures because hypovolemic shock occurs secondary to severe internal bleeding when a fractured bone fragment or dislocated bone lacerates or severs a major artery or vein or there is significant bleeding from fractured bone ends.
+
+Given the information you have, can you rule out a critical injury?
+
+No. As concise as the dispatch information can sometimes be, you will not know the extent of a patient’s injury (or injuries) until you arrive at the scene and perform a patient assessment. In this case, all you know is that the patient is conscious and alert and breathing and has a possible leg fracture. Although the dispatch information infers that this is 
+an isolated injury secondary to a soccer-related incident, keep an open mind and avoid the preconceived notion that the leg injury is the only injury.
+
+When you approach any patient, regardless of the nature of the call, you must perform a primary assessment to detect and correct immediate threats to airway, breathing, and circulation. Avoid tunnel vision when assessing and treating patients with orthopaedic trauma. A fractured leg may be the most obvious injury; however, it may not be the only injury. Also, it may not be the most life-threatening injury.
+
+What initial treatment should you provide to this patient?
+
+Because the patient denies having any other injuries—for example, a neck injury, which may require spinal immobilization—your initial action, after taking standard precautions, should be to expose the injury site and perform manual stabilization. With an injury in the tibia-fibula area, you or your partner should manually stabilize above the ankle and below the knee. Manual stabilization will help minimize the potential for further injury by preventing movement of the leg.
+
+After you expose and manually stabilize the injury site, assess the patient for obvious signs of injury, such as swelling, deformity, bruising, and open wounds. The absence of deformity does not rule out an underlying fracture, as the bone may be cracked without any displacement of the bone ends. Also, swelling often masks underlying deformity. Treat any extremity injury as though an underlying fracture is present and stabilize it appropriately.
+
+What are some indicators of a fractured bone?
+
+A fracture is defined as any break in the continuity of a bone and is classified as being open (overlying skin is not intact) or closed (overlying skin is intact). In many cases, the deformity is grossly obvious; in other cases, it is subtle. Signs of a fracture include deformity, point tenderness (pain on palpation directly over the injury), swelling, bruising, and crepitus.
+
+How should you proceed with your assessment of this patient’s injury?
+
+This patient did not experience multisystem trauma or a significant MOI; therefore, a secondary assessment of the entire body is not indicated. Instead, focus on evaluating perfusion and sensory and motor functions distal to the injury. When you assess an extremity injury, remember the 6 Ps of musculoskeletal assessment: pain, paralysis, paresthesia, pulselessness, pallor, and pressure.
+
+First, assess the patient’s level of pain using a scale of 0 to 10. Next, assess perfusion. In some cases, a fractured bone end may compress or, in rare cases, sever a blood vessel, resulting in inadequate or absent perfusion distal to the fracture. Compare the color of the skin with that of the uninjured limb. If perfusion is adequate, the skin should be pink and warm. Although paleness, or a decrease in blood flow, can be difficult to detect in dark-skinned people, it may be observed by examining mucous membranes inside the inner lower eyelid and capillary refill. On general observation, the patient may appear ashen or gray. Palpate the dorsalis pedis pulse (on the top of the foot) and the posterior tibial pulse (on the posterior medial aspect of the ankle where the distal tibia ends). Pulses that are weak or absent in comparison with pulses in the uninjured limb also suggest compromised perfusion.
+
+Next, use a blunt object, and stroke it up the bottom and sides of her foot. If she is unable to feel you touching her foot, you should suspect that a nerve has been compressed or otherwise injured by a fractured bone end. To test motor function, simply ask her to wiggle her toes; however, if this increases her pain, discontinue this part of the examination. Paresthesias (numbness or tingling) could indicate compromised perfusion and/or nerve injury. A feeling of pressure distal to the injury site could indicate elevated pressure within a fascial compartment due to internal bleeding; if this continues, it could result in compartment syndrome.
+
+In addition to assessing perfusion and sensory and motor functions, assess the areas above and below the injury (the injury zone); in this case, the injury zone extends above her knee and below her ankle. Remember, her leg may be the most obvious injury, but it may not be the only injury.
+
+How should you treat an injured extremity in which distal perfusion is absent?
+
+In general, you should splint an orthopaedic injury in the position it was found, provided that distal perfusion is intact. In some cases, an injured extremity may be so severely angulated that gentle longitudinal traction may be required to splint the injury effectively, even if distal perfusion is adequate.
+
+If your assessment reveals that perfusion distal to the injury is compromised or absent (ie, pallor, absent distal pulses, cold skin), apply gentle longitudinal traction to realign the limb until perfusion is restored. The goal is not to return the extremity to its normal anatomic position, but rather to restore distal circulation. In many cases, gentle realignment of the limb restores adequate perfusion; however, if one attempt (local protocol may dictate more than one attempt) at realignment is unsuccessful, splint the injury, transport the patient as 
+soon as possible, and notify the receiving facility early.
+
+How should you splint this patient’s injury?
+
+Prior to splinting any extremity injury, assess the patient’s distal perfusion and sensory and motor functions. Fractures of the tibia and fibula can be stabilized with a padded rigid leg splint; an air splint; or a vacuum splint that stabilizes the joints above and below the fracture site. In this case, stabilize the knee and ankle. As with most other fractures of the shaft of long bones, correct any severe deformity before applying the splint by applying gentle longitudinal traction. Restore the deformed limb to a position that will accommodate a splint—not necessarily to its normal anatomic position. The affected leg, once splinted, should be secured to the opposite leg.
+
+Immediately after the splint is secured in place, reassess distal perfusion and sensory and motor functions. If perfusion is found to be inadequate, the splint should be loosened or reapplied as necessary to restore this vital function.
+
+What are some methods for providing pain relief from orthopaedic trauma?
+
+Pain relief is an important aspect in the overall care of a patient with orthopaedic trauma. Pain increases anxiety, which only adds to the patient’s problems.
+
+After you apply the splint, which should be padded for comfort, elevate the injured extremity above the level of the heart. This will help reduce pain and swelling by encouraging blood to drain from the extremity.
+
+Chemical cold packs wrapped with gauze or some other type of insulating material can be applied directly over the injury site. A cold stimulus applied to the skin constricts the blood vessels; this can help reduce swelling and pain.
+
+Certain medications can be administered to the patient by a paramedic. In some cases, especially during a prolonged transport, it may be helpful to request ALS intervention.
+
+What is the most likely cause of the patient’s complaint? What can you do to remedy the situation?
+
+On the basis of the patient’s complaint of numbness and tingling and your findings of pallor and weak pedal pulses, you should suspect that you applied the splint too tightly and that it is now impairing distal circulation.
+
+Simply loosen the splint if it was applied too tightly. If you used padded board splints and triangular bandages (cravats), loosen the cravats. If you applied an air splint, release some of the air from the splint. If you applied a vacuum splint, gently attempt to spread the edges of the splint apart to the point at which the patient feels relief. If this is not possible and a prolonged transport time is anticipated, it would not be unreasonable to stop the ambulance and apply a different type of splint, provided that the patient’s condition is stable. Regardless of the splint that you used, immediately reassess distal circulation after making any adjustments, and ask the patient whether the numbness and/or tingling has subsided. In most cases, these adjustments will lead to improvement.
+
+What factors increase the risk of complications following orthopaedic trauma?
+
+Orthopaedic injuries can lead to systemic complications. Do not focus all of your attention on the skeletal injury; after all, there is a patient attached to the injured extremity! The risk of complications following orthopaedic trauma is increased by a variety of factors, such as the amount of force that caused the injury, the injury location, and the patient’s overall health. Injuries in patients who smoke cigarettes or who have diabetes, for example, tend to heal poorly and complications are more common.
+
+Any fracture—open or closed—is accompanied by a risk of bleeding. In general, the severity of bleeding is directly related to the force that caused the injury. A significant loss of tissue may occur at the fracture site if the muscle is severely damaged or if the bone’s penetration of the skin causes a large wound.
+
+Infection is another potential complication, especially in patients with open fractures or patients with other medical problems such as cigarette smoking or diabetes. To prevent contaminating an open fracture, and to minimize the risk of infection, brush away any obvious debris on the skin surrounding the fracture before covering it with a sterile dressing. Do not probe into an open fracture to retrieve debris.
+
+Long-term disability is one of the most devastating complications of orthopaedic trauma. In many cases, a severely injured limb can be successfully repaired; however, many patients may not be able to work for long periods because of severe, chronic pain and the extensive rehabilitation that is often required.
+
+As an EMT, you can help reduce the risk of complications, thus reducing the risk or duration of long-term disability following orthopaedic trauma, by preventing further injury, properly splinting orthopaedic injuries, reducing the risk of wound infection, and transporting patients to an appropriate medical facility.
+
+Medic 8 dispatched to a soccer field for a patient with a “possible broken leg.”
+
+Chief Complaint: Left leg pain
+
+History: The patient denies any other injuries; she further denies any past medical history.
+
+Assessment: Arrived on scene and found the patient, a 21-year-old woman, sitting on the ground with her left leg extended and covered with an ice pack. She was conscious and alert; her airway was patent, and her breathing was adequate. Patient states that she injured her left leg when another player fell against it during the game. Assessment of her leg revealed obvious deformity to the midshaft tibial area. Patient describes pain severity as a “9” on a 0 to 10 scale. No open injuries were noted. Pulse and sensory and motor functions were grossly intact distal to the injury. A nurse was present at the scene and assisted EMS by manually stabilizing the injury site. Secondary assessment was performed and revealed no gross evidence of injury to the areas above her knee and below her ankle on the injured extremity. Her right lower extremity was also normal. Vital signs were obtained and noted above.
+
+Treatment (Rx): Splinted injured extremity with padded board splints; pulse and sensory and motor functions were assessed after splinting and were found to be grossly intact.
+
+Transport: Secured patient onto stretcher, elevated her left leg with pillows, loaded her into the ambulance, and began transport. Applied cold pack to injury site for pain relief. Patient stated that elevation of her leg and the cold pack reduced her pain to a 5/10. Monitored patient’s vital signs en route and noted that they remained stable. Patient began reporting paresthesia to her left foot during transport. Reassessment of area distal to the injury revealed that her foot was cool and pale and her pedal pulse was weaker than before. Loosened bandages that were securing splints in place, after which patient stated that the paresthesia resolved; her foot regained a pink color and became warm, and her pedal pulse was stronger following this intervention. Remainder of transport was uneventful. Delivered patient to emergency department and gave verbal report to staff nurse. Medic 8 cleared the hospital and returned to service at 1707.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+Skeletal or voluntary muscle attaches to bone and forms the major muscle mass of the body. This muscle contains veins, arteries, and nerves.
+There are approximately 206 bones in the human body. When this living tissue is fractured, it can produce bleeding and significant pain.
+A joint is a junction where two bones come into contact. Joints are stabilized in key areas by ligaments.
+A fracture is a broken bone, a dislocation is a disruption of a joint, a sprain is a stretching injury to the ligaments around a joint, and a strain is a stretching of the muscle.
+Depending on the amount of kinetic energy absorbed by tissues, the zone of injury may extend beyond the point of contact. Always maintain a high index of suspicion for associated injuries.
+Fractures of the bones are classified as open or closed. Both are splinted in a similar manner, but remember to control bleeding and apply a sterile dressing to the open extremity injury before splinting.
+Fractures and dislocations are often difficult to diagnose without a radiograph examination. You will treat these injuries similarly. Stabilize the injury with a splint and transport the patient.
+Signs of fractures and dislocations include pain, deformity, point tenderness, false motion, crepitus, swelling, and bruising.
+Signs of sprains include bruising, swelling, and an unstable joint.
+Compare the unaffected extremity with the injured extremity whenever possible.
+The main types of splints used by EMTs are rigid splints, traction splints, formable splints, and pelvic binders.
+Remember to splint the injured extremity from the joint above to the joint below the injury site for complete stabilization.
+A sling and swathe are commonly used to treat shoulder dislocations and to secure injured upper extremities to the body. Lower extremities can be secured to the unaffected limb or to a backboard.
+The most common life-threatening musculoskeletal injuries are multiple fractures, open fractures with arterial bleeding, pelvic fractures, bilateral femur fractures, and limb amputations.
+
+Vital Vocabulary
+
+acromioclavicular (AC) joint A simple joint where the bony projections of the scapula and the clavicle meet at the top of the shoulder.
+
+amputation An injury in which part of the body is completely severed.
+
+articular cartilage A pearly white layer of specialized cartilage covering the articular surfaces (contact surfaces on the ends) of bones in synovial joints.
+
+calcaneus The heel bone.
+
+closed fracture Any break in a bone in which the overlying skin is not broken.
+
+compartment syndrome Swelling in a confined space that produces dangerous pressure; may cut off blood flow or damage sensitive tissue.
+
+crepitus A grating or grinding sensation or sound caused by fractured bone ends or joints rubbing together.
+
+dislocation Disruption of a joint in which ligaments are damaged and the bone ends are no longer in contact.
+
+displaced fracture A fracture in which bone fragments are separated from one another, producing deformity in the limb.
+
+ecchymosis Bruising or discoloration associated with bleeding within or under the skin.
+
+false motion Movement that occurs in a bone at a point where there is no joint, indicating a fracture; also called free movement.
+
+fascia The fiberlike connective tissue that covers arteries, veins, tendons, and ligaments.
+
+fibula The outer and smaller bone of the two bones of the lower leg.
+
+fracture A break in the continuity of a bone.
+
+glenoid fossa The part of the scapula that joins with the humeral head to form the glenohumeral joint.
+
+hematuria Blood in the urine.
+
+joint The place where two bones come into contact.
+
+ligaments Bands of fibrous tissue that connect bones to bones. Ligaments support and strengthen a joint.
+
+nondisplaced fracture A simple crack in the bone that has not caused the bone to move from its normal anatomic position; also called a hairline fracture.
+
+open fracture Any break in a bone in which the overlying skin has been broken.
+
+pelvic binder A device to splint the bony pelvis to reduce hemorrhage from bone ends, venous disruption, and pain.
+
+point tenderness Tenderness that is sharply localized at the site of the injury, found by gently palpating along the bone with the tip of one finger.
+
+position of function A hand position in which the wrist is slightly dorsiflexed and all finger joints are moderately flexed.
+
+reduce To return a dislocated joint or fractured bone to its normal position; to set.
+
+retroperitoneal space The space between the abdominal cavity and the posterior abdominal wall, containing the kidneys, certain large vessels, and parts of the gastrointestinal tract.
+
+sciatic nerve The major nerve to the lower extremities; controls much of muscle function in the leg and sensation in most of the leg and foot.
+
+sling A bandage or material that helps to support the weight of an injured upper extremity.
+
+splint A flexible or rigid device used to protect and maintain the position of an injured extremity.
+
+sprain A joint injury involving damage to supporting ligaments, and sometimes partial or temporary dislocation of bone ends.
+
+strain Stretching or tearing of a muscle; also called a muscle pull.
+
+swathe A bandage that passes around the chest to secure an injured arm to the chest.
+
+tibia The shinbone; the larger of the two bones of the lower leg.
+
+tourniquet The bleeding control method used when a wound continues to bleed despite the use of direct pressure; useful if a patient is bleeding severely from a partial or complete amputation.
+
+traction Longitudinal force applied to a structure.
+
+zone of injury The area of potentially damaged soft tissue, adjacent nerves, and blood vessels surrounding an injury to a bone or a joint.
+
+References
+
+1.
+Emergency Medical Technician Psychomotor Examination. National Registry of Emergency Medical Technicians, Inc. website. https://www.nremt.org/nremt/about/psychomotor_exam_emt.asp. Accessed June 18, 2014.
+
+2.
+National Emergency Medical Services Education Standards. US Department of Transportation. National Highway Traffic Safety Administration. DOT HS 811 077A. January 2009. www.ems.gov/pdf/811077a.pdf. Accessed June 14, 2014.
+
+3.
+National Emergency Medical Services Education Standards. Emergency Medical Technician Instructional Guidelines. US Department of Transportation. National Highway Traffic Safety Administration. DOT HS 811 077C. January 2009. www.ems.gov/pdf/811077a.pdf. Accessed June 14, 2014.
+
+4.
+National Model EMS Clinical Guidelines. National Association of State EMS Officials website. https://www.nasemso.org/Projects/ModelEMSClinicalGuidelines/index.asp. Published 2016. Accessed October 23, 2014.
+
+5.
+National Registry of Emergency Medical Technicians. 2015 Paramedic Psychomotor Competency Portfolio (PPCP). Columbus, OH: National Registry of Emergency Medical Technicians, Inc.; 2015.
+
+6.
+Soles GL, Tornetta P 3rd. Multiple trauma in the elderly: new management perspective. J Orthop Trauma 2011;25(Suppl 2):S61–S65.

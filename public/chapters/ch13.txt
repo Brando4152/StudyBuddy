@@ -1,0 +1,516 @@
+Shock
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Shock and Resuscitation
+
+Applies a fundamental knowledge of the causes, pathophysiology, and management of shock, respiratory failure or arrest, cardiac failure or arrest, and postresuscitation management.
+
+Pathophysiology
+
+Applies fundamental knowledge of the pathophysiology of respiration and perfusion to patient assessment and management.
+
+KNOWLEDGE OBJECTIVES
+
+Describe the pathophysiology of shock (hypoperfusion). (pp 531–534)
+Identify the causes of shock. (p 534)
+Differentiate among the various types of shock. (pp 534–539)
+Describe the signs and symptoms of shock including compensated and decompensated. p 540)
+Discuss key components of patient assessment for shock. (pp 540–542)
+Describe the steps to follow in the emergency care of the patient with various types of shock. (pp 543–548)
+
+SKILLS OBJECTIVES
+
+Demonstrate how to control shock. (pp 543–548)
+Demonstrate how to complete an EMS patient care report for a patient with shock. (p 551)
+
+Introduction
+
+In this chapter, shock is defined as inadequate cellular perfusion. Cells require oxygen, water, and glucose to carry out cellular processes to produce energy in the form of adenosine triphosphate. When the cells do not receive these requirements via the bloodstream, the cells cannot create energy and are categorized as hypoperfused. If cells are hypoperfused, tissues and organs are also hypoperfused. In the early stages of shock, the body will attempt to compensate by maintaining homeostasis (a balance of all systems of the body); however, as shock progresses from tissues and organs to organ systems and the whole body, blood circulation slows and eventually ceases. This state of inadequate oxygen and nutrient delivery to the cells of the body causes organs and then organ systems to fail. If not treated promptly, shock can be fatal.
+
+Shock can occur because of several medical or traumatic events, such as a heart attack, severe allergic reaction, or bleeding. As an EMT, you will respond to these types of emergencies to provide care and transportation for these patients. Therefore, you must be constantly alert to the signs and symptoms of shock and be able to provide the necessary treatment.
+
+This chapter begins with a close-up look at perfusion. It then examines the physiologic causes of shock, describes each of its major forms, and discusses the emergency treatment of shock. See Chapter 14, BLS Resuscitation, for resuscitation techniques.
+
+Pathophysiology
+Perfusion
+
+Perfusion is the circulation of blood to the tissues in adequate amounts to meet the cells’ needs. It includes delivery of oxygen and removal of toxic waste products. The circulatory system is a complex arrangement of connected tubes, including the arteries, arterioles, capillaries, venules, and veins, in which blood circulates throughout to the body. There are two circuits in the body: the systemic circulation between the heart and the body and the pulmonary circulation between the heart and the lungs. The systemic circulation carries oxygen-rich blood from the left ventricle through the body and back to the right atrium. In the systemic circulation, as blood passes through the tissues and organs, it delivers oxygen and nutrients. Adequate perfusion is also important for the removal of waste products such as carbon dioxide, a by-product of energy production. The circulatory system carries these waste products for excretion or exhalation.
+
+YOU are the Provider
+
+At 2022 hours, your alert tones sound: “Medic 4, respond to the Westlake Urgent Care at 1111 University Avenue for a 39-year-old woman in shock.” You and your partner proceed to the clinic, which is approximately 9 minutes from your station. It is cloudy outside, the temperature is 66°F (18.9°C), and the traffic is light.
+
+What additional information should you attempt to gather about the patient while en route to the clinic?
+What is shock and how does it relate to perfusion?
+
+Organs, tissues, and cells must have adequate oxygenation to survive. Each time you take a breath, the alveoli, which are microscopic, thin-walled air sacs, receive a supply of oxygen-rich air. Oxygen diffuses through the walls of the alveoli into the bloodstream and attaches to hemoglobin, a protein that makes up red blood cells. The red blood cells then circulate the oxygen to the tissues where it can be offloaded.
+
+Oxygen and carbon dioxide pass rapidly across the thin walls of the alveoli by the process of diffusion. Diffusion is a passive process in which molecules move from an area of higher concentration to an area of lower concentration. When the air reaches your alveoli, there is more oxygen in the air than in the bloodstream. Therefore, the oxygen molecules slip between the thin layers of the alveoli into the blood. Carbon dioxide does the same thing in the other direction. When blood is returned to the lungs from the tissues, there is more carbon dioxide in the blood than in the alveoli; thus, it diffuses into the alveoli, where it is exhaled.
+
+Whereas most oxygen is carried to the tissues while attached to hemoglobin, carbon dioxide can be transported in the blood back to the lungs in three ways: dissolved in the plasma, combined with water in the form of bicarbonate, or attached to hemoglobin. Carbon dioxide waste products released from cells can combine with water in the bloodstream to form bicarbonate. Bicarbonate concentrations become higher as more carbon dioxide is produced and blood moves back toward the lungs. Once it reaches the lungs, the bicarbonate breaks down again into carbon dioxide and water and the carbon dioxide is exhaled. In cases of poor perfusion (shock), the transportation of carbon dioxide out of the tissues becomes impaired, resulting in a dangerous buildup of waste products, which may damage cells and tissues.
+
+To protect vital organs from hypoperfusion, the body attempts to compensate by directing blood flow away from organs that are more tolerant of shock (such as the skin and intestines) to organs that cannot tolerate shock (such as the heart, brain, and lungs). If these tissues do not have adequate perfusion restored, they can die, resulting in permanent damage to the tissues and organ.
+
+As described in Chapter 6, The Human Body, the cardiovascular system consists of three parts: a pump (the heart), a set of pipes (the blood vessels or arteries that act as the container), and the contents of the container (the blood) (FIGURE 13-1). These three parts can be referred to as the perfusion triangle (FIGURE 13-2). When a patient is in shock, one or more of the three parts is not working properly.
+
+FIGURE 13-1 The cardiovascular system consists of three parts: the pump (heart), the container (vessels), and the contents (blood). The blood carries oxygen and nutrients through the vessels to the capillary beds, where they diffuse into the tissue; in exchange, waste products diffuse into the bloodstream.
+
+© Jones & Bartlett Learning.
+
+Description
+
+FIGURE 13-2 The heart, the blood vessels, and the blood represent the three parts of perfusion (the perfusion triangle).
+
+© Jones & Bartlett Learning.
+
+Description
+
+Blood is the vehicle for carrying oxygen and nutrients through the vessels to the capillary beds and tissue, where they are exchanged for waste products. For this process to happen, the vessels 
+(container) must be intact. Blood is composed of red blood cells, white blood cells, platelets, and a liquid called plasma. As discussed in Chapter 6, The Human Body, red blood cells are responsible for transporting oxygen to the cells and transporting carbon dioxide away from the cells to the lungs, where it is exhaled and removed from the body. Each component of blood has an important role in overall health: white blood cells help the body fight infection, platelets assist in forming blood clots, and plasma contains electrolytes and fluid, which are important for cells to function.
+
+These components are all vital to maintain homeostasis. If, at any time, tissue is hypoperfused, the body will attempt to compensate by regulating the blood pressure, or the amount of blood delivered to any given part of the body, thereby preventing shock.
+
+Words of Wisdom
+
+Capillary hydrostatic pressure (pressure within the capillary bed) tends to force fluids through capillary walls, whereas interstitial fluid hydrostatic pressure (pressure around the capillary bed and between the cells) pushes fluid back into the cells.
+
+Remember, blood pressure is the pressure of blood within the vessels at any moment in time. The systolic pressure is the peak arterial pressure, or pressure generated when the heart contracts; the diastolic pressure is the pressure maintained within the arteries while the heart is at rest, or between beats. Pulse pressure is the difference between the systolic and diastolic pressures (Systolic – Diastolic = Pulse pressure). It signifies the amount of force the heart generates with each contraction.
+
+Blood flow through the capillary beds is regulated by the capillary sphincters, circular muscular walls that constrict and dilate. These sphincters are under the control of the autonomic nervous system, which regulates involuntary functions such as sweating and digestion. Capillary sphincters also respond to other stimuli such as heat, cold, the need for oxygen, and the need for waste removal. This regulation is important because not all organs require the same amount of blood. Whereas your brain requires a constant amount of blood, your digestive tract requires more blood while digesting food and less when you are not eating.
+
+Thus, regulation of blood flow is determined by cellular need and is accomplished by vessel constriction or dilation and capillary sphincter constriction or dilation. This team effort of the heart, blood, and vessels helps ensure blood gets to the tissues when it is needed.
+
+Perfusion requires more than just having a working cardiovascular system, however. It also requires adequate oxygen exchange in the lungs, adequate nutrients in the form of glucose, and adequate waste removal, primarily through the lungs. Carbon dioxide is one of the primary waste products of cellular work (metabolism) in the body and is removed from the body by the lungs. This is the reason adequate ventilation and oxygenation is one of the EMT’s primary concerns. The body has neural and endocrine or hormonal mechanisms in place to help support the respiratory and cardiovascular systems when the need for perfusion of vital organs is increased. These mechanisms include the autonomic nervous system and hormones, which are triggered when the body senses that the pressure in the system is falling. The sympathetic side of the autonomic nervous system, which is responsible for the fight-or-flight response, assumes more control of the body’s functions during a state of shock. This response by the autonomic nervous system causes 
+the release of the hormones epinephrine and norepinephrine. These hormones cause changes in certain body functions, including an increase in the heart rate and the strength of cardiac contractions. The fight-or-flight response also causes vasoconstriction in nonessential areas, primarily in the skin and gastrointestinal tract. Reducing blood flow to the skin is called peripheral vasoconstriction and helps to shunt blood to the vital organs. Together, these actions help maintain pressure in the system and, as a result, sustain perfusion to the vital organs.
+
+Eventually, a shifting of body fluids to help maintain pressure within the system also occurs by reabsorption of fluid into the bloodstream when it passes through the kidneys. However, the response of the autonomic nervous system and hormones comes within seconds. It is this response that causes the signs and symptoms of shock in a patient.
+
+Causes of Shock
+
+In all cases of shock, the damage occurs because of insufficient perfusion of organs and tissues. As soon as perfusion becomes impaired, cells and tissues start to die. If the conditions causing shock are not promptly stopped and reversed, death will follow.
+
+Words of Wisdom
+
+Shock is a complex physiologic process that gives subtle signs of its presence before it becomes severe. These early signs relate closely to the events that lead to more severe shock, so it is important for you to know the underlying processes thoroughly. If you understand what causes shock, you will be able to recognize it in many patients before it progresses.
+
+Understanding the basic physiologic causes of shock will better prepare you to treat it (FIGURE 13-3). Shock results from three basic causes (TABLE 13-1).
+
+FIGURE 13-3 There are three basic causes of shock and impaired tissue perfusion. A. Pump failure occurs when the heart is damaged by disease or injury, or when an obstruction prevents it from functioning. B. Low fluid volume, often a result of bleeding. C. The blood vessels can dilate excessively so that the blood within them is inadequate to fill the system.
+
+A, B, C: © Jones & Bartlett Learning.
+
+Description
+
+TABLE 13-1 Causes of Shock
+
+Cause
+
+	
+
+Type of Shock
+
+
+Pump failure
+
+	
+
+Cardiogenic shock
+
+Obstructive shock
+
+Tension pneumothorax
+Cardiac tamponade
+Pulmonary embolism
+
+
+Poor vessel function
+
+	
+
+Distributive shock
+
+Septic shock
+Neurogenic shock
+Anaphylactic shock
+Psychogenic shock
+
+
+Low fluid volume
+
+	
+
+Hypovolemic shock
+
+Hemorrhagic shock
+Nonhemorrhagic shock
+
+
+© Jones & Bartlett Learning.
+
+Types of Shock
+Cardiogenic Shock
+
+Cardiogenic shock is caused by inadequate function of the heart, or pump failure. Circulation of blood throughout the vascular system requires the constant pumping action of the heart muscle. Many diseases or injuries can cause destruction or inflammation of heart muscle. Within certain limits, the heart can adapt. If too much muscular damage occurs, however, as sometimes happens after a heart attack, the heart no longer functions well. A major effect is the backup of blood into the pulmonary vessels. The resulting buildup forces fluid out of the capillary beds that surround the alveoli, leading to pulmonary edema. Edema is the presence of abnormally large amounts of fluid between cells in body tissues, causing swelling of the affected area (FIGURE 13-4). Red blood cells cannot easily leave the capillaries; however, as blood backs up, the fluid in the vessels is forced out and accumulates in the alveoli. Oxygen cannot diffuse across the fluid-filled alveoli, resulting in tachypnea (rapid respirations) and crackles, or rales, (a rattling sound that may be heard during breathing, typically on inhalation).
+
+FIGURE 13-4 Pulmonary edema develops as a result of fluid buildup within the pulmonary tissue. This edema causes swelling and leads to impaired oxygenation.
+
+© Jones & Bartlett Learning.
+
+Description
+
+The muscular contraction of the heart moves blood through the vessels at distinct pressures. For blood to circulate efficiently throughout the entire system, the amount of pressure must be right and there must be an adequate number of heartbeats.
+
+Cardiogenic shock develops when the heart cannot maintain sufficient output (cardiac output) to meet the demands of the body. Cardiac output is the volume of blood that the heart can pump per minute and depends on several factors. First, the heart must have adequate strength, which is largely determined by the ability of the heart muscle to contract. This ability to contract is referred to as myocardial contractility. Second, the heart must receive adequate blood to pump. As the volume of blood coming to the heart increases, the pressure in the heart builds up. This pressure is known as preload. As preload increases, the volume of blood within the ventricles increases, which causes the heart muscle to stretch. When the muscle is stretched, myocardial contractility increases, leading to greater force of contraction and increased cardiac output. Last, the resistance to flow in the peripheral circulation must be appropriate. The force, or resistance against which the heart pumps, is known as afterload. In general, as afterload increases, cardiac output decreases. Increased afterload may also cause the heart to overwork while trying to maintain adequate cardiac output. Chronically high afterload is often the reason heart failure develops in patients with hypertension. Cardiogenic shock may result from low cardiac output due to high afterload, low preload, poor contractility, or any combination of the three.
+
+YOU are the Provider
+
+You arrive at the clinic and are escorted to the patient by a clinic technician. You find the patient lying supine on an examination table. She is conscious, but restless, and her skin is notably pale and diaphoretic. She has a blanket covering her, and she is receiving oxygen via a nasal cannula at 4 L/min. Several attempts at establishing intravenous (IV) access were unsuccessful. Your assessment of the patient reveals the following:
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Restless, pale, and diaphoretic
+
+
+Level of consciousness
+
+	
+
+Conscious and restless
+
+
+Airway
+
+	
+
+Open and patent
+
+
+Breathing
+
+	
+
+Increased rate
+
+
+Circulation
+
+	
+
+Radial pulses weak and rapid; skin cool, pale, and diaphoretic
+
+The clinic physician tells you that the patient presented approximately 15 minutes ago, reporting abdominal pain and rectal bleeding, which apparently started about 24 hours ago. She has a history of irritable bowel syndrome, she takes lubiprostone (Amitiza) and dicyclomine hydrochloride (Bentyl), and she is allergic to codeine.
+
+Based on your assessment, what changes, if any, in the patient’s current treatment are required?
+How do the patient’s signs and symptoms correlate with the body’s response to inadequate perfusion?
+Obstructive Shock
+
+Obstructive shock is caused by an obstruction that prevents an adequate volume of blood from being distributed to the body. Three of the most common examples of obstructive shock are cardiac tamponade, tension pneumothorax, and pulmonary embolism.
+
+A collection of fluid between the pericardial sac and the myocardium is called a pericardial effusion. If the effusion becomes large enough, it can prevent the ventricles from filling with blood—a condition called cardiac tamponade or pericardial tamponade. This life-threatening condition may also be caused by blunt or penetrating trauma that causes hemorrhage around the heart. Large pericardial effusions leading to cardiac tamponade can also be seen in patients with cancer and autoimmune diseases. Cardiac tamponade occurs when blood leaks into the space between the tough fibrous membrane known as the pericardium and the outer walls of the heart, an area called the pericardial sac. As more blood or fluid accumulates in this confined space, the outer walls of the heart become compressed. Because the pericardium has a limited ability to stretch, the accumulated blood or fluid in the pericardial space eventually exerts back pressure on the outer walls of the heart, compressing the walls of the heart and preventing the heart from completely refilling with blood. Continued pressure within the pericardial sac obstructs the flow of blood into the heart, resulting in decreased outflow from the heart (FIGURE 13-5). Signs and symptoms of cardiac tamponade are referred to as the Beck triad: the presence of jugular vein distention, muffled heart sounds, and a narrowing pulse pressure, where the systolic and diastolic blood pressures start to merge (systolic pressure decreases and the diastolic pressure increases).
+
+FIGURE 13-5 Impaired ventricular filling from a pericardial effusion causes cardiac tamponade.
+
+© Jones & Bartlett Learning.
+
+Description
+
+Tension pneumothorax is another obstructive condition (FIGURE 13-6). A tension pneumothorax is caused by damage to the lung tissue. This damage allows air normally held within the lung to escape into the chest cavity. The lung eventually collapses, causing a pneumothorax. If a pneumothorax is allowed to progress, air will accumulate within the chest cavity and begin applying pressure to the heart and greater vessels. When the trapped air begins to shift the chest organs toward the uninjured side, a pneumothorax becomes known as a tension pneumothorax, which is a serious, life-threatening condition. As pressure from one side of the chest begins to push the mediastinum toward the other side, the vena cava loses its ability to stay fully expanded. This compression of the vena cava leads to reduced blood return to the right side of the heart and blood pressure drops. As the patient has more difficulty breathing, the heart also has more difficulty pumping. You may notice difficulty when attempting to ventilate the patient with a bag-mask device. The affected side will have absent lung sounds, and the patient may become cyanotic. Tracheal deviation is a late sign of tension pneumothorax.
+
+FIGURE 13-6 A tension pneumothorax is an accumulation of air in the pleural space, which eventually compresses the heart and great vessels.
+
+© Jones & Bartlett Learning.
+
+Description
+
+A pulmonary embolism can also lead to obstructive shock. A pulmonary embolism is a blood clot that occurs in the pulmonary arteries and blocks the flow of blood through the lungs. When a massive pulmonary embolism occurs, it can prevent blood from being pumped from the right side of the heart to the left, resulting in complete backup of blood in the right ventricle and catastrophic obstructive shock.
+
+Words of Wisdom
+
+Understanding the main differences among the types of shock is as simple as considering the terms themselves.
+
+Cardiogenic shock. Consider the parts of the word cardiogenic. Cardio suggests the heart, and genic means produced by.
+Obstructive shock. Think of obstructive shock as an obstruction blocking blood flow to an area of the body.
+Distributive shock. Think of distributive shock as a problem distributed throughout the body.
+Hypovolemic shock. Consider the parts of the word hypovolemic. Hypo means less than normal, and volemic suggests volume—specifically, the volume of fluid in the circulatory system.
+Distributive Shock
+
+Distributive shock results when there is widespread dilation of the small arterioles, small venules, or both. As a result, the circulating blood volume pools in the expanded vascular beds and tissue perfusion decreases. The four most common types of distributive shock are septic shock, neurogenic shock, anaphylactic shock, and psychogenic shock.
+
+Septic Shock
+
+Septic shock occurs as a result of severe infections, usually bacterial, in which toxins (poisons) are generated by the bacteria. In this condition, the toxins damage the vessel walls, causing increased cellular permeability. The vessel walls leak and are unable to constrict well. Widespread dilation of vessels, in combination with plasma loss through the injured vessel walls, results in shock.
+
+Septic shock is a complex problem. First, there is an insufficient volume of fluid in the container, because much of the plasma has leaked out of the vessels (hypovolemia). Second, the fluid that has leaked out often collects in the alveoli, interfering with respiration. Third, the vasodilation leads to a larger-than-normal vascular volume. This increase in space combined with smaller-than-normal volume of intravascular fluid leads to shock.
+
+Neurogenic Shock
+
+Damage to the spinal cord, particularly at the upper cervical levels, may cause loss of control to the musculature and vessels below the injury site. Neurogenic shock is usually the result of high spinal cord injury. Although not as common, there are medical causes as well. These include brain conditions, tumors, pressure on the spinal cord, and spina bifida. In neurogenic shock, the muscles in the walls of the blood vessels are cut off from the sympathetic nervous system and nerve impulses that cause them to contract. Therefore, all vessels below the level of the spinal injury dilate widely, increasing the size and capacity of the vascular system (FIGURE 13-7) and causing blood to pool. The available 6 L of blood in the body can no longer fill the enlarged vascular system. Even if there is no blood or fluid loss, perfusion of organs and tissues becomes inadequate, and shock occurs. In this condition, a change in the size of the vascular system has caused shock. Characteristic signs of this type of shock are the absence of sweating below the level of injury, normal and low heart rate in the presence of hypotension, and normal, warm skin. This is the only type of shock that presents without the characteristic pale, cool skin, because the peripheral vasoconstriction cannot be triggered through the autonomic nervous system.
+
+FIGURE 13-7 Damage to the spinal cord can cause significant injury to the part of the nervous system that controls the size and muscle tone of blood vessels. If the muscles in the blood vessels are cut off from their impulses to contract, the vessels dilate widely, increasing the size and capacity of the vascular system. The blood in the body can no longer fill the enlarged vessels, and shock ensues.
+
+© Jones & Bartlett Learning.
+
+Description
+
+With neurogenic shock, many other functions that are under the control of the same part of the nervous system are also lost. The most important of them, in an acute injury setting, is the ability to control body temperature. Body temperature in a patient in neurogenic shock can rapidly fall to match that of the environment. In many situations, significant hypothermia occurs, severely complicating the situation. Hypothermia is a condition in which the internal body temperature falls below 95°F (35°C), usually after prolonged exposure to cool or freezing temperatures. Maintenance of body temperature is always an important element of treatment for a patient in shock.
+
+Anaphylactic Shock
+
+Anaphylaxis, or anaphylactic shock, occurs when a person reacts quickly to a substance to which he or she has been sensitized. Sensitization means becoming sensitive to a substance that did not initially cause a reaction. Do not be misled by a patient who reports no history of allergic reaction to a substance on first or second exposure. Each subsequent exposure after sensitization tends to produce a more severe reaction.
+
+Instances that cause severe allergic reactions commonly fall into the following four categories of exposure:
+
+Injections (tetanus antitoxin, penicillin)
+Stings (wasps, bees, hornets, ants)
+Ingestion (fish, shellfish, nuts, eggs, medication)
+Inhalation (dust, pollen, mold)
+
+Anaphylactic reactions can develop within minutes after contact with the substance to which the patient is allergic. The signs of such allergic reactions are distinct and not seen with other forms of shock. TABLE 13-2 lists the signs of anaphylactic shock in the order in which they typically occur. Note that cyanosis (blue discoloration of the skin) is a late sign of anaphylactic shock. Although paleness, or a decrease in blood flow, can be difficult to detect in dark-skinned people, it may be observed by examining mucous membranes inside the inner lower eyelid and capillary refill. On general observation, the patient may appear ashen or gray.
+
+TABLE 13-2 Signs and Symptoms of Anaphylactic Shock
+
+System
+
+	
+
+Signs and Symptoms
+
+
+Skin
+
+	
+Flushed, itchy, or burning, especially over the face and upper part of the chest
+Urticaria (hives), which may spread over large areas of the body
+Edema, especially of the face, tongue, and lips
+Pallor
+Cyanosis (a blue cast to the skin resulting from poor oxygenation of circulating blood) about the lips , which in dark-skinned people may be observed by examining mucous membranes inside the inner lower eyelid and capillary refill
+
+
+Circulatory system
+
+	
+Dilated peripheral blood vessels
+Increased vessel permeability
+Drop in blood pressure
+Weak, barely palpable pulse
+
+
+Respiratory system
+
+	
+Sneezing or itching in the nasal passages
+Stridor
+Upper airway obstruction
+Tightness in the chest, with a persistent dry cough
+Wheezing and dyspnea (difficulty breathing)
+Secretions of fluid and mucus into the bronchial passages, alveoli, and lung tissue, causing coughing
+Constriction of the bronchi; difficulty drawing air into the lungs
+Forced expiration, requiring exertion and accompanied by wheezing
+Cessation of breathing
+
+
+Other
+
+	
+Abdominal cramping
+Nausea
+Vomiting
+Altered mental status
+Dizziness
+Fainting and coma
+
+
+© Jones & Bartlett Learning.
+
+In anaphylactic shock, there is no loss of blood or vascular damage. Instead, there is widespread vascular dilation, increased permeability, and bronchoconstriction. The combination of poor oxygenation and poor perfusion in anaphylactic shock may easily prove fatal.
+
+For more information on allergic reactions and anaphylaxis, see Chapter 21, Allergy and Anaphylaxis.
+
+Psychogenic Shock
+
+A patient in psychogenic shock has had a sudden reaction of the nervous system that produces a temporary, generalized vasodilation, resulting in fainting, or syncope. The fainting episode is temporary, and the patient rouses soon after. Syncope occurs when blood pools in the dilated vessels, reducing the blood supply to the brain; as a result, the brain temporarily ceases to function normally, and the patient faints.
+
+Words of Wisdom
+
+Skin findings such as hives without evidence of any other signs and symptoms of anaphylaxis indicate only an allergy, not anaphylaxis. Monitor these patients carefully for development of other findings that suggest anaphylaxis.
+
+There are many causes of syncope, and it is important to realize that some are serious. Syncope that is potentially life threatening may be caused by events such as an irregular heartbeat or a brain aneurysm. Non–life-threatening events that cause syncope include receiving bad news, experiencing fear, or encountering an unpleasant sight, such as blood. Those experiencing syncope should receive a full assessment.
+
+Hypovolemic Shock
+
+Hypovolemic shock is the result of an inadequate amount of fluid in the circulatory system. There are hemorrhagic and nonhemorrhagic causes of hypovolemic shock. For example, injuries involving bleeding may result in hemorrhagic shock, whereas vomiting and diarrhea may result in nonhemorrhagic hypovolemic shock.
+
+Hypovolemic shock also occurs with severe thermal burns. In this case, intravascular plasma (the colorless part of the blood) loss is caused when fluid leaks from the capillaries into the surrounding tissue. Likewise, crushing injuries may result in the loss of blood and plasma from damaged vessels into injured tissues. These injuries can be thought of as excessive swelling.
+
+Dehydration, the loss of water or fluid from body tissues, can cause shock. Fluid loss may be a result of severe vomiting and/or diarrhea. Patients who are very young or old are particularly susceptible to fluid loss and therefore at risk for the development of shock through dehydration. People who exercise in hot weather and are not acclimated to it may experience dehydration if they do not drink enough fluids. In these circumstances, the common factor is an insufficient volume of fluid within the vascular system to provide adequate circulation to the organs of the body.
+
+The Progression of Shock
+
+The signs and symptoms of shock can become apparent as a patient progresses through them (TABLE 13-3). The early stage of shock, while the body can still compensate for blood loss, is called compensated shock. The late stage, when blood pressure is falling and the mental status is declining, is called decompensated shock. When shock progresses too far, it becomes irreversible; however, there is no way to know when a patient has reached that point. It is therefore important to recognize and treat shock early, before the patient has developed irreversible shock, a condition defined by the inability to successfully achieve resuscitation regardless of the methods employed.
+
+TABLE 13-3 Progression of Shock
+
+Progression
+
+	
+
+Signs and Symptoms
+
+
+Compensated shock
+
+	
+Agitation
+Anxiety
+Restlessness
+Feeling of impending doom
+Weak, rapid (thready) pulse
+Clammy (pale, cool, moist) skin
+Pallor, with cyanosis about the lips
+Shallow, rapid breathing
+Nausea or vomiting
+Capillary refill of longer than 2 seconds in infants and children
+Marked thirst
+Narrowing pulse pressure
+
+
+Decompensated shock
+
+	
+Falling blood pressure (systolic blood pressure of 90 mm Hg or lower in an adult)
+Declining mental status, altered level of consciousness
+Labored or irregular breathing
+Ashen, mottled, or cyanotic skin
+Thready or absent peripheral pulses
+Dull eyes, dilated pupils
+Poor urinary output
+
+
+© Jones & Bartlett Learning.
+
+Words of Wisdom
+
+Although skin paleness can suggest a decrease in blood flow, it can be difficult to detect in dark-skinned people. For these patients, you may learn more by examining capillary refill and the mucous membranes inside the inner lower eyelid than by assessing skin color.
+
+Remember that blood pressure may be the last measurable factor to change in shock. As we have seen, the body has several automatic mechanisms to compensate for initial blood loss and to help maintain blood pressure. Thus, by the time you detect a decrease in blood pressure, shock is well developed. This is particularly true in infants and children, who can maintain their blood pressure until they have sustained blood loss equivalent to more than one-half their blood volume. By the time blood pressure drops in infants and children who are in shock, they are close to death.
+
+You should expect shock in many emergency medical situations. For example, you would expect shock to accompany massive external or internal bleeding. You should also expect shock if a patient has any one of the following conditions:
+
+Multiple severe fractures
+Abdominal or chest injury
+Spinal injury
+Severe infection
+Major heart attack
+Anaphylaxis
+
+Words of Wisdom
+
+Frequently taking and recording vital signs—and observing perfusion indicators such as skin condition and mental status—will give you a window into the progression of shock. Monitoring vital signs every 5 minutes may reveal a pattern that will alert you to the presence of evolving shock. If suspected, expedite transport and begin treatments for shock immediately.
+
+Patient Assessment for Shock
+Scene Size-Up
+
+As you approach the scene, be alert to potential hazards to your safety. If this is a trauma scene or bleeding is suspected, put on gloves and eye protection, at a minimum.
+
+Street Smarts
+
+Put several pairs of gloves in your pocket for easy access in case your gloves tear or there are multiple patients with bleeding.
+
+In incidents involving violence, such as assaults or gunshot wounds, make sure that police are on scene. At times, you may need to stage several blocks away until law enforcement personnel have secured the area.
+
+When you first see the patient, observe the scene and patient for clues to determine the nature of the illness or the mechanism of injury. This could help you anticipate the potential for development of shock.
+
+Primary Assessment
+
+The primary assessment for a patient with suspected shock should include a rapid exam to look for evidence of severe or exsanguinating hemorrhage, determine level of consciousness, identify and manage life-threatening concerns as they are found, and determine priority of the patient and transport. A patient with massive hemorrhage may require a tourniquet or wound packing before the airway is opened. If the patient has obvious life-threatening external bleeding, it should be addressed first (even before airway and breathing) by controlling it quickly, then the ABCs can be assessed and treated.
+
+When treating a patient in shock, provide high-flow oxygen to assist in perfusion of damaged tissues. If the patient has bled out, saturating the red blood cells they have left will help prevent hypoxia. If the patient has signs of hypoperfusion, treat aggressively and provide rapid transport to the hospital. Request advanced life support (ALS) as necessary to assist with more aggressive shock management. Do not delay transport of the seriously injured trauma patient to complete non-lifesaving treatments in the field, such as splinting extremity fractures; instead, complete these types of treatments en route to the hospital.
+
+YOU are the Provider
+
+You continue with the treatment initiated by the clinic; however, you remove the nasal cannula and apply high-flow oxygen via a nonrebreathing mask. Your partner takes the patient’s vital signs and reports them to you and the clinic physician.
+
+Recording Time: 4 Minutes
+
+
+Respirations
+
+	
+
+24 breaths/min; shallow
+
+
+Pulse
+
+	
+
+120 beats/min; weak
+
+
+Skin
+
+	
+
+Pale, cool, and diaphoretic
+
+
+Blood pressure
+
+	
+
+108/58 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+94% (on oxygen)
+
+You bring the stretcher into the room and prepare the patient for immediate transport. The patient remains conscious and alert, but is becoming increasingly restless and tells you that she is becoming dizzy.
+
+Is the patient in compensated or decompensated shock? How can you tell?
+
+When you first visually inspect your patient, quickly form an initial general impression. This will help you develop an early sense of urgency for care of a patient who appears sick.
+
+Once you are close to the patient, determine the need for manual spinal stabilization, and assess the patient’s level of consciousness using the AVPU scale. A patient who has an altered level of consciousness (LOC) may need emergency airway management. If the patient is awake and alert, determine a chief complaint.
+
+Next, quickly assess the airway to ensure it is patent. Be alert to abnormal airway sounds such as gurgling (suction the airway) or stridor, indicating partial airway obstruction. Consider an adjunct such as an oropharyngeal or nasopharyngeal airway for a patient with an altered LOC.
+
+Quickly assess breathing in the patient. Observe the patient for signs of accessory muscle use such as the muscles of the neck, intercostal retractions, or abnormal use of the abdominal muscles. An increased respiratory rate is often an early sign of impending shock and can be overlooked even by experienced providers. Administer high-flow oxygen, or, if needed, assist respirations with a bag-mask device.
+
+Assessing the patient’s circulatory status can reveal important clues regarding the presence of shock. Check for the presence of a distal pulse. If you cannot obtain a distal pulse, assess for a central pulse. Make a rapid determination if the pulse is fast, slow, weak, strong, or altogether absent. A rapid pulse suggests compensated shock. In shock, the skin may be cool, clammy, or ashen. If the patient has no pulse and is not breathing, immediately begin CPR. Assess for and identify any life-threatening bleeding in trauma patients; if serious bleeding is discovered, treat it immediately when you find it. You must also quickly assess skin temperature, condition, and color, and check for capillary refill time.
+
+Words of Wisdom
+
+If the shock patient’s mental status is starting to deteriorate, the brain is no longer receiving adequate blood flow and the patient is progressing from compensated to decompensated shock.
+
+Once you have assessed perfusion, determine whether the patient should be treated as high priority, whether ALS is needed, and the transport destination.
+
+History Taking
+
+After the life threats have been managed during the primary assessment, determine the chief complaint. Obtain a medical history and be alert for injury-specific signs and symptoms as well as any pertinent negatives such as loss of sensation. Quickly obtain a SAMPLE history from the patient. Anticoagulants can increase bleeding and worsen shock. Blood pressure medicines such as beta blockers can prevent the heart rate from rising to compensate for shock.
+
+Secondary Assessment
+
+The secondary assessment is a more detailed, comprehensive examination of the patient that is used to uncover injuries that may have been missed during the primary assessment. The secondary assessment begins by repeating the primary assessment followed by a focused assessment. In some instances, such as a critically injured patient or short transport time, you may not have time to conduct a secondary assessment.
+
+If your patient is a trauma patient with a significant mechanism of injury or multiple injuries, if the patient gives you a poor initial general impression, or if you found problems in the primary assessment, perform a secondary assessment of the entire body. If your patient has a medical problem but is not responsive or if problems were noted in the primary assessment, perform a secondary assessment of the entire body. These assessments should be performed quickly but thoroughly to ensure that you do not miss any significant or life-threatening problems or delay needed care.
+
+If your patient has a simple mechanism of injury, such as a twisted ankle, focus your examination on the specific area affected. Whether your examination is of the entire body or of a specific area, if a life-threatening problem is found, treat it immediately.
+
+When time permits and the patient’s condition is stable, perform a thorough examination of the patient, which includes a complete neurologic assessment.
+
+Obtain a complete set of baseline vital signs. If the patient’s condition is unstable or could become unstable, reassess vital signs every 5 minutes. If the patient is in stable condition, reassess vital signs every 10 to 15 minutes. Baseline vital signs will help you trend changes in your patient.
+
+In addition to hands-on assessment, use monitoring devices to quantify the patient’s oxygenation and circulatory status. Use a noninvasive technique to monitor blood pressure and a pulse oximeter to evaluate the effectiveness of oxygenation. It is recommended that you assess the patient’s blood pressure with a sphygmomanometer (blood pressure cuff) and stethoscope (manually), before using a noninvasive blood pressure monitor, to establish a baseline blood pressure and to determine the accuracy of the noninvasive blood pressure monitor.
+
+Reassessment
+
+Reassess the patient’s vital signs, interventions, chief complaint, and mental status. You must determine what interventions are needed for your patient based on the assessment findings. Focus on supporting the cardiovascular system. Treat for shock early and aggressively by providing oxygen and keeping the patient warm.

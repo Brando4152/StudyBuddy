@@ -1,0 +1,1541 @@
+Geriatric Emergencies
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Special Patient Populations
+
+Applies a fundamental knowledge of growth, development, and aging and assessment findings to provide basic emergency care and transportation for a patient with special needs.
+
+Geriatrics
+
+Impact of age-related changes on assessment and care (pp 1368–1373)
+Changes associated with aging, psychosocial aspects of aging, and age-related assessment and treatment modifications for the major or common geriatric diseases and/or emergencies
+Cardiovascular diseases (pp 1354–1357, 1368–1373)
+Respiratory diseases (pp 1353–1354, 1368–1373)
+Neurologic diseases (pp 1357–1360, 1368–1373)
+Endocrine diseases (pp 1363, 1368–1373)
+Alzheimer disease (pp 1358–1359, 1368–1373)
+Dementia (pp 1358–1359, 1368–1373)
+
+Patients With Special Challenges
+
+Recognizing and reporting abuse and neglect (pp 1381–1383 and Chapter 35, Pediatric Emergencies)
+Health care implications of
+Abuse (pp 1381–1383 and Chapter 35, Pediatric Emergencies)
+Neglect (pp 1381–1383 and Chapter 35, Pediatric Emergencies)
+Homelessness (Chapter 37, Patients With Special Challenges)
+Poverty (Chapter 37, Patients With Special Challenges)
+Bariatrics (Chapter 37, Patients With Special Challenges)
+Technology dependent (Chapter 37, Patients With Special Challenges)
+Hospice/terminally ill (Chapter 37, Patients With Special Challenges)
+Tracheostomy care/dysfunction (Chapter 37, Patients With Special Challenges)
+Homecare (Chapter 37, Patients With Special Challenges)
+Sensory deficit/loss (Chapter 37, Patients With Special Challenges)
+Developmental disability (Chapter 37, Patients With Special Challenges)
+
+Trauma
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely injured patient.
+
+Special Considerations in Trauma
+
+Recognition and management of trauma in the:
+Pregnant patient (Chapter 34, Obstetrics and Neonatal Care)
+Pediatric patient (Chapter 35, Pediatric Emergencies)
+Geriatric patient (pp 1375–1378)
+Pathophysiology, assessment, and management of trauma in the:
+Pregnant patient (Chapter 34, Obstetrics and Neonatal Care)
+Pediatric patient (Chapter 35, Pediatric Emergencies)
+Geriatric patient (pp 1375–1390)
+Cognitively impaired patient (Chapter 37, Patients With Special Challenges)
+
+KNOWLEDGE OBJECTIVES
+
+Define the term geriatrics. (p 1350)
+Recognize some of the special aspects of the lives of older people. (p 1350)
+Know generational considerations when communicating with a geriatric patient. (pp 1350–1351)
+Describe the common complaints and the leading causes of death in older people. (p 1352)
+Discuss the physiologic changes associated with the aging process and the age-related assessment and treatment modifications that result. (pp 1352–1365)
+Define polypharmacy and the toxicity issues that can result. (pp 1365–1367)
+Discuss the effect of aging on behavioral emergencies. (pp 1367–1368)
+Explain the GEMS diamond and its role in the assessment and care of the geriatric patient. (p 1368)
+Explain special considerations when performing the patient assessment process on a geriatric patient with a medical condition. (pp 1368–1373)
+Discuss the effects of aging on environmental emergencies. (p 1375)
+Explain special considerations when performing the patient assessment process on a geriatric patient with a traumatic injury. (pp 1375–1378)
+Explain special considerations when responding to calls at nursing and skilled care facilities. (pp 1379–1380)
+Define an advance directive and considerations with older patients. (pp 1380–1381)
+Discuss the prevalence of elder abuse and neglect; include why the extent of elder abuse is not well known. (pp 1381–1383)
+Recognize acts of commission or omission by a caregiver that result in harm, potential harm, or threat of harm to a geriatric patient. (p 1381)
+Explain the assessment and care of a geriatric patient who has potentially been abused or neglected. (pp 1382–1383)
+
+SKILLS OBJECTIVES
+
+There are no skills objectives for this chapter.
+
+Introduction
+
+Geriatrics is the assessment and treatment of disease in someone who is 65 years or older. In this chapter, 65 years is used as the threshold age to be consistent with the definition used by other medical groups and governmental agencies. How fast one ages, though, is a function of genetics, lifestyle, and, perhaps, attitude.
+
+Geriatric patients present a unique challenge for health care providers because the classic presentations of injuries and illness are often altered by chronic conditions, multiple medications, and the physiology of aging. To provide effective treatment for this growing population, you must understand the issues related to aging and modify some of your assessment and treatment approaches accordingly.
+
+Being a patient advocate for an older patient involves much more than management of medical and traumatic emergencies. As the older population increases, communities, companies, and hospitals are encouraging awareness of geriatric issues through the media and creating programs that promote prevention of injuries. EMTs who respond to the homes of geriatric patients are in an ideal position to provide key information to others in health care and social services systems. Interventions for geriatric patients may include reviewing the home environment to ensure that safe and tolerable living conditions exist, providing information on how to prevent falls, and making referrals to appropriate social service agencies when a patient needs assistance. Often, simple preventive measures can help older people avoid further injury, costly medical treatment, and death. You are in a position to not only recognize and manage a serious emergency, but also to help prevent problems before they occur.
+
+Communication and Older Adults
+
+Effective verbal communication skills are essential to the successful assessment and treatment of older patients. Communication with older people can be challenging. The aging process brings with it changes in vision, hearing, taste, smell, touch, and pain sensation. Also, there are changes in communication abilities that accompany aging, such as dementia and other diseases. These challenges are consequences of aging for some older adults and should be expected, but not assumed.
+
+YOU are the Provider
+
+At 0625 hours, you are dispatched to a residence at 200 Hawkins Drive for an 82-year-old woman whose daughter called 9-1-1 because her mother is experiencing shortness of breath. You and your partner respond to the scene, which is located only a short distance away.
+
+As an EMT, why is it important for you to understand the anatomic and physiologic changes that occur with aging?
+How does the process of aging affect a person’s respiratory system?
+
+Words of Wisdom
+
+Older patients who learned English as a second language may revert back to their native language when stressed or in a crisis situation. Do not assume that the patient cannot understand you just because he or she is speaking another language.
+
+Communication Techniques
+
+When caring for older individuals, use their name to communicate with them. If you do not know their name, use “sir” or “ma’am.” Asking the patient how he or she prefers to be addressed can build trust. Never use familiar or casual terms such as “honey” or “dear” when addressing your patient unless he or she has invited you to do so.
+
+When you interview an older patient, the following techniques should be used:
+
+Identify yourself.
+Be aware of how you present yourself. Avoid showing frustration and impatience through body language, such as crossed arms.
+Look directly at the patient at eye level and ensure good lighting.
+Speak slowly and distinctly. Do not raise your voice. Try to talk in a lower tone; some older people can hear certain pitches better than others.
+Have one person talk to the patient and ask only one question at a time. Do not answer questions for patients out of frustration or impatience.
+Do not assume that all older patients are hard of hearing. Ask the patient if he or she can hear you, and verify by asking him or her to confirm understanding of what you just said. Be aware of the presence of hearing aids.
+Give the patient time to respond unless the condition appears urgent.
+Listen to the answer the patient gives you.
+Explain what you are going to do before you do it. Use simple terms to explain the use of medical equipment and procedures; avoid using medical jargon or slang.
+Do not talk about the patient in front of him or her as though the patient was not there. This gives the patient the feeling that he or she does not have a say in decisions about his or her care.
+
+Keep in mind the patient may be very nervous about going to the hospital. This may be due to fears of dying, loss of independence, or being placed in a care center. By using effective communication skills, you can earn the patient’s trust and help him or her feel more at ease.
+
+Words of Wisdom
+
+Remember, as with patients of any age, older patients may have more difficulty communicating clearly when they are stressed by an emergency or personal crisis.
+
+Changes in the Body
+
+The process of aging is gradual and starts much earlier than most people realize. Human growth and development peaks in the late 20s and early 30s, at which point the aging process begins. A 35-year-old is aging just as fast as an 85-year-old, but the older person exhibits the cumulative results of a longer process. Of course, the aging process can vary dramatically from one person to another. You have probably seen 60-year-olds who look frail and 80-year-olds who can and do run marathons.
+
+The aging process is inevitably accompanied by changes in physiologic function, such as a decline in the function of the liver and kidneys. All tissues in the body undergo aging, albeit not at the same rate. The decrease in the functional capacity of various 
+organ systems is normal, and it can affect the way a patient responds to illness.
+
+As a health care professional, you need to be knowledgeable about decreased function in organ systems in older people because this knowledge will enable you to correctly respond to a patient’s illness. At the other end of the spectrum, there is a widespread—and unfortunate—tendency to attribute genuine disease symptoms to “just getting old”, and to neglect their treatment.
+
+Changes in the Cardiovascular System
+Anatomy and Physiology
+
+Various changes occur in the cardiovascular system as a person ages, with the net effect of a decrease in the efficiency of the system. Specifically, the heart hypertrophies (enlarges) with age, usually in response to the chronically increased afterload imposed by stiffening blood vessels. However, bigger is not better for the heart. Over time, cardiac output declines, mostly as a result of a decreasing stroke volume, but the heart rate also has less ability to quickly respond to changes in preload.
+
+Arteriosclerosis—a disease that causes the arteries to thicken, harden, and calcify—contributes to systolic hypertension in many older Americans, which places an extra burden on the heart. This phenomenon may be a consequence of disease states such as diabetes, atherosclerosis, and renal compromise, and it is associated with an increased risk of cardiovascular disease, dementia, and death. Compliance of the vascular walls depends on the production of collagen and elastin, proteins that are the primary components of muscle and connective tissue. An increase in pressure (normal hypertension seen with aging) leads to overproduction of abnormal collagen and decreased quantities of elastin, contributing to vascular stiffening. The result is a widening pulse pressure, decreased coronary artery perfusion, and changes in cardiac ejection efficiency.
+
+Some changes in cardiovascular performance are probably not a direct consequence of aging, but rather reflect the deconditioning effect of a sedentary lifestyle. Whether because of other disabilities (such as arthritis) or for behavioral reasons, many people tend to limit physical activity and exercise as they grow older. The phrase “use it or lose it” applies just as much to the cardiac muscle as to the biceps muscle.
+
+Pathophysiology
+
+Cardiac output is a measure of the workload of the heart. A younger person’s body normally compensates for an increased demand on the cardiovascular system by increasing the heart rate, increasing the contraction of the heart, and constricting the blood vessels to nonvital organs. However, with aging, a person’s ability to speed up contractions, increase contraction strength, and constrict or narrow blood vessels (vasoconstriction) is decreased because of stiffer vessels. As stroke volume is reduced, cardiac output decreases. The heart may lose its ability to increase cardiac output to meet the needs of the body. Older patients may also be taking beta blockers for hypertension that prevents them from having the ability to increase their heart rate.
+
+Geriatric patients are at risk for atherosclerosis, an accumulation of fat and cholesterol in the arteries (FIGURE 36-2). Major complications of atherosclerosis include myocardial infarction (heart attack) and stroke. Atherosclerotic disease originates in the teen years and affects more than 60% of people older than 65 years. The presence of atherosclerosis makes stroke, heart disease, hypertension, and bowel infarction more likely.
+
+FIGURE 36-2 Atherosclerosis is characterized by the buildup of fat and cholesterol on arterial walls.
+
+© Jones & Bartlett Learning.
+
+Older people are also at an increased risk for formation of an aneurysm, an abnormal, blood-filled dilation of the wall of a blood vessel. Severe blood loss can occur when an aneurysm ruptures.
+
+With aging, the blood vessels themselves become stiff, which results in a higher systolic blood pressure. As a result, the left ventricle, which pushes blood out into the body, becomes thicker and eventually loses elasticity, resulting in decreased filling of the left ventricle, which in turn causes decreased cardiac output.
+
+Other anatomic changes include stiffening and degeneration of the heart valves, which may impede normal blood flow in and out of the heart. Aging also alters the heart’s electrical conduction system. The sinoatrial node is the normal pacemaker of the heart, but by age 75 years, the number of the cells in the sinoatrial node will decrease by 90%. This event, combined with fibrosis and fatty deposits attaching to the electrical pathway, makes it likely that the patient will have some kind of heart rhythm disturbance, or dysrhythmia. This can cause a heart rate that is too fast, too slow, or too erratic to provide effective blood flow to the body.
+
+Another condition that affects older people is orthostatic hypotension (postural hypotension), which is a decrease in blood pressure caused by a change in position. When a person moves from a sitting to a standing position, gravity pulls blood down, away from the brain. This causes heart rate and contractility to increase. In younger people, the body’s ability to compensate keeps them from passing out. Because older people become less sensitive to rapid changes in blood pressure, you may see a drop in the systolic blood pressure of 20 mm Hg when an older patient moves from a sitting position to a standing position. The body, therefore, is less able to adapt to rapid postural changes.
+
+Another vessel-related problem is called venous stasis. Stasis means motionless state and, in this context, refers to loss of proper function of the veins in the legs that would normally carry blood back to the heart. This condition creates problems such as blood clots in the superficial veins (superficial phlebitis) and blood clots in the deep veins, known as deep venous thrombosis. Deep venous thrombosis is a serious concern because it can lead to pulmonary embolism.
+
+People with venous stasis usually exhibit edema, or swelling, of the legs and ankles. Patients will report a feeling of fullness, aching, or tiredness in their legs, especially when standing. This condition eventually causes a red-brown discoloration on the skin and, in some cases, skin ulcers.
+
+Myocardial Infarction (Heart Attack)
+
+Chest pain is a common complaint of older people and can often mean heart-related issues such as myocardial infarction. It is important to remember that the classic symptoms of a heart attack are often not present in geriatric patients. As many as one-third of older patients have “silent” heart attacks in which the usual chest pain is not present. This is particularly common in women and people with diabetes. Do not assume that your patient is not having a myocardial infarction because he or she is not reporting the classic, pressure-type, substernal chest pain. Any of the following symptoms may be a manifestation of acute cardiac disease in the older patient and should be evaluated by advanced life support (ALS) personnel for an underlying cardiac disorder: dyspnea; epigastric and abdominal pain; loss of bladder and bowel control; nausea and vomiting; weakness, dizziness, lightheadedness, and syncope; fatigue; and confusion.
+
+Other signs and symptoms in older people that can indicate a cardiovascular problem include issues with circulation; diaphoresis (profound sweating); pale, cyanotic (blue), or mottled skin; abnormal or decreased breath sounds; and increased peripheral edema (swelling).
+
+It is essential to obtain baseline vital signs because this information will provide you with a primary picture of the severity of your patient’s condition, and you can use these findings to measure against in your ongoing assessment of the patient. Pulse rates can be too slow, too fast, weak, or irregular. A blood pressure reading can show hypertension or hypotension, either of which is significant in the presence of cardiac chest pain. The respiratory rate may be higher as the body attempts to take in and use more oxygen to aid an ailing heart.
+
+At the EMT level, treatment of an older patient’s cardiac problem mostly consists of airway, ventilatory, and circulatory support. Most EMS system protocols allow EMTs to administer aspirin or assist patients with the administration of medications, such as nitroglycerin, with a physician’s order. Continue to evaluate your patient treatment through reassessment.
+
+Heart Failure
+
+The signs and symptoms of heart failure will differ depending on the extent to which the right and/or left side of the heart is not functioning correctly.
+
+Right-side heart failure occurs when the fluid in the blood backs up into the body. You will see jugular vein distention (visual bulging of the jugular veins in the neck), ascites (fluid in the abdomen), and peripheral edema in the body tissues. An enlarged liver may also be present from blood backing up through the portal vein. This may be determined by palpation. Right-side heart failure is often caused by left-side heart failure, so it is common to see signs of both when assessing the patient who has left-side heart failure.
+
+With left-side heart failure, fluid backs up into the lungs. The excess fluid in the lungs causes pulmonary edema, and the patient will have severe shortness of breath and hypoxia with crackles in the lungs.
+
+Paroxysmal nocturnal dyspnea is a condition that is characterized by sudden respiratory distress that awakens the person at night when the patient is in a reclining position. The respiratory distress is caused by fluid accumulation in the lungs. Patients report coughing, feeling suffocated, and cold sweats, and you will notice tachycardia. The term for not being able to breathe while lying down is orthopnea. One indication that your patient may be experiencing heart failure is that he or she sleeps sitting up.
+
+Treatment should consist of airway, ventilatory, and circulatory support.
+
+Stroke
+
+Stroke (cerebrovascular accident) is a leading cause of death in older people, and the likelihood of experiencing a stroke becomes greater as a person gets older. Causes of strokes can be preventable or nonpreventable. Preventable risk factors include smoking, hypertension, diabetes, atrial fibrillation, obesity, and a sedentary lifestyle. Uncontrollable factors include age, race, and sex.
+
+Signs and symptoms of stroke include acute altered level of consciousness; numbness, weakness, or paralysis on one side of the body; slurred speech; difficulty speaking or understanding speech (aphasia); visual disturbances; headache and dizziness; incontinence; and, in the worst cases, seizure. See Chapter 18, Neurologic Emergencies, for more information on stroke assessment.
+
+Hemorrhagic strokes, in which a broken blood vessel causes bleeding in the brain, are less common and more likely to be fatal. Ischemic strokes occur when a blood clot blocks the flow of blood to a portion of the brain. Brain tissue distal to this clot is deprived of oxygen and will die if the clot is not broken down.
+
+The treatment goal is to save as much of the surrounding brain tissue as possible. Many communities now have stroke centers that specialize in fast, effective treatment of stroke. There are even a few ambulances equipped with computed tomography (CT) scanners that are dispatched to stroke patients. Determining the onset of the symptoms of stroke is important. If the symptoms occurred within the past few hours, the patient may be a candidate for stroke center therapy and has a higher chance for recovery. In some centers with very advanced capabilities, efforts to restore perfusion to brain tissue by removing the clot can be helpful in limiting long-term disability as long as 24 hours after initial onset of symptoms. Remember that a transient ischemic attack can have the same signs and symptoms as a stroke. Always manage the patient as if he or she is experiencing a stroke unless medical control directs otherwise.
+
+Changes in the Nervous System
+Anatomy and Physiology
+
+Aging produces changes in the nervous system that are reflected in the neurologic examination. Changes in thinking speed, memory, and posture stability are the most common normal findings in older people. Studies have documented age-associated declines in mental function, especially slower central processing of sensory stimuli and language, and longer retrieval times for short- and long-term memory.
+
+The brain decreases in weight (10% to 20%) and volume as a person ages. This increases the amount of space in the cranium, thus increasing the chance for brain injuries. In addition, there is a 5% to 50% loss of neurons in older people. Neurons are responsible for transmission of impulses, so the motor and sensory neural networks slow down with age. This affects the control of the rate and depth of breathing, heart rate, blood pressure, hunger, thirst, and body temperature. However, the functional significance of these changes is not clear. The human brain has an enormous reserve capacity, and having a smaller, lighter brain does not necessarily interfere with the mental capabilities of all older people, as evidenced by older people who remain active and productive.
+
+YOU are the Provider
+
+You arrive at the scene and are met at the door by the patient’s daughter. She advises you that her mother has emphysema and that her respiratory distress has worsened during the past few days. You find the patient sitting in a chair in her living room; she has a blanket wrapped around her and is in mild respiratory distress. You introduce yourself to the patient and perform a primary assessment.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Obvious respiratory distress; chills
+
+
+Level of consciousness
+
+	
+
+Conscious but confused
+
+
+Airway
+
+	
+
+Open; clear of secretions and foreign bodies
+
+
+Breathing
+
+	
+
+Increased rate; labored
+
+
+Circulation
+
+	
+
+Radial pulse irregular and weak; skin pink, warm, and dry; no obvious bleeding
+
+The patient is using home oxygen at 2 L/min via nasal cannula. She lives alone, but her daughter visits daily. The patient’s home appears to be well kept, and you can see numerous medication containers on a nearby table.
+
+What is the GEMS diamond? How can it facilitate your overall care of an older patient?
+
+The senses can deteriorate with age, which can be detrimental to the patient’s overall health. Visual changes may begin as early as age 40 years, such that as many as 50% of patients older than 65 years have vision problems. Causes of visual impairment in older people may include diabetic retinopathy and age-related macular degeneration.
+
+Vision
+
+Visual acuity, depth perception, and the ability of the eyes to accommodate to light are factors that change with age. The pupils require more time to adjust, which can make driving and even walking more hazardous (FIGURE 36-3). Cataracts, clouding of the lenses or their surrounding membranes, interfere with vision and make it difficult to distinguish colors and see clearly, increasing the likelihood of falls, accidents, and mistakes in taking medications. Decreased tear production leads to drier eyes. An inability to differentiate colors and decreased night vision develop in older people, affecting their ability to drive.
+
+FIGURE 36-3 Changes in vision, hearing, posture, and motor ability predispose older people to a greater risk of being struck by a vehicle or being involved in a motor vehicle crash.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Many other disease processes affect the vision of older adults. These can include glaucoma, macular degeneration, and retinal detachment. Increased intraocular pressure is a risk factor for glaucoma, which can cause damage to the optic nerve. It sometimes causes headache with nausea and vomiting and visual disturbances. Macular degeneration is a deterioration of the macula, which is in the central portion of the retina; this condition generally affects adults older than 50 years. It causes a vision loss in the central part of the visual field. Retinal detachment is a medical emergency requiring prompt surgical treatment to preserve vision. In retinal detachment, the retina is pulled away from the choroid, a thin layer of blood vessels that supply nutrients and oxygen to the retina. This condition leaves the retinal cells deprived of oxygen; therefore, there is a potential for permanent vision loss. The patient may report floaters, debris in the visual field, sudden flashes of light or shadow, or visual blurring.
+
+Hearing
+
+Hearing is the sensory change that affects most older people. Typical hearing problems cause changes in the inner ear and make high-frequency sounds difficult to detect. Changes in the ear can also cause problems with balance and make falls more likely. Presbycusis is age-related hearing loss. Over time, the wear and tear on the ears from noise damages the inner ear. Heredity and long-term exposure to loud noises are the main factors that contribute to hearing loss. When assessing your patient, check for the use of hearing aids. If the patient wears hearing aids, ensure that the aids are properly in place and turned on. If the patient’s condition warrants, allow the patient to put in his or her hearing aids, or at least consider bringing them to the hospital so the patient can communicate with the health care staff.
+
+Street Smarts
+
+Some older patients with hearing loss may direct you to their “good ear” when you speak to them. Be patient and work to facilitate communication. If the patient has difficulty hearing, consider writing your questions.
+
+Taste
+
+Even the sense of taste can be diminished for an older person because of a decrease in the number of taste buds. The negative result might be lessened interest in eating, which can lead to weight loss, malnutrition, and complaints of fatigue.
+
+Touch
+
+An older person may have a decreased sense of touch and pain perception from the loss of the end nerve fibers. This loss, in conjunction with the slowing of the peripheral nervous system, can create situations in which an older person may be injured and not feel it. Specifically, there is a decreased sensation of hot and cold. An older person may be slow to react when touching something hot. This delayed response to pain could result in a more severe burn. This is an especially acute problem in people with diabetes, who also lose sensation because of diabetic neuropathy or nerve damage.
+
+Pathophysiology
+Dementia
+
+You may come across an older patient who is exhibiting delusions, hallucinations, or aggressive behavior. This patient may have dementia. Dementia is the gradual onset of progressive disorientation, shortened attention span, and loss of cognitive function. It is a chronic, generally irreversible condition that causes a progressive loss of cognitive abilities, psychomotor skills, and social skills. Dementia 
+develops slowly over a period of years rather than a few days. Dementia is the result of many neurologic diseases. Alzheimer disease, Parkinson disease, cerebrovascular accidents, and genetic factors may cause dementia.
+
+To help you determine the patient’s normal mental status, question family members or friends if present at the scene. You should also evaluate the history, risk factors, and current medications. Never assume confusion is a normal state for the patient unless the family provides evidence to believe so. In addition, never assume confusion is just a normal part of growing old.
+
+Other aspects of dementia can complicate your ability to assess and treat the patient. Sometimes patients are not only confused, but angry as well. They may be poor historians and have impaired judgment. Patients may be unable to vocalize areas of pain and current symptoms, or they may be unable to follow commands. Patients may exhibit disorganized thoughts: inattention, memory loss, disorientation, hallucinations, delusions, and a reduced level of consciousness.
+
+Patients with dementia may express anxiety over movement from their current residence. They may not understand why they need to go to the hospital and often express anxiety and fear of treatment. Their level of tolerance to changes in their routine may be very low. You have to exercise tolerance and patience with patients who have altered mental status or are experiencing dementia.
+
+Special Populations
+
+Alzheimer disease is a common cause of dementia. Although its cause is unknown, the disease results in loss of brain tissue. Symptoms include memory loss, lack of spontaneity, subtle personality changes, disorientation, impaired thinking, restlessness, agitation, wandering, impaired judgment, and inappropriate social behavior. In late stages of the disease, the patient shows indifference to food, an inability to communicate, incontinence, and seizures. Patients with Alzheimer disease may live at home with a spouse or child who is also the caregiver or they may live in a specialized nursing facility. As with all patients, you must treat patients with Alzheimer disease with patience and respect.
+
+Delirium
+
+Delirium is a sudden change in mental status, consciousness, or cognitive processes, and is marked by the inability to focus, think logically, and maintain attention.
+
+Acute anxiety may be present in addition to the other symptoms. Usually, memory remains intact. Delirium is commonly marked by acute or recent onset and is a red flag for some type of new health problem. This condition is generally the result of a reversible physical ailment, such as a tumor, fever, or medication change. However, delirium can also have metabolic causes. Anytime a patient has an acute onset of delirious behavior, consider the evaluation of pathophysiology through history, possible risk factors, and current medications.
+
+Other important things to look for in the history are intoxication or withdrawal from alcohol; withdrawal from sedatives; medical conditions such as a urinary tract infection (UTI) (caused by bacteria), bowel obstruction, dehydration, fever, cardiovascular disease, and hyperglycemia or hypoglycemia; psychiatric disorders such as depression; malnutrition or vitamin deficiencies; and environmental emergencies.
+
+Assess the patient for the following specific conditions that can be managed at the prehospital level:
+
+Hypoxia
+Hypovolemia
+Hypoglycemia
+Hypothermia
+
+Any of these four conditions, if unrecognized or untreated, can be fatal. With these conditions, delirium has a rapid onset and is usually curable if identified early. The onset may be described in terms of minutes, hours, or days. Critical basic life support and ALS interventions may include supplemental oxygen, treatment of shock, administration of glucose, and rewarming measures.
+
+During the physical examination, you may see changes in circulation, breath sounds, motor function, and pupillary response. Hypotension can be an indication of hypovolemia. Dilated pupils may suggest brain damage from hypoxia; earlier hypoxia can lead to pupil constriction. Wheezing, crackles, and rhonchi are the result of disease processes that impair breathing and oxygenation.
+
+Treatment will depend on the results of your assessment but should include airway, ventilatory, and circulatory support appropriate to the patient’s condition if tolerated by the patient. ALS personnel will attempt venous access to introduce fluids that will help correct hypovolemia.
+
+Syncope
+
+You should always assume that syncope, or fainting, in an older patient is caused by a life-threatening problem. Syncope is caused by an interruption of blood flow to the brain. Syncope has many causes: some are serious and others are not. Regardless, an older person who has a period of unconsciousness should be examined by a physician to determine the cause of the syncope. TABLE 36-2 shows some of the causes of syncope in geriatric patients.
+
+TABLE 36-2 Possible Causes of Syncope in Geriatric Patients
+
+Cause
+
+	
+
+Description
+
+
+Dysrhythmias and heart attack
+
+	
+
+The heart is beating too fast or too slowly, the cardiac output drops, and blood flow to the brain is interrupted. A heart attack can also cause syncope.
+
+
+Vascular and volume changes
+
+	
+
+Medication interactions can cause venous pooling and vasodilation, the widening of a blood vessel that results in a drop in blood pressure and inadequate blood flow to the brain. Another cause of syncope can be a drop in blood volume because of hidden bleeding (such as an aneurysm).
+
+
+Neurologic cause
+
+	
+
+Syncope can be a sign of transient ischemic attack or stroke.
+
+
+© Jones & Bartlett Learning.
+
+Neuropathy
+
+Your patient could be experiencing a neuropathy, a disorder of the nerves of the peripheral nervous system in which function and structure of the peripheral motor, sensory, and autonomic neurons are impaired. Symptoms depend on whether the nerves affected are motor, sensory, or autonomic as well as where the nerves are located.
+
+Motor nerves: muscle weakness, cramps, spasms, loss of balance, and loss of coordination
+Sensory nerves: tingling, numbness, itching, and pain; burning, freezing, or extreme sensitivity to touch
+Autonomic nerves: affect involuntary functions that could include changes in blood pressure and heart rate, sensation of hunger, and the fight-or-flight reflex.
+
+Changes in the Gastrointestinal System
+Anatomy and Physiology
+
+Changes in the mouth include a reduction in the volume of saliva, with a resulting dryness of the mouth. Dental loss is not a normal result of the aging process, but rather the result of disease of the teeth and gums; nevertheless, dental loss is widespread in the geriatric population and can contribute to nutritional and digestive problems. Both of these oral changes increase the risk of choking.
+
+Like oral secretions, gastric secretions are reduced as a person ages—although enough acid is still present to produce ulcers under certain conditions. Changes in gastric motility also occur, which may lead to slower gastric emptying—a factor of some importance when assessing the risk of aspiration.
+
+Small and large bowel function changes little because of aging, although the incidence of certain diseases involving the bowel (such as diverticulosis) increases as a person grows older. In addition, nutrients from food are not as readily absorbed.
+
+Blood flow to the liver declines. There are changes in hepatic enzyme systems, with some systems declining in activity and others increasing. Notably, the ability of the liver to detoxify and remove drugs from the bloodstream declines as a person ages.
+
+Pathophysiology
+
+Gastrointestinal issues in older people are attributable to changes related to age or to the diseases that come with advanced age. Age-related changes in the gastrointestinal system include poor muscle 
+tone of the smooth muscle sphincter between the esophagus and stomach that can cause regurgitation and lead to heartburn and acid reflux. Other changes include a decrease in hydrochloric acid in the stomach and alterations in absorption of nutrients and slowing peristalsis (motion that moves feces through the colon), which can cause constipation. The rectal sphincter may also become weak, resulting in fecal incontinence, or lack of bowel control.
+
+Changes in the liver predispose older people to many problems. The liver, which is responsible for removing toxins and breaking down drugs in the body, shrinks with age. Blood flow to the liver declines, and there is decreased metabolism. This has a direct effect on how medications may affect the patient.
+
+Serious gastrointestinal issues that affect older people are gastrointestinal bleeding caused by disease processes, inflammation, infection, and obstruction of the upper and lower intestinal tract. Gastrointestinal bleeding can include hematemesis (the vomiting of blood) or coffee ground–like vomitus. Bleeding that travels through the lower digestive tract usually manifests as melena (black, tarry stools), whereas red blood usually means a local source of bleeding, such as hemorrhoids. A patient with gastrointestinal bleeding may experience weakness, dizziness, or syncope. Bleeding into the gastrointestinal system can be life threatening because of the potential for blood loss and shock.
+
+Specific gastrointestinal problems that are more common in older patients include diverticulitis, bleeding in the upper and lower gastrointestinal system, peptic ulcer disease, gallbladder disease, and bowel obstruction. Diverticulosis is a condition in which the walls of the gut weaken and small pouches protrude from the colon along those weakened segments. When inflammation usually associated with infection develops in one of these pouches, the condition is called diverticulitis. A geriatric patient with diverticulitis generally presents with left lower quadrant pain and fever. Fever suggests a condition that requires immediate attention.
+
+Upper gastrointestinal bleeding occurs in the esophagus, stomach, or duodenum. These bleeding episodes are sometimes seen in people who are long-term users of nonsteroidal anti-inflammatory drugs (NSAIDs), such as celecoxib (Celebrex), ibuprofen, and naproxen, or people who are long-term alcohol users. Irritation of the lining of the stomach or ulcers can cause forceful vomiting that tears the esophagus. Hepatitis and cancer can also contribute to bleeding problems.
+
+Lower gastrointestinal bleeding occurs in the colon or rectum. Lower gastrointestinal bleeding can be serious, especially in cases where the patient presents with tachycardia and hypotension.
+
+Peptic ulcer disease is more common in older adults, especially people who use NSAIDs. The patient will report a gnawing, burning pain in the upper abdomen that improves after eating but returns later. Complications of peptic ulcer disease include bleeding, anemia, and bowel perforation, which are medical emergencies.
+
+Gallbladder disease is more common in older adults, and they have a higher risk of complications from gallstones. The risk of death from surgery to remove the gallbladder increases with age. Patients with inflammation of the gallbladder, or cholecystitis, will have fever and right upper quadrant pain that may radiate to the shoulder. Patients may also have jaundice, which is a yellow appearance of the eyes and skin. This condition is dangerous because the infection can spread to the blood, causing sepsis and shock.
+
+Bowel obstructions occur frequently in the geriatric population. The ability of the gastrointestinal tract to move feces through the system slows with aging, and patients can experience problems having bowel movements. When patients strain to have a bowel movement, they can stimulate the vagus nerve, which can cause a vasovagal response; this is a condition in which the heart rate drops dramatically and the patient becomes dizzy or passes out. The patient will usually be in stable condition on your arrival but requires transport to rule out other conditions.
+
+In general, patients with gastrointestinal issues are agitated and are unable to find a comfortable position. When assessing patients with gastrointestinal problems, ask about NSAID and alcohol use. Presentation can include pale or yellow, thin skin; frail musculoskeletal system; peripheral, sacral, and periorbital edema; hypertension; fever; tachycardia; and dyspnea.
+
+Orthostatic vital signs can help determine if a patient is hypovolemic. Blood pressure and pulse rates are taken with the patient lying down, and 
+again after standing for 2 minutes. Note any drop in blood pressure and increase in heart rate that occur as the patient moves to an upright position if these values do not normalize after 2 minutes. Do not attempt to assess orthostatic vitals on a patient with obvious signs of shock, hypotension, altered level of consciousness, or possible spinal injury.
+
+Treatment consists of airway, ventilatory, and circulatory support.
+
+The Acute Abdomen—Nongastrointestinal Complaints
+
+Because of an aging nervous system, abdominal complaints in geriatric patients may be more difficult to assess. Several life-threatening problems are common in older patients. In the prehospital setting, the most serious threat from abdominal complaints is blood loss, which can lead to shock and death. Abdominal aortic aneurysm (AAA) is one of the most rapidly fatal conditions. An AAA tends to develop in people who have a history of hypertension and atherosclerosis. The walls of the aorta weaken, and blood begins to leak into the layers of the vessel, causing the aorta to bulge like a bubble on a tire. If enough blood loss occurs into the vessel wall itself, shock occurs. If the vessel wall bursts, it rapidly leads to fatal blood loss. When the problem is found early, there is a chance to repair the vessel before rupture, and fatal blood loss is less likely to occur.
+
+A patient with an AAA most commonly reports abdominal pain radiating through to the back. If the AAA becomes large enough, it can be felt as a pulsating mass just above and slightly to the left of the navel during your physical examination, though this is rare. If you see or palpate a pulsating mass, do not continue manipulation or allow other providers to palpate the mass. Occasionally, the AAA causes a decrease in blood flow to one of the legs, and the patient reports some discomfort in the affected extremity. Assessment may also reveal diminished or absent pulses in the extremity. Compensated shock (early shock) and decompensated shock (late shock) as a result of blood loss are common occurrences. Because of a decrease in blood volume and decreased blood flow to the brain, the patient may experience syncope. You should treat the patient for shock, including high-flow oxygen and thermal regulation, and ensure prompt transport to the hospital.
+
+Changes in the Endocrine System
+Anatomy and Physiology
+
+The endocrine system functions as the control center of the body. It uses hormones to control physiologic processes. A significant change that occurs in an older person is decreased metabolism of thyroxine. This is a thyroid hormone that affects the body’s metabolism, temperature, growth, and heart rate. A reduction in thyroid hormones can cause a condition called hypothyroidism. Most of the signs and symptoms people experience are attributed to the process of aging and include slower heart rate, fatigue, drier skin and hair, cold intolerance, and weight gain.
+
+Other endocrine system changes include an increase in the secretion of antidiuretic hormone, causing fluid imbalance; hyperglycemia; and an increase in the levels of norepinephrine, possibly having a harmful effect on the cardiovascular system.
+
+Pathophysiology
+
+Hyperosmolar hyperglycemic nonketotic syndrome (HHNS) is a diabetic complication in older people, and occurs more often in people with type 2 diabetes than in those with type 1 diabetes. Unlike diabetic ketoacidosis (DKA), the resulting high blood glucose level does not cause ketosis; instead, it leads to osmotic diuresis and a shift of fluid to the intravascular space that results in dehydration. The signs and symptoms of HHNS and DKA often overlap. Associated signs and symptoms include hyperglycemia, polydipsia (thirst), polyuria (urination), and polyphagia (hunger), as well as dizziness, confusion, altered mental status, and possibly seizures.
+
+On assessment, you may see changes in circulation such as warm, flushed skin; poor skin turgor; pale, dry oral mucosa; and a furrowed tongue. The patient may present with signs and symptoms of hypotension and shock, including tachycardia. The blood glucose level will vary in DKA, whereas in HHNS, the value is typically 600 mg/dL or higher. Another assessment difference is that patients with DKA will present with Kussmaul respirations (deep and labored), and patients with HHNS will not.
+
+Assessment of the patient should include obtaining blood pressure, distal pulses, auscultation of breath sounds, temperature, and assessment of blood glucose level if permitted by local protocol.
+
+Treatment should include airway, ventilatory, and circulatory support.
+
+Toxicology
+
+Several pathophysiologic changes cause older people to be susceptible to toxicity. These changes include decreased kidney function, altered gastrointestinal absorption, and decreased vascular flow in the liver that alters metabolism and excretion. The kidneys undergo many changes with age. The rate of filtration decreases an average of 50% between the ages of 50 and 90 years. Decreased liver function makes it harder for the liver to detoxify the blood and eliminate substances such as medications and alcohol. These metabolic issues can also make it difficult for physicians to find the appropriate dosage for new medications.
+
+The use of medications by older people accounts for one-fourth of the prescribed medications and one-third of the over-the-counter (OTC) medications sold in the United States. Typical OTC medicines used by older people include aspirin, antacids, cough syrups, and decongestants (FIGURE 36-4). Many people believe OTC medications cannot be dangerous, but these medications can have negative effects when mixed with each other and/or with alcohol, and prescription medications.
+
+FIGURE 36-4 A. Over-the-counter medications such as aspirin, antacids, cough syrups, and decongestants can interact negatively with some prescription medications. B. Grapefruit juice cannot be taken with several medications because it can significantly increase the levels of those medications in the blood. C. Over-the-counter medicines such as diphenhydramine (Benadryl), nonsteroidal anti-inflammatory drugs, iron preparations, and mineral oil (used for constipation) were once thought to be harmless, but are now known to be potentially harmful in older adults.
+
+A: © Jones & Bartlett Learning. Courtesy of MIEMSS; B: © Arpad Benedek/iStock; C: © Jones & Bartlett Learning.
+
+The use of herbal supplements is common. Much like with OTC medications, many people believe that herbal supplements are safe and commonly will not mention taking them when asked about medications. The EMT should specifically ask about any supplements a patient takes, either alone or in addition to prescribed and OTC medications. Many supplements are safe, but some can pose a risk to patients. For example, St. John’s wort can create serious symptoms when mixed with antidepressants, and ginkgo biloba should not be taken with blood thinners such as warfarin due to a potential increased risk of bleeding.
+
+Polypharmacy refers to the use of multiple prescription medications by one patient. For example, a single patient may have more than one physician—for example, a primary physician for everyday care, a cardiologist for the heart, and an endocrinologist for the care of diabetes. All of them may prescribe medication. This problem can be less of an issue if the patient receives all of his or her care within an integrated health system that maintains an electronic medical record that includes information from multiple physicians and health care providers, but this is not always the case. In addition, many drugstore chains have a computerized database that can recognize multiple prescriptions, but this setup is helpful only if the patient deals exclusively with that one drugstore chain. Some states have developed health information exchanges to facilitate exchange of information between providers and pharmacies and decrease risk to the patients.
+
+Negative effects of polypharmacy can include overdosing and negative medication interactions. Adverse reactions occur when medications taken together change the absorption, distribution, or excretion of medications in the body or the effects of the medications on the body.
+
+Another complication associated with polypharmacy is the fact that a patient may have multiple prescriptions of different amounts that need to be taken at different times of the day. Patients can easily forget what they have taken and overdose or forget to take them at all and underdose. Both scenarios can lead to serious problems.
+
+Medication noncompliance in older patients is also an issue and may occur because of financial challenges; inability to open containers; or impaired cognitive, vision, and hearing ability. If you suspect medication noncompliance, you should check prescription dates and the number of pills available.
+
+The geriatric population is more likely to have cases of polypharmacy because older people are affected most by the process of aging. Physiologic factors known to be true about the hepatic and renal functions of excretion and metabolism of medications can change in the face of multiple prescriptions being consumed at once. Always be mindful of this issue when obtaining the patient’s medication history.
+
+Behavioral Emergencies
+
+For most older people, the later years are ones of fulfillment and satisfaction with a lifetime of accomplishments. For some older adults, however, later life is characterized by physical pain, emotional distress, doubts about the significance of life’s accomplishments, financial concerns, loss of loved ones, dissatisfaction with living conditions, and seemingly unbearable disability. When these factors lead to hopelessness about the possibility for positive change in their lives, depression and, unfortunately, even suicide are possible outcomes. You are often the first health care professional to have contact with older adults who are depressed and, for some older patients, the only health care contact.
+
+Depression
+
+Depression is not part of normal aging, but rather a medical disease. This common, often debilitating psychiatric disorder affects millions of older Americans. Older adults residing in skilled nursing facilities are even more likely to be depressed. Depression is diagnosed three times more commonly in women than in men. In contrast with the normal emotional experiences of sadness, grief, loss, and temporary bad moods, depression is extreme and persistent and can interfere significantly with an older adult’s ability to function.
+
+The good news is that depression is treatable with medication and therapy. The bad news is that if depression goes unrecognized or untreated, it is associated with a higher suicide rate in the geriatric population than in any other age group. Depression in older patients can mimic the effects of many other medical problems (such as dementia). Risk factors for depression in older people include a history of depression, chronic disease, and loss (function, independence, or significant others).
+
+It is impossible to predict which older adults will have depression, but studies indicate that substance abuse, isolation, prescription medication use, and chronic medical conditions all contribute to the onset of significant depression. Treatment of severe depression in older adults usually consists of behavioral counseling, medication, or a combination of both. For many older adults, simply reestablishing relationships with the community or with family is enough to lessen the severity of the illness.
+
+Suicide
+
+Depression may be difficult to recognize in older people because many do not want to complain about feeling sad, worthless, or unwanted. Disturbingly, most suicides involving older people occur in people in whom depression has recently been diagnosed. In addition, most suicide victims have seen their primary care physician within the month before the event.
+
+Older men have the highest suicide rate of any age group in the United States. Caucasian men older than 65 years are eight times more likely to kill themselves than women of the same age. The suicide rate among older Caucasian men is almost twice the rate of all other male groups. At highest risk are white men age 85 years and older, who use firearms as their suicide method of choice. Older people who attempt suicide choose much more lethal means than younger victims and generally have diminished recuperative capacity to survive an attempt. Unlike younger people, geriatric patients typically do not make suicidal gestures or attempt to get help. Instead, the rate of completed suicide is disproportionately high in the geriatric population. Many geriatric patients see no other way out when they have a terminal illness or debilitating cardiac or neurologic condition (such as severe heart disease or stroke).
+
+Suicide can happen in any family, regardless of socioeconomic class, culture, race, or religious affiliation. Some common predisposing events and conditions include death of a loved one, physical illness, depression and hopelessness, alcohol abuse, alcohol dependence, and loss of meaningful life roles. Keep in mind that only a small percentage of older people pursue medical treatment for behavioral issues. Not only do many older adults fail to seek care, but they also frequently deny the problem when asked about it. When assessing the patient 
+who is displaying signs of depression, it is appropriate to ask if he or she is considering suicide. If the answer is “yes,” the next question should be “Do you have a plan?” Include this information in your documentation and in your report as you transfer care at the hospital. It is vital that all members of the health care team be aware of these issues and take appropriate steps to ensure their own safety, as well as patient safety.
+
+Street Smarts
+
+A geriatric patient who has taken too much of a medication may have simply made an error, but it is possible that the patient was attempting suicide. Consider the possibility of depression and suicidal thoughts when conducting your assessment.
+
+Special Considerations in Assessing a Geriatric Medical Patient
+
+Assessing an older person can be challenging because of communication issues, hearing and vision deficits, alteration in consciousness, complicated medical histories, and the effects of medications. Previous injury or illnesses that are not associated with the current problem may also alter the assessment findings. These may include medications that mask changes in vital signs that you might expect, such as tachycardia in shock. A previous stroke may have changed a patient’s baseline level of consciousness and neurologic status.
+
+Words of Wisdom
+
+Medical and trauma conditions are often superimposed on each other. A simple fall may have been preceded by weakness and dizziness, suggesting a serious medical condition. What looks like an obvious trauma call could easily have been caused by a serious medical emergency.
+
+Scene Size-up
+
+Every emergency call begins with a thorough scene size-up. Is the scene safe? How many patients do you have? What is the nature of illness (NOI)? Have you taken proper standard precautions?
+
+Geriatric patients are commonly found in their own homes, retirement homes, or skilled nursing 
+facilities, but calls for assistance can come from any location. Many older people live alone. Access to them may be hampered if their condition prevents them from getting to the door to let you in. Police or fire department assistance may be required.
+
+Many older people try to maintain their independence as long as they can. They may or may not have someone who checks on their welfare. You will find some people living in conditions that are not safe or appropriate. You need to take note of negative or unsafe environmental conditions. Is the home well maintained and sanitary? Are the utilities working? Look for clues that might explain the patient’s medical history or current problem: Is it too hot or too cold? A geriatric patient can have hypothermia or heatstroke in temperatures that are not considered extreme. Is there food available? Is the refrigerator stocked? Is there evidence of abuse or alcohol or illegal drug use? Are there medications on the nightstand in the bedroom?
+
+In a nursing home or residential care facility, you will need to locate the patient’s room and find a staff member who can explain why you were called. In any case in which the patient’s mental status is altered, you need to find someone who can tell you the patient’s history and whether the patient’s behavior or level of consciousness is normal or altered. The presence of a hospital bed, oxygen tanks, or therapeutic devices can give you a clue to the patient’s medical history. The environment may give you the answer to questions when the patient cannot.
+
+The NOI may be difficult to determine in older people who may have an altered mental status or dementia. Often it is someone other than the patient who called, so you must ask the family member, caregiver, or bystander why he or she called. Multiple and chronic disease processes may also complicate the determination of the NOI. Complaints from an older person may be vague, such as weakness, dizziness, or fatigue. These could be indicators of a more serious problem and require more assessment. You may need to specifically ask why the person called to determine acute versus chronic complaints. Chest pain, shortness of breath, and an altered level of consciousness should always be considered serious. You also may find that the patient’s complaint is a symptom of something more serious. For example, sudden changes in the ability to talk could indicate a stroke, or the need to sleep on five pillows could suggest early congestive heart failure.
+
+Primary Assessment
+
+Once you have confirmed that the scene is safe, perform the primary assessment to address life threats such as problems with airway, breathing, and circulation. Determine the priority of your patient based on his or her condition. The priority of your patient may limit on-scene time and/or treatment. Maintain a high index of suspicion for serious injuries even with mechanisms of injury that might seem minor in younger patients.
+
+The general impression is an important aspect of all patient assessment. As you approach the patient, you should be able to tell if the patient is generally in a stable or unstable condition. You will use this information to help you with your further assessment. Use the AVPU scale to determine the patient’s level of consciousness.
+
+Remember that anatomic changes that occur as a person ages predispose geriatric patients to airway problems. Aging and disease can compromise a patient’s ability to protect his or her airway with loss of a gag reflex and normal swallowing mechanisms. Changes in level of consciousness, dementia, and post-stroke weakness or paralysis can cause airway obstruction or aspiration. Ensure that the patient’s airway is open and is not obstructed by dentures, vomitus, fluids, or blood. Suction may be necessary.
+
+Anatomic changes with aging also affect a person’s ability to breathe effectively. Increased chest wall stiffness, brittle bones, weakening of the airway musculature, and decreased muscle mass contribute to breathing problems. Loss of mechanisms that protect the upper airway, such as cough and gag reflexes, cause a decreased ability to clear secretions. A decrease in the number of cilia that line the bronchioles results in the inability of the patient to remove material from the lungs, which can cause infection. In some patients, the alveoli are damaged, and a lack of elasticity results in a decreased ability to exchange oxygen and carbon dioxide. Superimposed on the physiologic changes are the chronic respiratory diseases common in older people that affect the ability of the patient to breathe effectively. Airway and breathing issues should be treated rapidly and monitored constantly.
+
+Poor perfusion is a serious issue in an older adult. People who normally live with compromised circulation have little in the way of reserves during a circulatory crisis. Physiologic changes may 
+negatively affect circulation. Less responsive nerve stimulation may lower the rate and strength of the heart’s contractions, so lower heart rates and weaker and irregular pulses are common in older patients. Vascular changes and circulatory compromise might make it difficult to feel a radial pulse on an older patient. If choosing an alternative pulse point such as the carotid, press gently. Another option is to listen to the apical pulse right over the heart. The pulse may be irregular because of common heart rhythm problems. It is important to determine if cardiac abnormalities in an older patient indicate an acute emergency or a chronic condition. Acute emergencies should be managed rapidly.
+
+Words of Wisdom
+
+Dentures should be left in place unless they obstruct the airway or interfere with ventilation when bag-mask ventilation is needed.
+
+Patient assessment is more complicated in an older adult, and multiple problems can exist. Any complaints that compromise airway, breathing, or circulation should result in transportation of the patient as a priority patient. Priority patients include patients who have a poor general impression, airway or breathing problems, acute altered level of consciousness, shock, any severe pain, or uncontrolled bleeding. Your most important task is to determine conditions that are life threatening, treat them to the best of your ability, and provide transport. Older people do not have the reserves that younger people do, and they can easily decompensate. Even a general complaint of weakness and dizziness can be an indication of something more serious such as a heart problem or pneumonia. Consider early on if ALS treatment and immediate transport is appropriate and available. If possible, try to take the patient to a facility where the patient has been treated before and has an established relationship.
+
+Words of Wisdom
+
+Because of fear related to hospitalization, many older people will delay calling 9-1-1 until their problem is life threatening. Be prepared for a worst-case scenario.
+
+History Taking
+
+Begin by inquiring about the chief complaint or history of the present illness. Find and account for all medications. If a patient lives alone, look for a list of medications on the refrigerator or a notice by the front door. The Vial of Life Project is one program that recommends creating a medication history for caregivers or EMS personnel. There may also be similar local programs in your area.
+
+Communication may be more complicated with an older adult, but it is critical that you obtain a thorough patient history. It is best to obtain what information you can directly from the patient, but family or caregivers may need to assist.
+
+The determination should be made early on as to whether an altered level of consciousness is acute or chronic. Remember that chronic mental status impairment is not a normal process of aging but is caused by a pathologic or disease process. You should never accept confusion as normal. It is important for you to determine your patient’s baseline mental status; question family members, if available.
+
+Multiple disease processes and multiple and/or vague complaints can make assessment complicated, and older people may not show severe symptoms even if they are very ill. Ask questions to assess the nature of the problem, and determine whether it may or may not be life threatening. Obtain a full set of vital signs, and ask what is normal for that patient. You may be able to determine the exact nature of the problem and will need to use your general impression to guide you.
+
+Getting an accurate SAMPLE history can also be complicated. The chances are good that the chief complaint is related to a chronic medical problem and the patient may have experienced it before. Symptoms should be determined to be acute or chronic. Also note the signs you observe and your general impression. Allergies to food and medications are important. Is the patient taking any new medications? Make sure you have a list of the patient’s medications or take the medications with you to the hospital if possible. Patient medications can reveal much information about a patient’s history. The hospital will also need to determine if the patient has been taking the medications as instructed. If time and opportunity allow, check the patient’s pill sorter. Has the patient taken every dose this 
+week? Has the patient taken the medications that are scheduled for tomorrow or the next day?
+
+The last meal is particularly important in a patient with diabetes. A history of last oral intake can indicate that the patient may be dehydrated. Last, what is the event that prompted the call? Again, it is advantageous to provide transport to a facility that “knows” the patient’s medical history if the patient’s condition and other factors allow.
+
+Street Smarts
+
+Some geriatric patients may appear angry and will be curt in their responses. Remember, as they are approaching the end of their life, their hearing and eyesight may be failing and they may be frustrated by having lost much of their independence. Be patient and do not take it personally if a geriatric patient seems upset or seems to be yelling at you.
+
+Secondary Assessment
+
+The secondary assessment may be performed on scene, en route to the emergency department (ED), or in some cases, not at all. The priority of the patient will determine this for you.
+
+Perform a physical examination when appropriate. You may find that your older patient is not comfortable with being exposed. Protect his or her modesty. Older people are often cold, and you may have to remove several layers of clothing. Consider the need to keep your patient warm during the exam.
+
+Vital signs may be different in older adults because of the physiologic changes that come with aging, chronic disease, and the effects of medications. The heart rate should be in the normal adult range but may be compromised by medications such as beta blockers. These medications keep the heart rate low and prevent the tachycardia that might be typically seen in dehydration or shock. Weak and irregular pulses are common in older patients. The pulse may be irregular secondary to atrial fibrillation. Circulatory compromise may make it difficult to feel a radial pulse on an older patient, and other pulse points may need to be considered.
+
+Blood pressure tends to be higher in older people. A geriatric patient who has a blood pressure in a normal adult range could be hypotensive. Hypertension could signal impending stroke. Try to confirm if the patient has missed taking any medications for hypertension.
+
+Capillary refill is not a good assessment tool in older adults because of skin changes and reduced circulation to the skin.
+
+The respiratory rate should be in the same range as in a younger adult, but remember that chest rise will be compromised by increased chest wall stiffness. Be sure to auscultate breath sounds to listen for crackles associated with pulmonary edema, rhonchi associated with pneumonia, and wheezes associated with asthma.
+
+Careful interpretation of pulse oximetry data is necessary in older adults because the pulse oximetry device requires adequate perfusion to get an accurate reading. Older adults may have poor circulation, vasoconstriction, hypotension, hypothermia, lack of red blood cells, or carbon monoxide poisoning that could result in an inaccurate reading.
+
+Reassessment
+
+Reassess the geriatric patient based on his or her condition and chief complaint. Repeat the primary assessment. Reassess the vital signs and the patient’s complaint. Recheck interventions. Identify and treat changes in the patient’s condition.
+
+An older patient with a complaint of shortness of breath will want to sit up or assume the tripod position. Accommodate positioning requests when possible. The position in which you found the patient may be maintaining a patent airway. Forcing a patient who is short of breath into a supine position may result in respiratory distress or failure. Allow the patient to maintain a position of comfort unless contraindicated. Assist ventilation as needed.
+
+Other interventions include administration of glucose in a patient with diabetes who has altered mental status and a manageable airway. In specific cases, you may also assist with nitroglycerin, aspirin, or inhalers. Pharmacologic interventions require medical direction and are based on local protocol (see Chapter 12, Principles of Pharmacology).
+
+Administration of oxygen may be a useful therapy for many geriatric problems, including vague complaints of weakness or dizziness if the SpO2 level indicates hypoxia. When administering oxygen, be mindful of monitoring the level of consciousness in a patient with chronic obstructive pulmonary disease and the risks of providing a prolonged high concentration of oxygen. Be prepared to ventilate if breathing becomes inadequate.
+
+Words of Wisdom
+
+In general, allow the patient to maintain a position of comfort unless contraindicated. If spinal motion restriction is necessary, remember to pad the void spaces or use a vacuum mattress, which is softer on bony prominences. You may have to weigh the risk of supine motion restriction versus respiratory distress or failure. Be sure to document the reasons for your decision.
+
+Last, and critically important in older adults, is providing emotional support. An older person is often fearful of what may be happening and that he or she may never return home from the hospital. Listen to your patient, respond to your patient, and provide reassurance. This is an important component of patient advocacy.
+
+Communicate your findings and the interventions you used to ED personnel. Remember to document all history, medication, assessment, and intervention information.
+
+A summary of the special considerations to keep in mind when assessing a geriatric patient can be found in TABLE 36-4.
+
+TABLE 36-4 Geriatric Patient Assessment Guidelines
+
+When entering the home, take note of issues that would make it environmentally unsafe.
+Introduce yourself, show respect, and use patience to gain an older patient’s confidence.
+Assessment of an older patient can be complicated by multiple medical or traumatic conditions, alterations in level of consciousness, and hearing and vision impairments.
+Airway, breathing, circulation, and vital signs are changed by the normal process of aging.
+Many older patients use multiple medications. Be aware of the possibility of overdose, underdose, and drug interactions.
+An older person’s body does not have the flexibility or reserves of a younger person’s body when facing illness or injury.
+Older people are more easily affected by poor nutrition.
+Older people cannot thermoregulate easily and tend to be cold.
+The memory and cognition of an older person may be impaired.
+The skin of an older adult may be fragile and can tear easily. Consider patient transfer options that are safe and appropriate.
+
+
+© Jones & Bartlett Learning.
+
+YOU are the Provider
+
+You advise the patient that she should be transported to the hospital for evaluation; however, she is reluctant to go. Her daughter reassures her that everything will be okay and that she will meet her at the hospital. After several minutes of deliberation, the patient consents to transport. Your partner increases the oxygen flow rate to 15 L/min by nonrebreathing mask as you reassess the patient’s vital signs.
+
+Recording Time: 15 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious but confused
+
+
+Respirations
+
+	
+
+22 breaths/min; labored
+
+
+Pulse
+
+	
+
+84 beats/min; weak and irregular
+
+
+Skin
+
+	
+
+Hot to the touch; pink and dry
+
+
+Blood pressure
+
+	
+
+152/90 mm Hg
+
+
+SpO2
+
+	
+
+94% on 15 L/min via nonrebreathing mask
+
+The patient’s blood glucose level is assessed and is noted to read 145 mg/dL. You place her onto the stretcher, place her in a position of comfort, load her into the ambulance, and begin transport to the hospital. Her daughter tells you that she will follow you to the hospital in her own vehicle.
+
+What concerns would an older patient have about being transported to the hospital?
+On the basis of the patient’s past medical history and signs and symptoms, what do you suspect as the cause of her problem?
+
+Trauma and Geriatric Patients
+
+In general, the risk of serious injury or death is more common in older patients who experience trauma than in younger patients. Slower homeostatic compensatory mechanisms, limited physiologic reserves, normal effects of aging on the body, and existing medical issues create risk and complicate the assessment of geriatric patients. Physical findings in an older adult may be more subtle and therefore easier to miss. The mechanisms that cause serious injury in older people are often less than what would result in similar injury in younger people. There is also the consideration that recuperation from trauma is longer and often less successful in older people. For that reason, many injuries in older people are undertriaged and undertreated.
+
+Older pedestrians are more likely to have life-threatening complications after being struck by a vehicle because of changes in the body, such as more fragile bones. Although older pedestrians commonly sustain injury to the legs and arms, other injuries can be caused by a secondary crash onto the street, often involving the head. Any of these mechanisms can cause fractures, traumatic brain injury, spinal injury, and paralysis.
+
+Older people are more likely to experience burns because of altered mental status, inattention, and a compromised neurologic status. Their risk of mortality from burns is increased when preexisting medical conditions are present, the immune system is weakened, and fluid replacement is complicated by renal compromise.
+
+There is higher mortality from penetrating trauma in older adults, especially in the case of gunshot wounds. Penetrating trauma can easily cause serious internal bleeding. An older patient’s limited physiologic reserves and more subtle presentation can complicate treatment.
+
+Finally, falls are the leading cause of fatal and nonfatal injuries in older adults. Nearly one-half of fatal falls in geriatric patients are associated with traumatic brain injury. This highlights the importance of the environmental assessment and assisting your patient in recognizing trip hazards. Unfortunately, physical abuse is another common cause of trauma in older adults. Elder abuse is discussed later in the chapter.
+
+Anatomic Changes and Fractures
+
+Changes in pulmonary, cardiovascular, neurologic, and musculoskeletal systems make older patients more susceptible to trauma. The brain shrinks, leading to higher risk of cerebral bleeding following head trauma. Skeletal changes cause curvature of the upper spine that often requires additional padding during spinal immobilization. Loss of strength, sensory impairment, and medical illness all increase the risk of falls.
+
+A geriatric patient’s overall physical condition may lessen the ability of the patient’s body to compensate for the effects of even simple injuries. For example, the aging body has a heart that no longer can beat faster when it needs to compensate for blood loss, vessels that cannot constrict due to atherosclerosis, and lungs that do not exchange oxygen as well. Additional changes in the circulatory system leave the geriatric patient’s body unable to maintain normal vital signs during hemorrhage. Also, a geriatric patient’s blood pressure drops sooner than in a younger adult patient during a traumatic emergency.
+
+Words of Wisdom
+
+The inability of the blood to clot normally can become a big issue in trauma and will be seen in patients who take warfarin (Coumadin), apixaban (Eliquis) or other blood-thinning medications.
+
+As a result of bone loss from osteoporosis, older patients are prone to fractures, especially of the hip. Hip fractures are much more common among women. People with osteoporosis may fracture a hip as a result of a fall from a standing position. Contributing factors to osteoporosis and the risk of fracture include vitamin D and calcium deficiencies, metabolic bone diseases, and tumors. Injuries to the hip can also be recurring. A previous fracture increases the likelihood of a future injury.
+
+Older people with osteoporosis are also at risk for pelvic fractures (FIGURE 36-5). A pelvic fracture may also be caused by a low-energy mechanism or a standing fall. The person may sustain this injury when getting out of the bathtub or descending stairs. These injuries do not usually damage the 
+structural integrity of the pelvic ring but may fracture an individual bone.
+
+FIGURE 36-5 Vacuum mattresses that conform to body contours can be a good choice for immobilizing geriatric patients with possible pelvic fractures.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Recovering from these kinds of injuries can be complicated for an older person, especially one with a compromised immune system or diabetes. The fact that the person may be bedridden for a considerable amount of time may inhibit his or her ability to continue to live independently.
+
+With age, the spine stiffens as a result of shrinkage of disk spaces, and vertebrae become brittle. Compression fractures of the spine are more likely to occur. As with a head injury, you must be suspicious of the possibility of other fractures and complicating issues.
+
+Because brain tissue shrinks with age, older patients are more likely to sustain certain types of traumatic brain injuries, such as subdural hematomas. This is where tiny veins between the surface of the brain and its outer covering (the dura) stretch and tear, allowing blood to collect. In older people, the veins are often already stretched because of brain atrophy (shrinkage) and are more easily injured.
+
+Acute subdural hematomas are among the deadliest of all head injuries. Blood fills the skull rapidly, compressing brain tissue, which often results in brain injury. This type of bleeding can go unnoticed initially because the blood has a void to fill before it can produce pressure in the skull; only then will the familiar signs of brain injury appear. Also, serious head injuries are often missed in older patients because the mechanism may seem relatively minor or health care providers consider the altered mental status as “part of getting old.” These chronic subdural hematomas may go unnoticed for many days to weeks.
+
+Other factors that predispose an older patient to a serious head injury include long-term abuse of alcohol, recurrent falls or repeated head injury, and/or anticoagulant medication (blood thinners, including aspirin).
+
+Environmental Injury
+
+Internal temperature regulation slows with age because of a slowed endocrine system. Heat gain or loss in response to environmental changes is delayed by slowed circulation and decreased sweat production in the skin. In addition, thermoregulation can be adversely affected by chronic disease, medication use, and alcohol use, all of which are more common in older people.
+
+Approximately one-half of all deaths from hypothermia occur in older people, and most indoor hypothermia deaths involve geriatric patients. The death rates from hyperthermia more than double in older people compared with younger people; people older than 85 years are at highest risk. Arizona has an abnormally high rate of heat-related deaths due to its long, hot summers and large geriatric population. Older people should also be checked on during very hot and very cold spikes in temperature to ensure they are sheltered from the extremes in temperature.
+
+Response to Nursing and Skilled Care Facilities
+
+For many of the geriatric patients with whom you interact, the call will occur at a nursing home or other skilled care facility. Relatively healthy and active seniors often live in age-restricted active adult communities. A less expensive option is age-restricted apartments that provide seniors with the physical and emotional security that comes with living with other seniors. A similar type of facility, but one that also provides communal meals, social events, and other types of support, is an independent living facility. Assisted-living residential facilities support residents with ADLs and provide 24-hour assistance. Residents get assistance with daily medication administration, and some facilities address specialized patient issues such as Alzheimer disease and dementia.
+
+Nursing homes, also called skilled nursing facilities or long-term care facilities, are facilities that serve patients who need 24-hour care and are sometimes a step down from an acute care hospital. Patients require assistance with daily living and need therapeutic or rehabilitation services.
+
+Calls to these types of facilities can sometimes be challenging. Patients often have an altered level of consciousness and may not be able to give you an NOI or MOI. The staff is usually spread thin and may not be familiar with what needs to be done to assist you when transport is necessary. The most important piece of information you need to establish immediately is, “What is wrong with the patient that is new or different today that made you call 9-1-1?” As soon as possible, establish the baseline status of the patient by talking to the staff who directly care for the patient on a daily basis.
+
+With potentially limited information, you need to do an assessment to determine if the patient’s problem is life threatening and/or requires ALS-level care. Optimally, the facility will provide you with a transfer record that provides critical information on the patient’s history, medications, allergies, and current complaint. This information is critical because the ED staff need to know how to best treat the patient. Ideally, and when appropriate, transport the patient to the acute care facility where the patient has been treated before and where his or her records will be readily available.
+
+Infection control needs to be a high priority when you visit these facilities. You not only need to protect yourself, but good handwashing and standard precautions can inhibit the spread of infectious pathogens to older people who already have compromised immune systems. You should also be cognizant of potential airborne pathogens. Something as simple as a cold or flu virus could result in a life-threatening pneumonia for a compromised older adult. An infection in an older patient can lead to life-threatening sepsis. Be sure to mask yourself if you have an upper respiratory infection, and mask the patient if he or she has one. Some risks to these patients and EMTs are described next.
+
+Methicillin-resistant Staphylococcus aureus (MRSA) infections are common among people who live in close quarters such as nursing homes. The organism can be found in decubitus ulcers (bedsores), on feeding tubes, and on indwelling urinary catheters. The symptoms of MRSA depend on the type of infection. It can cause mild infections on the skin or invade the bloodstream, lungs, or the urinary tract. MRSA is primarily spread by broken skin-to-skin contact but is also acquired by touching objects that have the bacteria on them. To protect yourself and reduce the spread of MRSA infections, you should wash your hands before and after every patient contact, properly dispose of or disinfect all medical equipment, and take appropriate standard precautions with every patient.
+
+Similarly, many infections in hospitals are caused by vancomycin-resistant enterococci (VRE). Enterococci are bacteria that are normally present in the human intestines and the female reproductive tract. Under the right circumstances, these bacteria can cause infection. Some of the enterococci have become resistant to vancomycin, the antibiotic commonly used to treat these infections.
+
+The respiratory syncytial virus (RSV) causes an infection of the upper and lower respiratory tracts. Although more typically seen in children, the virus can also cause serious illness in older people, especially those with lung disease or weakened immune systems. The symptoms are similar to the common cold but can be more severe and last longer. The virus is highly contagious and is found in discharges from the nose and throat of an infected person. RSV 
+is also transmitted by direct contact with droplets from coughs or sneezes and by touching a contaminated surface.
+
+MRSA and RSV infections can be life threatening, especially in an immunocompromised patient. Look for isolation signs or ask about contagious disease when you approach a patient. Be sure to wear appropriate personal protective equipment and decontaminate your ambulance and diagnostic equipment after contact with nursing home residents whether a history of infectious disease is known or not. Be sure to document the infection control issue; advise the receiving facility; and, depending on local protocol, report an infectious disease to your company or the local health department.
+
+Clostridium difficile (sometimes referred to as C diff) is a bacterium responsible for the most common cause of hospital-acquired infectious diarrhea and regularly causes sporadic cases of diarrhea in nursing homes. It is a bacterium that normally grows in the intestines. Antibiotic use may account for the rapid increase in toxic strains that ultimately cause illness. Health care workers may carry this bacterium following contact with contaminated feces. It can also be found on environmental surfaces such as furniture, floors, toilets, sinks, and bedding. The symptoms from the resultant colitis can range from minor diarrhea to a life-threatening inflammation of the colon. Typical alcohol-based hand sanitizers do not inactivate or kill C difficile. Contact precautions with gowns and gloves and handwashing with soap and water after each patient contact are essential to prevent transmission.
+
+SARS-CoV-2 is a strain of coronavirus that causes the disease COVID-19, a respiratory illness that may affect older, more vulnerable people, especially those with preexisting medical conditions such as diabetes. The virus spreads from person to person through airborne droplets created by speaking, coughing, and sneezing. When you are in contact with a patient you suspect may have COVID-19, personal protective equipment includes N95 masks, gloves, and eyewear.
+
+Elder Abuse and Neglect
+
+Trauma in older people can also be caused by abuse. Reports and complaints of abuse, neglect, and other related problems among the nation’s older population are on the rise. Elder abuse is defined as any action on the part of an older person’s family member, caregiver, or other associated person that takes advantage of the older person’s person (for example, physical abuse), property, or emotional state. Abuse can result from acts of commission (words or actions that cause harm), such as verbal, physical, or sexual assault. Abuse can also result from acts of omission (failure to act), such as denying an older person adequate nutrition or medical care.
+
+The exact extent of elder abuse is often not known for several reasons, including the following:
+
+Elder abuse is a problem that has been largely hidden from society.
+The definitions of abuse and neglect among the geriatric population vary.
+Victims of elder abuse are often hesitant to report the problem to law enforcement agencies or human and social welfare personnel.
+
+The abused person may feel traumatized by the situation or be afraid that the abuser will punish him or her for reporting the abuse. The abused person may be frail and have multiple chronic medical 
+conditions or dementia. The person may sleepwalk, have an impaired sleep cycle, and periodically shout at others. The person may also be incontinent and may depend on others for ADLs.
+
+Elder abuse occurs most often in women older than 75 years. The physical and emotional signs of abuse, such as rape, spousal physical abuse, and nutritional deprivation, are often overlooked or not accurately identified. Older women are particularly not likely to report incidents of sexual assault to law enforcement agencies. Patients with sensory deficits, dementia, and other forms of altered mental status, such as drug-induced depression, may not be able to report abuse.
+
+Abusers of older people are sometimes products of child abuse, and the abuse that is inflicted on the older person may be retaliatory. Most of these abusers are not trained in the particular care that older people require and have little relief time from the constant care demands of their own family, children, and spouse. Their lives are significantly complicated by the constant, demanding needs of the older person they have to care for.
+
+The abuser may also have marked fatigue, be unemployed with financial difficulties, or abuse one or more substances. With a careful eye, you can recognize the clues to these stressful situations and help guide the family toward programs in their community that are geared to helping the whole family. Programs such as adult day care, Meals on Wheels, and many local individualized programs help to decrease the stress put on the family and lower the chances of abuse.
+
+Abuse is not restricted to the home. Environments such as nursing and convalescent homes and continuing care centers are also sites where older people sustain physical, psychological, financial, or pharmacologic harm. Care providers in these environments can consider older people to be management problems or categorize them as obstinate and undesirable patients. Consult local authorities, but in general you should assume that you have the same obligation to report suspected elder abuse as you do suspected child abuse. Notify receiving hospital personnel of your concerns, report to the proper authorities based on local protocols, and factually document your findings. If you are in doubt, err on the side of caution and make a report. Note that it is not your responsibility to prove that the abuse occurred, only to report your findings according to protocols.
+
+Assessment of Elder Abuse
+
+Abuse comes in many forms and may include physical assault. Be aware of the environment and conditions a patient lives in, and take note of soft-tissue injuries that cannot be explained by the person’s lifestyle and physical condition.
+
+While assessing the patient, try to obtain an explanation of what happened. You should suspect abuse when answers to questions about what caused the injury are concealed or avoided or inconsistent with medical findings.
+
+You must also suspect abuse when you are given unbelievable answers. Be suspicious if you think “Does this make sense?” or “Do I really believe this story?” while reviewing the patient’s history. As an EMT, you may be the first health care provider to observe the signs of possible abuse. Information that may be important in assessing possible abuse includes the following:
+
+Caregiver apathy about the patient’s condition
+Overly defensive reaction by the caregiver to your questions
+Caregiver does not allow the patient to answer questions
+Repeated visits to the ED or clinic
+A history of being accident-prone
+Unexplainable soft-tissue injuries
+Unbelievable, vague, or inconsistent explanations of injuries
+Psychosomatic complaints
+Chronic pain without medical explanation
+Self-destructive behavior
+Eating and sleep disorders
+Depression or a lack of energy
+A history of substance and/or sexual abuse
+
+You should remember that many patients who are being abused are so afraid of retribution that they make false statements. A geriatric patient who is being abused by family members may lie about the origin of abuse for fear of being thrown out of the home. In other cases of elder abuse, sensory deprivation or dementia may hinder adequate explanation.
+
+Repeated abuse can lead to a high risk of death. As an EMT, you can help to reduce additional maltreatment of the patient by identifying the abuse (TABLE 36-5). This important measure may allow for referral to services of human, social, and public safety agencies and your state ombudsman.
+
+TABLE 36-5 Categories of Elder Abuse
+
+Physical
+
+	
+Assault
+Neglect or abandonment
+Dietary (malnutrition)
+Poor maintenance of home
+Poor personal hygiene
+Sexual assault
+
+
+Psychological
+
+	
+Benign neglect
+Verbal
+Treating the person as an infant
+Deprivation of sensory stimulation
+
+
+Financial
+
+	
+Theft of valuables
+Embezzlement
+
+
+© Jones & Bartlett Learning.
+
+Signs of Physical Abuse
+
+Signs of abuse can be obvious or subtle. Injuries may be the result of acute or chronic abuse or neglect. Inflicted bruises are usually found on the buttocks and lower back, genitals and inner thighs, cheeks or earlobes, neck, upper lip, and inside the mouth. Pressure bruises caused by the human hand may be identified by oval grab marks, pinch marks, or handprints. Human bites are typically inflicted on the upper extremities and can cause lacerations and infection. You should inspect the patient’s ears for indications of twisting, pulling, or pinching and evidence of frequent blows to the outer ears. You should also investigate multiple bruises in various states of healing by asking the patient and reviewing the patient’s ADLs.
+
+Burns are a common form of abuse. If you see burns, especially cigarette burns or physical marks that indicate that certain parts of the patient’s body have been scalded systematically, you must suspect abuse. Typical abuse from burns is caused by contact with cigarettes, matches, heated metal, forced immersion in hot liquids, chemicals, and electrical power sources.
+
+It may be difficult to see a failure to thrive in an older patient who has been abused. You should observe the patient’s weight and try to determine whether the patient appears undernourished or has been unable to gain weight in the current environment. Does the patient have a ravenous appetite? Has medication been withheld? Is money being withheld, so the patient cannot buy food or medicine? You should also check for signs of neglect, such as evidence of a lack of hygiene, poor dental hygiene, poor temperature regulation, or lack of reasonable amenities in the home (FIGURE 36-8).
+
+FIGURE 36-8 Signs of neglect include evidence of a lack of hygiene, poor dental hygiene, poor temperature regulation, or lack of reasonable amenities in the home.
+
+© wrangler/Shutterstock.
+
+Words of Wisdom
+
+As with other legally complex and emotionally charged issues, the possibility of elder abuse demands particularly careful documentation. Be thorough, objective, and factual, avoiding unsupported opinions and personal judgments. You may be called on to explain your report in a legal proceeding. Report your suspicions to the appropriate authorities and follow local protocols. Typically, the authorities will want to know specifics (eg, name, contact information) about the person you suspect is being abused and why you suspect abuse.
+
+You must regard injuries to the genitals or rectum with no reported trauma as evidence of sexual abuse in any patient. Geriatric patients with altered mental status may not be able to report sexual abuse. In addition, many women do not report cases of sexual abuse because of shame and the pressure to remain silent and forget.
+
+YOU are the Provider SUMMARY
+
+As an EMT, why is it important for you to understand the anatomic and physiologic changes that occur with aging?
+
+Understanding the normal anatomic and physiologic changes that occur with aging is important when you are assessing and treating an older patient who is experiencing an illness or injury. You do not want to mistake these changes for signs of illness and provide treatment when it is not indicated, nor do you want to attribute them to “just getting old” and fail to provide treatment when it is indicated. Additionally, older adults may have chronic illnesses that can change their anatomic makeup (eg, osteoporosis) or physiologic functions (eg, diabetes, chronic lung diseases). They may also be taking medications that affect their vital signs and other body functions, and it is important to recognize how that may affect your assessment, and what effect an illness or injury may have on the patient. For example, some medications taken for hypertension, a common finding in older adults, may not only keep the blood pressure at a more normal level, but also keep the patient’s heart rate low, so that it cannot increase as it would in younger people to compensate for dehydration, blood loss, or other stressors to the patient’s body.
+
+How does the process of aging affect a person’s respiratory system?
+
+The decreased muscle mass in older patients means they have less help from the muscles in the chest wall during respiratory distress.
+
+Airway mechanisms, such as the cough and gag reflexes, decrease with age, resulting in a decreased ability of older adults to clear secretions from the airway. These upper and lower airway changes decrease the patient’s ability to cough, which increases the risk of a respiratory infection as well as increases the risk of aspiration.
+
+The elasticity and number of the alveoli in older patients decreases, making it harder for the patient to exhale and in some cases causing trapping of air in the lungs. This also decreases the surface area for gas exchange between alveoli and red blood cells. As a result, pulmonary respiration—the exchange of oxygen and carbon dioxide in the lungs—decreases. In some patients, fluid may collect in the alveoli (pulmonary edema).
+
+What is the GEMS diamond? How can it facilitate your overall care of an older patient?
+
+The GEMS diamond serves as a useful mnemonic for the issues to consider when assessing every older patient. The four components of the GEMS diamond are: G, geriatric patients; E, environmental assessment; M, medical assessment; and S, social assessment. It provides an organized way for you to remember the important considerations when assessing older patients.
+
+Based on the patient’s current condition, how appropriate is the current oxygen therapy?
+
+The amount of oxygen being delivered to the patient should be increased. The patient reports dyspnea and has abnormal lung sounds. Despite being placed on 2 L/min of oxygen, the SpO2 level is only 92% and respirations are labored. Current guidelines for oxygen therapy state the SpO2 level should be maintained at or above 94%, so the oxygen being administered should be increased to achieve that level.
+
+What should concern you about patients who take numerous medications?
+
+The risks of inadvertent overdosing or negative medication interactions increase when patients take numerous medications. Furthermore, the physiologic changes that occur with aging make an older patient susceptible to drug toxicity—even if the patient takes all of his or her medications as prescribed. Medications tend to stay in the body for longer periods.
+
+When numerous medications are combined, it is impossible to predict how they may interact with each other. Some medication interactions can produce acute, life-threatening emergencies. When caring for a patient who takes numerous medications, consider the possibility of an interaction as the underlying cause of, or a contributor to, his or her problem.
+
+What other assessments, if any, should be performed for this patient?
+
+The patient history revealed she has not been eating lately. The daughter stated her mother’s level of consciousness has been altered more than usual over the past couple of days. Based on the patient’s fever, multiple medications, decreased appetite, and altered level of consciousness, you should assess her blood glucose level if consistent with your local protocol.
+
+What concerns would an older patient have about being transported to the hospital?
+
+Fear is the most common reason why older patients are resistant to EMS transport. They often fear that when they are loaded into an ambulance and leave 
+the safety of their own home, they will eventually be moved to a nursing home or, even worse, never leave the hospital. Patients with Alzheimer disease or other forms of dementia may also become more confused or agitated when taken out of their familiar surroundings. As an EMT, you are always obligated to treat the patient to the best of your abilities, but you must acknowledge and respect the older patient’s need for independence and the emotional attachment that he or she may have to the home.
+
+On the basis of the patient’s past medical history and signs and symptoms, what do you suspect as the cause of her problem?
+
+On the basis of the patient’s past medical history, which includes emphysema, and her current presentation—fever, chills, worsened shortness of breath, and coarse rhonchi—you should suspect pneumonia.
+
+The presence of a preexisting lower respiratory disease (eg, chronic obstructive pulmonary disease), coupled with age-related deterioration of the respiratory and immune systems, makes older patients especially susceptible to pneumonia.
+
+How does dementia differ from delirium? Is dementia a normal part of the aging process?
+
+Dementia is a slow onset of progressive disorientation, as well as a progressive loss of cognitive function, psychomotor skills, and social skills. It is a chronic, generally irreversible condition that develops slowly—typically over a period of years—and is the result of a progressive deterioration in cerebral function. There are many causes of dementia, such as Alzheimer disease. In contrast, delirium is an acute change in mental status or cognitive function. It is marked by the inability to focus, think logically, and maintain attention, and signals the onset of a new health problem. Unlike dementia, many causes of delirium are reversible. In older patients, delirium is commonly the result of a UTI, hypoglycemia or hyperglycemia, dehydration, bowel obstruction, fever, and vitamin deficiencies. Other causes include acute alcohol intoxication, drug overdose, withdrawal from drugs or alcohol, hypoxia, and hypovolemia, among others.
+
+Any change in a patient’s level of consciousness or mentation, regardless of his or her age, is abnormal. Confusion, abnormal behavior, and other changes in cognitive function do not come automatically with age; they should be regarded as an indicator of an underlying illness or injury.
+
+What strategies should you use when communicating with older patients?
+
+Speak respectfully when you introduce yourself, and identify yourself as a medical professional. This helps establish a rapport with the patient. Asking the patient how he or she prefers to be addressed is a trust-building technique.
+
+Look directly at the patient and speak slowly and distinctly. Do not assume that the patient is hearing-impaired simply because of his or her age.
+
+When you ask the patient a question, allow adequate time to respond, unless the condition is urgent or critical. When the patient responds, listen carefully.
+
+Explain what you are going to do before you do it. Use simple terms to explain the use of medical equipment and procedures and avoid medical jargon and slang.
+
+Do not talk about the patient in front of him or her as though he or she was not there. This can potentially give the patient the feeling that he or she does not have a say in care or treatment decisions.
+
+ 
+
+Dispatched to a residence for a woman with respiratory distress.
+
+Chief complaint: Difficulty breathing
+
+History: Her daughter, who was present at the scene, advised that the patient has a history of emphysema and that her usual shortness of breath has worsened during the past few days. The patient was currently receiving home oxygen at 2 L/min via nasal cannula. The daughter further stated that the patient has been running a fever, 101°F (38°C), and has had a cough, which is producing thick, green sputum. Other past medical history significant for A-Fib, Alzheimer disease, hypertension, and rheumatoid arthritis. Inquired about patient’s current mental status (confused) and was advised by the daughter that her mother has been more confused than normal over the past couple of days.
+
+Assessment: Arrived on scene and found the patient, an 82-year-old woman, sitting in a chair in her living room. She was conscious but confused. Her airway was patent, and her breathing was labored. The patient had a blanket wrapped around her and was shivering. Further assessment revealed bilateral basilar rhonchi on auscultation of breath sounds.
+
+Treatment (Rx): Obtained vital signs, and increased oxygen flow rate to 15 L/min by nonrebreathing mask. Advised patient that transport to the hospital for evaluation was necessary; however, she stated that she did not want to go. The patient’s daughter reassured her and advised that she would follow the ambulance to the hospital. After reassurance by the daughter and EMS, the patient consented to transport.
+
+Transport: Placed patient onto stretcher in a position of comfort, loaded her into the ambulance, and began transport. En route, patient’s condition remained unchanged; she remained confused and short of breath, and her vital signs remained stable. Continued to provide emotional support and reassurance to the patient; she was able to answer some questions but had difficulty with others. Delivered patient to emergency department staff, gave verbal report to staff nurse Jacobs, and transferred patient care. Returned to service at 0716.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+With changes in the respiratory system, such as a decreased ability to cough, geriatric patients are more likely to present with pneumonia or upper airway infections.
+Changes in the cardiovascular system can lead to atherosclerosis, aneurysm, stiffening heart valves, orthostatic hypotension, venous stasis, deep venous thrombosis, heart attack, heart failure, and stroke.
+Many patients do not present with the classic symptom of chest pain when experiencing a heart attack. Atypical presentations are seen mostly in women, older patients, and patients with diabetes.
+Dementia and delirium are both abnormal processes and must be carefully evaluated in geriatric patients.
+As the body ages, the bones become more fragile. This leads to a higher risk of fracture in geriatric patients.
+Polypharmacy and changes in medications can cause serious problems for geriatric patients.
+Depression is treatable with medication and therapy but is a risk factor for suicide if it remains untreated in geriatric patients.
+Although assessment of geriatric patients involves the same basic approach as that for any other patient, you must take a more wary approach.
+Assessing an older person can be challenging because of communication issues, hearing and vision deficits, alteration in consciousness, complicated medical history, and the effects of multiple medications.
+To obtain an accurate history for a geriatric patient, patience and good communication skills are essential. A slow, deliberate approach to the patient history, with one EMT asking questions, is generally the best strategy.
+The risk of serious injury or death is more common in geriatric patients who experience a traumatic injury.
+When you treat a geriatric trauma patient, assess the injuries and carefully look for the cause of the injury. A medical condition such as fainting could be the actual cause of a fall. The injuries from the fall and the medical condition will need to be addressed.
+When responding to nursing and skilled care facilities, you should determine the patient’s chief complaint on that day and what initial problem caused the patient to be admitted to the facility.
+Be aware of signs of abuse and neglect. Carefully document these signs, and report suspected elder abuse or neglect according to your local protocols.
+
+Vital Vocabulary
+
+abdominal aortic aneurysm (AAA) A rapidly fatal condition in which the walls of the aorta in the abdomen weaken and blood leaks into the layers of the vessel, causing it to bulge.
+
+advance directive Written documentation that specifies medical treatment for a competent patient should the patient become unable to make decisions; also called a living will or health care directive.
+
+aneurysm A swelling or enlargement of the wall of a blood vessel that results from weakening of the vessel wall.
+
+arteriosclerosis A disease that causes the arteries to thicken, harden, and calcify.
+
+ascites An abnormal accumulation of excess fluid in the peritoneal cavity.
+
+atherosclerosis A disorder in which cholesterol and calcium build up inside the walls of the blood vessels, forming plaque, which eventually leads to a partial or complete blockage of blood flow.
+
+cataracts Clouding of the lens of the eye or its surrounding transparent membranes.
+
+decubitus ulcers Sores caused by the pressure of skin against a surface for long periods; can range from a discoloration of the skin to a deep wound that may invade into bone or organs; also known as bedsores.
+
+deep venous thrombosis The formation of a blood clot within the larger veins of an extremity, typically following a period of prolonged immobilization.
+
+delirium A temporary change in mental status characterized by disorganized thoughts, inattention, memory loss, disorientation, striking changes in personality and affect, hallucinations, delusions, or a decreased level of consciousness.
+
+dementia The slow onset of progressive disorientation, shortened attention span, and loss of cognitive function; this condition is generally chronic and irreversible.
+
+dyspnea Shortness of breath or difficulty breathing.
+
+elder abuse Any action on the part of an older person’s family member, caregiver, or other associated person that takes advantage of the older person’s person, property, or emotional state.
+
+geriatrics The assessment and treatment of disease in someone who is age 65 years or older.
+
+hemoptysis The coughing up of blood.
+
+jugular vein distention A visual bulging of the jugular veins in the neck that can be caused by fluid overload, pressure in the chest, cardiac tamponade, or tension pneumothorax.
+
+kyphosis A forward curling of the back caused by an abnormal increase in the curvature of the spine.
+
+melena Black, foul-smelling, tarry stool containing digested blood.
+
+methicillin-resistant Staphylococcus aureus (MRSA) A bacterium that causes infections in different parts of the body and is often resistant to commonly used antibiotics; can be found on the skin and in surgical wounds, the bloodstream, lungs, and urinary tract.
+
+neuropathy A group of conditions in which the nerves leaving the spinal cord are damaged, resulting in distortion of signals to or from the brain.
+
+osteoporosis A generalized bone disease, commonly associated with postmenopausal women, in which there is a reduction in the amount of bone mass leading to fractures after minimal trauma in either sex.
+
+peptic ulcer disease An abrasion of the stomach or small intestine.
+
+pneumonia An infectious disease of the lung that damages lung tissue.
+
+polypharmacy The use of multiple medications on a regular basis.
+
+presbycusis An age-related condition of the ear that produces progressive bilateral hearing loss that is most noted at higher frequencies.
+
+pulmonary embolism A blood clot that breaks off of a large vein that travels to the blood vessels of the lung, causing obstruction of blood flow.
+
+respiratory syncytial virus (RSV) A virus that causes an infection of the lungs and breathing 
+passages; can lead to other serious illnesses that affect the lungs or heart, such as bronchiolitis and pneumonia; it is highly contagious and spread through droplets.
+
+syncope A fainting spell or transient loss of consciousness.
+
+urinary tract infection (UTI) An infection, usually of the lower urinary tract (urethra and bladder), that occurs when normal flora bacteria enter the urethra and grow.
+
+vancomycin-resistant enterococci (VRE) A bacterium that is normally present in the human intestines and the female reproductive tract, but which can cause infection and which is resistant to the antibiotic vancomycin.
+
+References
+
+1.
+American Academy of Orthopaedic Surgeons (AAOS). Nancy Caroline’s Emergency Care in the Streets. 8th ed. Burlington, MA: Jones & Bartlett Learning; 2018.
+
+2.
+American Geriatrics Society, Snyder DR. Geriatric Education for Emergency Medical Services. 2nd ed. Burlington, MA: Jones & Bartlett Learning; 2016.
+
+3.
+American Heart Association, American Stroke Association. FACTS: Preventable. Treatable. Beatable.: Stroke in the U.S. Washington, DC: American Heart Association; 2013. http://www.heart.org/idc/groups/heart-public/@wcm/@adv/documents/downloadable/ucm_305054.pdf. Accessed July 11, 2020.
+
+4.
+Arizona Department of Health Services. Trends in Morbidity and Mortality From Exposure to Excessive Natural Heat in Arizona, 2012 report. Phoenix, AZ: Arizona Department of Health Services; 2014. https://pub.azdhs.gov/health-stats/report/heat/excessive-heat-2012.pdf. Accessed July 11, 2020.
+
+5.
+Atherosclerosis. National Heart, Lung, and Blood Institute website. http://www.nhlbi.nih.gov/health/health-topics/topics/atherosclerosis. Updated November 13–14, 2018. Accessed July 11, 2020.
+
+6.
+Berko J, Ingram DD, Saha S, Parker JD. Deaths Attributed to Heat, Cold, and Other Weather Events in the United States, 2006–2010. National Health Statistics Reports No, 76. Hyattsville, MD: National Center for Health Statistics; 2014. www.cdc.gov/nchs/data/nhsr/nhsr076.pdf. Accessed July 11, 2020.
+
+7.
+Federal Interagency Forum on Aging-Related Statistics. Older Americans 2012: Key Indicators of Well-Being. Washington, DC: U.S. Government Printing Office; 2012. https://agingstats.gov/docs/PastReports/2012/OA2012.pdf. Accessed July 11, 2020.
+
+8.
+Fick DM, Cooper JW, Wade WE, Waller JL, Maclean JR, Beers MH. Updating the Beers criteria for potentially inappropriate medication use in older adults: results of a US consensus panel of experts. Arch Intern Med 2003;163(22):2716–2724.
+
+9.
+Goldhaber SZ, Morrison RB. Pulmonary embolism and deep vein thrombosis. Circulation. 2002;106:1436–1438. http://circ.ahajournals.org/content/106/12/1436.full. Accessed July 11, 2020.
+
+10.
+Grapefruit juice and some drugs don’t mix. U.S. Food and Drug Administration website. http://www.fda.gov/ForConsumers/ConsumerUpdates/ucm292276.htm. Updated July 25, 2015. Accessed July 11, 2020.
+
+11.
+Heron M. Deaths: leading causes for 2017. Natl Vital Stat Rep. 2019 June 24;68(6). https://www.cdc.gov/nchs/data/nvsr/nvsr68/nvsr68_06-508.pdf. Accessed July 11, 2020.
+
+12.
+Huang J. Delirium. Merck Manual website. https://www.merckmanuals.com/home/brain,-spinal-cord,-and-nerve-disorders/delirium-and-dementia/delirium. Accessed July 11, 2020.
+
+13.
+Important facts about falls. Centers for Disease Control and Prevention website. www.cdc.gov/homeandrecreationalsafety/falls/adultfalls.html. Updated January 20, 2016. Accessed July 11, 2020.
+
+14.
+National Emergency Medical Services Education Standards. US Department of Transportation. National Highway Traffic Safety Administration. DOT HS 811 077A. January 2009. www.ems.gov/pdf/811077a.pdf. Accessed July 11, 2020.
+
+15.
+National Emergency Medical Services Education Standards. Emergency Medical Technician Instructional Guidelines. US Department of Transportation. National Highway Traffic Safety Administration. DOT HS 811 077C. January 2009. www.ems.gov/pdf/811077c.pdf. Accessed July 11, 2020.
+
+16.
+National model EMS clinical guidelines. National Association of State EMS Officials website. https://www.nasemso.org/Projects/ModelEMSClinicalGuidelines/index.asp. Accessed July 11, 2020.
+
+17.
+National Vital Statistics System, National Center for Health Statistics, CDC. 10 Leading Causes of Death by Age Group, United States—2012. Centers for Disease 
+Control and Prevention National Center for Injury Prevention and Control. https://www.cdc.gov/injury/wisqars/pdf/leading_causes_of_death_by_age_group_2012-a.pdf. Accessed July 11, 2020.
+
+18.
+Ortman JM, Velkoff VA, Hogan H. Aging Nation: The Older Population in the United States. Current Population Reports, P25-1140. Washington, DC: U.S. Census Bureau; 2014. www.census.gov/prod/2014pubs/p25-1140.pdf. Accessed July 11, 2020.
+
+19.
+Small intestinal ischemia and infarction. Medline Plus website. http://www.nlm.nih.gov/medlineplus/ency/article/001151.htm. Updated July 2, 2020. Accessed July 11, 2020.
+
+20.
+Yin S. Elderly white men afflicted by high suicide rates. Population Reference Bureau website. https://www.prb.org/elderlywhitemenafflictedbyhighsuiciderates/. Published August 2006. Accessed July 11, 2020.
+
+21.
+Young J, Inouye SK. Delirium in older people. BMJ. 2007;334(7598):842–846.
+
+Introduction
+
+The approach to health care in the United States continues to focus on increasing value by improving quality and decreasing relative cost. One commonly employed method of achieving cost reduction is decreasing the length of hospitalization. At the same time, medicine and medical technology continue to improve. As a result, the number of children and adults with chronic diseases and injuries who live at home or in environments outside of a hospital setting continues to grow. You should be familiar with the special challenges of patients with chronic diseases and conditions.
+
+Some examples of patients with special challenges include:
+
+Children who were born prematurely and who have associated respiratory problems
+Infants or small children with congenital heart disease
+Patients with neurologic disease (occasionally caused by hypoxemia at the time of birth, as with cerebral palsy)
+Patients with congenital or acquired diseases resulting in altered body function that requires medical assistance for breathing, eating, urination, or bowel function
+Patients with sensory deficits such as hearing or visual impairments
+Geriatric patients with chronic diseases requiring visitation from a home health care service
+
+You may be called to treat children and adults who live at home and depend on mechanical ventilators, intravenous pumps, or other devices to maintain their lives. You should assess and care for 
+patients with special challenges the same way you care for your other patients. Your priority is the assessment and treatment of the XABCs. Do not be distracted by the noise and mechanics of the medical equipment; focus on the patient the medical equipment may be assisting. If the emergency is the result of medical equipment failure, use the equipment on the ambulance. Some families will have a “go bag,” which is a collection of spare equipment and supplies for such situations.
+
+Street Smarts
+
+During stressful emergency events, it is imperative to use the TEAM approach (Trust Every Available Member) to collaborate regarding your patient’s treatment, which leads to a better standard of care and patient outcome.
+
+Words of Wisdom
+
+Primary caregivers of patients at high risk for cardiac arrest should be trained in CPR. You should advocate for this as part of your community engagement efforts.
+
+Sensory Disabilities
+Visual Impairment
+
+Visual impairments may result from many different causes—a congenital defect; disease; injury; or degeneration of the eyeball, optic nerve, or nerve pathway (eg, with aging). The degree of visual impairment may range from partial to total. Some patients have a loss of peripheral or central vision; others can distinguish light from dark or identify general shapes.
+
+YOU are the Provider
+
+You arrive at the scene and find the patient lying supine in a hospital-style bed in the living room. He immediately looks at you when you approach him but does not talk to you. The patient’s mother tells you that he began running a fever earlier in the day. She further advises you that the patient’s home health nurse was present earlier and contacted his physician, who requested that EMS transport him to the hospital. While your partner gathers additional information, you perform a primary assessment.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Eyes open
+
+
+Level of consciousness
+
+	
+
+Conscious and alert; this is his baseline mental status
+
+
+Airway
+
+	
+
+Tracheostomy tube in place; upper airway clear of secretions and foreign bodies
+
+
+Breathing
+
+	
+
+14 breaths/min via mechanical ventilator
+
+
+Circulation
+
+	
+
+Increased pulse rate (strong and regular); skin is pink, hot, and moist; no gross bleeding
+
+What are some conditions that would cause a patient to become dependent on a mechanical ventilator?
+How does a tracheostomy tube affect a patient’s ability to communicate? How can you determine whether your patient is alert?
+
+Visual impairments may be difficult to recognize. During your scene size-up, look for signs that indicate the patient is visually impaired, such as the presence of eyeglasses, a cane, or a service animal (FIGURE 37-2). Immediately introduce yourself when you enter the room. Have your team members introduce themselves so that the patient can identify their voices and locations. In addition, retrieve any visual aids and give them to your patient to make the interaction more comfortable.
+
+FIGURE 37-2 Service dogs can often be identified by their harnesses or other special devices such as a vest.
+
+Courtesy of the Guide Dog Foundation for the Blind. Photographed by Christopher Appoldt.
+
+A visually impaired patient may feel vulnerable, especially during the chaos of a crash scene. The patient may have learned to use other senses such as hearing, touch, and smell to compensate for the loss of sight, and the sounds and smells of the scene may be disorienting. Remember to tell the patient what is happening, identify noises, and describe the situation and surroundings, especially if you must move the patient.
+
+The patient may use a cane or walker to ambulate safely. Even if the patient will be carried on a gurney, remember to take the patient’s cane or walker. Unless the patient is in critical condition, a service animal should remain with the patient in the patient compartment of the ambulance and will provide reassurance for the patient and prevent delays in transport; however, in some cases you may need to make arrangements for the care or accompaniment of the animal. A friend of the patient or an animal control officer can be helpful in this situation. You should avoid separating the patient and the animal whenever possible, however.
+
+An ambulatory patient may be led by a light touch on the arm or elbow. Alternatively, you may allow the patient to rest his or her hand on your shoulder, as this may enhance the patient’s sense of balance and security while moving. Ask patients which method they prefer to use. Patients should be gently guided but never pulled or pushed. Obstacles need to be communicated in advance. Statements such as “You’re approaching the stairs. We’re going to take five steps down,” will allow the patient to anticipate and navigate the obstacles safely.
+
+Words of Wisdom
+
+Service animals are not classified as pets and should, by law, be permitted to accompany the patient unless the animal is injured or out of control. Review the Service Animals section in the Americans With Disabilities Act for further information.
+
+Hearing Impairment
+
+Hearing impairment can range from a slight hearing loss to total deafness. Chapter 4, Communications and Documentation, discusses hearing loss in further detail. Patients who are hard of hearing may have difficulty with pitch, volume, and speaking distinctly. Some patients learn to speak even though they have never heard sounds. Other patients may have heard speech and learned to speak, but have since sustained partial or total hearing loss, leading them to speak too loudly. Many older people will have some degree of hearing loss.
+
+The two most common forms of hearing loss are sensorineural deafness and conductive hearing loss. Sensorineural deafness, or nerve damage, results from a lesion or damage to the inner ear. Conductive hearing loss is caused by a faulty transmission of sound waves, which can occur when a person has an accumulation of wax inside the ear canal or a perforated eardrum.
+
+Words of Wisdom
+
+As with all interventions for barriers to communication, you should document the use of an interpreter. Also remember that conclusions based on the information from interpreters may not be valid. Ask the interpreter to report exactly what the patient signs and not to add any commentary, however well intentioned.
+
+During your scene size-up, look for clues that a person could be hard of hearing, including the presence of hearing aids, poor pronunciation of words, or failure to respond to your presence or questions. Patients may not have their hearing aids in place. Assist the patient with finding and inserting any hearing aids as appropriate, or ask family members to help you. It may be helpful to communicate by writing until the hearing aids are located. Most patients who are hard of hearing can also read lips to some extent. Therefore, face the patient while you communicate so that he or she can see your mouth; do not exaggerate your lip movements or look away. Position yourself approximately 18 inches (46 cm) in front of the patient. Because patients who are hard of hearing typically have more difficulty hearing higher frequency sounds, never shout; instead, try lowering the pitch of your voice.
+
+Ask the patient, “How would you like to communicate with me?” Some patients may prefer written communication or the use of gestures or pictures. American Sign Language may be the patient’s preferred method of communication (FIGURE 37-3). An interpreter, family member, or friend may be a valuable teammate. If needed, ask the interpreter to accompany the patient to the hospital, because this may decrease the stress of communication on the patient, EMS crew, and the hospital staff. If an interpreter is not readily available, call the receiving facility to request one as soon as you are aware of the need.
+
+FIGURE 37-3 Consider learning common terms in American Sign Language related to illness and injury. A. Sick. B. Hurt. C. Help.
+
+A, B, C: © Jones & Bartlett Learning. Photographed by Glen E. Ellman.
+
+Here are some helpful hints for working with patients with hearing impairments:
+
+Speak slowly and distinctly into the less impaired ear, or position yourself on that side.
+Change speakers. Given that 80% of hearing loss is related to an inability to hear high-pitched sounds, it may be helpful to have a team member with a low-pitched voice communicate with the patient.
+Provide paper and a pencil so that you can write your questions and the patient can write responses.
+Have only one EMT ask interview questions, to avoid confusing the patient.
+Try the “reverse stethoscope” technique: Put the earpieces of your stethoscope in the patient’s ears and speak softly into the diaphragm of the stethoscope to amplify your voice.
+Hearing Aids
+
+A hearing aid is essentially a device that makes sound louder. Hearing aids cannot restore hearing to normal, but they do improve hearing and listening ability. Hearing aids can be either external or internal, depending on the type of hearing damage. Several types of hearing aids are available (FIGURE 37-4):
+
+FIGURE 37-4 Different types of hearing aids. A. Behind-the-ear. B. Conventional body. C. In-the-canal. D. In-the-ear. E. Completely in-the-canal.
+
+A: © Piotr Marcinski/Shutterstock; B: © Stine Lise Nielsen/Shutterstock; C: © Steve Hamblin/Alamy Stock Photo; D: © Terry Smith Images/Alamy Stock Photo; E: © Jiri Hera/Shutterstock.
+
+Behind-the-ear. The working parts are contained in a plastic case that rests behind the ear.
+Conventional body. This older style is generally used by people with profound hearing loss.
+In-the-canal and completely in-the-canal. These hearing aids are contained in a tiny case that fits partly or completely into the ear canal.
+In-the-ear. All parts are contained in a shell that fits in the outer part of the ear.
+
+Implantable hearing aids are also an option for patients with less profound hearing loss.
+
+To insert a hearing aid, follow the natural shape of the ear. The device needs to fit snugly without forcing. If you hear a whistling sound, the hearing aid may not be in far enough to create a seal or the volume may be too loud. Try repositioning the hearing aid, or remove it and turn down the volume. If you cannot insert the hearing aid after two tries, put it in its box, take it with you, and document the transport and transfer of hearing aids to hospital personnel. Never try to clean hearing aids, and do not get them wet.
+
+If you are able to insert the hearing aid but it is not working, try troubleshooting the problem. First, make sure the hearing aid is turned on. Try a fresh battery, and check the tubing to make sure it is not twisted or bent. Ensure that the switch is set on M (microphone), not T (telephone). For a conventional body-type aid, try a spare cord; the old one may be broken or shorted. Finally, make sure the ear mold is not clogged with wax.
+
+Words of Wisdom
+
+Many patients with borderline hearing impairments may not be aware of the extent of their problem. The distracting and noisy EMS environment may worsen the situation. If a patient frequently asks you to repeat things, suspect a hearing impairment.
+
+Words of Wisdom
+
+Some patients who are hard of hearing are sensitive to loud noises close to their ears. Remember to use a normal tone of voice when speaking to these patients.
+
+Physical Disabilities
+Cerebral Palsy
+
+Cerebral palsy is a term for a group of disorders characterized by poorly controlled body movement (FIGURE 37-5). This disorder is a result of damage to the developing fetal brain while in utero, oxygen deprivation at birth, a traumatic brain injury at birth, or infection such as meningitis during early childhood. Patients with cerebral palsy can have symptoms that range from mild to severe, involving poor posture and uncontrolled, spastic movements of the limbs.
+
+FIGURE 37-5 A person with cerebral palsy.
+
+© Sally and Richard Greenhill/Alamy Stock Photo.
+
+Cerebral palsy is also associated with other conditions such as visual and hearing impairments, difficulty communicating, epilepsy (seizures), and intellectual disabilities. Many patients with cerebral palsy possess some degree of intellectual impairment, whereas others have a normal intelligence level and are able to live independently with minimal support. Patients with cerebral palsy may have an unsteady gait (ataxia) and may require the assistance of a wheelchair or walker. Transport this type of equipment with the patient, provided it can be secured properly in the ambulance.
+
+As with all patients, assessing the XABCs is of the utmost importance when treating a patient with cerebral palsy. Closely observe the airway status of a patient with cerebral palsy because these patients may have increased secretion production and difficulty swallowing (dysphagia), requiring aggressive suctioning to clear the airway.
+
+When you care for a patient with cerebral palsy, note the following:
+
+Do not assume that patients with cerebral palsy have an intellectual disability. Although 75% of patients have some intellectual disability, 
+many people with cerebral palsy have a normal IQ or only slight intellectual impairment.
+Limbs are often underdeveloped and are prone to injury (eg, a fall from a wheelchair).
+Patients who have the ability to walk may have an unsteady gait and be prone to falls.
+If the patient has a specially made pillow or chair (as many pediatric patients do), the patient may prefer to use it during transport. Remember to pad the patient to ensure his or her comfort, and never force a patient’s extremities into any position.
+Whenever possible, transport walkers or wheelchairs with the patient.
+Approximately 25% of patients with cerebral palsy have a seizure disorder. Be prepared to address a seizure if one occurs, and keep a suctioning unit available. Consider requesting additional advanced life support (ALS).
+Spina Bifida
+
+Spina bifida is a birth defect caused by the incomplete closure of the spinal column during embryonic or fetal development, resulting in an exposed portion of the spinal cord (FIGURE 37-6). The opening can be closed surgically, but the child is often left with spinal and neurologic damage. Adequate maternal intake of vitamin B9 (folic acid) reduces the risk of spina bifida. Most defects occur before the woman knows she is pregnant, so since 1992, the US government has mandated that foods such as breads, cereals, and grains be fortified with vitamin B9. This effort has decreased the incidence of spina bifida, but, unfortunately, it is still one of the most common disabling birth defects in the United States. Some patients with spina bifida also have hydrocephalus, which requires the placement of a shunt to drain excessive amounts of cerebrospinal fluid from the brain.
+
+FIGURE 37-6 Spina bifida is one of the most common disabling birth defects in the United States.
+
+© Biophoto Associates/Science Source.
+
+YOU are the Provider
+
+The patient’s axillary temperature reads 101.2°F (38.4°C). The patient has a gastrostomy tube and his mother tells you that she administered an appropriate dose of acetaminophen through the tube about an hour ago. Your partner assesses the patient’s vital signs while you perform a physical examination, which reveals no obvious abnormalities. You note that the patient has a colostomy bag and an indwelling urinary catheter.
+
+Recording Time: 5 Minutes
+
+
+Respirations
+
+	
+
+14 breaths/min; provided by mechanical ventilator
+
+
+Pulse
+
+	
+
+110 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, hot, and moist
+
+
+Blood pressure
+
+	
+
+118/62 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+99% (on oxygen)
+
+What are some potential complications that may result from your patient’s condition? What can you do to prevent them or minimize the risks?
+What do you suspect is the patient’s underlying problem? What specific treatment should you provide to him?
+
+Be aware that some patients with spina bifida have partial or full paralysis of the lower extremities, 
+loss of bowel and bladder control, and an extreme allergy to latex products. Latex-free products should be kept on the ambulance to avoid a severe anaphylactic reaction in patients with spina bifida.
+
+Patients with spina bifida will benefit from the same considerations that you offer when you treat a patient with paralysis or a patient who has difficulty moving. Ask patients how to best move them before you transport them. It is highly likely that a patient in your community will have spina bifida.
+
+Paralysis
+
+Paralysis is the inability to voluntarily move one or more body parts. It may be caused by stroke, trauma, or birth defects. Paralysis does not always involve a loss of sensation. Some patients will have normal sensation or even hyperesthesia (increased sensitivity), which may cause the patient to experience touch as pain in the affected area. Paralysis of one side of the face may cause communication challenges.
+
+The diaphragm of some paralyzed patients may not function correctly, requiring the use of a ventilator. Patients may also rely on specialized equipment such as urinary catheters, tracheostomy tubes, colostomy bags, or feeding tubes, which are discussed later in this chapter. Some patients may have difficulty swallowing, creating the need for suctioning. Each type of spinal cord paralysis requires its own equipment and may have its own complications.
+
+Patients who have partial or total loss of sensation in a limb cannot tell you when you are injuring them. Always use a gentle touch and take great care when lifting or moving a paralyzed patient. Ask patients how best to move them before you transport them.
+
+Bariatric Patients
+
+Obesity is a complex condition in which a person has an excessive amount of body fat. It is the result of an imbalance between calories consumed and calories used. The solution to the obesity problem may sound simple—reestablish the caloric balance—but, unfortunately, the causes of obesity are not fully understood. Many cases of obesity may be attributed to a low metabolic rate or genetic predisposition.
+
+According to the Mayo Clinic, the term obese is used when someone is 30% or more over his or her ideal body weight. This is a good general guideline, except in cases where body weight does not correlate to excess fat, such as in very muscular people. In severe obesity (also called extreme or morbid obesity), the person is two or three times over the ideal weight. The person’s quality of life is often negatively affected, and the extra weight can cause a variety of problems, such as mobility difficulties, diabetes, hypertension, heart disease, and stroke.
+
+Interaction With Patients With Obesity
+
+People with obesity are often ridiculed publicly and sometimes become targets of discrimination. Patients with obesity may be embarrassed by their condition or fearful of scorn as a result of past experiences. Some of those negative interactions may have occurred with an insensitive health care professional. As with any patient, work hard to put these patients at ease. Establish the patient’s chief complaint and then communicate your plan to help. Many patients with severe obesity have a complex and extensive medical history, so mastering the art of conducting a patient interview will serve you well in your patient interactions.
+
+If transport is necessary, plan early for extra help and do not be afraid to call for additional providers and/or specialized equipment if necessary. In particular, send a member of your team to find the easiest and safest exit to use. Remember, everyone’s safety is at stake! You do not want to risk dropping the patient or injuring a team member by trying to lift too much weight. Moves, no matter how simple they may seem, become far more complex when handling a patient with obesity.
+
+Interaction With Patients With Morbid Obesity
+
+Morbid obesity affects approximately nine million adult Americans. These patients may overcome mobility difficulties by pulling, rocking, or rolling into a position. The constant strain on their body’s structures may leave them with chronic joint injuries or osteoarthritis. When you move a patient with morbid obesity, follow these tips:
+
+Treat the patient with dignity and respect.
+Be aware if you have a bias toward people with obesity. Recognizing this bias can help ensure you deliver the same care, including transport 
+to the hospital, for these patients as you would for others.
+Ask the patient how best to move him or her before attempting to do so.
+Avoid lifting the patient by only one limb, which would risk injury to overtaxed joints.
+Coordinate and communicate all moves to all team members prior to starting to lift.
+If the move becomes uncontrolled at any point, stop, reposition, and resume.
+Look for pinch or pressure points from equipment because this could cause significant soft-tissue injuries or deep vein thrombosis.
+Large patients will often have difficulty breathing in a supine position. When safe and appropriate to do so, elevate the head of the stretcher when transporting patients with obesity.
+There are many types of specialized equipment for patients with obesity, and some areas have specially equipped bariatric ambulances for such patients. Become familiar with the resources available in your area.
+Plan egress routes to accommodate large patients, equipment, and the lifting team members. Remember: Do no harm!
+Notify the receiving facility early to allow special arrangements to be made prior to your arrival to accommodate the patient’s needs.
+
+Special Populations
+
+As with older adults and pediatric patients, be alert for the possibility of abuse and neglect when treating patients with special challenges.
+
+Signs of abuse include evidence of multiple injuries in various stages of healing, injuries that do not seem to correspond to the history provided by caregivers, and burns associated with a suspicious history. Injuries related to abuse are often inflicted in areas not readily seen. Make the patient as comfortable as possible, then remove his or her clothing to evaluate skin for signs of abuse. Document all findings and report them to the physician at the emergency department (ED) and any mandated reporting agency in your state.
+
+Signs of neglect include poor hygiene, unkempt hair, male patients who are unshaven, frequent sickness, and inappropriate clothing for the weather.
+
+Patients With Medical Technology Assistance
+Tracheostomy Tubes
+
+A tracheostomy is a surgical procedure that creates a stoma, or opening, through a patient’s anterior neck, providing a pathway directly into the trachea where a tracheostomy tube may be placed to allow for a patent airway (FIGURE 37-7).
+
+FIGURE 37-7 Some patients require a tracheostomy tube to breathe.
+
+Portex® Blue Line® Ultra Tracheostomy courtesy of Smiths Medical.
+
+Tracheostomy tubes are generally placed in patients who have anatomic abnormalities or who require long-term mechanical ventilation, require frequent tracheal suctioning, or have recurrent pulmonary infections due to the inability to adequately control oral and airway secretions. The tracheostomy may be permanent, or temporary depending on the condition that required its placement. Because these tubes are foreign to the respiratory tract, the body reacts by building up secretions in or around the tube. The tubes are prone to obstruction by mucus plugs or foreign bodies. Routine care that is provided by caregivers includes keeping the inner cannula of the tracheostomy tube clean and dry and suctioning any secretions.
+
+Some patients who have a tracheostomy tube in place may be dependent on an automatic ventilator to provide ventilation. Almost all patients with a tracheostomy tube in place can still be ventilated 
+manually with a bag-mask device, either attached to the tracheostomy tube itself or over the mouth and nose with a standard mask.
+
+The standard tracheostomy tube has three main components (FIGURE 37-8). There is an outer cannula with a flange that helps support and stabilize the device as it passes through the neck. The outer cannula may have a cuff that seals the trachea off from the upper airway. This cuff is inflated through a pilot balloon and valve on the outside of the device. Within the outer cannula is a slightly smaller inner cannula through which the patient is ventilated. The inner cannula has a 15-mm adapter that allows for a bag-mask device or ventilator circuit to be attached. Most, but not all, inner cannulas are capable of being removed for cleaning or in case a plug has developed. The final component of a tracheostomy tube setup is a rigid obturator. This blunt-tipped (rounded) device is curved and long enough to reach to the distal end of the outer cannula. It is used when reinserting the flexible inner cannula. It may also be used to occlude the tracheostomy tube when ventilations are being provided by mask over the nose and mouth during an emergency. Some patients use a valve attached to the end of the tracheostomy to help them speak. This valve needs to be removed to suction or ventilate the tracheostomy.
+
+FIGURE 37-8 A tracheostomy is a surgical procedure in which an opening is placed in the trachea below the cricoid ring. A tracheostomy tube can be inserted into the opening to maintain it. The tube can also be attached to a ventilator or bag-mask device to assist with ventilations.
+
+© Jones & Bartlett Learning.
+
+Words of Wisdom
+
+The tracheostomy opening provides a direct pathway into the respiratory tract. Emergency tracheostomy care involves aerosol-generating procedures (AGPs). The EMT should wear eye protection and a mask. In a pandemic or if the patient is suspected to have a communicable respiratory disease, additional PPE such as an N95 mask or a powered air-purifying respirator (PAPR) and gown are needed.
+
+An obstruction of the tracheostomy tube is an emergency that requires you to intervene immediately. This type of emergency can be stressful to deal with, so it is imperative to remember the XABCs and airway management. A useful mnemonic in these situations is DOPE (TABLE 37-1). The DOPE mnemonic can help you remember the possible causes of an airway obstruction and correct the problem. Failure to clear an obstructed tracheostomy tube could lead to cardiopulmonary arrest.
+
+TABLE 37-1 DOPE Mnemonic
+
+D Displaced, dislodged, or damaged tube
+O Obstructed tube (secretions, blood, mucus, vomitus)
+P Pneumothorax
+E Equipment failure (kinked tubing, ventilator malfunction, empty oxygen supply)
+
+
+© Jones & Bartlett Learning.
+
+There may be bleeding or air leaking around the tube. This is more likely to happen with new tracheostomies. The tube can become loose or dislodged. Occasionally, the opening around the tube may become infected. Your care of a patient with a tracheostomy tube includes maintaining an open airway, maintaining the patient in a position of comfort, administering supplemental oxygen as needed, and providing transport to the hospital.
+
+Some patients with tracheostomy tubes and special health care needs may have muscle contractions that will not allow you to place them in the typical semi-Fowler position; in these cases, suction the patient in a position of comfort. If trauma is involved, protect the cervical spine.
+
+If suctioning of the tracheostomy tube is necessary, first attempt to use the patient’s suction device. It is probably already sized correctly and 
+readily available. If the size of the suction catheter is unknown, estimate the size by doubling the inner diameter of the tracheostomy tube. To determine the length of the suction device, ask a family member or measure the length of a spare tracheostomy tube. If the length of the patient’s tracheostomy tube cannot be determined, insert the suction device no more than 1 to 2 inches (3 to 6 cm) deep. The suction unit should be set to 100 mm Hg. You may need to instill 2 to 3 mL of saline before suctioning thick tracheal secretions. Do not suction for more than 10 seconds, and do not force the suction catheter into the cannula. Oxygenate before and after the procedure. Call for ALS backup.
+
+Words of Wisdom
+
+If a tracheostomy tube becomes plugged, encourage the caregiver to remove the tube and reinsert a new one. Caregivers should be trained to do this and should have a spare tracheostomy tube in a “go bag” with the patient. A completely obstructed tracheostomy tube results in hypoxia and leads to cardiac arrest if not opened quickly.
+
+Home Oxygen
+
+Patients with certain chronic lung diseases (such as chronic obstructive pulmonary disease) may require long-term home oxygen use. Two types of oxygen delivery systems are used for these patients. The first option is the use of oxygen from compressed gas cylinders, similar to what is available on an ambulance, only smaller and more convenient for home use. The second option is to use a machine that concentrates oxygen from the ambient air and then compresses it for delivery to the patient.
+
+Compressed oxygen cylinders do not require electricity or complex machinery. If the power is out, the oxygen from a compressed cylinder will still flow, as long as the supply in that cylinder remains adequate. Additionally, the liter flow per minute of oxygen cylinders is limited only by the regulator attached to the cylinder and the amount of gas left in the cylinder. The drawbacks of using compressed gas cylinders mainly center around portability and limited supply. Oxygen cylinders can be heavy, bulky, and difficult to transport. Although small cylinders are available that can be carried more easily, the amount of oxygen available in these small cylinders may be suitable for a short duration only. Additionally, regardless of the size of the oxygen cylinder, it will run out of oxygen eventually. Thus, patients using compressed gas cylinders must have multiple cylinders in the home and must coordinate with an oxygen supplier for regular delivery and pickup of these cylinders. Although oxygen is not flammable, it will cause items that are already on fire to burn at much higher temperatures and with much greater intensity.
+
+A home oxygen concentrator takes ambient air and scrubs the nitrogen from the atmospheric air, leaving behind almost 100% oxygen (FIGURE 37-9A). After the oxygen has been concentrated, it is compressed so that it can be delivered to the patient via an oxygen delivery device, such as a nasal cannula or face mask. The compression that home oxygen concentrators are able to achieve varies by machine but is generally limited to 10 L/min. The main benefit of the oxygen concentrator machine is that it can provide an unlimited supply of oxygen as long as it is functioning properly and has a reliable source of electrical power. There are also smaller, more portable oxygen concentrators that can provide patients with increased mobility and freedom of travel, although these units are usually able to provide only 1 to 3 L/min of flow in most cases (FIGURE 37-9B). In the event of a power failure, the patient must have a backup compressed gas cylinder to use until power is restored.
+
+FIGURE 37-9 A. Home oxygen concentrator. B. Portable oxygen concentrator.
+
+A: © abalcazar/iStock/Getty Images Plus/Getty Images; B: © HKPNC/E+/Getty Images.
+
+When caring for patients who are on home oxygen, you should ask them why they are on home oxygen, how long they have been on home oxygen, what their baseline home oxygen requirement is (ie, how many liters per minute, how many hours a day), and whether their home oxygen requirement has changed recently. It is also important to establish these patients’ baseline oxygen saturation levels. Many patients with chronic lung disease will have baseline oxygen saturations that are lower than normal. Regardless of their baseline oxygen saturation level, any patient who is in respiratory distress should be placed on supplemental oxygen at a level appropriate for his or her level of distress and work of breathing.
+
+Mechanical Ventilators
+
+Patients who are on a mechanical ventilator at home cannot breathe without assistance (FIGURE 37-10). 
+Patients requiring a mechanical ventilator may not have an underlying respiratory drive because of a congenital defect or a chronic lung disease process. Other patients may have a traumatic brain injury, muscular dystrophy, or another disease process that weakens their ability to breathe and requires a permanent tracheostomy and mechanical ventilator.
+
+FIGURE 37-10 A home ventilator.
+
+© ResMed 2010. Used with permission.
+
+YOU are the Provider
+
+You consult with medical control and receive instructions on how to proceed. The mechanical ventilator is too large to fit in your ambulance, so you prepare the bag-mask device, detach the ventilator circuit from the tracheostomy tube, and begin manual ventilations at 12 breaths/min. You request ALS support, which is severely delayed due to traffic. You carefully move the patient to your stretcher, secure him properly, and load him into the ambulance. Following medical control’s direction, you continue to manually ventilate the patient, reassess his vital signs, and begin transport to the hospital.
+
+Recording Time: 15 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Respirations
+
+	
+
+12 breaths/min; provided by bag-mask device
+
+
+Pulse
+
+	
+
+118 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, hot, and dry
+
+
+Blood pressure
+
+	
+
+120/60 mm Hg
+
+
+SpO2
+
+	
+
+98% (on oxygen)
+
+What is the benefit of allowing the patient’s mother to accompany her son to the hospital?
+
+Remember that patients with tracheostomies typically do not breathe through the mouth and nose; therefore, a face mask or nasal cannula cannot 
+be used to treat them. If the ventilator malfunctions and the patient can breathe on his or her own, remove the patient from the ventilator and apply a tracheostomy collar. This oxygen-delivery device is specifically designed to cover the tracheostomy stoma and features a strap that goes around the neck. Tracheostomy collars are usually available in intensive care units, where many patients have tracheostomies, and may not be available in a prehospital setting. If you do not have a tracheostomy collar, you can improvise by placing a face mask over the stoma (FIGURE 37-11). Even though the mask is shaped to fit the face, you can usually achieve an adequate fit over the patient’s neck by adjusting the strap. If the patient’s own ventilations are absent or inadequate, ventilate the patient using a bag-mask device.
+
+FIGURE 37-11 If you do not have a tracheostomy collar, use a face mask instead.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Patients on home mechanical ventilators require assisted ventilation throughout transport. Remember that the patient’s caregivers will know how the mechanical ventilator works and can help you attach the bag and valve from a bag-mask device to the tracheostomy tube in preparation for transport.
+
+Words of Wisdom
+
+Several states have adopted laws that require a backup generator or other devices to prevent the loss of electric supply to the homes of families or institutions that have patients using mechanical ventilators.
+
+Apnea Monitors
+
+While caring for an infant with special challenges, you may come across an apnea monitor (FIGURE 37-12). The apnea monitor is typically used when there is a family history of sudden infant death syndrome or when an infant is born prematurely, has severe gastroesophageal reflux that causes choking episodes, or has experienced an apparent life-threatening event. Chapter 35, Pediatric Emergencies, discusses sudden infant death syndrome and apparent life-threatening events in detail. Because the central nervous system is not mature in pediatric patients with special challenges, an apnea monitor is used for 2 weeks to 2 months after birth of these high-risk infants to monitor the respiratory system. A typical episode of apnea may last for approximately 15 to 20 seconds, during periods of sleep. The apnea monitor is designed to sound an alarm if the infant experiences bradycardia or an episode of apnea occurs.
+
+FIGURE 37-12 An apnea monitor.
+
+© Koldunova/iStock/Getty Images Plus/Getty Images.
+
+The apnea monitor is attached with electrodes or a belt wrapped around the infant’s chest or stomach. A pulse oximeter may also be used. The apnea monitor will provide a pulse oximetry reading that will help you assess the patient’s respiratory status.
+
+The parents or caregivers of pediatric patients with special challenges will be a useful resource when obtaining the patient’s medical history and a history of the events leading to the call for assistance. Parents and caregivers become knowledgeable regarding the use of apnea monitors and may be able to provide you and your partner with a computerized printout to share with ALS providers or 
+ED personnel. If possible, bring the apnea monitor to the receiving hospital with the infant so that it may be evaluated and any stored information may be retrieved for further analysis.
+
+Internal Cardiac Pacemakers
+
+An internal cardiac pacemaker is a device implanted under the patient’s skin to regulate the heart rate. These devices are typically placed on the nondominant side of the patient’s chest so that normal activities are not hindered. In small or extremely thin patients, the device may be implanted in the abdomen. Some pacemakers include an automated implanted cardioverter defibrillator, which monitors the patient’s heart rhythm and is able to slow accelerated heart rates.
+
+Never place defibrillator patches directly over the implanted device. It can be helpful for the hospital staff if you gather information about the cardiac pacemaker while you obtain the patient’s history during the patient assessment process (TABLE 37-2). Sometimes a patient will have a pacemaker identification card in his or her wallet that contains information specific to the device.
+
+TABLE 37-2 Questions for Patients With Pacemakers
+
+What type of heart disorder do you have?
+How long has this device been implanted?
+What is your normal baseline rhythm and heart rate?
+Is your heart completely dependent on the pacemaker device?
+At what heart rate will the defibrillator fire?
+How many times has the defibrillator delivered a shock?
+
+
+© Jones & Bartlett Learning.
+
+Ventricular Assist Devices
+
+A ventricular assist device (VAD) is a special piece of medical equipment that takes over the function of one or both heart ventricles. These types of devices are typically used as a bridge to heart transplantation while a donor heart is being located or as a permanent solution for patients who do not qualify for a transplant. A left ventricular assist device (LVAD) is the most common VAD and all VADs are more common in adults. There is one VAD that has been appropriate for use in patients aged 5 to 16 years. It may be difficult to palpate a pulse in patients who use a VAD. In such cases, assess perfusion by noting level of consciousness, skin color, temperature, moisture, and blood pressure.
+
+If you encounter a patient with a VAD, you will primarily provide support measures and basic care. The parents or caregivers should be knowledgeable about the device, so use them as a resource during transport. The patient should have a “go bag” that must always be transported with him or her. Risk factors associated with the implantation of a VAD include excessive bleeding following the surgery, infection, blood clots leading to strokes, and acute heart failure. Be prepared to provide CPR. Keep in mind that the VAD may be functioning in the absence of a palpable pulse so you will have to use other assessment techniques to determine adequate perfusion. Assess the patient’s level of consciousness, skin color, and capillary refill. If you encounter a patient with this device, call the number of the patient’s support team, contact medical control, or follow your local protocols. If the device’s alarm is sounding, check all connections and be sure the batteries are fully charged. Notify ALS personnel as soon as possible so that other supportive measures may be initiated.
+
+Words of Wisdom
+
+Special equipment such as a VAD often includes a toll-free number to call for information specific to patient care. Patients and family members typically carry identification cards with necessary phone numbers and may be able to share this information with you. Make every reasonable effort to bring these patients to the hospital where the VAD was implanted to facilitate management of any problems with the device. This will obviously be a function of distance and patient condition. Seek online medical direction early, as these are among the most complicated patients you will care for.
+
+External Defibrillator Vest
+
+This device is a vest with built-in monitoring electrodes and defibrillation pads, which is worn by the patient under his or her clothing. The vest is attached to a monitor that provides alerts and voice 
+prompts when it recognizes a dangerous rhythm and before it delivers a shock. The device uses high-energy shocks similar to an AED, so avoid contact with the patient if the device warns that it is about to deliver a shock.
+
+If the patient is in cardiac arrest, the vest should remain in place while you perform CPR unless it interferes with compressions. Any patient who is wearing a device that has already delivered a shock should be transported to an appropriate hospital for further evaluation. See Chapter 17, Cardiovascular Emergencies, for further information.
+
+Words of Wisdom
+
+If the patient is unresponsive and you are unsure whether the external defibrillator vest has already delivered a shock, look for blue gel on the patient’s upper back. The electrodes on the vest release the gel immediately before the shock is delivered.
+
+Central Venous Catheter
+
+A central venous catheter, or central line, is a catheter that has its tip placed in the vena cava to provide venous access. It is used for many types of home care patients, including those receiving chemotherapy, long-term antibiotic therapy, pain management, total parenteral nutrition, and hemodialysis (FIGURE 37-13). Central venous catheters are often located in the chest, upper arm, or subclavicular area.
+
+FIGURE 37-13 Patients who require frequent intravenous medications may have a central line in place.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Problems associated with central venous catheters include broken lines, infections around the lines, clotted lines, and bleeding around the line or from the tubing attached to the line. If bleeding occurs, apply direct pressure to the tubing and provide prompt transport to the hospital.
+
+Gastrostomy Tubes
+
+Gastrostomy tubes, sometimes referred to as gastric tubes or G-tubes, are placed into the stomach of patients who cannot adequately ingest fluids, food, or medication by mouth (FIGURE 37-14). These tubes may be inserted through the nose or mouth into the stomach (using a nasogastric or orogastric tube) or inserted surgically directly into the stomach through the abdominal wall. Gastric tubes may become dislodged during the patient’s normal daily activities. If such a situation arises, immediately stop the flow of any fluids being infused through the tube, and assess the patient for signs or symptoms of bleeding into the stomach, such as vague abdominal discomfort, nausea, and vomiting (especially emesis with a “coffee-ground” appearance [older blood] or with bright red blood).
+
+FIGURE 37-14 Gastric tubes may be placed through the skin into the stomach for children or adults who cannot be fed by mouth.
+
+© DELOCHE/age fotostock.
+
+Patients who have a gastric tube in place may still be at increased risk of aspiration. Always have suction readily available to clear any materials from the patient’s mouth. Stop the flow of any fluids if signs of aspiration are present. Patients with 
+gastric tubes who have difficulty breathing should be transported while sitting or lying on the right side with the head elevated 30º to prevent the contents of the stomach from passing into the lungs. Give supplemental oxygen if the patient has any difficulty breathing.
+
+Patients with diabetes who receive insulin and gastric tube feedings may become hypoglycemic quickly if the gastric tube feedings are discontinued for any reason. Be alert for an altered mental status or a change in the baseline behavior of your patient. Unless the tube is dysfunctional, dislodged, or partially dislodged, continue the tube feeding and transport the pump with you.
+
+Shunts
+
+Some patients with chronic neurologic conditions may have shunts in place. For example, a patient with hydrocephalus will have a shunt. Shunts are tubes that drain excess cerebrospinal fluid from the ventricles of the brain to keep pressure from building up in the brain.
+
+During your assessment of a patient with a shunt, you will likely feel a device beneath the skin on the side of the head, behind the ear. The device is a fluid reservoir, and its presence should alert you to the possibility that the patient has an underlying shunt. There are different types of shunts, including a ventriculoperitoneal (VP) shunt and a ventriculoatrial (VA) shunt. A VP shunt drains excess fluid from the ventricles of the brain into the peritoneum of the abdomen. A VA shunt drains excess fluid from the ventricles of the brain into the right atrium of the heart. A shunt may become blocked or an infection may result in the surrounding tissue. Infections as a result of shunt placement may occur within the first 2 months after shunt insertion. A blocked shunt may present as a medical emergency. If the shunt is unable to drain properly, intracranial pressure may increase, affecting the patient’s mental status, and respiratory arrest may occur.
+
+The signs that a patient is in distress include a high-pitched cry or bulging fontanelles (in infants), headache, projectile vomiting, altered mental status, irritability, fever, nausea, difficulty with coordination (walking), blurred vision, seizures, redness along the shunt track, bradycardia, and heart dysrhythmias. Emergency medical care includes airway management and artificial ventilation during transport.
+
+Vagus Nerve Stimulators
+
+According to the Epilepsy Foundation, epilepsy is diagnosed in approximately 150,000 patients each year in the United States. Vagus nerve stimulation is a form of treatment used for seizures that are not controlled with antiepileptic medications or if the patient is not a good candidate for brain surgery. Vagus nerve stimulators stimulate the vagus nerve at predetermined intervals to prevent seizure activity. Some devices deliver an extra burst if an impending seizure is detected by a fast increase in the patient’s heart rate. These devices are used in conjunction with medication to reduce the frequency of seizures. They are not meant to replace medications and are not currently used in children younger than 4 years. Further studies are being done regarding their effectiveness for seizure disorders. The device, which is approximately the size of a silver dollar, is surgically implanted under the patient’s skin. The stimulator can last for up to 6 years or until the battery runs out. If you encounter a patient with this device, contact medical control or follow your local protocols.
+
+Colostomies, Ileostomies, and Urostomies
+
+A colostomy or ileostomy is a surgical procedure that creates an opening from the small or large intestine to the surface of the body that allows for elimination of waste products. The special opening is referred to as a stoma. Feces are expelled and collected into a clear external bag or pouch, which is emptied or changed frequently.
+
+If you encounter a patient with a colostomy or ileostomy bag, assess for signs and symptoms of dehydration if the patient reports diarrhea or vomiting. The area around the stoma is prone to infection, so patients and caregivers must be diligent with daily hygiene. Signs of infection include redness, warm skin around the stoma, and tenderness with palpation over the colostomy or ileostomy site.
+
+A urostomy is a surgically created connection between the urinary system to the surface of the skin that allows urine to drain through a stoma in the abdominal wall instead of through the urethra. For example, a patient who has had his or her bladder removed due to cancer requires a urostomy.
+
+Contact medical control or follow your local protocols for the care of a patient with a colostomy, ileostomy, or urostomy bag.
+
+Home Care
+
+Home care occurs within a patient’s home environment. Patients requiring home services represent a spectrum of special health care populations, including infants and older adults, patients with chronic illnesses, and patients with developmental disabilities. These services are commonly needed among patients older than 65 years.
+
+Services offered by home care agencies include, but are not limited to, meal delivery, house cleaning, laundry, yard maintenance, physical therapy, and personal care, including bathing and wound care. Often, EMS is called to a residence when a home care provider has found the patient injured or has recognized a change in the patient’s health status. Home care personnel are an important resource for you when you are obtaining the patient’s baseline health status and the history of the present illness or condition. Home care personnel are usually familiar with the patient’s surroundings and can obtain any health care documentation or medications that need to be transported with the patient to the hospital.
+
+Photo: © Halfpoint/Shutterstock.
+
+SECTION
+9
+Ems Operations
+
+38
+Transport Operations
+
+39
+Vehicle Extrication and Special Rescue
+
+40
+Incident Management
+
+41
+Terrorism Response and Disaster Management

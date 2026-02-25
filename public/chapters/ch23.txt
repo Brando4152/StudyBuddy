@@ -1,0 +1,784 @@
+Behavioral Health Emergencies
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Medicine
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely ill patient.
+
+Psychiatric
+
+Recognition of
+
+Behaviors that pose a risk to the EMT, patient, or others (pp 855–856, 862–863, 868–871)
+Basic principles of the mental health system (p 855)
+Assessment and management of
+Acute psychosis (pp 857–863)
+Suicidal/risk (pp 857–862, 869–871)
+Agitated delirium (pp 857–864)
+
+KNOWLEDGE OBJECTIVES
+
+Discuss the myths and realities concerning behavioral health emergencies. (pp 854–855)
+Discuss general factors that can cause alteration in a patient’s behavior. (p 855)
+Define a behavioral crisis. (p 855)
+Recognize the magnitude of mental health disorders in society. (p 856)
+Know the main principles of how the mental health care system functions. (p 855)
+Know the two basic categories of diagnosis that a mental health professional will use. (p 857)
+Explain special considerations for assessing and managing a behavioral crisis or behavioral health emergency. (pp 857–862)
+Define acute psychosis. (p 862)
+Define schizophrenia. (p 863)
+Explain the care for a psychotic patient. (pp 862–863)
+Define excited delirium or agitated delirium. (p 864)
+Explain the care for a patient with excited delirium. (p 864)
+Describe methods used to restrain patients. (pp 864–868)
+Know the main principles of care for the agitated, violent, or uncooperative patient. (pp 868–869)
+Explain how to recognize the behavior of a patient at risk of suicide, including the management of such a patient. (pp 869–871)
+Recognize issues specific to posttraumatic stress disorder (PTSD) and the returning combat veteran. (pp 871–873)
+Discuss the medical and legal aspects of managing a behavioral health emergency. (pp 873–874)
+
+SKILLS OBJECTIVE
+
+Demonstrate the techniques used to mechanically restrain a patient. (pp 866–867, Skill Drill 23-1)
+
+Myth and Reality
+
+At some point, most people experience an emotional crisis, but only rarely does this crisis result in mental illness. Otherwise healthy people may sustain acute or temporary mental health disorders. Therefore, you should not jump to the conclusion that a patient is mentally ill when exhibiting behaviors discussed in this chapter.
+
+YOU are the Provider
+
+At 1920 hours, you are dispatched to 517 East Bandera for a man who, according to a neighbor, is sitting in his yard “acting bizarre.” Law enforcement is en route to the scene but has not yet arrived. You and your partner acknowledge the call, get into the ambulance, and proceed to the scene. The weather is clear, the temperature is 70°F (21°C), and the traffic is moderate.
+
+How should you and your partner proceed to this call?
+Other than an underlying behavioral health condition, what other conditions can affect a person’s behavior?
+
+A common misconception about mental illness is that if you are feeling bad or depressed, you must be sick. That is simply not true. There are many perfectly justifiable reasons for feeling depressed, including divorce or the death of a relative or friend. For a teenager who just broke up with his girlfriend of 12 months, it is altogether normal to withdraw from ordinary activities and to feel down for a while. This is a normal reaction to an acute crisis situation. However, when a person finds that the majority of his or her days are characterized by sadness, week after week, he or she may indeed have a behavioral health problem.
+
+Some people believe anyone with a behavioral health disorder is dangerous, violent, or otherwise unmanageable. This is also not true. Only a small percentage of behavioral health patients fall into these categories. However, as an EMT, you may be exposed to a higher proportion of violent patients because you are seeing people who are, by definition, considered to be having a behavioral crisis; 
+otherwise, you probably would not be seeing them. You have been called because family members or friends felt unable to manage the person on their own. The situation may be a result of drug or alcohol use or abuse or medication noncompliance, or the individual may have a long history of mental illness and is reacting to a particularly stressful event.
+
+It is easy to assume the patient having a behavioral crisis does not understand the situation or the message you are trying to convey. However, especially during an acute crisis, many patients still have awareness and understanding. Communication is key. Never make disparaging or inappropriate statements. It is not only poor patient care, but inappropriate comments could escalate the situation. You may be able to calm the patient with reassurances and avoid restraints or other physical interactions that can be a danger to you or the patient. In some cases patients will deescalate once a level of trust has been established.
+
+Although you cannot determine what has caused a person’s crisis, you may be able to predict whether the person will become violent. The ability to predict violence is one of your more important assessment tools.
+
+Street Smarts
+
+Many people have psychological challenges later in life. They may suffer from the loss of a spouse, have serious health conditions that affect their quality of life, have financial troubles, and/or be worried about maintaining their independence. This should be considered in your interactions with older patients.
+
+The Magnitude of Mental Health Disorders
+
+According to the National Institute of Mental Health, mental disorders are common throughout the United States, affecting tens of millions of people each year. A psychiatric disorder is an illness with psychological or behavioral symptoms that may result in impaired functioning. Anxiety disorders are among the most common mental health disorders and include generalized anxiety disorder, panic disorder, and social and other phobias.
+
+The mental health system in the United States provides many levels of assistance to people with psychological conditions. Common emotional issues such as marital conflict and parenting issues can often be resolved with the assistance of a professional counselor. More serious issues, such as clinical depression, are often handled by a psychologist who has specialized training dealing with more complex psychological conditions. For the treatment of the most severe conditions, such as schizophrenia or bipolar disorder, a psychiatrist may need to prescribe medication. Most behavioral health disorders can be treated in an outpatient environment; however, some people require hospitalization in specialized behavioral health units.
+
+YOU are the Provider
+
+Law enforcement personnel arrive at the scene and inform you that it is safe for you to enter. One of the police officers informs you that the patient allowed them to check him for any weapons and that he does not have any.
+
+You find the patient, a 44-year-old man, sitting on the lawn in front of his house; one of the police officers is trying to talk to him. He appears sad and withdrawn and is rocking back and forth. You introduce yourself to the patient and perform a primary assessment.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Sad, withdrawn appearance
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Airway
+
+	
+
+Open; clear of secretions and foreign bodies
+
+
+Breathing
+
+	
+
+Normal rate; adequate depth
+
+
+Circulation
+
+	
+
+Normal pulse rate; skin pink and moist; no obvious bleeding
+
+The patient tells you he “has a lot of problems,” but nobody will listen to him.
+
+What should be your most immediate concern with this patient?
+How should you proceed with your assessment of this patient?
+
+Behavioral health disorders have many underlying causes. These include social and situational stress, such as divorce or death of a loved one; psychiatric diseases, such as schizophrenia; physical illnesses, such as diabetic emergencies; chemical problems, such as alcohol or drug use; or biologic disturbances, such as electrolyte imbalances. Sometimes these conditions can be compounded by noncompliance with prescribed medication regimens.
+
+Safe Approach to a Behavioral Crisis
+
+All routine EMT skills—patient approach, assessment, patient communication, obtaining the history, and providing care—are used in a behavioral crisis. However, other management techniques are also involved. Follow the general guidelines listed in TABLE 23-1 to ensure your safety at the scene of a behavioral health emergency.
+
+TABLE 23-1 Safety Guidelines for a Behavioral Health Emergency
+
+Assess the scene. Immediately request law enforcement to secure and maintain scene safety. Do not attempt to enter or control a scene where physical violence or weapons are present.
+Ensure you have a means of communication, such as a radio. If there is an unexpected problem, you may need to immediately contact help. Never let the patient get between you and the door.
+Know where the exits are. Park your ambulance in a location that allows you a safe and easy way out if it becomes necessary.
+Don appropriate personal protective equipment.
+Have a definite plan of action. Decide who will do what. If restraint is needed, how will it be accomplished? Avoid restraint unless your safety is an issue. Ensure you have sufficient help if restraint is required. Consider requesting ALS assistance for chemical restraint if appropriate and possible.
+Urgently deescalate the patient’s level of agitation. This is imperative in the interest of patient safety as well as for you and others on the scene.
+Calmly identify yourself. Try to gain the patient’s confidence. Ask questions in a low, calm voice, and be patient. Reassure the patient that you are there to help.
+Be direct. State your intentions and what you expect of the patient. Let the patient know what you are doing and maintain good eye contact.
+Be prepared to spend extra time. It may take longer than normal to assess, listen to, and prepare the patient for transport.
+Stay with the patient. Do not let the patient leave the area. You should not leave the area either unless law enforcement personnel can stay with the patient. Remove any stimulus that is distressing to the patient.
+Do not get too close to a potentially volatile patient. Patients may object to you invading their personal space, so avoid unnecessary physical contact. A squatting, 45° angle approach is usually not confrontational, but the position may hinder your movements (FIGURE 23-1). Prepare to move quickly if the patient becomes violent; otherwise do not make quick moves. Do not allow anything to hang around your neck like a tie or stethoscope.
+
+FIGURE 23-1 When working with a potentially volatile patient, position yourself at a 45° angle, but be aware this position could hinder your movements.
+
+© PEDRO PARDO/AFP/Getty Images.
+
+Express interest in the patient’s story. Let the patient tell you in his or her own words what happened or what is going on now. Listening can be your best skill. Do not tell the patient he or she is not hearing voices; however, do not play along with auditory or visual disturbances, delusions, or hallucinations. Do not tell the patient you understand what he or she is going through. You do not know what he or she is feeling, and this statement can trigger anger and escalate the patient’s condition.
+Avoid fighting with the patient. Remember, the patient is not responding to you in a normal manner. He or she may be wrestling with internal forces over which neither of you has control. You and others may be stimulating these inner forces without knowing it. If you can respond with empathy to the feeling that the patient is expressing, whether the feeling is anger or fear or desperation, you may be able to gain his or her cooperation. If possible, try to involve a friend or family member whom the patient trusts. Always try to talk the patient into cooperating. Do not threaten the patient. Do not talk down to the patient or directly confront him or her. If the patient verbally attacks you, do not take it personally.
+Be honest and reassuring. If the patient asks whether he or she has to go to the hospital, the answer should be, “Yes, that is where you can receive help.”
+Do not judge. Do not judge a patient by behavior over which she or he may not have control. Set aside personal feelings and concentrate on providing care. Always treat the patient with respect.
+
+
+© Jones & Bartlett Learning.
+
+Patient Assessment
+Scene Size-up
+
+The first things for you to consider at the scene of a behavioral crisis or psychiatric emergency are your safety and the patient’s response to the environment. Is the situation potentially dangerous for you and your partner? Do you need immediate law enforcement backup? Should you stage until law enforcement personnel have secured the scene? Does the patient’s behavior seem typical or normal for the circumstances? Are there legal issues involved (crime scene, consent, refusal)? Make sure to take appropriate standard precautions. Request any additional resources you may need (law enforcement, additional personnel) early. You can always send them away if they are not needed. Be vigilant and avoid tunnel vision.
+
+Determine the mechanism of injury and/or nature of illness. Remember, certain injuries and medical conditions can cause altered behavior that can be confused with a behavioral health emergency. Note any medications or substances that may contribute to the complaint or that may be for treatment of a relevant medical condition.
+
+Street Smarts
+
+When attempting to determine the cause of altered behavior in a patient with a behavioral health history, the patient may not know the cause of his or her own behavior. This lack of insight can be frustrating to EMS providers attempting to help. Demonstrate patience when assessing and talking with these patients. The unexplained behavior is confusing and frustrating to the patient as well.
+
+Words of Wisdom
+
+Never leave a patient alone who may be experiencing a behavioral emergency.
+
+Primary Assessment
+
+Begin your assessment from the doorway or from a distance. How does the patient appear? Calm? Agitated? Awake or sleepy? How is the patient dressed? Is the patient out in the cold wearing only shorts? Is the patient’s attire appropriate for the situation? Begin by introducing yourself, and let the patient know you are there to help. Allow the patient to tell you what happened or how he or she feels. Perform a rapid physical exam if the patient allows you. Look for trauma, especially head trauma. Remember, sometimes a traumatic brain injury (TBI) can take several days to present with symptoms. TBI is discussed further in Chapter 29, Head and Spine Injuries.
+
+Closely observe the patient. Does the patient answer slowly with single-word answers or rapidly 
+in long, rambling sentences? Do the patient’s words make sense, or do they have no apparent sequence? Is the patient sitting slumped in a chair, hunched and shuffling around the room, or rigid and standing perfectly still? Is the patient alert and oriented? Use the AVPU scale to check for alertness. To determine orientation, ask the patient, “Who are you?,” “Where are you?,” “What time is it?,” “What happened?,” and “How can I help?” Asking these questions will allow you to begin to establish a rapport with the patient. This rapport is critical to the success of your interaction. Engage family members or loved ones to encourage the patient’s cooperation, if their presence does not worsen the patient’s agitation.
+
+Street Smarts
+
+Family members often experience an emotional response to the patient’s actions. They may be frustrated or feel they are the cause of the patient’s behavior. Be sensitive to their feelings and concerns.
+
+Most medical or trauma situations will include a behavioral component. Anyone experiencing an emergency will generally have some level of fear or anxiety. A patient with difficulty breathing will be anxious. The parent of a small child who fell out of a second-story window will most likely be hysterical and feeling guilty. An assault victim often experiences fear or anger. It is important to treat the whole patient: the behavioral component as well as the medical or traumatic issue.
+
+If your patient is in physical distress, assess the airway to make sure it is patent and adequate. Next, evaluate the patient’s breathing and obtain rate and effort. Use pulse oximetry if available. Provide the appropriate interventions based on your assessment findings. Some behavioral situations will involve a compromised airway or inadequate breathing if a patient has ingested prescription medications, drugs, or alcohol.
+
+Next, you will need to assess the pulse rate, quality, and rhythm. Assessing a patient’s circulation includes an evaluation for the presence of shock and bleeding. Assess the patient’s perfusion by evaluating skin color, temperature, and capillary refill. Because skin paleness can be difficult to detect in patients with dark skin, instead check for pale mucous membranes inside the inner lower eyelid or slow capillary refill.
+
+Unless your patient is unstable from a medical problem or trauma, prepare to spend time with your patient. It may take time and patience to gain the patient’s trust if he or she is fearful or unwilling to cooperate with you.
+
+History Taking
+
+When a medical patient is conscious, the next step in your assessment is to investigate the chief complaint and then obtain a SAMPLE history. Obtain information about the patient and his or her medical history.
+
+Determine the reason for the patient’s behavior; your assessment should consider four major areas as possible contributors:
+
+Is the patient’s central nervous system functioning properly? For example, the patient may be experiencing a diabetic emergency such as hypoglycemia. This situation could cause the patient to behave in an unusual or irrational manner.
+Are hallucinogens or other drugs or alcohol a factor? Does the patient see strange things? Is everything distorted? Do you smell alcohol on the patient’s breath? Are there clues at the scene that suggest intoxication?
+Are significant life changes, symptoms, or illness (caused by mental rather than physical factors) involved? These might include the death of a loved one, severe depression, 
+history of behavioral illness, threats of suicide, or some other major interruption of activities of daily living.
+If a patient has a history of behavioral health illness, has there been a recent change in medications? Often, treatment of functional behavioral health conditions is a trial-and-error process with medications and therapy. Doctors and therapists work with the patient and family to find the most effective course of treatment, with medication changes sometimes causing unexpected or undesirable outcomes. In some cases, the patient may refuse to take a medication.
+
+During the SAMPLE history, you may be able to elicit information that would be helpful to the hospital staff. Ask specifically about previous episodes, treatments, hospitalizations, and medications related to behavioral symptoms (TABLE 23-2).
+
+TABLE 23-2 Questions to Ask in Evaluating a Mental Health Disorder
+
+Does the patient appropriately answer your questions?
+Does the patient’s behavior seem appropriate?
+Does the patient seem to understand you?
+Is the patient withdrawn or detached? Hostile or friendly? Happy or depressed?
+Are the patient’s vocabulary and expressions what you would expect under the circumstances?
+Does the patient seem aggressive or dangerous to you or others?
+Is the patient’s memory intact? Check orientation to time, place, person, and event: What day, month, and year is it? Who am I?
+Does the patient express disordered thoughts, delusions, or hallucinations?
+
+
+© Jones & Bartlett Learning.
+
+In geriatric patients, consider Alzheimer disease and other causes of dementia as possible causes of abnormal behavior. Determining the patient’s baseline mental status will be essential in guiding your treatment and transport decisions and will also be extremely helpful to hospital personnel.
+
+Family, friends, observers, and caregivers may be of great help in answering these questions. Together with your observations and interactions with the patient, they should provide enough data for you to assess the situation. This assessment has two primary goals: recognizing major threats to life and reducing the stress of the situation as much as possible.
+
+Reflective listening is a technique frequently used by behavioral health professionals to gain insight into a patient’s thinking. It involves repeating, in question form, what the patient has said, encouraging the patient to expand on his or her thoughts. Although it often requires more time to be effective than is available in an EMS setting, it may be a helpful tool for you to use when other techniques are unsuccessful at gathering the patient’s history.
+
+Words of Wisdom
+
+When assessing a patient in a behavioral health emergency, it can be very useful to gather information separately from a relative or caregiver. Splitting up the history-taking process in this way often yields valuable information and can help reduce the potential for violence when there is tension between the people involved. However, if the patient is threatening or uncontrollable, do not enter the room with the patient to obtain a more detailed history unless additional help, such as law enforcement personnel, is present.
+
+Secondary Assessment
+
+In an unconscious patient, begin with a physical exam to look for a reason for the unresponsiveness. Rule out trauma, especially to the head. Follow this rapid exam for hidden life threats with a detailed physical exam and obtain a complete set of vital signs. Obtain vital signs only if you are able to do so without worsening your patient’s emotional condition. Make every effort to assess blood pressure, pulse, respirations, skin, and pupils. Then gather what history you can from others. Consider whether prior events such as physical agitation, use of stimulants, alcohol withdrawal, or TASER exposure may be contributing to the patient’s condition. (Many law enforcement agencies use TASER devices to immobilize people who are behaving in a violent or aggressive manner.) When physically examining a patient with a history of behavioral crises, check for track marks indicating drug abuse and for signs of self-mutilation.
+
+Sometimes even a conscious patient in a behavioral health emergency will not respond to your questions. In those cases, you may be able to tell a 
+lot about the patient’s emotional state from facial expressions, pulse rate, and respirations. Tears, sweating, and blushing may be significant indicators of state of mind such as sadness, nervousness, or embarrassment. Also, make sure you look at the patient’s eyes; a patient who has a blank gaze or rapidly moving eyes may be experiencing central nervous system dysfunction (FIGURE 23-2).
+
+FIGURE 23-2 Making eye contact with a patient can provide useful clues about a patient’s emotional state.
+
+© John Moore/Getty Images News/Getty Images.
+
+Words of Wisdom
+
+In many patients with autism or autism spectrum disorder, making eye contact can be very stressful for the patient and may cause the patient to become agitated. Do not force eye contact.
+
+A behavioral health emergency puts tremendous stress on a person’s coping mechanisms. The person is actually incapable of responding reasonably to the demands of the environment. This state may be temporary, as in an acute illness such as drug-induced hallucinations, or more chronic, as in a complex, mental illness such as schizophrenia. The patient’s perception of reality may be compromised or distorted.
+
+If you feel transport may put you at risk, ask law enforcement personnel to accompany you. This provides you with additional assistance should the patient’s behavior change rapidly. If a police officer restrains the patient with handcuffs, the officer must ride in the back of the ambulance to release the cuffs in the case of an emergency. Always follow local protocols regarding the use of physical restraints.
+
+There may be a specific facility to which patients with behavioral health emergencies are transported. Transport by ground rather than by air. Try to make the patient comfortable, but require that he or she ride on the stretcher with all straps secured.Stretchers with foam padding around the head allow the patient to position his or her head for adequate airway patency. Placing the stretcher in Fowler or high Fowler position helps prevent aspiration and reduces physical exertion by relaxing the abdominal muscles.
+
+Reassessment
+
+Never let your guard down. Most patients you treat and transport with emotional complaints pose no danger to you or others, but it is not always possible to determine this while on scene. Remember, many patients experiencing a behavioral crisis may act spontaneously. Be prepared to intervene quickly. If restraints are necessary, reassess and document the patient’s respirations, as well as pulse, motor, and sensory functions in all restrained extremities, every 5 minutes. Restraint is discussed later in this chapter.
+
+In terms of interventions, as much as your heart may go out to an emotionally distressed patient, there often is little you will be able to do during the short time you will be treating the patient. Your job is to defuse and control the situation and safely transport your patient to the hospital. The best treatment may be to be a good listener. Often these patients are happy if someone will listen to their problem. Intervene only as much as it takes to accomplish these tasks. Be caring and careful. Be aware of standard precautions. If the patient is spitting, place a surgical mask loosely over his or her mouth, and make sure you are wearing appropriate PPE including adequate eye protection and a mask. Continually reassess the patient’s ability to protect the airway and breathe.
+
+In many areas, local protocol allows ALS providers to administer medications to calm a combative 
+patient. This will often make the situation safer for you and your patient. If you encounter a situation where you think chemical (pharmacologic) restraint might be necessary, request ALS as early as possible.
+
+Words of Wisdom
+
+The medicolegal issues associated with responses to a behavioral crisis increase emphasis on the importance of providing thorough and specific documentation. Record detailed, objective findings that support the conclusion of abnormal behavior (eg, withdrawn, will not talk, crying uncontrollably) and quote the patient’s own words when appropriate—for example, “Life isn’t worth it anymore” or “The voices are telling me to kill people.” Avoid judgmental statements that may create the impression you based your care on personal bias rather than the patient’s needs.
+
+Give the receiving hospital advance warning when a patient experiencing a behavioral health emergency is coming in. Many hospitals require extra preparation to ensure the appropriate staff and rooms are available. Report whether restraints will be required when the patient arrives.
+
+Thoroughly and carefully document your actions. Think about what you are going to write before you write it, so that you can describe as clearly as possible what are often confusing scenes. Communicate to the hospital the things you observed at the scene that may help explain the patient’s situation. These are important facts the hospital will not know unless you tell them. Include observed behaviors or items seen such as medications or weapons. Medications may have contributed to the crisis or may give you information about an otherwise undisclosed medical condition. Because behavioral health emergencies have few or no physical signs, you may have the only documentation clarifying the patient’s distress. Because these emergencies are also fraught with legal dangers, document everything that occurred on the call, particularly situations that required restraint. When restraints are required to protect you or the patient from harm, include why and what type of restraints were used. This information is essential if the case is reviewed for medicolegal reasons.
+
+YOU are the Provider
+
+The patient tells you his wife was killed in a car accident 1 year ago today, and even though he has been to numerous counseling sessions over the past year they have not seemed to help. He further tells you his employer does not seem to care about his problems and has threatened to fire him unless he “snaps out of it.” He allows your partner to take his vital signs but refuses to allow you to perform any other assessment or treatment.
+
+Recording Time: 9 Minutes
+
+
+Respirations
+
+	
+
+16 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+88 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and moist
+
+
+Blood pressure
+
+	
+
+144/84 mm Hg
+
+
+Oxygen saturation (Spo2)
+
+	
+
+98% (on room air)
+
+The patient denies chest pain, shortness of breath, or any other physical symptoms. He tells you it is extremely difficult for him to even get out of bed and face each day and he feels as though his life no longer serves any purpose.
+
+What is your field impression of this patient?
+What care can you provide to this patient in the field?
+
+Acute Psychosis
+
+Psychosis is a state of delusion in which the person is out of touch with reality. Affected people live in their own reality of ideas and feelings. To the person experiencing a psychotic episode, the line between reality and fantasy is blurred. That reality may make patients belligerent and angry toward others. Patients may become silent and withdrawn as they give all their attention to the voices and feelings within. 
+Psychotic episodes occur for many reasons; the use of mind-altering substances is a common cause, and that experience may be limited to the duration of the substance within the body. Other causes include intense stress, delusional disorders, and, more commonly, schizophrenia. Some psychotic episodes last for brief periods; others last a lifetime.
+
+Schizophrenia
+
+Schizophrenia is a complex disorder that is not easily defined or easily treated. It affects how a person thinks, feels, and behaves. The typical onset occurs during early adulthood, between the ages of 16 and 30 years. Symptoms of the illness become more prominent over time. Some people in whom schizophrenia has been diagnosed display signs during early childhood; their disease may be associated with brain damage or may have other causes. Other influences thought to contribute to this disorder include genetics and psychological and social influences. Patients with schizophrenia may experience symptoms including delusions, hallucinations, paranoia, a lack of interest in pleasure, and erratic speech.
+
+Dealing with a psychotic patient is difficult. The usual methods of reasoning with a patient are unlikely to be effective because the psychotic person has his or her own rules of logic that may be quite different from nonpsychotic thinking. Follow these guidelines in dealing with a psychotic patient:
+
+Determine if the situation is a danger to yourself or others.
+Clearly identify yourself. (“I’m Gloria. I’m an EMT with the ambulance service, and this is my partner, Stan. We’ve come to see if we can help. Can you tell us what is happening?”)
+Be calm, direct, and straightforward. Your composure and confidence can do a great deal toward calming the patient.
+Maintain an emotional distance. Do not touch the patient, and do not patronize the patient or be overly reassuring.
+Do not argue. Do not challenge patients regarding the reality of their beliefs or the validity of their perceptions. Do not go along with their delusions simply to humor them, and do not make an issue of the delusions. Talk about real things.
+Explain what you would like to do. (“Let’s walk downstairs to the ambulance.”)
+Involve people the patient trusts, such as family or friends, to gain the patient’s cooperation.
+
+Restraint
+
+In situations when a patient engages in combative behavior, your safety and that of your partner must be your top priority. Therefore, it may be necessary for the patient to be physically restrained.
+
+Prehospital patient restraint reduces the possibility of patient injury and the potential for injury to EMS providers, and allows for safe and appropriate treatment of an uncooperative patient. The National Association of Emergency Medical Services Physicians (NAEMSP) recommends that every prehospital care transport provider create and follow a prehospital patient restraint protocol. Such protocols consider the appropriateness of restraint, the types of restraints, and care provided to the patient following restraint. Legislation regarding restraints ensures the safety of individuals who are an immediate threat to themselves or others. Your protocol must consider the laws of your state as they pertain to an individual’s rights and processes for involuntarily restraining patients.
+
+There is wide variation in prehospital patient restraint protocols throughout the country. Protocols should include only the use of restraint devices that have been approved by the state health department or local EMS agency. Restraint types can be soft, leather, or cloth. Soft restraints can include sheets, wide wristlets, and chest harnesses. Hard restraints can include plastic ties, handcuffs, or leather restraints. EMS protocols should avoid the use of hard restraints if possible. If hard restraints are approved, they will most likely be limited to the use of leather wrist restraints. The type of restraints used should not occlude circulation in the extremity and should allow the EMT to quickly remove them if the patient vomits or respiratory distress develops.
+
+The method of restraint chosen should be the least restrictive method that will ensure the safety of the patient and providers (FIGURE 23-3).
+
+FIGURE 23-3 Restraints should be used when necessary only to prevent injury and in the least restrictive manner that achieves the needed result.
+
+© Jones & Bartlett Learning.
+
+Risks Associated With Patient Restraint
+
+Personnel must be properly trained in the use of restraints. Improperly applied restraints can result in severe and potentially life-threatening complications, such as positional asphyxia, aspiration, severe acidosis, and sudden cardiac death.
+
+If you restrain a person without authority in a nonemergency situation, you expose yourself to a possible lawsuit and to personal danger. Legal actions against you can involve charges of assault, battery, false imprisonment, and violation of civil rights. You may use restraints only to protect yourself or others from bodily harm or to prevent the patient from injuring himself or herself. In either case, you may use reasonable force only as necessary to control the patient, something that courts may define differently. For this reason, follow local protocols and your company prehospital restraint policy, and consult medical control if needed.
+
+You should always involve law enforcement personnel if you are called to assist a patient in a severe behavioral health emergency, especially when restraining a competent individual against his or her will. Law enforcement may provide physical backup in managing the patient and serve as the necessary witnesses. A patient who is restrained by law enforcement personnel is in their custody.
+
+Before you consider physical restraint, make a significant effort to use verbal deescalation techniques to ease the situation and avoid the need for physical restraint. Also, consider asking the family to assist you in calming and reasoning with the patient. Verbal deescalation is safest because it does not require any physical contact with the patient. Be honest and straightforward with the patient and talk in a calm and friendly tone.
+
+Street Smarts
+
+Sometimes the way we stand when speaking to patients can be misinterpreted as being aggressive. Do not stand in a rigid position or with your arms crossed over your chest. If used well, nonverbal communication can help calm a tense situation.
+
+The Process of Restraining a Patient
+
+Once the decision has been made to restrain a patient, you should carry it out as quickly as is safely possible. Make sure you have adequate help to safely restrain a patient. Ideally, five people should be present to carry out the restraint, each being responsible for one extremity and the head. There should also be a team leader who directs the restraining process, as well as a person to assist with applying the restraints. Before you begin, discuss the plan of action. As you prepare to restrain the patient, stay outside the patient’s range of motion. Use the minimum force that is necessary to control a patient. Avoid acts of physical force that may cause injury to the patient. The level of force will vary, depending on the following factors:
+
+The degree of force that is necessary to keep the patient from injuring himself or herself, and others.
+A patient’s sex, size, strength, and mental status, including the possibility of drug-induced states. Phencyclidine (PCP) use may make the patient especially difficult to restrain.
+The type of abnormal behavior the patient is exhibiting.
+
+Other important considerations include:
+
+Somebody, preferably you or your partner, should talk to the patient throughout the process.
+Remember to treat the patient with dignity and respect at all times.
+Wear appropriate barrier protection during patient restraint activities.
+Never leave a restrained patient unattended.
+
+Physically uncooperative patients should be restrained in the supine position with one arm restrained up and one restrained down. The head can be elevated at a 30° angle, if possible, to help prevent airway compromise. Both legs and both arms should be restrained. Restraining the hips, thighs, and chest inhibits movement. Restraining the thighs just above the knees prevents kicking and is more effective than only restraining the ankles. Do not place anything over the patient’s face, head, or neck. If the patient is spitting, a surgical mask may be placed loosely over the patient’s mouth.
+
+Patients should never be transported while hobbled, hog-tied, or restrained in a prone position with hands and feet behind the back, as positional asphyxia could occur. It is impossible to adequately monitor the patient in this position, and it may inhibit the breathing of an impaired or exhausted patient. Patients should never be transported while sandwiched between backboards or mattresses. Stretcher straps should be applied during transport as the standard procedure for all patients. Sheets can be used as additional stretcher straps if necessary. Stretcher straps and sheets should never restrict the patient’s chest wall motion.
+
+Respiratory and circulatory problems have been known to occur in combative patients who are restrained. A physically restrained patient struggling against restraints can experience severe acidosis or fatal dysrhythmia. Monitor the patient for vomiting, airway obstruction, respiratory status, circulatory status (blood pressure), and changes in level of consciousness. Drug or alcohol intoxication may initially cause violent behavior that may lead to physical deterioration. Reassess airway and breathing continuously. You should make frequent checks of circulation on all restrained extremities, regardless of patient position (FIGURE 23-4).
+
+FIGURE 23-4 Frequently assess circulation while a patient is restrained.
+
+© Jones & Bartlett Learning.
+
+Chemical restraint administered by ALS personnel is an effective way to safely transport and treat the violent, combative, or agitated patient. Physical restraint should be reserved for situations where chemical restraint is unavailable or otherwise ineffective or contraindicated.
+
+Restraints applied in the field should not be removed until the patient is evaluated at the receiving facility. Release the restraints only if necessary to provide emergency patient care and only if you have assistance. Be especially careful if a combative patient suddenly becomes calm and cooperative. This is not the time to relax but to be vigilant. The patient may suddenly become combative again and injure someone. Keep in mind that you may use reasonable force to defend yourself against an attack by an emotionally disturbed patient. It is extremely helpful to have (and document) witnesses in attendance, even during transport, to protect against false accusations. EMTs have been accused of sexual misconduct and other physical abuse in such circumstances. Also document the reason for the restraint, the type of restraint used, and the technique that was used.
+
+Words of Wisdom
+
+For patients with key-locking restraint devices applied by another agency, consider the following options:
+
+Remove the restraint device and replace it with a restraint device that does not require a key.
+Transport the patient accompanied by a person who has the key for the device.
+Transport the patient in the vehicle of the person with the device’s key if the medical condition of the patient is deemed stable, direct medical oversight so authorizes, and the law allows.
+Performing Patient Restraint
+
+The steps in SKILL DRILL 23-1 show an example of the four-point restraint technique.
+
+Skill Drill 23-1 Restraining a Patient
+
+Step 1
+
+Bring down the patient into the supine position. Acting at the same time, secure the patient in the supine or left lateral position with wrist and ankle restraints.
+
+Step 2
+
+Use stretcher straps or sheets to secure the legs.
+
+Step 3
+
+Fasten the remaining stretcher straps.
+
+Description
+
+Step 4
+
+Continue to verbally reassure and calm the patient following chemical/physical restraints. Regularly check circulation to the extremities.
+
+© Jones & Bartlett Learning.
+
+Bring down the patient into the supine position.
+Acting at the same time, secure the patient in the supine or left lateral position.
+Secure the patient’s extremities with wrist and ankle restraints (Step 1).
+Use stretcher straps or sheets to secure the legs (Step 2).
+Fasten the remaining straps, including chest and pelvis straps if available (Step 3). Do not use multiple knots.
+Continue to verbally reassure and calm the patient following chemical/physical restraints.
+Regularly check circulation to the extremities (Step 4).
+
+A two-point restraint technique is an option if allowed per local protocols. This technique is performed in the same way as four-point restraint, except instead of restraining all four extremities to the stationary frame of the stretcher, one arm is placed upward toward the head and the other is placed downward toward the waist (FIGURE 23-5).
+
+FIGURE 23-5 In two-point restraint, one arm is placed upward while the other is placed downward.
+
+© Jones & Bartlett Learning.
+
+Once a patient has been restrained, reassess the airway and breathing. Document this information in your patient care report.
+
+The Potentially Violent Patient
+
+Violent patients account for only a small percentage of the patients experiencing a behavioral crisis. However, the potential for violence should always be a critical consideration for you (FIGURE 23-6).
+
+FIGURE 23-6 Watch for indicators of potential violence when approaching the scene.
+
+© Jones & Bartlett Learning.
+
+Use the following list of risk factors to assess the level of danger:
+
+History. Has the patient previously exhibited hostile, overly aggressive, or violent behavior? Ask people at the scene, or request this information from law enforcement personnel or family.
+
+YOU are the Provider
+
+The patient is initially reluctant to allow you to transport him to the hospital. However, after you express your concern about his safety and well-being, he consents to transport. Other than allowing you to reassess his vital signs, he tells you he would prefer to just be taken to the hospital; he does not want to be physically assessed.
+
+Recording Time: 20 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Respirations
+
+	
+
+16 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+76 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and moist
+
+
+Blood pressure
+
+	
+
+138/86 mm Hg
+
+
+Spo2
+
+	
+
+98% (on room air)
+
+Should you perform a physical assessment of this patient despite the fact that he requested you not to? Why or why not?
+Posture. How is the patient sitting or standing? Is the patient tense, rigid, or sitting on the edge of his or her seat? Such physical tension is often a warning signal of impending hostility.
+The scene. Is the patient holding or near potentially lethal objects such as a knife, gun, glass, poker, or bat (or near a window or glass door)?
+Vocal activity. What type of speech is the patient using? Loud, obscene, erratic, and bizarre speech patterns usually indicate emotional distress. Someone using quiet, ordered speech is not as likely to strike out as someone who is yelling and screaming.
+Physical activity. The motor activity of a person undergoing a psychiatric emergency may be the most telling factor of all. A patient who has tense muscles, clenched fists, or glaring eyes; is pacing or cannot sit still; or is fiercely protecting personal space requires careful watching. Agitation may predict a quick escalation to violence.
+
+Words of Wisdom
+
+When working with a potentially hostile or violent patient, remove everyone from the scene who is not needed, such as family, friends, or bystanders. This will prevent injury or the likelihood of someone agitating the patient. Conversely, if a family member has a positive influence on the patient, you may consider allowing him or her to help.
+
+Other factors to consider in assessing a patient’s potential for violence include the following:
+
+Poor impulse control
+A history of truancy, fighting, and uncontrollable temper
+History of substance abuse
+Depression, which accounts for 20% of violent attacks
+Functional disorder (If the patient tells you voices are telling him or her to kill, believe it.)
+
+Special Populations
+
+In general, children experience behavioral crises as commonly as adults; but often, the children’s situations are managed by their parents or caregivers. If you are called to help with a child experiencing a behavioral crisis, it is imperative to listen to the caregiver and follow his or her lead on how to best approach the child. Aggressive behavior in children, especially when it seems to be a pattern, may be a symptom of an underlying medical or psychological condition. As a precaution against them hurting themselves or others, children need a thorough evaluation from a mental health professional. Although some children with a behavioral crisis may be physically large, do not make the mistake of assuming you can treat them like adults.
+
+One specific behavioral crisis that is common among teenagers is suicide. According to the Centers for Disease Control and Prevention, suicide is the second leading cause of death for people 15 to 24 years of age. Although we sometimes tend to view a teenager’s problems as minor, problems often appear insurmountable to them. Never discount a teenager’s comments about suicide as being “just an attempt to get attention.”
+
+Common factors that lead to suicide attempts in adults are often also found in teenagers. One of them is dealing with the end of a relationship. Teenagers are just beginning to relate to others in an intimate way, so when a relationship ends, they often do not know how to handle the apparent rejection. Adults who attempt suicide may have a drug or alcohol addiction, and this is common among teenagers as well. Teenage suicide victims may have a history of disciplinary problems or may have a very unstable home life. Another factor that is sometimes involved with teenage suicide victims is social pressures. Peer approval is one of the most important aspects of a teenager’s life, and teenagers who seem to have poor relationships with their peers may be at a higher risk for suicide. In other cases, teenagers can be influenced by peers to commit suicide either individually or as part of a pact. Another risk factor to consider is that children of parents who committed suicide are more likely to attempt it themselves.
+
+Expression of thoughts of suicide and attempts at suicide by teenagers should always be taken seriously. Never disregard suicidal comments, even if a parent insists the child “is faking.” Take action to ensure that teenagers are evaluated by a professional after attempting or considering suicide because it is very important for their long-term emotional well-being.
+
+Suicide
+
+The single most significant factor that contributes to suicide is depression. Anytime you encounter an emotionally depressed patient, you must consider the possibility of suicide. The risk factors for suicide are listed in TABLE 23-3.
+
+TABLE 23-3 Risk Factors for Suicide
+
+Depression at any age, feeling trapped or purposeless
+Feelings of helplessness and hopelessness
+Previous suicide attempt (Approximately 80% of successful suicides were preceded by at least one prior attempt.)
+Current expression of wanting to commit suicide or sense of hopelessness
+Specific plan for suicide
+Family history of suicide
+People older than 40 years, particularly if single, widowed, divorced, alcoholic, or depressed (Men who are older than 55 years have an especially high risk and are often successful if they make an attempt.)
+Recent loss of spouse, significant other, family member, or support system
+Chronic debilitating illness or recent diagnosis of serious illness
+Feeling anxious, agitated, angry, reckless, or aggressive; also, dramatic mood changes such as from depression to agitation
+Financial setback, loss of job, police arrest, imprisonment, or some sort of social embarrassment
+Alcohol and substance abuse, particularly with increasing use
+Children of an alcoholic or abusive parent
+Withdrawal from family and friends or a lack of social support, resulting in isolation
+Significant anniversaries of sentinel events
+Unusual collection or acquisition of things that can cause death, such as a gun or a large volume of pills
+
+
+© Jones & Bartlett Learning.
+
+It is a common misconception that people who threaten suicide never act on the threat. Suicide is a cry for help. Threatening suicide is an indication that someone is in a crisis that he or she cannot handle alone. Immediate intervention is necessary. Whether the patient has any of these risk factors, you must be alert to the following warning signs:
+
+Does the patient have an air of tearfulness, sadness, deep despair, or hopelessness that suggests depression?
+
+Special Populations
+
+Geriatric patients may be struggling with the loss of loved ones, health issues including the diagnosis of a serious illness such as cancer or dementia, living on a fixed income, and fear of losing their independence. Depression is understandable and not uncommon. When you visit the home of a geriatric patient, especially one who lives alone, ensure that the patient is living in a safe and healthy environment. If you have concerns, contact adult protective services or an equivalent community resource that can conduct an investigation and provide appropriate assistance.
+
+Street Smarts
+
+People who are depressed may not realize that there are resources available to help them through a difficult time. Keep a list of helpful numbers, such as the local crisis center, psychiatric units, and suicide hotline, to provide to patients. Your simple act of caring may save a life.
+
+Does the patient avoid eye contact, speak slowly or haltingly, and project a sense of vacancy, as if he or she really is not there?
+Does the patient seem unable to talk about the future? Ask the patient whether he or she has any vacation plans. Suicidal people consider the future so uninteresting that they do not think about it; people who are seriously depressed consider the future so distant that they may not be able to think about it at all.
+Is there any suggestion of suicide? Even vague suggestions should not be taken lightly, even if presented as a joke. If you think that suicide is a possibility, do not hesitate to bring up the subject. You will not give the patient ideas if you ask directly, “Are you considering suicide?”
+Does the patient have any specific plans related to death? Has the patient recently prepared a will? Has the patient given away significant possessions or told close friends what he or she would like done with them? Arranged for a funeral service? These are critical warning signs.
+
+You should also consider the following additional risk factors for suicide:
+
+Are there any unsafe objects in the patient’s hands or nearby (a sharp knife, glass, poisons, or a gun)?
+Is the environment unsafe (an open window in a high-rise building, a patient standing on a bridge or precipice)?
+Is there evidence of self-destructive behavior (partially cut wrists, excessive alcohol or drug use)?
+Is there an imminent threat to the patient or others?
+Is there an underlying medical problem?
+Are there cultural, religious, or social beliefs promoting suicide?
+Has there been trauma?
+
+On the basis of your observations and conversations with the patient, you may need to determine if interventions such as restraints are needed. Remember, a suicidal patient may be homicidal as well. Do not jeopardize your life or the lives of your partners. If you have reason to believe that you are in danger, you must obtain police intervention. In the meantime, try not to frighten the patient or make him or her suspicious. Remember, the most important service you can provide for a suicidal patient is compassionate transportation to a medical facility where the patient can receive proper treatment.
+
+Safety Tips
+
+Patients with suicidal thoughts, especially patients who have made a threat or unsuccessful attempt, may not be thinking clearly and may behave in unpredictable ways. Some recognize that if they get into the ambulance or enter the hospital, they will not have the opportunity to complete their threat or intent. Therefore, they may make a last effort to kill themselves. Suicidal/homicidal patients will not hesitate to hurt you or your partner. Be careful how you assess the situation; make certain you, your team, and the patient are safe.
+
+Medicolegal Considerations
+
+The medical and legal aspects of emergency medical care become more complicated when the patient is experiencing a behavioral health emergency. Nevertheless, legal challenges are greatly reduced when an emotionally disturbed patient consents to care. Gaining the patient’s confidence is, therefore, a critical task for you.
+
+Mental incapacity can take many forms: unconsciousness (as a result of hypoxia, alcohol, or drugs), temporary but severe stress, and depression. Once you have determined that a patient has impaired mental capacity, you must decide whether he or she requires immediate emergency medical care. A patient in a mentally unstable condition may resist your attempts to provide care. Nevertheless, you must not leave the patient alone. Doing so may result in harm to the patient and expose you to civil action for abandonment or negligence. In such a case, consult medical control. If medical control believes that an involuntary emergency petition is in order, then taking the patient into protective custody is appropriate, and you should request law enforcement personnel to help restrain the patient and transport under involuntary circumstances.
+
+Each state has different processes for involuntary emergency petitioning for a person in a behavioral health emergency situation. Be familiar with your state’s protocols. For example, in some states two physician signatures are necessary on the petition to make it valid. It is therefore imperative to get the first physician to agree to the appropriateness of petitioning a patient prior to initiating protective custody in the field.
+
+Consent
+
+When a patient is not mentally competent to grant consent for emergency medical care, the law assumes that there is implied consent. For example, the consent of an unconscious patient is implied if life or health is at risk. The law refers to this as the emergency doctrine: Consent is implied because of the necessity for immediate emergency treatment. In a situation that is not immediately life threatening, emergency medical care or transportation may be delayed until the proper consent is obtained.
+
+In cases involving behavioral health emergencies, however, the matter is not always clear. Does a life-threatening emergency exist or not? If you are not sure, contact your supervisor if available or appropriate based on local protocols, or contact medical control. Only with the concurrence of medical control can the patient be taken into custody with an emergency petition. Once the emergency petition is in place, law enforcement personnel can be used to help achieve restraint and transport.
+
+Limited Legal Authority
+
+As an EMT, you do not have legal authority to require a patient to undergo emergency medical care if the patient is competent and understands the risks and benefits of transport versus refusal. Patients have the right to refuse care. However, most states have legal statutes regarding the emergency care of mentally ill and drug-impaired people. These statutory provisions may permit law enforcement personnel to place the person in protective custody so that emergency care can be given. You should be familiar with your local and state laws regarding these situations.
+
+A typical provision may state the following:
+
+Any police officer who has reasonable cause to believe that a person is mentally ill and dangerous to himself, herself, or others or gravely disabled... may take such person into custody and take or cause such person to be taken to a general hospital for emergency examination...
+
+Special Populations
+
+As the population ages, you will begin to see more patients older than 65 years. In responding to an increasing number of geriatric patients, you will probably notice some behavioral or psychiatric symptoms, including depression, dementia, and delirium. These changes in mental status can affect your ability to thoroughly assess and treat an ill or injured geriatric patient. Understanding the causes of altered behavior in geriatric patients will help you with patient care.
+
+For example, consider a woman in her 80s who has suffered the loss of her spouse of 40 years and the loss of her parents, siblings, and friends. Her children may live far away. Her only income may be a small pension and social security. More than anything, she wants to stay in the home she shared with her husband. When she has medical concerns, she does not call 9-1-1 because she is afraid that she will be taken to the hospital and then forced into a care home.
+
+When you visit the home of an older adult, especially one who lives alone, ensure the person is living in a safe and healthy environment. Does he or she have food and medications? Is the home sanitary or overrun with bugs or rodents? Is there hoarding behavior? Is the person’s mental status in question? If you have concerns, call adult protective services.
+
+Depression is one of the mental health symptoms that you will see in older adults. Depression has many causes. A diagnosis of major illness such as cancer or dementia can lead to depression. Medications can induce a feeling of depression, possibly because of an interaction with other drugs. In addition, changes in the endocrine system such as menopause can cause depression. Depression might also be caused by an imbalance in brain chemicals.
+
+With all the possible causes of depression, an older adult can feel helpless and hopeless. A depressed person may be argumentative or passive. He or she might trivialize complaints, not wanting to be a bother to anyone. Someone who sees no way out of his or her situation may turn to suicide. Be alert for a suicidal 
+gesture or ideation, even though it may not be obvious. As an EMT, your interaction with a depressed older person might prevent a suicide.
+
+Although depression can create a behavioral crisis in geriatric patients, dementia is another more common cause of abnormal behavior. According to the Alzheimer’s Association, more than 5 million people are afflicted with this condition; it is the sixth leading cause of death in the United States. Each year, 500,000 people die from complications of it, and 1 in 3 older adults die of Alzheimer disease or some other form of dementia.
+
+Currently, there is no cure for Alzheimer dementia, but there are medications that can slow the progression of the disease. Openly hostile behavior can develop in patients with Alzheimer dementia, including kicking, yelling, pinching, and hitting you, your partner, or the patient’s caregiver. You might need to restrain a violent patient, but do so gently and only to the point at which the violent behavior stops.
+
+As with any patient, you want to rule out medical causes for altered behavior, especially those you can treat. Causes of altered behavior include diabetic emergencies, heat- and cold-related illnesses, poisoning and overdose, strokes and transient ischemic attacks, infection, hypoxia, and head injury. Urinary tract infection and constipation can alter an older person’s behavior.
+
+As the EMT responding to a call for help, you should accept the possibility of depression in a geriatric patient. Do not discount the patient’s feelings or devalue the patient’s emotions. Be alert for a suicidal gesture and pay attention to any statements about death. To get the patient’s cooperation, you can elicit the patient’s help in providing care for the acute illness or injury. A smile and a touch can go a long way toward alleviating fear in all of your patients, especially older patients.
+
+The general rule of law is that a competent adult has the right to refuse treatment, even if lifesaving care is involved. However, in psychiatric cases, a court of law would probably consider your actions in providing lifesaving care to be appropriate, particularly if you have a reasonable belief that the patient would harm himself or herself, or others, without your intervention. If you decide a patient must be transported against his or her will, make sure you have the appropriate resources on scene to avoid unnecessary injury to the patient, you, or your partner. In addition, a patient who is impaired in any way, whether by mental illness, medical condition, or intoxication, may not be considered competent to refuse treatment or transportation. These situations are among the most perilous you will encounter from a legal standpoint. When in doubt, consult with your supervisor or medical control. Always maintain a high index of suspicion regarding your patient’s condition—assume the worst and hope for the best. Err on the side of treatment and transport. Carefully document the patient’s statements and behavior to support your actions.
+
+YOU are the Provider SUMMARY
+
+How should you and your partner proceed to this call?
+
+The patient’s reported behavior, “acting bizarre,” is a broad description that could indicate any number of conditions. In the interest of your safety, you should assume that the patient is a danger to himself/herself, or others. This is not a scene that you should enter without the protection of law enforcement. Never approach a scene of actual or potential violence until law enforcement personnel have arrived and deemed the scene safe for you to enter. In this case, you and your partner should stage a few blocks away from the scene and wait for law enforcement personnel to arrive. Proceed to the scene only after they have notified you and given you the all clear.
+
+Other than an underlying psychiatric condition, what other conditions can affect a person’s behavior?
+
+A multitude of factors can affect a person’s behavior; the presence of an underlying psychiatric condition is only one. Conditions such as hypoxemia, hypoglycemia, metabolic disorders, drug- or alcohol-related problems, stress-related issues, head trauma, and brain tumors (among others) can profoundly affect a person’s behavior; these conditions may even cause the patient to become violent.
+
+What should be your most immediate concern with this patient?
+
+Personal safety should be your primary concern when caring for any patient. This is especially true when caring for patients who are displaying abnormal or bizarre behavior. When caring for a patient who is experiencing a behavioral crisis, you must always consider his or her potential for violence. There are certain behaviors and risk factors that you should look for when assessing a patient’s potential for violence: patient history, posture, and verbal and physical activity.
+
+Does the patient have a history of hostile, overly aggressive, or violent behavior? Observe the patient’s speech. Loud, obscene, erratic, or bizarre speech patterns are clear indicators of emotional distress.
+
+Your patient is sitting on the ground, rocking back and forth; this could indicate a general state of nervousness or increasing agitation.
+
+How should you proceed with your assessment of this patient?
+
+The patient has something to say; he states he “has a lot of problems,” but also notes that nobody will listen to him. Therefore, use the most important assessment tool you have: listening. Actively listen to what the patient is saying. It may give you clues as to 
+the underlying cause of his behavior; it also reassures him that you are listening.
+
+Express sincere interest in what the patient is saying. Let him tell you in his own words what happened or what is going on. Do not interrupt him. Allow him to finish what he is saying before you ask him any questions—just as you would with any other patient.
+
+When you are caring for a patient with a behavioral crisis, you must be prepared to spend extra time with him or her. It often takes longer to assess, listen to, and prepare the patient for transport.
+
+What is your field impression of this patient?
+
+The field impression of the patient is based on many factors, including physical assessment, medical history, and chief complaint. On the basis of your field impression, you can begin the treatment most appropriate for the situation.
+
+Your patient is displaying clear signs of depression. Despite attending counseling sessions, he is unable to cope with the loss of his wife; this has brought him to the point of lacking the desire to even get out of bed in the morning. He no longer feels as though he has a purpose in life. He has experienced emotional distress for a year, and today—the anniversary of his wife’s death—has precipitated an acute emotional crisis.
+
+What care can you provide to this patient in the field?
+
+Although the patient does not appear to be experiencing any physical problems, clearly he is emotionally overwhelmed. The fact that your patient is severely depressed places him in a high-risk category for suicide. He should not be left alone! Patients who are experiencing a behavioral crisis require a great deal of emotional support and active listening.
+
+Should you perform a physical assessment of this patient despite the fact that he requested you do not? Why or why not?
+
+The patient—although severely depressed—still has decision-making capacity. He is conscious and alert, able to answer your questions appropriately, and is not displaying any psychotic behavior (eg, hallucinations, delusions). Therefore, he maintains the legal right to refuse a physical examination; touching him without his consent could lead to allegations of assault against you.
+
+Unless there is an accompanying physical complaint, a detailed physical exam is rarely indicated in a patient with an emotional crisis; in fact, it may be detrimental to your gaining the patient’s trust.
+
+What factors should you consider before transporting a patient with a behavioral health emergency?
+
+On arriving at the scene of a patient with a behavioral health emergency, you must assess him or her for signs of potential violence. These observations should continue throughout the entire patient encounter. Even though this patient is calm right now, this could easily change and he could become acutely violent. The worst time for this to happen is in the back of the ambulance, where you will be the only EMT. Do not let your guard down when caring for a patient with an emotional crisis; continuously monitor his or her behavior. Stay attentive at all times.
+
+If you have reason to believe that the patient is at an increased risk for becoming violent, you should have other authorized personnel, such as a police officer or firefighter, ride in the back of the ambulance. If it is necessary to restrain the patient, use just enough force to effectively accomplish the task. Unless it is absolutely necessary to provide patient care, do not release the restraints—regardless of any promises to calm down the patient makes. Never hesitate to call for ALS assistance if available for consideration of use of medications to provide chemical restraint.
+
+If the patient does not answer your questions, should you continue to encourage him to talk? Why or why not?
+
+Some patients who are experiencing a behavioral health emergency talk excessively, while others talk little or not at all (as in depression). If the patient wants to talk, you should encourage him or her to do so. Many patients find relief—even if it is only temporary—by simply having someone to talk to. If the patient prefers not to talk, do not force the issue.
+
+Depressed patients are typically withdrawn and are not very talkative. Instead of persistently encouraging a patient to talk, you should continue to monitor the patient’s behavior.
+
+Medic 1780 dispatched to a residence for a man who is “acting bizarre.”
+
+Chief Complaint: Possible depression
+
+History: The patient advised that today is the anniversary of his wife’s death and that he finds it extremely difficult to even get out of bed in the morning. He further advised he feels as though his life has no purpose anymore. According to the patient, he has been to several counseling sessions over the past year, but they have not seemed to help him. He further said his employer does not seem to care about his problems and has threatened to fire him unless his depressed behavior improves. Staged at 5th Street and Elm until law enforcement arrived on scene and advised that it was safe to enter. A law enforcement official advised EMS that the patient had been checked for any weapons on his person and that none were found.
+
+Assessment: On arriving at the scene, found the patient, a 44-year-old man, sitting on the lawn in front of his house, rocking back and forth. He was conscious and alert; however, he appeared sad and was clearly withdrawn. Introduced EMS crew to patient and performed primary assessment. His airway was patent, and his breathing was adequate. No gross abnormalities noted during this examination.
+
+Treatment (Rx): Patient would only consent to assessment of his vital signs; he would not consent to further assessment or treatment. Visual examination did not reveal any gross injuries or life-threatening conditions, and the patient continued to remain conscious, alert, calm, and oriented and was able to answer questions appropriately.
+
+Transport: Initially, patient refused EMS transport; however, after explaining to him that there could be an underlying medical problem contributing to his depression, he consented to transport and vital signs monitoring only; he maintained his refusal of a physical examination. Careful assessment of the patient did not reveal any gross indicators of potential violence. Patient walked to the ambulance on his own accord and was safely secured to the stretcher. Began transport to the hospital and continued to monitor the patient’s behavior and vital signs en route. No changes in the patient’s status were noted en route, and he remained calm but did not want to talk. Remainder of transport was uneventful. Delivered patient to ED staff and gave verbal report to charge nurse Caron RN. After transferring patient care to the hospital staff, Medic 1780 returned to service.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+A behavioral crisis is any reaction to events that interferes with the activities of daily living or has become unacceptable to the patient, family, or community.
+During a psychiatric emergency, a patient may show agitation or violence or become a threat to himself, herself, or others. This is more serious than the more typical behavioral crisis that causes inappropriate behavior such as interference with activities of daily living or bizarre behavior.
+According to the National Institute of Mental Health, mental health disorders are common throughout the United States, affecting tens of millions of people each year. Psychiatric disorders are illnesses with psychologic or behavioral symptoms that may result in impaired functioning.
+Behavioral disorders have many possible underlying causes including social or situational stress such as divorce or death of a loved one; mental illnesses such as schizophrenia; physical illnesses such as diabetic emergencies; chemical problems such as alcohol or drug use; or biologic disturbances such as electrolyte imbalances. Sometimes these conditions can be compounded by noncompliance with prescribed medication regimens.
+As an EMT, you are not responsible for diagnosing the underlying cause of a behavioral health emergency. Your job is to diffuse and control the situation and safely transport your patient to the hospital. Intervene only as much as it takes to accomplish these tasks. Be caring and careful.
+To the person experiencing a behavioral health emergency, the line between his or her reality and fantasy may be blurred.
+The threat of suicide requires immediate intervention. Depression is the most significant risk factor for suicide.
+A patient with PTSD has experienced fear of danger, helplessness during the event, or a severe reaction during the event. In PTSD, memories of the trauma linger and continue to be disruptive. It can be made worse with the existence of concurrent mental illness.
+Patients experiencing delirium are generally not dangerous, but if they exhibit agitated behavior they may strike out irrationally. One of the most important factors to consider in these cases is your personal safety. Excited delirium is a medical emergency.
+A patient in a mentally unstable condition may resist your attempts to provide care. In such situations, consult medical control and request that law enforcement personnel help you handle the patient. Another reason for seeking law enforcement support is for a patient who resists treatment; such a patient often threatens you and others. Violent or dangerous people must be taken into custody by the police before emergency care can be rendered.
+Always consult medical control and contact law enforcement personnel for help before restraining a patient. If restraints are required, use the minimum force necessary. Assess the airway and circulation frequently while the patient is restrained.
+
+Vital Vocabulary
+
+activities of daily living The basic activities a person usually accomplishes during a normal day, such as eating, dressing, and bathing.
+
+altered mental status A change in the way a person thinks and behaves that may signal disease in the central nervous system or elsewhere in the body.
+
+behavior How a person functions or acts in response to his or her environment.
+
+behavioral crisis The point at which a person’s reactions to events interfere with activities of daily living; this becomes a psychiatric emergency when it causes a major life interruption, such as attempted suicide.
+
+behavioral health emergency An emergency in which abnormal behavior threatens a person’s own health and safety or the health and safety of another person—for example, when a person becomes suicidal or homicidal, or has a psychotic episode.
+
+depression A persistent mood of sadness, despair, and discouragement; may be a symptom of many different mental and physical disorders, or may be a disorder on its own.
+
+excited delirium A serious behavioral condition in which a person exhibits agitated behavior combined with disorientation, hallucinations, or delusions; also called agitated delirium or exhaustive mania.
+
+functional disorder A disorder in which there is no known physiologic reason for the abnormal functioning of an organ or organ system.
+
+organic brain syndrome Temporary or permanent dysfunction of the brain, caused by a disturbance in the physical or physiologic functioning of brain tissue.
+
+positional asphyxia Restriction of chest wall movements and/or airway obstruction; can rapidly lead to sudden death.
+
+posttraumatic stress disorder (PTSD) A delayed reaction to a prior incident. Often the result of one or more conditions concerning the incident, and may relate to an incident that involved physical harm or the threat of physical harm.
+
+psychiatric disorder An illness with psychological or behavioral symptoms and/or impairment in functioning caused by a social, psychological, genetic, physical, chemical, or biologic disturbance.
+
+psychosis A mental disorder characterized by the loss of contact with reality.
+
+schizophrenia A complex, difficult-to-identify mental disorder whose onset typically occurs during early adulthood. Symptoms typically become more prominent over time and include delusions, hallucinations, a lack of interest in pleasure, and erratic speech.
+
+References
+
+1.
+Alzheimer’s Association. Facts and figures. https://www.alz.org/alzheimers-dementia/facts-figures. Accessed February 28, 2020.
+
+2.
+Belviso M, De Donno A, Vitale L, Introna F Jr. Positional asphyxia: reflection on 2 cases. Am J Forensic Med Pathol 2003;24(3):292−297.
+
+3.
+Gibbons SW, Hickling EJ, Watts DD. Combat stressors and post-traumatic stress in deployed military healthcare professionals: an integrative review. J Adv Nurs 2012;68(1):3−21.
+
+4.
+Hsieh A. Seven tips to remember when restraining patients. EMS1.com. https://www.ems1.com/patient-handling/articles/7-tips-to-remember-when-restraining-patients-HXtosXLkeKvR1pDm/. Published December 23, 2010. Accessed February 28, 2020.
+
+5.
+Kupas DF, Wydro GC. Patient restraint in emergency medical services systems. Prehosp Emerg Care 2002;6(3):340–345.
+
+6.
+McGuire JM. The incidence of and risk factors for emergence delirium in US military combat veterans. J Perianesth Nurs 2012;27(4):236−245.
+
+7.
+National Association of Emergency Medical Technicians. 2016 National Survey on EMS Mental Health Services. http://www.naemt.org/docs/default-source/ems-health-and-safety-documents/mental-health-grid/2016-naemt-mental-health-report-8-14-16.pdf. Published 2016. Accessed February 28, 2020.
+
+8.
+National Association of State EMS Officials. National Model EMS Clinical Guidelines: Version 2.0. https://nasemso.org/wp-content/uploads/National-Model-EMS-Clinical-Guidelines-2017-Distribution-Version-05Oct2017.pdf. Updated September 2017. Accessed February 28, 2020.
+
+9.
+National Highway Traffic Safety Administration. National Emergency Medical Services Education Standards. DOT HS 811 077A. www.ems.gov/pdf/811077a.pdf. Published January 2009. Accessed February 28, 2020.
+
+10.
+National Institute of Mental Health. Schizophrenia. https://www.nimh.nih.gov/health/topics/schizophrenia/index.shtml. Updated February 2016. Accessed February 28, 2020
+
+11.
+Schoenly L. Excited delirium: medical emergency—not willful resistance. EMS1.com. https://www.ems1.com/ems-products/patient-handling/articles/excited-delirium-medical-emergency-not-willful-resistance-3B8xLHBK7myikoFx/. Published July 10, 2015. Accessed February 28, 2020.
+
+12.
+Suicide Awareness Voices of Education. Suicide facts. https://save.org/about-suicide/suicide-facts/. Accessed February 28, 2020.
+
+13.
+Takeuchi A, Ahern TL, Henderson SO. Excited delirium. West J Emerg Med. 2011;12(1):77-83.
+
+14.
+US Department of Veterans Affairs. PTSD: National Center for PTSD. https://www.ptsd.va.gov/. Updated July 1, 2019. Accessed February 28, 2020.

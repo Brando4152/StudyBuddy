@@ -1,0 +1,937 @@
+Bleeding
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Trauma
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely injured patient.
+
+Bleeding
+
+Recognition and management of
+
+Bleeding (pp 938–956)
+
+Pathophysiology, assessment, and management of
+
+Bleeding (pp 937–956)
+
+Pathophysiology
+
+Applies fundamental knowledge of the pathophysiology of respiration and perfusion to patient assessment and management.
+
+KNOWLEDGE OBJECTIVES
+
+Describe the general structure of the circulatory system and the function of its parts, including the heart, arteries, veins, and capillaries. (pp 934–937)
+Explain the significance of bleeding caused by blunt force trauma, including the importance of perfusion. (pp 937–941)
+Discuss hypovolemic shock as a result of bleeding, including the signs of shock. (pp 940–941)
+Explain the importance of following standard precautions when treating a patient with external bleeding. (p 938)
+Describe the characteristics of external bleeding, including the identification of the following types of bleeding: arterial, venous, and capillary. (pp 938–940)
+Explain how to determine the nature of the illness (NOI) for internal bleeding, including identifying possible traumatic and nontraumatic sources. (p 940)
+Identify the signs and symptoms of internal bleeding. (pp 940–941)
+Discuss internal bleeding in terms of the different mechanisms of injury (MOIs) and their associated internal bleeding sources. (p 940)
+Explain how to conduct a primary assessment, including identification of life threats beyond bleeding, ensuring a patent airway, and making a transport decision. (pp 942–944)
+Explain how to assess a patient with external or internal bleeding, including the physical examination, vital signs, and the use of monitoring devices. (pp 943–944)
+Explain the emergency medical care of the patient with external bleeding. (pp 944–954)
+Explain the emergency medical care of the patient with internal bleeding. (pp 955–956, Skill Drill 26-5)
+
+SKILLS OBJECTIVES
+
+Demonstrate the emergency medical care of the patient with external bleeding. (p 947, Skill Drill 26-1)
+Demonstrate the emergency medical care of the patient with external bleeding using wound packing. (p 948, Skill Drill 26-2)
+Demonstrate the emergency medical care of the patient with external bleeding using a commercial tourniquet. (p 950, Skill Drill 26-3)
+Demonstrate emergency medical care of the patient with epistaxis, or nosebleed. (p 953, Skill Drill 26-4)
+Demonstrate the emergency medical care of the patient who shows signs and symptoms of internal bleeding. (pp 955–956, Skill Drill 26-5)
+
+Anatomy and Physiology of the Cardiovascular System
+
+The cardiovascular system circulates blood to the body’s cells and tissues, delivering oxygen and nutrients and carrying away metabolic waste products (FIGURE 26-1). Refer to Chapter 6, The Human Body, for further details.
+
+FIGURE 26-1 The cardiovascular system includes the heart, arteries, veins, and interconnecting capillaries.
+
+© Jones & Bartlett Learning.
+
+Description
+
+The cardiovascular system is the main system responsible for supplying and maintaining adequate blood flow. It consists of three parts:
+
+The pump (the heart)
+A container (the blood vessels that reach the cells of the body)
+The fluid (blood and body fluids)
+The Heart
+
+All organs depend on the heart to provide a rich blood supply. For this reason, the heart muscle has several unique features. First, because the heart cannot tolerate a disruption of its blood flow for more than a few minutes, the heart muscle needs a rich and well-distributed blood supply. Second, the heart works as two paired pumps (FIGURE 26-2). Each side of the heart has an upper chamber (atrium) and a lower chamber (ventricle), both of which pump blood. Blood leaves each chamber of a normal heart through a one-way valve, which keeps the blood moving in the proper direction by preventing backflow.
+
+FIGURE 26-2 A. The right side of the heart circulates blood from the body to the lungs. B. The left side of the heart circulates oxygen-rich blood from the lungs to the rest of the body. It is the more muscular of the two pumps because it must pump blood into the aorta and arteries in order to reach all cells of the body.
+
+A, B: © Jones & Bartlett Learning.
+
+Description
+
+YOU are the Provider
+
+At 1620 hours, you are dispatched to a woodworking shop at 517 East Graham Street for a 32-year-old man with severe bleeding from the arm. The exact mechanism of injury (MOI) is unknown. You and your partner proceed to the scene with a response time of approximately 6 minutes.
+
+What are the functions of arteries? What major arteries are located in the upper extremity?
+Why is arterial bleeding more severe than venous bleeding?
+Blood Vessels and Blood
+
+As blood flows out of the heart, it passes into the aorta, the largest artery in the body. The arteries become smaller the farther they are from the heart. The smaller blood vessels that connect the arteries and capillaries are arterioles. Capillaries are small tubes, with the diameter of a single red blood cell, that pass among all the cells in the body, linking the arterioles and the venules. Blood leaving the distal side of the capillaries flows into the venules. These small, thin-walled vessels empty into the veins, and the veins then empty into the inferior and superior venae cavae. This is the process that returns blood in the venous portion of the circulatory system to the heart. Oxygen and nutrients easily pass from the capillaries into the cells, and waste and carbon dioxide diffuse from the cells into the capillaries (FIGURE 26-3). This transportation system allows the body to rid itself of waste products.
+
+FIGURE 26-3 Oxygen and nutrients pass easily from the capillaries into the cells, and waste and carbon dioxide diffuse from the cells into the capillaries (top). Oxygen and carbon dioxide pass freely between the lungs and capillaries (bottom).
+
+© Jones & Bartlett Learning.
+
+Description
+
+Blood contains red cells, white cells, platelets, and plasma (FIGURE 26-4). Red blood cells transport oxygen to the cells and transport carbon dioxide (a waste product of cellular metabolism) away from the cells to the lungs, where it is removed from the body during exhalation. Platelets are the key to formation of blood clots. Blood clots are an important response from the body to control blood loss. In the body, blood clot formation depends on several factors: blood stasis, changes in the blood vessel wall (such as a wound), and the blood’s ability to clot (affected by disease processes or medications). When tissues are injured, platelets begin to collect at the site of injury; this causes red blood cells to become sticky and clump together. As the red blood cells begin to clump, a protein in plasma reinforces the developing clot by converting to a threadlike mesh that forms a clot. Medical conditions that interfere with the normal clotting process will be discussed later in this chapter.
+
+FIGURE 26-4 The microscopic appearance of the three major elements in blood: red blood cells, white blood cells, and platelets.
+
+© Donna Beer Stolz, Ph.D., Center for Biologic Imaging, University of Pittsburgh Medical School.
+
+Description
+
+The autonomic nervous system monitors the body’s needs and adjusts the blood flow by constricting or dilating blood vessels as required. During an emergency, the autonomic nervous system automatically redirects blood away from other organs to the heart, brain, lungs, and kidneys. Thus, the cardiovascular system adapts to changing conditions in the body to maintain homeostasis and perfusion. If blood volume is significantly diminished and the system fails to provide sufficient circulation for every body part to perform its function, then hypoperfusion, or shock, results. See Chapter 13, Shock, for a more detailed discussion of this process.
+
+Pathophysiology and Perfusion
+
+Perfusion is the circulation of blood within an organ or tissue to allow it to meet the cells’ current needs for oxygen, nutrients, and waste removal. Blood enters an organ or tissue first through the arteries, then the arterioles, and finally, the capillary beds (FIGURE 26-5). As it passes through the capillaries, the blood delivers nutrients and oxygen to the surrounding cells and picks up the wastes they have generated.
+
+FIGURE 26-5 Perfusion occurs when blood circulates through tissues or an organ to provide the necessary oxygen and nutrients and remove waste products.
+
+© Jones & Bartlett Learning.
+
+Description
+
+Blood must pass through the cardiovascular system fast enough to maintain adequate circulation throughout the body and to avoid clotting, yet slow enough to allow each cell time to exchange oxygen and nutrients for carbon dioxide and other waste products. Although some tissues never rest and require a constant blood supply, most require a large volume of circulating blood only intermittently, with less required when at rest. For example, skeletal muscles require a minimal blood supply during sleep, as opposed to a large blood supply during exercise. Another example is the gastrointestinal tract, which requires a high flow of blood after a meal. After digestion is completed, however, the gastrointestinal tract functions well with a small fraction of that blood flow.
+
+All organs and organ systems of the human body depend on adequate perfusion to function properly. Some organs require a rich supply of blood and do not tolerate interruption of blood supply for even a few minutes without sustaining damage. If perfusion to these organs is interrupted, then dysfunction and failure of that organ system will occur. The death of an organ system can quickly lead to the death of the patient. Emergency medical care is designed to support adequate perfusion of these critical organs and organ systems, listed in TABLE 26-1, until the patient arrives at the hospital.
+
+TABLE 26-1 Critical Organs and Corresponding Organ Systems
+
+Organ
+
+	
+
+Organ System
+
+
+Heart
+
+	
+
+Cardiovascular system
+
+
+Brain
+
+	
+
+Central nervous system
+
+
+Lungs
+
+	
+
+Respiratory system
+
+
+Kidneys
+
+	
+
+Renal system
+
+
+© Jones & Bartlett Learning.
+
+The heart requires constant perfusion to function optimally; without it, cells in the brain and spinal cord start to die after 4 to 6 minutes. (Remember that cells of the central nervous system do not have the capacity to regenerate.) Without adequate perfusion, the lungs can survive only 15 to 20 minutes and kidneys can be damaged after 45 minutes. Skeletal muscle demonstrates evidence of injury after 2 to 3 hours of inadequate perfusion, while the gastrointestinal tract can tolerate slightly longer periods. These times are based on a normal core body temperature (98.6°F [37.0°C]). An organ or tissue that is kept at a considerably lower temperature may be better able to resist damage from hypoperfusion.
+
+External Bleeding
+
+Hemorrhage means bleeding. External bleeding is visible hemorrhage. Examples include nosebleeds and bleeding from open wounds. As an EMT, you must understand how to control external bleeding.
+
+The Significance of External Bleeding
+
+With serious external bleeding, it is often difficult to determine the amount of blood loss because blood will look different on different surfaces, such as when it is absorbed in clothing, when it has been diluted in water, or when the environment is dark. It is important to estimate the amount of external blood loss; however, treatment should be based on the patient’s presentation and mechanism of injury (MOI).
+
+The typical adult male body contains approximately 70 mL of blood per kilogram of body weight, whereas the adult female body contains approximately 65 mL of blood per kilogram of body weight. Therefore, a typical adult man weighing 175 pounds (79 kg) has a total blood volume of about 10 to 12 pints (6 L). The body cannot tolerate an acute blood loss of greater than 20% of this total blood volume, or more than 2 pints (approximately 1 L) in the average adult. With significant blood loss, adverse changes in vital signs will occur, including increased heart and respiratory rates and decreased blood pressure. Because infants and children have less blood volume compared with adults, these effects are seen with smaller amounts of blood loss. For example, a 1-year-old has a typical total blood volume of about 27 oz (800 mL); the child will show significant symptoms of blood loss after only 3 to 6 oz (100 to 200 mL) of blood loss, or less than half the volume of liquid in a 12-oz (350-mL) can of soda.
+
+Safety Tips
+
+Remember that a bleeding patient may expose you to potentially infectious body fluids; therefore, always follow standard precautions when treating patients with external bleeding. Wear gloves and eye protection in all situations, and wear a gown and mask if there is a risk of blood splatter (FIGURE 26-6). Always keep spare gloves with you. Avoid direct contact with body fluids if possible. Take special care if you have an open sore, cut, scratch, or ulcer. Also remember that frequent, thorough handwashing between patients and after every call is a simple yet important protective measure. When you care for multiple patients, remember to wash your hands frequently and don clean gloves between patients to avoid cross-contamination of body fluids and blood. If soap and water are unavailable, use a waterless hand sanitizer, and wash with soap and water as soon as possible.
+
+FIGURE 26-6 Your safety is paramount. Always wear proper protective equipment when caring for a patient who is bleeding.
+
+© Jones & Bartlett Learning.
+
+How well a patient’s body can compensate for blood loss is related to how rapidly the blood loss occurs. A healthy adult can comfortably donate 1 unit, or roughly 1 pint (500 mL) of blood within 15 to 20 minutes and adapt well to this decrease in blood volume. If this volume of blood loss occurs during a much shorter period, however, symptoms of hypovolemic shock, a condition in which low blood volume results in inadequate perfusion and even death, might develop. The age and preexisting health of the patient should also be considered.
+
+In any situation, severe blood loss presents an immediate life threat. Your priority is to quickly control major external bleeding, even before you address airway and breathing concerns.
+
+Characteristics of External Bleeding
+
+Injuries and some illnesses can disrupt blood vessels and cause external bleeding. You should consider bleeding to be severe if any of the following conditions exist:
+
+The patient has a poor general appearance and has no response to external stimuli.
+Assessment reveals signs and symptoms of shock (hypoperfusion).
+You note a significant amount of blood loss.
+The blood loss is rapid and ongoing.
+You cannot control the bleeding.
+The bleeding is associated with a significant MOI.
+
+Typically, arterial bleeding from an open artery is bright red (because it is oxygen rich) and spurts in time with the pulse. The pressure that causes the blood to spurt also makes this type of bleeding difficult to control. As the amount of blood circulating in the body drops, so does the patient’s blood pressure and, eventually, the arterial spurting.
+
+Venous bleeding from an open vein is darker than arterial blood (because it is oxygen poor) and can flow slowly or rapidly, depending on the size of the vein. Because it is under less pressure, most venous blood does not spurt and is easier to manage; however, it can be profuse and life threatening. Capillary bleeding from damaged capillary vessels is dark red and oozes from a wound steadily but slowly. Venous and capillary blood is more likely to clot spontaneously than arterial blood (FIGURE 26-7).
+
+FIGURE 26-7 A. Bleeding from capillary vessels is dark red and oozes from the wound slowly but steadily. B. Venous bleeding is darker than arterial bleeding and flows steadily. C. Arterial bleeding is characteristically bright red and spurts in time with the pulse.
+
+A, B, C: © Jones & Bartlett Learning.
+
+Description
+
+On its own, bleeding tends to stop rather quickly, within about 10 minutes, in response to internal mechanisms and exposure to air. When a person’s skin is broken, blood flows rapidly from the open blood vessel. Soon afterward, the cut ends of the blood vessel begin to narrow (vasoconstriction), reducing the amount of bleeding. Then a clot forms, plugging the hole and sealing the injured portions of the blood vessel. This process is called coagulation. With a severe injury, the damage to the blood vessel may be so great that a clot cannot completely block the hole. Bleeding will never stop if an effective clot does not form, unless the injured blood vessel is completely cut off from the main blood supply by direct pressure or a tourniquet.
+
+Despite the efficiency of the circulatory system, it may fail in certain situations. Movement, disease process, certain medications (such as blood thinners), removal of bandages, the external environment, or body temperature commonly affect the blood’s clotting factors. Occasionally, blood loss is very rapid. In these cases, the patient might die before clotting occurs.
+
+A small portion of the population lacks one or more of the blood’s clotting factors, a condition called hemophilia. There are several forms of hemophilia, most of which are hereditary and some of which are severe. Sometimes bleeding occurs spontaneously in patients with hemophilia. Because the patient’s blood does not clot effectively, 
+all injuries, no matter how trivial, are potentially serious. Transport any injured patient with hemophilia immediately.
+
+Words of Wisdom
+
+If a bandage has already been applied to control bleeding before your arrival on the scene, obtain a description of the wound and the amount of bleeding from the patient or bystanders. If blood has seeped through the dressing, do not remove it; most likely the clotting process has already begun and removing the dressing will disturb the clot. Instead, apply a clean dressing on top of the first one to reinforce it. You can also observe the old dressing to estimate the amount of blood loss.
+
+Patient Assessment for External and Internal Bleeding
+Scene Size-Up
+
+As you approach the patient, be alert to potential hazards to yourself and the crew, bystanders, and the patient. At vehicle crashes, ensure there are no fluids leaking from the vehicle or energized power lines in the area where you will be working. In incidents involving violence, such as assaults or patients with gunshot wounds, make sure that police have advised the scene is safe. You may need to stage several blocks away until law enforcement personnel have secured the area.
+
+Follow standard precautions. Place several spare pairs of gloves in your pocket for easy access 
+in case your gloves tear or there are multiple patients with bleeding. If you enter a residence, be alert for anxious bystanders, family members, and even pets, as they may become hostile. Determine the number of patients needing care. Consider early on what additional resources you may need, and verify as you begin your assessment.
+
+Determine the nature of the illness (NOI) by observing signs (such as bloody emesis) or the MOI (such as an upturned step stool). Consider the need for spinal motion restriction and/or additional resources, such as an advanced life support unit. Be sure to also consider environmental factors in your decision making. For example, caring for a sick or injured victim of a motor vehicle crash on a clear, sunny day is different from treating the same victim during a snowstorm. Extremely hot or cold weather can worsen a patient’s overall condition.
+
+Special Populations
+
+In older patients, dizziness, syncope, or weakness may be the first sign of nontraumatic internal hemorrhage.
+
+Primary Assessment
+
+When you treat a patient who has experienced significant blood loss from a visible wound or with suspected internal bleeding, do not be distracted from identifying and managing life threats, which is the focus of your primary assessment. As you approach a trauma patient, note important indicators that may signal the seriousness of the patient’s condition. For example, a patient with external bleeding may have bloodstains on his or her clothing. Be aware of obvious signs of injury and distress, such as facial grimace. Determine the patient’s sex and age.
+
+Perform a rapid exam of the patient, look for life threats, and treat them as you find them. If the patient has obvious, life-threatening external bleeding, remember to address it first (even before airway and breathing) by controlling it quickly; then assess the XABCs and provide treatment. If direct pressure is ineffective in controlling massive hemorrhage from an arm or leg, the patient may require a tourniquet before the airway is opened. Next, assess skin color: cool, moist skin that is pale or gray suggests a perfusion problem. Because skin paleness can be difficult to detect in patients with dark skin, instead check for pale mucous membranes inside the inner lower eyelid or slow capillary refill. Determine the patient’s level of consciousness using the AVPU scale. Does the patient have a patent (open) airway? If the patient is able to speak, this indicates that the airway is patent. What is the mental status of the patient? These indicators will help you assess how sick the patient is, which will help you develop an index of suspicion for serious illness or injuries related to internal bleeding.
+
+Consider the need for spinal motion restriction. At the same time, ensure a patent airway, look for adequate breathing, and check for breath sounds. If necessary, provide the patient with high-flow oxygen or assist ventilation with a bag-mask device or nonrebreathing mask, depending on the patient’s level of consciousness and rate and quality of breathing. If the patient is unconscious, the airway may be obstructed. Insert an oropharyngeal (oral) airway to secure the airway.
+
+Words of Wisdom
+
+Non–life-threatening bleeding, such as from an abrasion, can be bandaged later in the assessment as necessary. However, significant and ongoing bleeding, whether internal or external, is an immediate life threat.
+
+Quickly assess pulse rate and quality; determine the condition, color, and temperature of the skin; and check the capillary refill time to help establish the potential for internal bleeding and shock. Treat the patient for shock, if needed, by applying oxygen, improving circulation, and maintaining a normal body temperature.
+
+The results of your initial general impression and your assessment of the XABCs will help you decide whether to manage the patient on scene or transport immediately and manage the patient en route to the hospital. If the patient has signs and symptoms of internal bleeding or airway or breathing problems, provide rapid transport to the most appropriate facility. The condition of patients with significant bleeding may quickly become unstable. Signs such as tachycardia, tachypnea, low blood pressure, weak pulse, and clammy skin are signs of impending circulatory collapse and indicate the need for rapid transport.
+
+History Taking
+
+After the primary assessment is complete, investigate the chief complaint and be alert for signs or 
+symptoms of other injuries based on the MOI and/or NOI. Remember, internal bleeding can be found in both medical and trauma patients. For example, ectopic pregnancy, gastrointestinal bleeding, bleeding from a dialysis shunt, and severe nosebleed are medical causes of potential internal bleeding. If signs and symptoms of internal bleeding are not obvious, look more carefully during the patient assessment process. In a responsive trauma patient with an isolated injury and a limited MOI, consider a detailed physical examination of the specific area after you assess vital signs and obtain a history.
+
+Street Smarts
+
+Practice good communication skills. If you’re thinking something, say so. If you know something, share it. If your patient is telling you something, listen. Good communication can reduce duplication of effort, decrease scene time, and improve patient care.
+
+When you encounter a patient with minor or superficial bleeding, avoid focusing solely on the bleeding. With significant trauma, assess the entire patient, looking for the source of the problem, any preexisting illnesses, and other issues.
+
+If the patient is responsive, obtain a SAMPLE history. It is important to ask the patient if he or she takes blood-thinning medications because bleeding is generally more profuse and difficult to control in patients who take blood thinners. Blood thinners are often prescribed for patients with a history of stroke, pulmonary embolism, or heart attack. Common blood thinners include antiplatelets such as aspirin, clopidogrel (Plavix), and ticagrelor (Brilinta), and anticoagulants such as warfarin (Coumadin), rivaroxaban (Xarelto), dabigatran (Pradaxa), apixaban (Eliquis), and edoxaban (Savaysa).
+
+YOU are the Provider
+
+You arrive at the scene and find the patient standing outside in front of the shop. He has a towel wrapped around his left wrist; it is soaked in blood and you can see a large amount of blood on the ground. He is conscious and alert but anxious. He tells you he cut his wrist on a table saw when his arm slipped and ran into the blade.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Anxious
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Airway
+
+	
+
+Open; clear of secretions or foreign bodies
+
+
+Breathing
+
+	
+
+Increased rate; adequate depth
+
+
+Circulation
+
+	
+
+Bleeding from the left wrist; skin is cool, pale, and dry; pulse is rapid and strong
+
+Is the patient effectively controlling the bleeding from his injury?
+What should be your initial treatment priority?
+
+If the patient is unresponsive, obtain medical history information from medical alert tags or ask family members or bystanders if they have any information. Look for signs and symptoms of hypoperfusion and determine how much blood loss has occurred.
+
+Secondary Assessment
+
+Unless you discover a life-threatening condition during the primary assessment, next conduct a secondary assessment, which is a detailed, comprehensive examination of the patient to uncover injuries or illness that may have been missed during the primary assessment. Record vital signs, complete an assessment of pain, and attach appropriate monitoring devices to quantify oxygenation and circulatory status. In some instances, such as a critically injured patient or a short transport time, there may not be time to conduct a secondary assessment, as this is generally conducted en route to the hospital.
+
+Assess all areas of the body for DCAP-BTLS to identify underlying or secondary injuries. For 
+isolated injuries such as pain in the ankle, assess that area only (detailed physical examination). When examining the head, be alert for uncontrolled bleeding from large scalp lacerations. In the abdomen, feel all four quadrants for tenderness or rigidity. In the extremities, record pulse, motor, and sensory function.
+
+Obtain baseline vital signs; this allows you to more easily identify any changes that may occur during treatment. In an adult patient, a systolic blood pressure of less than 100 mm Hg with a weak, rapid pulse and cool, moist skin that is pale or gray are signs of hypoperfusion that require immediate attention. In patients with dark skin, because skin paleness may be difficult to detect, you may instead need to assess for paleness of the mucous membranes or slow capillary refill.
+
+Special Populations
+
+In geriatric patients and patients who take certain blood pressure medications, the pulse rate may not increase with early shock; therefore, try to determine the patient’s baseline blood pressure and quickly obtain a medical history and list of medications to help you better assess the patient’s condition.
+
+Reassessment
+
+Because the signs and symptoms of internal bleeding are often slow to develop, it is important to reassess the patient frequently. Children especially will compensate well for blood loss and then crash quickly. The reassessment is your best opportunity to determine whether your patient’s condition is improving or getting worse and to determine the effectiveness of any interventions and treatments. Reassess an unstable patient every 5 minutes and a stable patient every 15 minutes.
+
+Whenever you suspect significant bleeding, either external or internal, and signs of shock are present provide high-flow oxygen. If significant bleeding is visible, control external bleeding (shown later in Skill Drill 26-1). Using multiple methods to control external bleeding usually works best. If the patient has signs of hypoperfusion, provide aggressive treatment for shock and rapid transport to the appropriate hospital. If internal bleeding is suspected, apply high-flow oxygen via a nonrebreathing mask and provide rapid transport to the hospital. (See Skill Drill 26-5 for additional steps.)
+
+Do not delay transport of a patient to complete an assessment, particularly when significant bleeding is present, even if the bleeding is controlled. The assessment can be started during transport.
+
+In patients with severe external bleeding, it is important to recognize, estimate, and report the amount of blood loss that has occurred and how rapidly or over what period of time it occurred. For example, you may report that approximately 2 pints (approximately 1 L) of blood loss occurred or that the bleeding soaked through three trauma dressings. Report this information to hospital personnel during transport to allow the hospital to evaluate needed resources, such as the availability of surgical suites, surgeons, and other specialty providers. Your transfer report at the hospital should update hospital personnel on how your patient has responded to your care. Be sure your paperwork reflects all of the patient’s injuries and the care you have provided.
+
+Emergency Medical Care for External Bleeding
+
+Before you care for a patient with obvious external bleeding, remember to follow standard precautions. This includes gloves and eye protection at a minimum and may include a mask and gown. As with all patient care, make sure the patient has an open airway and is breathing adequately. Provide high-flow oxygen, if indicated, and control bleeding. If obvious, life-threatening bleeding is present, control it as quickly as possible. These assessments and interventions should, ideally, take place simultaneously in situations where adequate resources are available.
+
+Words of Wisdom
+
+It is best to don gloves and eye protection before you enter the scene. By the time you realize that you need them, it is often too late.
+
+Several methods are available to control external bleeding:
+
+Direct pressure
+Pressure dressings and/or splints
+Tourniquets
+Junctional tourniquet
+Hemostatic dressing
+Wound packing
+
+To control bleeding, follow the steps shown in FIGURE 26-8. Begin with direct pressure, and move to the next steps if direct pressure does not control the bleeding.
+
+FIGURE 26-8 Steps of bleeding control.
+
+© 2014 From An Evidence-based Prehospital Guideline for External Hemorrhage Control: American College of Surgeons Committee on Trauma by Eileen M. Bulger, MD, FACS, David Snyder PhD. Reproduced by permission of Taylor & Francis LLC, http://www.tandfonline.com, reprinted by permission of The National Association of EMS Physicians, http://www.naemsp.org/Pages/default.aspx.
+
+Description
+
+Most cases of external bleeding can be controlled simply by applying direct, local pressure to the bleeding site. This method is by far the most common way to control external bleeding and is usually effective. (Previously, elevation of the extremity was also recommended, but there is no evidence it helps control bleeding and it may aggravate other injuries.) Pressure stops the flow of blood and permits normal coagulation to occur. You may apply pressure with your gloved fingertip or hand over the top of a sterile dressing if one is immediately available. If there is an object protruding from the wound, never remove it unless it is in the cheek and blocking the patient’s airway. Apply bulky dressings to stabilize the impaled object in place, and apply pressure as best you can for at least 5 minutes without interruption.
+
+In most cases, direct pressure will stop the bleeding. Once you have applied a dressing to control bleeding, create a pressure dressing to maintain the pressure by firmly wrapping a sterile, self-adhering roller bandage around the entire wound. Use 4 × 4–inch (101 × 101–mm) sterile gauze pads for small wounds and sterile universal dressings for larger wounds.
+
+Cover the entire dressing with the bandage above and below the wound and stretch the bandage tight enough to control bleeding. If you were able to palpate a distal pulse before applying the dressing, then you should still be able to palpate a distal pulse on the injured extremity after applying the pressure dressing. If bleeding continues, then the dressing is insufficient. If the bleeding oozes slowly through the dressing, then reinforce it by applying more dressings on top of it. Do not remove a dressing until a physician has evaluated the patient.
+
+Bleeding will almost always stop when the pressure of the dressing exceeds arterial pressure. This will assist in controlling bleeding and helping blood to clot.
+
+If direct pressure fails to immediately stop hemorrhage, then apply a tourniquet above the level of the bleeding. If this is not possible because the bleeding is too proximal, then consider a junctional tourniquet or wound packing with a hemostatic dressing if available (follow local protocols).
+
+SKILL DRILL 26-1 illustrates the basic techniques to control external bleeding:
+
+Skill Drill 26-1 Controlling External Bleeding
+
+Description
+
+Step 1
+
+Take standard precautions. Apply direct pressure over the wound with a dry, sterile dressing.
+
+Step 2
+
+Apply a pressure dressing.
+
+Step 3
+
+If direct pressure with a pressure dressing does not control bleeding, apply a tourniquet above the level of the bleeding.
+
+Step 4
+
+Tighten the tourniquet until bleeding is controlled and pulses are no longer palpable distal to the tourniquet. Properly position the patient. Apply high-flow oxygen as necessary. Keep the patient warm. Transport promptly.
+
+© Jones & Bartlett Learning.
+
+Follow standard precautions.
+Maintain the airway with spinal motion restriction if the MOI suggests the possibility of spinal injury.
+Apply direct pressure over the wound with a dry, sterile dressing (Step 1).
+Apply a pressure dressing (Step 2).
+If direct pressure and a pressure dressing are not immediately effective, apply a tourniquet to an extremity above the level of the bleeding (Step 3). NOTE: For life-threatening hemorrhage in an area where standard tourniquet application is not possible (such as axial or inguinal sites), consider wound packing or a junctional tourniquet per local protocols.
+Tighten the tourniquet until bleeding stops (Step 4). Position the patient supine unless there is a reason not to—for example, underlying respiratory distress.
+Apply high-flow oxygen, as necessary, once hemorrhage is controlled. Keep the patient warm. Transport promptly.
+
+YOU are the Provider
+
+You immediately apply direct pressure to the patient’s wrist with a dry, sterile dressing, and apply a pressure dressing. This effectively controls the patient’s bleeding. While you further assess the patient and apply a splint, your partner applies high-flow oxygen, obtains the patient’s vital signs, and inquires about his medical history. The patient denies having any medical problems and states he does not take any medications.
+
+Recording Time: 5 Minutes
+
+
+Respirations
+
+	
+
+24 breaths/min; regular and adequate
+
+
+Pulse
+
+	
+
+120 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Cool, pale, and dry
+
+
+Blood pressure
+
+	
+
+104/60 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+94% (on oxygen)
+
+What are the components of the cardiovascular system and how are they affected by the patient’s injury?
+What factors determine the severity of external bleeding?
+
+Words of Wisdom
+
+Much of the bleeding associated with broken bones occurs because the sharp ends of the bones cut muscles and other tissues. As long as a fracture remains unstable, the bone ends will move and continue to injure partially clotted blood vessels. Therefore, immobilizing a fracture and decreasing movement will help control bleeding. Often, a simple splint will quickly reduce the bleeding associated with a fracture (FIGURE 26-9). If the patient is unstable, however, do not spend excess time splinting a fracture.
+
+FIGURE 26-9 Use of a simple splint will often quickly control bleeding associated with a fracture. If a fracture is not immobilized, then the bone ends are free to move and may continue to injure partially clotted blood vessels.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Wound Packing and Hemostatic Dressings
+
+Gauze can be packed into larger wounds to control hemorrhage when direct pressure is not adequate or application of a tourniquet is not possible. A hemostatic dressing is a dressing impregnated with a chemical compound that slows or stops bleeding by promoting clot formation.
+
+Hemostatic dressings can be used together with wound packing and direct pressure when direct pressure alone is ineffective or when tourniquet placement is otherwise impossible. These dressings have the potential to improve prehospital bleeding control, especially when transport time to definitive care is prolonged. Be aware of and follow your local protocols regarding use of wound packing and hemostatic dressings.
+
+Follow your local protocols and the steps in SKILL DRILL 26-2 to pack a wound.
+
+Skill Drill 26-2 Packing a Wound
+
+Description
+
+Step 1
+
+Expose the wound and wipe away any pooled blood.
+
+Step 2
+
+Pack the wound tightly with hemostatic gauze (preferred), plain gauze, or a clean cloth.
+
+Step 3
+
+Apply steady pressure by pressing with both hands directly on top of the bleeding wound. Push down as hard as you can.
+
+© Jones & Bartlett Learning.
+
+Follow standard precautions.
+Remove or open the patient’s clothing as needed to expose the wound (Step 1).
+Wipe away any pooled blood.
+Pack the wound tightly with hemostatic gauze (preferred) or plain gauze (Step 2).
+Apply steady pressure by pressing with both hands directly on top of the bleeding wound. Push down as hard as you can (Step 3).
+Continue holding pressure until relieved by another prehospital provider or the patient is delivered to definitive care.
+Tourniquets
+
+If direct pressure does not control extremity bleeding, then use a tourniquet. The tourniquet is only useful if a patient has substantial bleeding from an extremity injury. Several different types of commercial tourniquets are available (FIGURE 26-10). Make sure you are familiar with the type of tourniquet used by your service.
+
+FIGURE 26-10 Different examples of commercial tourniquets. A. Mechanical advantage tourniquet (MAT). B. Combat application tourniquet (CAT). C. Ratcheting medical tourniquet (RMT). D. Special weapons and tactics tourniquet (SWAT-T).
+
+A, B: © Jones & Bartlett Learning; C, D: Photo by Diane Zahorodny. Courtesy of Chinook Medical Gear.
+
+Description
+
+Street Smarts
+
+A properly applied tourniquet is painful. As you apply it explain to the patient that it will be uncomfortable.
+
+Follow the manufacturer’s instructions for the specific type of tourniquet used by your service. Follow the steps in SKILL DRILL 26-3 to apply a commercial tourniquet.
+
+Skill Drill 26-3 Applying a Commercial Tourniquet
+
+Description
+
+Step 1
+
+Apply pressure over the bleeding site and place the tourniquet proximal to the injury (in the axillary region for upper extremity injuries and at the groin for lower extremity injuries).
+
+Step 2
+
+Click the buckle into place, pull the strap tight, and turn the tightening dial clockwise until pulses are no longer palpable distal to the tourniquet and until bleeding has been controlled.
+
+© Jones & Bartlett Learning.
+
+Follow standard precautions.
+Apply direct pressure over the bleeding site.
+Place the tourniquet around the extremity high and tight, proximal to the bleeding site (in the axillary region for upper extremity injuries and at the groin for lower extremity injuries) (Step 1).
+Click the buckle into place and pull the strap tight.
+Turn the tightening dial or windlass clockwise until pulses are no longer palpable distal to the tourniquet or until bleeding has been controlled (Step 2).
+Do not release a tourniquet once applied, unless instructed to do so by medical control.
+
+Words of Wisdom
+
+If the patient has an open fracture of an extremity, bleeding can be substantial. Consider a tourniquet early if bleeding is not easily controlled with direct pressure or if pressure results in excessive pain. The method used to control severe external bleeding may be governed by local protocols, but regardless of the method, it must be quick and effective. Remember, uncontrolled bleeding may result in shock and death. Patients can bleed to death quickly from extremity injuries. It is imperative that you use effective techniques to stop bleeding when you encounter it.
+
+Whenever you apply a tourniquet, make sure you observe the following precautions:
+
+Do not apply a tourniquet directly over any joint. Always place the tourniquet proximal to the injury (in the axillary region for upper extremity injuries and at the groin for lower extremity injuries).
+If the tourniquet does not immediately control bleeding, apply a second one adjacent to the first.
+Make sure the tourniquet is tightened securely.
+Never use wire, rope, a belt, or any other narrow material that could cut into the skin.
+If it is possible to do so without causing a delay, consider placing padding under the tourniquet as you apply it. This step may protect the skin and help with arterial compression.
+Never cover a tourniquet with a bandage. Leave it in full view.
+Do not loosen the tourniquet after you have applied it, unless directed to do so by medical control. Hospital personnel will loosen it once they are prepared to manage the bleeding.
+
+Mark the exact time the tourniquet was applied and be sure to communicate the time of application, the site of application, and the rationale for application clearly and specifically to hospital personnel on arrival.
+
+Junctional Tourniquets
+
+A junctional tourniquet allows for proximal compression of life-threatening bleeding in areas where standard tourniquet application is not possible, such as the groin or the axilla. A junctional tourniquet may be indicated for severe hemorrhage at the junction of the torso with the arms (axillary area) or legs (inguinal area). Use of junctional tourniquets have been approved by the Food and Drug Administration for use in prehospital medicine and have been shown to be at least 75% effective in controlling hemorrhage when used properly. Some junctional tourniquets may also be used as a pelvic binder for suspected unstable pelvic fractures. Junctional tourniquets are presently used primarily in military and tactical settings.
+
+Splints
+
+Air splints (commonly known as soft splints or pressure splints) can help control internal or external bleeding associated with severe extremity injuries, such as fractures (FIGURE 26-11). They also immobilize the fracture itself. An air splint acts in a manner similar to a pressure dressing applied to an entire extremity rather than to a small, local area. Use only approved, clean, or disposable valve stems when orally inflating air splints.
+
+FIGURE 26-11 Air splints can also be used to control bleeding because they act as a pressure bandage for the entire extremity. They are not as effective as tourniquets, however, and should never be used when a tourniquet is otherwise indicated.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Pelvic Binder
+
+Use of a pelvic binder (pelvic compression device) is now common in prehospital care (FIGURE 26-12). A pelvic binder is a type of splint that may be indicated for a suspected closed unstable pelvic fracture. Research indicates that a pelvic binder is an effective method to reduce the width of and to stabilize pelvic ring injuries. This helps to control internal bleeding, specifically bleeding associated with a life-threatening open-book pelvic fracture. It is applied when pelvic fracture is suspected and the patient has signs of shock.
+
+FIGURE 26-12 A pelvic compression device or binder.
+
+SAM Medical Products®.
+
+To apply a pelvic binder, slide the binder under the supine patient with the device centered over the trochanters (hips). Secure and tighten the device according to manufacturer’s instructions. It is important to provide the correct amount of force when applying a compression device.
+
+Pediatric patients who weigh less than 50 pounds (23 kg) may be too small for an adult pelvic binder; however, there are commercial pediatric pelvic binders available. Follow local protocols regarding use of a pelvic binder.
+
+Rigid splints will help immobilize fractures as well as reduce pain and further damage to soft tissues. After you have applied a splint, be sure to monitor pulse and motor and sensory function in the distal extremity.
+
+Bleeding From the Nose, Ears, and Mouth
+
+Bleeding around the face always presents a risk for airway obstruction or aspiration. Maintain a clear airway by positioning the patient appropriately and using suction when indicated. Several conditions can result in bleeding from the nose, ears, and/or mouth, including the following:
+
+Fracture of the base of the skull
+Facial injuries, including those caused by a direct blow to the nose
+Sinusitis, infections, nose drop use and abuse, dried or cracked nasal mucosa, intranasal use of street drugs (snorting), or other abnormalities
+High blood pressure
+Coagulation disorders
+Digital trauma (nose picking)
+Cancer
+
+Epistaxis, or nosebleed, is a common emergency. Occasionally, it can cause blood loss great enough to send a patient into shock. Keep in mind that the blood that is visible may be only a small part of the total blood loss. Much of the blood may pass down the throat into the stomach as the patient swallows. A person who swallows a large amount of blood may become nauseated and start vomiting the blood, which is sometimes confused with internal bleeding. Most nontraumatic nosebleeds occur from sites in the septum (the tissue dividing the nostrils). You can usually handle this type of bleeding effectively by pinching the nostrils together. SKILL DRILL 26-4 illustrates the basic techniques to control epistaxis.
+
+Skill Drill 26-4 Controlling Epistaxis
+
+Description
+
+Step 1
+
+Position the patient sitting, leaning forward. Apply direct pressure, pinching the fleshy part of the nostrils together.
+
+Step 2
+
+Alternative method: Apply pressure with a rolled gauze bandage between the upper lip and gum. Calm the patient.
+
+Step 3
+
+Apply ice over the nose. Maintain pressure until bleeding is controlled. Initiate prompt transport while you or the patient applies pressure. Assess and treat for shock, including oxygen, as needed.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+YOU are the Provider
+
+The patient is placed onto the stretcher and loaded into the ambulance. He remains conscious and alert but is still anxious. You place him in a supine position and cover him with a blanket. Shortly before departing the scene, you reassess him and obtain another set of vital signs.
+
+Recording Time: 10 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious and alert; anxious
+
+
+Respirations
+
+	
+
+24 breaths/min; regular and adequate
+
+
+Pulse
+
+	
+
+116 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Cool, pale, and dry
+
+
+Blood pressure
+
+	
+
+112/70 mm Hg
+
+
+SpO2
+
+	
+
+98% (on oxygen)
+
+How might a patient’s outcome be affected if bleeding is internal rather than external?
+What are the signs and symptoms of internal bleeding?
+Follow standard precautions.
+Help the patient to sit, leaning forward, with the head tilted forward. This position stops the blood from trickling down the throat or being aspirated into the lungs.
+Apply direct pressure for at least 15 minutes by pinching the fleshy part of the nostrils together. This is the preferred method. This technique may also be performed by the patient (Step 1).
+Another option is to place a rolled 4 × 4–inch (101 × 101–mm) gauze bandage between the upper lip and the gum. Have the patient apply pressure by stretching the upper lip tightly against the rolled bandage and pushing it up into and against the nose. If the patient is unable to do this effectively, use your gloved fingers to press the gauze against the gum (Step 2).
+Keep the patient calm and quiet, especially if he or she has high blood pressure or is anxious. Anxiety tends to increase blood pressure, which could worsen the nosebleed.
+Apply ice over the nose.
+Maintain the pressure until the bleeding is completely controlled, usually no more than 15 minutes if this is the patient’s only problem. Most often, failure to stop a nosebleed is the result of releasing the pressure too soon (Step 3).
+Provide prompt transport. You can initiate transport while having the patient maintain direct pressure or while maintaining pressure yourself.
+Assess the patient for signs and symptoms of shock and treat appropriately.
+
+Bleeding from the nose or ears following a head injury may indicate a skull fracture. In these cases, do not attempt to stop the blood flow. This bleeding may be difficult to control. Applying excessive pressure to the injury may force the blood leaking through the ear or nose to collect within the head. This could increase the pressure on the brain and possibly cause permanent damage. If you suspect a skull fracture, loosely cover the bleeding site with a sterile gauze pad to collect the blood and help keep contaminants away from the site. Apply light compression by wrapping the dressing loosely around the head (FIGURE 26-13). If blood or drainage contains cerebrospinal fluid, you will see a characteristic staining of the dressing much like a target or halo shape (FIGURE 26-14).
+
+FIGURE 26-13 Bleeding from the ear after a head injury may indicate a skull fracture. Loosely cover the bleeding site with a sterile gauze pad and apply light compression by wrapping the dressing loosely around the head.
+
+© E.M. Singletary, MD. Used with permission.
+
+FIGURE 26-14 When cerebrospinal fluid is present in blood or drainage, a stain in the shape of a target or halo will appear.
+
+Courtesy of Rhonda Hunt.
+
+YOU are the Provider
+
+You continue to monitor the patient en route to the hospital and reassess his condition as appropriate. After reassessing the patient and his vital signs, you call your radio report into the receiving facility.
+
+Recording Time: 17 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious and alert; restless
+
+
+Respirations
+
+	
+
+20 breaths/min; regular and adequate
+
+
+Pulse
+
+	
+
+110 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Cool, pale, and dry
+
+
+Blood pressure
+
+	
+
+114/68 mm Hg
+
+
+SpO2
+
+	
+
+97% (on oxygen)
+
+The patient is delivered to the hospital and you give your report to the attending physician. An intravenous line is started, and the patient is given a small amount of medication to address his pain and anxiety. He is taken to the operating room for repair of severed tendons, nerves, and an artery as a result of the injury.
+
+How does the body typically respond to blood loss?
+
+Emergency Medical Care for Internal Bleeding
+
+Controlling internal bleeding or bleeding from major organs usually requires surgery or other procedures that must be done in the hospital. It is important for you to remain calm and reassure the patient. Keeping the patient as still and quiet as possible assists the body’s clotting process. Provide high-flow oxygen, if indicated, and cover the patient with a blanket to maintain body temperature. You can usually control internal bleeding into the extremities in the field simply by splinting the extremity, usually most effectively with an air splint. Never use a tourniquet to control the bleeding from closed, internal, soft-tissue injuries. Follow the steps in SKILL DRILL 26-5 to care for patients with possible internal bleeding.
+
+Skill Drill 26-5 Controlling Internal Bleeding
+
+Description
+
+Step 1
+
+Control obvious external bleeding and treat suspected internal bleeding using a splint. Apply a tourniquet for severe external bleeding that cannot be controlled with direct pressure.
+
+Step 2
+
+Follow standard precautions. Maintain the airway and be alert for cervical spine injury. Administer oxygen if indicated and provide ventilation as necessary.
+
+Description
+
+Step 3
+
+Depending on local protocols, use a pelvic compression device or splint to control suspected internal bleeding in the pelvic region.
+
+Step 4
+
+Monitor vital signs and keep the patient warm.
+
+© Jones & Bartlett Learning.
+
+Follow standard precautions.
+Control all obvious external bleeding. Treat suspected internal bleeding in a extremity by applying a splint (Step 1).
+Maintain the airway with spinal motion restriction if the MOI suggests the possibility of spinal injury.
+Administer high-flow oxygen and provide artificial ventilation as necessary (Step 2).
+Depending on local protocols, use a pelvic compression device or splint to control suspected internal bleeding from the pelvic area (Step 3).
+Monitor and record the vital signs at least every 5 minutes.
+Keep the patient warm (Step 4).
+Give the patient nothing by mouth, not even small sips of water.
+Provide prompt transport for all patients with signs and symptoms of hypoperfusion. Report any changes in the patient’s condition to emergency department personnel.
+
+YOU are the Provider SUMMARY
+
+What are the functions of arteries? What major arteries are located in the upper extremity?
+
+Arteries are high-pressure blood vessels that distribute oxygenated blood throughout the body. The major arteries located in the upper extremity include the brachial artery, located on the inner (medial) aspect of the arm; the radial artery, located on the thumb-side (lateral) aspect of the wrist and forearm, proximal to the hand; and the ulnar artery, located on the opposite side of the forearm from the radial artery. The radial and ulnar arteries are the two terminal branches of the brachial artery.
+
+Why is arterial bleeding more severe than venous bleeding?
+
+Blood flow through the arteries is driven by contraction of the left ventricle. Pressure in the arteries is much higher than pressure in the veins, so blood loss from an artery is generally more rapid and severe. Arterial bleeding is also more difficult to control than venous bleeding.
+
+Is the patient effectively controlling the bleeding from his injury?
+
+As evidenced by the blood-soaked towel and large amount of blood on the ground, the patient clearly is not effectively controlling the bleeding from his injury. Further, you do not know how much blood loss he has sustained because he is standing outside—not in the area where the injury occurred. The fact that he is anxious and has cool, pale skin suggests significant external blood loss.
+
+What should be your initial treatment priority?
+
+You must take immediate action to control the patient’s bleeding. His airway is patent, as evidenced by the fact that he is conscious, alert, and talking.
+
+In most cases, direct pressure will control both venous and arterial bleeding. If direct pressure and a pressure dressing are ineffective in immediately controlling severe external bleeding, apply a tourniquet and transport. Your partner can apply oxygen while you are attempting to manage the bleeding but if you are alone, administration of oxygen should be delayed until after the bleeding is controlled. Other treatment such as splinting the arm, would also be delayed.
+
+What are the components of the cardiovascular system and how are they affected by the patient’s injury?
+
+The cardiovascular system—the system responsible for supplying and maintaining adequate blood flow to the body’s tissues and cells—consists of three components: the pump (the heart), the container (the blood vessels), and the fluid (blood and body fluids). These components of the cardiovascular system are interdependent—that is, they rely on each other to perform a common function. Because the patient is bleeding significantly, the intravascular volume is markedly decreased in all of the blood vessels, potentially leading to hypovolemic shock. The heart increased its rate to compensate for the decreased blood volume to keep perfusion adequate. If it was not able to compensate adequately or the bleeding could not be controlled and the blood pressure decreased further (below 90 mm Hg systolic), decompensated shock would have developed.
+
+What factors determine the severity of external bleeding?
+
+The single most influential factor is the type and size of the blood vessel that is injured. A lacerated brachial artery, for example, will bleed more severely than a small vein in the leg. The patient’s blood pressure and heart rate can also affect the severity of external bleeding. The greater the pressure on the arterial wall and the faster the heart rate, the more rapid the bleeding tends to be. The patient’s medical history also should be considered. Bleeding in patients who take blood-thinning medications or in those with a bleeding disorder tends to be more difficult to control and may result in more blood loss because it takes longer for the blood to clot.
+
+How might a patient’s outcome be affected if bleeding is internal rather than external?
+
+Internal bleeding is hidden and cannot be controlled in the prehospital setting. Many patients with internal bleeding do not have signs or symptoms of shock until a significant amount of blood loss has occurred. Overall, patients with internal bleeding have a higher mortality rate than those with external bleeding. Most of these deaths are the result of intrathoracic or intra-abdominal bleeding, in which surgical intervention is delayed. Internal bleeding can also be caused by multiple long bone fractures and pelvic fractures.
+
+What are the signs and symptoms of internal bleeding?
+
+Because internal bleeding is not visible, you must rely on your assessment skills and careful evaluation of the MOI. Signs and symptoms of internal bleeding are essentially those of shock: restlessness or anxiety; cool, pale, clammy skin; tachycardia; rapid, shallow breathing; and thirst. A late sign is hypotension. External indicators of internal bleeding in both medical and trauma patients include hematemesis (vomiting blood), melena (dark, tarry stools), and hemoptysis (coughing up blood). Other indicators of internal bleeding, which are more common in trauma patients, include redness or bruising, swelling, or tenderness over the injured area. Always be alert to the possibility of internal bleeding, particularly if the MOI is significant. Remember that if a trauma patient is in shock but does not have any obvious external signs of injury, suspect internal bleeding!
+
+How does the body typically respond to blood loss?
+
+If the typical adult sustains more than approximately 2 pints (approximately 1 liter) of blood loss, significant changes in vital signs will occur, including increased heart and respiratory rates (compensatory phase) and, as a later sign, decreased blood pressure (indicating decompensation).
+
+A loss of circulating blood volume is sensed by receptors in the body that send messages to the nervous system. In response, the sympathetic nervous system releases epinephrine and norepinephrine. Norepinephrine constricts the peripheral blood vessels (vasoconstriction), thus shunting blood from areas of lesser need (eg, skin and muscles) to areas of greater need (eg, heart, brain, kidneys, liver). If blood loss continues, however, the body’s compensatory mechanisms will eventually fail, the patient’s blood pressure will fall, and he or she will die.
+
+ 
+
+Dispatched to a business with lights and siren for a patient with severe bleeding from the arm.
+
+Chief Complaint: Laceration to left wrist
+
+History: Patient stated that his hand slipped while he was working with a table saw and his left wrist ran across the blade. Patient denied significant past medical history and further denied taking any medications.
+
+Assessment: Arrived on scene to find the patient, a 32-year-old male, standing in front of his place of employment, a woodworking shop. He was conscious and alert, but notably anxious. His airway was patent and his breathing, although increased, was producing adequate tidal volume. Patient had blood-soaked towel wrapped around his left wrist and a significant amount of blood was on the ground where he was standing. Approximately 4 cm gaping wound on left arm with brisk bleeding noted.
+
+Treatment (Rx): Immediately applied direct pressure to patient’s wrist with sterile dressing to control the bleeding and then applied a pressure dressing followed by a splint. Applied oxygen at 15 L/min via nonrebreathing mask and obtained vital signs, as noted above.
+
+Reassessment: Further assessment revealed that patient’s skin was cool, pale, and dry.
+
+Transport: Bleeding remains controlled throughout transport.
+
+Placed patient onto stretcher, covered him with a blanket, and placed him into the ambulance. Reassessed patient’s vital signs and began transport to the hospital. Continued to monitor patient’s condition en route; he remained conscious and alert, although anxious, and his vital signs remained stable. Reassessed bandaged wound and noted that the bleeding remained controlled. Called report to receiving facility and informed them of our arrival. Delivered patient to hospital without incident. Assisted patient’s move onto hospital bed. Verbal report given to charge nurse.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+Perfusion is the circulation of blood in adequate amounts to meet the cells’ current needs for oxygen, nutrients, and waste removal.
+The cardiovascular systems contains three main parts: a working pump (heart), a container (blood vessels), and fluid (oxygen-carrying blood).
+Hypoperfusion, or shock, occurs when one or more of these three components is not working properly and the cardiovascular system fails to provide adequate perfusion.
+Always ask the patient if he or she takes blood-thinning medications (aspirin, warfarin) because bleeding is generally more profuse and difficult to control in these patients.
+Both internal and external bleeding can cause shock. You must know how to recognize and control both.
+The methods to control bleeding, in order, are:
+Direct pressure
+Pressure dressing
+Tourniquet
+Splinting device
+Bleeding from the nose, ears, and/or mouth may result from a skull fracture. Other causes include high blood pressure and sinus infection. Evaluate the MOI and consider the more serious problem of skull fracture.
+Bleeding around the face always presents a risk for airway obstruction or aspiration. Maintain a clear airway by positioning the patient appropriately and using suction when indicated.
+If bleeding is present at the nose and a skull fracture is suspected, place a gauze pad loosely under the nose.
+If bleeding from the nose is present and a skull fracture is not suspected, pinch both nostrils together for 15 minutes. If the patient is awake and has a patent airway, place a gauze pad inside the upper lip against the gum.
+Promptly transport any patient you suspect of having internal bleeding or significant external bleeding.
+If the MOI is significant, be alert to signs and symptoms of internal bleeding in the chest or abdomen, such as serious bruising or complaints of difficulty breathing or abdominal pain.
+Signs of serious internal bleeding include the following:
+Vomiting blood (hematemesis)
+Black, tarry stools (melena)
+Coughing up blood (hemoptysis)
+Distended abdomen
+Broken ribs
+The signs and symptoms of internal bleeding are often slow to develop; therefore, reassess an unstable patient every 5 minutes and a stable patient every 15 minutes.
+
+Vital Vocabulary
+
+aorta The main artery that receives blood from the left ventricle and delivers it to all the other arteries that carry blood to the tissues of the body.
+
+arterioles The smallest branches of arteries leading to the vast network of capillaries.
+
+artery A blood vessel, consisting of three layers of tissue and smooth muscle, that carries blood away from the heart.
+
+capillaries The small blood vessels that connect arterioles and venules; various substances pass through capillary walls, into and out of the interstitial fluid, and then on to the cells.
+
+coagulation The formation of clots to plug openings in injured blood vessels and stop blood flow.
+
+contusion A bruise from an injury that causes bleeding beneath the skin without breaking the skin; also see ecchymosis.
+
+ecchymosis A buildup of blood beneath the skin that produces a characteristic blue or black discoloration as the result of an injury; also see contusion.
+
+epistaxis A nosebleed.
+
+hematemesis Vomited blood.
+
+hematoma A mass of blood that has collected within damaged tissue beneath the skin or in a body cavity.
+
+hematuria Blood in the urine.
+
+hemophilia A hereditary condition in which the patient lacks one or more of the blood’s normal clotting factors.
+
+hemoptysis The coughing up of blood.
+
+hemorrhage Bleeding.
+
+hemostatic dressing A dressing impregnated with a chemical compound that slows or stops bleeding by assisting with clot formation.
+
+hypoperfusion A condition in which the circulatory system fails to provide sufficient circulation to maintain normal cellular functions; also called shock.
+
+hypovolemic shock A condition in which low blood volume, due to massive internal or external bleeding or extensive loss of body water, results in inadequate perfusion.
+
+junctional tourniquet A device that provides proximal compression of severe bleeding near the axial or inguinal junction with the torso.
+
+melena Black, foul-smelling, tarry stool containing digested blood.
+
+open-book pelvic fracture A life-threatening fracture of the pelvis caused by a force that displaces one or both sides of the pelvis laterally and posteriorly.
+
+pelvic binder A device to splint the bony pelvis to reduce hemorrhage from bone ends, venous disruption, and pain.
+
+perfusion The circulation of blood within an organ or tissue in adequate amounts to meet the current needs of the cells.
+
+shock A condition in which the circulatory system fails to provide sufficient circulation to maintain normal cellular functions; also called hypoperfusion.
+
+tourniquet The bleeding control method used when a wound continues to bleed despite the use of direct pressure; useful if a patient is bleeding severely from a partial or complete amputation.
+
+vasoconstriction The narrowing of a blood vessel, such as with hypoperfusion or cold extremities.
+
+veins The blood vessels that carry blood from the tissues to the heart.
+
+venules Very small, thin-walled blood vessels.
+
+References
+
+1.
+Bulger EA, Snyder D, Schoelles K, et al. An evidence-based prehospital guideline for external hemorrhage control: American College of Surgeons Committee on Trauma. Prehosp Emerg Care. 2014;18(2). https://www.facs.org/~/media/files/quality%20programs/trauma/education/acscot%20evidencebased%20prehospital%20guidelines%20for%20external%20hemmorrhage%20control.ashx. Accessed February 6, 2020.
+
+2.
+Hsu SD, Chen CJ, Chou YC, Wang SH, Chan DC. Effect of early pelvic binder use in the emergency management of suspected pelvic trauma: a retrospective cohort study. Int J Environ Res Public Health. 2017;14(10):1217. Published October 12, 2017. doi:10.3390/ijerph14101217.
+
+3.
+National Association of Emergency Medical Technicians. PHTLS: Prehospital Trauma Life Support. 8th ed. Burlington, MA: Jones & Bartlett Learning; 2016.
+
+4.
+National Association of State EMS Officials. National Model EMS Clinical Guidelines. https://nasemso.org/projects/model-ems-clinical-guidelines/. Accessed February 6, 2020.
+
+5.
+National Highway Traffic Safety Administration. National Emergency Medical Services Education Standards. DOT HS 811 077A. ems.gov. www.ems.gov/pdf/811077a.pdf. Published January 2009. Accessed February 6, 2020.
+
+6.
+National Highway Traffic Safety Administration. National Emergency Medical Services Education Standards. Emergency Medical Technician Instructional Guidelines. DOT HS 811 077C. ems.gov. www.ems.gov/pdf/811077c.pdf. Published January 2009. Accessed February 6, 2020.
+
+7.
+National Registry of Emergency Medical Technicians. 2015 Paramedic Psychomotor Competency Portfolio (PPCP). Columbus, OH: National Registry of Emergency Medical Technicians Inc; 2015.
+
+8.
+National Registry of Emergency Medical Technicians. Psychomotor Exams. https://www.nremt.org/nremt/about/psychomotor_exam_emt.asp. Accessed February 6, 2020.
+
+9.
+New York State Department of Health. Prehospital Bleeding/External Hemorrhage Control. https://www.health.ny.gov/professionals/ems/pdf/t-2_bleeding_external.pdf. Updated March 10, 2016. Accessed February 6, 2020.
+
+10.
+SAM Medical Products. SAM Junctional Tourniquet for battlefield and trauma injuries. https://www.sammedical.com/assets/uploads/SJT-203-05-f.pdf. Accessed February 6, 2020.
+
+11.
+SAM Medical Products. SAM Junctional Tourniquet (SJT). https://www.fda.gov/media/89465/download. Accessed February 6, 2020.
+
+12.
+San Francisco General Hospital. Pelvic Binder Guideline. https://anesthesia.ucsf.edu/sites/anesthesia.ucsf.edu/files/wysiwyg/pdfs/PelvicBinderProtocol.pdf. Accessed February 6, 2020.
+
+13.
+Scott I, Porter K, Laird C, Greaves I, Bloch M. The prehospital management of pelvic fractures: initial consensus statement. Emerg Med J. 2013;30(12). https://emcrit.org/wp-content/uploads/2013/12/pelvic-binders.pdf. Accessed February 6, 2020.
+
+14.
+Stop the Bleed, American College of Surgeons. Stop the Bleed homepage. https://www.stopthebleed.org/. Accessed February 6, 2020.
+
+15.
+Stop the Bleed, American Heart Association. Stop the Bleed Save A Life. https://www.stopthebleed.org/-/media/stop-the-bleed/files/basics_of_bleeding_control_booklet.ashx. Published 2017. Accessed February 6, 2020.
+
+16.
+Vaidya R, Roth M, Zarling B, et al. Application of circumferential compression device (binder) in pelvic injuries: room for improvement. West J Emerg Med. 2016;17(6):766-774. doi:10.5811/westjem.2016.7.30057.
+
+17.
+WikiEM. Tourniquet (junctional). https://wikem.org/wiki/Tourniquet_(junctional). Updated February 20, 2018. Accessed February 6, 2020.

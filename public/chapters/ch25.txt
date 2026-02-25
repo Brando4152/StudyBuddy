@@ -1,0 +1,1149 @@
+Trauma Overview
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Trauma
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely injured patient.
+
+Trauma Overview
+
+Pathophysiology, assessment, and management of the trauma patient
+
+Trauma scoring (p 924)
+Rapid transport and destination issues (pp 922–926)
+Transport mode (pp 924–926)
+
+Multisystem Trauma
+
+Recognition and management of
+
+Multisystem trauma (pp 918–919)
+
+Pathophysiology, assessment, and management of
+
+Multisystem trauma (pp 918–919)
+Blast injuries (pp 915–918)
+
+KNOWLEDGE OBJECTIVES
+
+Define the terms mechanism of injury (MOI), blunt trauma, and penetrating trauma. (pp 901, 904)
+Explain the relationship of the MOI to potential energy, kinetic energy, and work. (pp 901–902)
+Provide examples of the MOI that would cause blunt and penetrating trauma to occur. (pp 904–915)
+Describe the five types of motor vehicle crashes, the injury patterns associated with each one, and how each relates to the index of suspicion of life-threatening injuries. (pp 904–911)
+Discuss the three specific factors to consider during assessment of a patient who has been injured in a fall, plus additional considerations for pediatric and geriatric patients. (pp 912–913)
+Discuss the effects of high-, medium-, and low-velocity penetrating trauma on the body and how an understanding of each type helps EMTs form an index of suspicion about unseen life-threatening injuries. (pp 913–915)
+Discuss primary, secondary, tertiary, and miscellaneous blast injuries and the anticipated damage each one will cause to the body. (pp 915–918)
+Describe multisystem trauma and the special considerations that are required for patients who fit this category. (pp 918–919)
+Explain the major components of trauma patient assessment; include considerations related to whether the MOI was significant or nonsignificant. (p 920)
+Discuss the special assessment considerations related to a trauma patient who has injuries in each of the following areas: head, neck and throat, chest, and abdomen. (pp 920–922)
+Provide a general overview of multisystem trauma patient management. (pp 922–924)
+Explain trauma patient management in relation to scene time and transport selection. (pp 922–926)
+List the criteria for the appropriate use of helicopter emergency medical services. (p 924)
+Discuss the American College of Surgeons Committee on Trauma classification of trauma centers. (pp 922–924)
+Explain the American College of Surgeons Committee on Trauma and the Centers for Disease Control and Prevention field triage decision scheme as it relates to making an appropriate destination selection for a trauma patient. (pp 922–925)
+
+SKILLS OBJECTIVE
+
+There are no skills objectives for this chapter.
+
+Energy and Trauma
+
+Traumatic injury occurs when the body’s tissues are exposed to energy levels beyond their tolerance (FIGURE 25-1). The mechanism of injury (MOI) is the way in which traumatic injuries occur; it describes the forces (or energy transmission) acting on the body that cause injury. Three concepts of energy are typically associated with injury (not including thermal energy, which causes burns): potential energy, kinetic energy, and the energy of work. When considering the effects of energy on the human body, it is important to remember that energy can be neither created nor destroyed: it can only be converted or transformed. It is not the objective of this section to help you reconstruct the scene of a motor vehicle crash. Rather, you should have a sense of the effects of the event on the human body and understand, in 
+a broad sense, how that event is related to potential and kinetic energy.
+
+FIGURE 25-1 Traumatic injury occurs when the body’s tissues are exposed to energy levels beyond their tolerance. This photo shows a ruptured spleen.
+
+© Pthawatc/Shutterstock.
+
+For example, when assessing a patient who fell, you need not calculate the speed at which the person hit the ground. Instead, focus on the factors of the impact and how those relate to the potential for injury. For example, it is important to estimate the height from which the patient fell, as well as the surface he or she landed on, to fully appreciate the injury potential of the fall.
+
+Work is defined as force acting over a distance. For example, the force needed to bend metal multiplied by the distance over which the metal is bent is the work that crushes the front end of a vehicle that is involved in a frontal impact. Similarly, forces that bend, pull, or compress tissues beyond their inherent limits result in the work that causes injury.
+
+The energy of a moving object is called kinetic energy. Kinetic energy reflects the relationship between the mass (weight) of the object and the velocity (speed) at which it is traveling. Kinetic energy is expressed as:
+
+Kinetic energy = ½ mass × velocity2 or
+KE = ½ m × v2
+
+Remember, energy cannot be created or destroyed, only converted. In the case of a motor vehicle crash, the kinetic energy of the speeding vehicle is converted into the work of stopping the vehicle, usually by crushing the vehicle’s exterior (FIGURE 25-2). Similarly, the passengers of the vehicle have kinetic energy because they were traveling at the same speed as the vehicle. Their kinetic energy is converted to the work of bringing them to a stop. It is this work on the passengers that results in injury. Notice that, according to the equation for kinetic energy, the energy that is available to cause injury doubles when an object’s weight doubles but quadruples when its speed doubles. When a car’s speed increases from 50 to 70 mph, the energy that is available to cause injury nearly doubles. This point is even clearer when considering gunshot wounds. The speed of the bullet (high-velocity compared with low-velocity) has a greater impact on producing injury than the mass (size) of the bullet. Therefore, it is important to report to the hospital the type of firearm that was used in a shooting. The amount of kinetic energy that is converted to do work on the body dictates the severity of the injury. High-energy injuries often produce such severe damage that patients require immediate transport to an appropriate facility to have any hope of survival.
+
+FIGURE 25-2 The kinetic energy of a speeding car is converted into the work of stopping the car, usually by crushing the car’s exterior and damaging the point of impact.
+
+Courtesy of Mark Woolcock.
+
+YOU are the Provider
+
+At 1520 hours, you and your partner are dispatched to a motor vehicle crash in which a passenger vehicle reportedly struck a tree head-on at an unknown rate of speed. The emergency medical dispatcher (EMD) reports that the patient is still in the vehicle, but it is unknown if the person is trapped. Law enforcement personnel and two engine companies have also been dispatched to the scene. Your response time is 8 minutes, the weather is clear, and the traffic is heavy.
+
+On the basis of the information provided by the EMD, can you predict the potential types of injuries the patient may have? If so, how?
+Why is it important to determine the speed at which a vehicle was traveling at the time of impact?
+
+Potential energy is the product of mass (weight), force of gravity, and height and is mostly associated with the energy of falling objects. A worker on a scaffold has potential energy because he or she is some height above the ground. If the worker falls, potential energy is converted into kinetic energy. As the worker hits the ground, the kinetic energy is converted into work—that is, the work of bringing the body to a stop and thereby fracturing bones and damaging tissues.
+
+Words of Wisdom
+
+Newton’s Laws of Motion
+
+Newton’s First Law
+
+Newton’s first law of motion states that objects at rest tend to stay at rest and objects in motion tend to stay in motion unless acted on by some force. The first part of the law is fairly clear. An object such as an empty soda can will not move spontaneously unless some force, such as a gust of wind, acts on it. An example will help to illustrate the second part. In a car traveling at 30 mph, the passengers and the car are moving at 30 mph. The passengers do not feel as though they are moving because they are not moving relative to the car. However, when the car strikes a concrete barrier and comes to a sudden stop, the passengers continue to travel at 30 mph. They stay in motion until they are acted on by an external force—most likely the windshield, steering wheel, or dashboard. To appreciate the severity of the impact, think of the driver as sitting motionless while a steering wheel rams into his or her chest at 30 mph. Now consider that the same thing happens to the driver’s internal organs. They also are in motion, traveling at 30 mph relative to the ground, until they are acted on by an external force, in this case the sternum, rib cage, or other body structure. This scenario illustrates the three collisions that are associated with blunt trauma.
+
+Newton’s Second Law
+
+Newton’s second law of motion states that force (F) equals mass (m) times acceleration (a), that is, F = m × a, in which acceleration is the change in velocity (speed) that occurs over time. Therefore, it is not so much that speed kills, but that the change in velocity with respect to time generates the forces that cause injury. Simply put, it is not the fall, but the sudden stop at the bottom, that causes the injury.
+
+In the example of the car traveling at 30 mph, it takes about 3 seconds for the car to decrease its speed from 30 to 0 mph when the driver applies the brakes smoothly. If he or she is properly restrained by well-adjusted seat belts, the driver slows, or decelerates, at the same rate as the car. But if the car is stopped not by braking but by hitting a large tree and the driver is not restrained, his or her body will continue to stay in motion at 30 mph until it is stopped by an external force, in this case, the steering wheel. Although the change in the body’s velocity is the same as when the car was braking smoothly in 3 seconds (30 to 0 mph), that change now takes place in about 0.01 second. Because the period of deceleration is 300 times less, the average force of impact is 300 times greater. This means that the force is approximately 150 times the force of gravity. Imagine a force 150 times your body weight slamming into your chest.
+
+Now consider the same car striking the same tree, but this time, the driver is restrained with a shoulder and lap belt. The driver is essentially tied to the car and stops during the same period the car stops. It takes some time, although brief, to crush the front of the car and bring it to a halt. The car comes to a stop in approximately 0.05 second. The change in the driver’s velocity is the same (30 to 0 mph), but the longer period of deceleration results in a g force of 30 times that of gravity (one g force is the normal acceleration due to gravity). This is still a substantial force, but it is much less than the force experienced by the unrestrained driver.
+
+In a final example, the car and driver, as before, are traveling at 30 mph, and the driver is properly restrained with a three-point seat belt. In this case, however, the car is also equipped with an airbag. When the car hits the tree and suddenly stops, the driver’s upper body initially continues forward at 30 mph. The body is partially slowed by the lap and shoulder belts but is finally brought to rest by the airbag. The upper body compresses the airbag, which stops the body’s forward motion in about 0.1 second. Thanks to the airbag, the force of impact is applied over a much larger area. The dual action of the airbag (distributing the force of impact over a greater area and increasing the duration of impact) results in less severe injuries.
+
+Newton’s Third Law
+
+Newton’s third law of motion states that for every action, there is an equal and opposite reaction. Therefore, if you push on a door, the door pushes back (reacts) with an equal force but in the opposite direction. In the case of a dented A-pillar, the force of the driver’s head was sufficient to dent the strong metal. But in terms of patient assessment, the more important point is the reaction force of the pillar on the head. Newton’s third law states that the two forces are equal but occur in opposite directions. In other words, the head was essentially hit by an A-pillar traveling at 30 mph. Similarly, it takes a substantial force to collapse a steering wheel. When you notice a collapsed steering wheel during scene size-up, suspect serious chest injuries even if the driver initially has no visible signs of chest injury. Often, reading the scene and understanding the basic principles of energy transfer will give you as clear a picture of the patient’s potential injuries and injury severity as the actual physical patient assessment.
+
+Words of Wisdom
+
+Always consider the patient’s MOI. The MOI may provide clues regarding injury patterns or severity of injuries. Maintain a high index of suspicion for unseen injuries.
+
+MOI Profiles
+
+Different types of MOIs will produce many types of injuries. Examples of nonsignificant injuries include injury to an isolated body part or a fall without the loss of consciousness. Examples of significant MOIs include injury to more than one body system (multisystem trauma), falls from heights, motor vehicle and motorcycle crashes, car versus pedestrian (or bicycle or motorcycle), gunshot wounds, and stabbings. Whether one or more body systems are involved, maintain a high index of suspicion for serious unseen injuries.
+
+Blunt Trauma
+
+Blunt trauma results from an object making contact with the body. Any object, such as a baseball bat, can cause blunt trauma if it is moving fast enough. Motor vehicle crashes and falls are two of the most common MOIs for blunt trauma. When providing care for your patient, be alert to signs of skin discoloration or reports of pain because these may be the only signs of blunt trauma. During assessment, maintain a high index of suspicion for hidden (internal) injuries in patients with blunt trauma.
+
+Vehicular Crashes
+
+Motor vehicle crashes are traditionally classified as frontal (head-on), rear-end, lateral (T-bone), rollover, and rotational (spins). The principal difference among these crash types is the direction of the force of impact; also, with spins and rollovers, there is the possibility of multiple impacts. Motor vehicle crashes typically consist of a series of three collisions. Understanding the events that occur during each one of these three collisions will help you be alert for certain types of injury patterns.
+
+The three collisions in a typical impact are as follows:
+
+The collision of the car against another car, a tree, or some other object. Damage to the car is perhaps the most dramatic part of the collision, but it does not directly affect patient care, except possibly to make extrication difficult (FIGURE 25-3). However, it does provide information about the severity of the collision, and therefore has an indirect effect on patient care. The greater the damage to the car, the greater the energy that was involved and, therefore, the greater the potential to cause injury to the patient. By assessing the vehicle that has crashed, you can often determine the MOI, which may allow you to predict what injuries may have happened to the passengers at the time of impact according to forces that acted on their bodies. When you arrive at the crash scene and perform your scene size-up, quickly inspect the severity of damage to the vehicle or vehicles. If there is significant damage to a vehicle, your index of suspicion for the presence of life-threatening injuries should automatically increase. A great amount of force is required to crush and deform a vehicle, cause intrusion into the passenger compartment, tear seats from their mountings, and collapse steering wheels. Such damage suggests the presence of high-energy trauma.
+
+FIGURE 25-3 The first collision in a typical impact is that of the vehicle against another object (in this case, a utility pole). The appearance of the vehicle can provide you with critical information about the severity of the crash. The greater the damage to the vehicle, the greater the energy that was involved.
+
+© Rocketegg/iStock /Getty Images Plus/Getty Images.
+
+The collision of the passenger against the interior of the car. Just as the kinetic energy produced by the vehicle’s mass and velocity is converted into the work of bringing the vehicle to a stop, the kinetic energy produced by the passenger’s mass and velocity is converted into the work of stopping his or her body (FIGURE 25-4). Just like the obvious damage to the exterior of the car, the injuries that result are often dramatic and usually immediately apparent during your scene size-up or primary assessment. Common passenger injuries include lower extremity fractures (knees into the dashboard), rib fractures (rib cage into the steering wheel), and head trauma (head into the windshield). Such injuries occur more frequently if the passenger is not restrained. But even when the passenger is restrained with a properly adjusted seat belt, injuries can occur, especially in lateral and rollover impacts.
+
+FIGURE 25-4 The second collision in a typical impact is that of the passenger against the interior of the car. The appearance of the interior of the car can provide you with information about the severity of the patient’s injuries.
+
+Courtesy of Rhonda Hunt.
+
+The collision of the passenger’s internal organs against the solid structures of the body. The injuries that occur during the third collision may not be as obvious as external injuries, but they are often the most life threatening. For example, as the passenger’s head hits the windshield, the brain continues to move forward until it comes to rest by striking the inside of the skull. This results in a compression injury (or bruising) to the anterior portion of the brain and a tension injury (stretching) of the posterior portion of the brain (FIGURE 25-5). This is an example of a coup-contrecoup brain injury (FIGURE 25-6). Similarly, traumatic aortic transection or rupture is associated with a sudden and rapid deceleration of the heart and the aorta within the thoracic cavity, which may rupture the aorta and cause fatal bleeding.
+
+FIGURE 25-5 The discolored spots show injuries (contusions) in this brain.
+
+© Dr. E. Walker/Science Source.
+
+Description
+
+FIGURE 25-6 The third collision in a typical impact is that of the passenger’s internal organs against the solid structures of the body. A coup-contrecoup injury occurs when the brain continues its forward motion and strikes the inside of the skull (the coup), resulting in a compression injury to the anterior portion of the brain and a tension injury (stretching) of the posterior portion (the contrecoup).
+
+© Jones & Bartlett Learning.
+
+Description
+
+Special Populations
+
+Children and pregnant women are also at risk when seatbelts are applied inappropriately or they are too close to airbags.
+
+Understanding the relationships among the three collisions will help you make the connections between the amount of damage to the exterior of the vehicle and potential injury to the passenger. For example, in a high-speed crash that results in massive damage to the vehicle, you should suspect serious injuries to the passengers, even if the injuries are not readily apparent. Several potential physical problems may develop as a result of traumatic injuries. Your initial general impression of the patient and evaluation of the MOI can help direct life-saving care and provide critical information to the hospital staff. Therefore, if you see a contusion on the patient’s forehead and the windshield is starred and pushed out, you should strongly suspect an injury to the brain. After you inform medical control about the damage to the windshield, hospital staff can prepare for the patient by being ready to perform a computed tomography (CT) scan of the brain. Without your input, the physician might have found the brain injury anyway, but it might not have been detected until the brain had swollen sufficiently to cause clinical signs of the injury. Whenever there is a significant impact to the head, also suspect a spinal injury and take cervical spine precautions if indicated.
+
+Words of Wisdom
+
+Others in the patient’s chain of care are relying on you to pass on important information about the mechanism of injury. Use your observations to paint an accurate picture of the scene in written and verbal communication. Some agencies take digital images of the vehicles to show emergency department workers the mechanisms involved.
+
+The amount of damage considered significant varies, depending on the type of crash, but any substantial deformity of the vehicle should be enough cause for you to consider transporting the patient to a trauma center. Significant MOIs are suggested by the following findings:
+
+Death of an occupant in the vehicle
+Severe deformity of the vehicle or intrusion into the vehicle
+Severe deformities of the frontal part of the vehicle, with or without intrusion into the passenger compartment
+Moderate intrusions from a lateral (T-bone) type of accident
+Severe damage from the rear
+Crashes in which rotation is involved (rollovers and spins)
+Ejection from the vehicle
+
+Damage to the vehicle that was involved and information obtained during the scene size-up are not the only clues you can use to determine crash severity. Clearly, if one or more of the passengers are dead, you should suspect that the other passengers have sustained serious injuries, even if the injuries are not obvious. Therefore, focus on treating life-threatening injuries and providing rapid transport to a trauma center, because these passengers have likely experienced the same amount of force that caused the death of the others. Digital photos of the crash scene may provide valuable information to the staff and treating physicians at the trauma center; however, photos should be shown or transmitted only to appropriate personnel and should never be shared over social media. Photos containing patient images or other identifiable patient information may become part of the medical record or may need to be deleted after review by the receiving health care providers, depending on protected health information policies developed by the department privacy officer.
+
+Safety Tips
+
+Anything in the back of the ambulance that is not secured, including you and the patient, can become projectiles during a crash. Secure everyone and everything!
+
+Frontal Crashes
+
+Understanding the MOI after a frontal crash first involves evaluation of the supplemental restraint system, including seat belts and airbags. Determine whether the passenger was restrained by a full and properly applied three-point restraint. Also determine whether the airbag was deployed. Identifying the types of restraints used and whether airbags were deployed will help you identify injury patterns related to the supplemental restraint systems.
+
+YOU are the Provider
+
+When you arrive at the scene, fire and law enforcement personnel are already present. An air transport helicopter is available with a 10-minute ETA upon dispatch. The front of the vehicle has been crushed all the way up to the windshield. The driver, a young man, was unrestrained and is still in the driver’s seat; he appears to be unconscious and his face is covered with blood. As your partner accesses the patient from the backseat and manually stabilizes his head, you perform a primary assessment.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Bleeding from the head, face, and mouth; pale skin; labored breathing
+
+
+Level of consciousness
+
+	
+
+Responsive only to pain
+
+
+Airway
+
+	
+
+Blood in the nasopharynx and oropharynx
+
+
+Breathing
+
+	
+
+Rapid and labored
+
+
+Circulation
+
+	
+
+Radial pulses weak and rapid; skin cool, pale, and clammy
+
+Despite the severity of exterior damage to the vehicle, the patient is not entrapped and there is no interior intrusion into the passenger compartment. You suction the patient’s mouth, apply a cervical collar, and prepare to rapidly extricate him from the vehicle. Responders from one of the engine companies have prepared a backboard to move him to the stretcher.
+
+What damage in the vehicle’s interior may have caused the patient’s signs and symptoms?
+
+When properly applied, seat belts are successful in restraining the passengers in a vehicle and preventing a second collision inside the motor vehicle. According to the Centers for Disease Control and Prevention (CDC), seat belt use saved an estimated 15,000 lives in 2016. Seat belts may also decrease the severity of the third collision, that of the passenger’s organs with the chest or abdominal wall. The protective abilities of seat belts are further enhanced by deployment of the airbags. Airbags provide the final capture point of the passengers and decrease the severity of deceleration injuries by allowing seat belts to be more compliant and by gently cushioning the occupant as the body slows, or decelerates.
+
+Remember that airbags decrease injury to the chest, face, and head very effectively. However, you should still suspect that other serious injuries to the extremities (resulting from the second collision) and to internal organs (resulting from the third collision) have occurred. Airbags have been standard equipment in most motor vehicles since 1999. These safety devices enhance the safety and survival of forward-facing occupants inside the vehicle during a crash. In an emergency braking event, or crash, the airbag inflates very quickly. Because a rear-facing car seat is in proximity to the dashboard, rapid inflation of the airbag could cause serious injury or death to an infant. All children who are shorter than 4 feet 9 inches (145 cm) should ride in the rear seat or, in the case of a pickup truck or other single-seated vehicle, the airbag should be turned off.
+
+When providing care to an occupant inside a motor vehicle, it is important to remember that if the airbag did not inflate during the accident, it may deploy during extrication. If this occurs, you may be seriously injured. Extreme caution must be used when extricating a patient in a vehicle with an airbag that has not deployed.
+
+Supplemental restraint systems can also cause harm depending on whether they are used properly or improperly. For example, some older vehicle models have seat belts that buckle automatically at the shoulder but require the passengers to buckle the lap portion; not buckling the lap portion can cause the occupant to travel down and under the shoulder strap as the body continues forward, resulting in the lower body striking the dashboard. This movement of the body can cause the lower extremities and the pelvis to crash into the dashboard because that part of the body is unrestrained. Seat belts may also cause unseen abdominal injuries, particularly in pediatric patients. Seat belts are designed to be worn over the iliac crests of the pelvis to distribute the force over the bony surface. Hip dislocations may result if seat belts are worn too low. Internal injuries can occur when the belt is worn too high, resulting in damage to abdominal organs (FIGURE 25-7). Lumbar spine fractures are also possible, particularly in children and older patients.
+
+FIGURE 25-7 Injuries can result if the seat belt is worn too high or too low across the waist. Although less common, injuries can also result from seat belts worn in the correct position across the torso.
+
+Courtesy of ED, Royal North Shore Hospital/NSW Institute of Trauma & Injury.
+
+Words of Wisdom
+
+Know your local protocols for spinal motion restriction. They have likely been updated to reflect current research and national guidelines.
+
+When passengers are riding in vehicles equipped with airbags but are not restrained by seat belts, they are often thrown forward in the act of emergency braking. As a result, they come into contact with the airbag and/or the doors at the time of deployment. This MOI is also responsible for some severe injuries to children who are riding unrestrained in the front seats of vehicles, unrestrained passengers, and those sitting too close to the airbag. Today’s motor vehicles often have multiple airbags and side curtains. These are designed to protect the occupants of the vehicle, but can also alter injury patterns. Certain areas of a vehicle’s body may have airbags that will deploy when impacted. Pushing on or using extrication tools in those areas may cause airbags to unexpectedly deploy. This can happen even after the car battery has been disengaged.
+
+In addition, some passengers may pass out before impact, and you may find them lying against the deployed airbag. When you encounter these types of situations, look for abrasions and/or traction-type injuries on the face, lower part of the neck, and chest (FIGURE 25-8).
+
+FIGURE 25-8 Airbags can cause injury in frontal crashes, specifically, abrasions, contusions, and traction-type injuries to the face, neck, chest, and inner arms.
+
+© crozstudios/Alamy Stock Photo.
+
+Contact points are often obvious as you perform a simple, quick evaluation of the interior of the vehicle. If there is no intrusion into the passenger compartment, you might see that an unrestrained front-seat passenger in a frontal crash has come into contact with the dashboard or the instrument panel at the knees, thus transferring loads from the knees through the femur to the pelvis and hip joint (FIGURE 25-9A). The chest and/or abdomen may also hit the steering wheel (FIGURE 25-9B). In addition, the passenger’s face often hits the steering wheel, or the passenger may launch forward and up, hitting the windshield and/or the roof header in the area of the visors (FIGURE 25-9C). Signs of most of these injuries can be found by inspecting the interior of the vehicle during extrication of the patient.
+
+FIGURE 25-9 Mechanism of injury and condition of the vehicle interior suggest likely areas of injury. A. The knees can strike the dashboard, resulting in a hip fracture or dislocation. B. Serious chest and abdominal injuries can result from striking the steering wheel. C. Head and spinal injuries can result when the face and head strike the windshield.
+
+A, B, C: © Jones & Bartlett Learning.
+
+Description
+Rear-End Crashes
+
+Rear-end impacts are known to cause whiplash injuries, particularly when the passenger’s head and/or neck is not restrained by an appropriately placed headrest (FIGURE 25-10). On impact, the passenger’s body and torso move forward. As the body is propelled forward, the head and neck are left behind because the head is relatively heavy, and they appear to be whipped back relative to the torso. As the vehicle comes to rest, the unrestrained passenger moves forward, striking the dashboard. In this type of crash, the cervical spine and surrounding area may be injured. The cervical spine is less tolerant of damage when it is bent back. Headrests decrease extension of the head and neck during a crash and, therefore, help reduce injury. Other parts of the spine and the pelvis may also be at risk for injury. In addition, the patient may sustain an acceleration injury to the brain—that is, the third collision of the brain within the skull. Passengers in the backseat wearing only a lap belt might have a higher incidence of injuries to the thoracic and lumbar spine.
+
+FIGURE 25-10 Rear-end impacts often cause whiplash injuries, particularly when the head and/or neck is not restrained by a headrest.
+
+© Crystalcraig/Dreamstime.com.
+
+Lateral Crashes
+
+Lateral or side impacts (commonly called T-bone crashes) are a common cause of death associated with motor vehicle crashes. When a vehicle is struck from the side, it is typically struck above its center of gravity and begins to rock away from the side of the impact. This results in the passenger sustaining a lateral whiplash injury (FIGURE 25-11). The movement is to the side, and the passenger’s shoulders and head whip toward the intruding vehicle. This action may thrust the shoulder, thorax, and upper extremities, and, more important, the skull against the doorpost or the window. The cervical spine has little tolerance for lateral bending.
+
+FIGURE 25-11 In a lateral crash, the car is typically struck above its center of gravity and begins to rock away from the side of impact. This causes a type of lateral whiplash in which the passenger’s shoulders and head whip toward the intruding vehicle.
+
+© KAREN BLEIER/Staff/AFP/Getty Images.
+
+If there is substantial intrusion into the passenger compartment, suspect your patient to have lateral chest and abdomen injuries on the side of the impact, as well as possible fractures of the lower extremities, pelvis, and ribs. In addition, the organs within the abdomen are at risk because of a possible third collision. According to the Journal of Safety Research, lateral crashes cause approximately 25% of all severe injuries to the aorta and approximately 30% of all fatalities that occur in motor vehicle crashes.
+
+Rollover Crashes
+
+Certain vehicles, such as large trucks and some sport utility vehicles, are more susceptible to rollover crashes because of their high center of gravity. Injury patterns that are commonly associated with rollover crashes differ, depending on whether the passenger was restrained or unrestrained. The most unpredictable types of injuries are caused by rollover crashes in which an unrestrained passenger may have sustained multiple strikes within the interior of the vehicle as it rolled one or more times. The most common life-threatening event in a rollover is ejection or partial ejection of the passenger from the vehicle (FIGURE 25-12). Passengers who have been ejected may have struck the interior of the vehicle many times before ejection. The passenger may also have struck several objects, such as trees, a guardrail, or the vehicle’s exterior, before landing. Passengers who have been partially ejected may have struck both the interior and exterior of the vehicle and may have been sandwiched between the exterior of the vehicle and the environment as the vehicle rolled. Ejection and partial ejection are significant MOIs; in these cases, prepare to care for life-threatening injuries.
+
+FIGURE 25-12 Passengers who have been ejected or partially ejected may have struck the interior of the car many times before ejection.
+
+© Gorodenkoff/Shutterstock.
+
+Safety Tips
+
+Ambulances are vulnerable to rollover because of their high center of gravity.
+
+Even when restrained, passengers can sustain severe injuries during a rollover crash, although the patterns of injury tend to be more predictable, and when the restraint system is properly used, ejection from the vehicle is less likely. A passenger on the outboard side of a vehicle that rolls over is at high risk for injury because of the centrifugal force (the patient is pinned against the door of the vehicle). Rollover crashes can also cause injury when the roof of the vehicle hits the ground during the rollover; a passenger who is restrained can still move far enough toward the roof to make contact and sustain a spinal cord injury. Therefore, rollover crashes are dangerous for both restrained and, to a greater degree, unrestrained passengers because these crashes provide multiple opportunities for second and third collisions.
+
+Rotational Crashes
+
+Rotational crashes (spins) are conceptually similar to rollovers. The rotation of the vehicle as it spins provides opportunities for the vehicle to strike objects such as utility poles. For example, as a vehicle spins and strikes a pole, the passengers experience not only the rotational motion, but also a lateral impact.
+
+Car Versus Pedestrian
+
+Car-versus-pedestrian crashes often result in patients who have graphic and apparent injuries, such as broken bones; however, this type of crash can cause serious unseen injuries to underlying body systems. Therefore, you must maintain a high index of suspicion for unseen injuries. A thorough evaluation of the MOI is critical. First, estimate the speed of the vehicle that struck the patient; next, determine whether the patient was thrown, what surface the patient landed on, and at what distance or whether the patient was struck and pulled under the vehicle. Evaluate the vehicle that struck the patient for structural damage that might indicate contact points with the patient and alert you to potential injuries. Multisystem injuries are common after this type of event. If available, consider summoning advanced life support (ALS) backup for any patients who have or are thought to have sustained a significant MOI.
+
+Car Versus Bicycle
+
+In a car-versus-bicycle crash, evaluate the MOI in much the same manner as car-versus-pedestrian crashes. However, additional evaluation of damage to and the position of the bicycle is warranted. If the patient was wearing a helmet, inspect the helmet for damage and suspect potential injury to the head (FIGURE 25-13). Presume that the patient has sustained an injury to the spinal column, or spinal cord, until proven otherwise at the hospital. Initiate and maintain appropriate spinal motion restriction during the encounter. When practical, roll the patient on to his or her side to allow for an appropriate assessment of the posterior side of the body.
+
+FIGURE 25-13 If the patient’s bike helmet is damaged, suspect head and spine injuries.
+
+© Robert Byron/Dreamstime.com.
+
+Car Versus Motorcycle
+
+In a motorcycle crash, any structural protection afforded to the victim is not derived from a steel cage, as is the case in an automobile, but from protective devices worn by the rider—that is, helmet, leather or abrasion-resistant clothing, and boots. Although helmets are designed to protect against impact forces to the head, they do not protect from cervical spinal injury. Patients who have experienced a motorcycle crash should undergo cervical spine assessment and have a cervical collar placed if indicated. Leather and synthetic gear worn over the body was initially designed to protect professional riders in competition, where falls tend to be controlled and result in long sliding mechanisms on hard surfaces rather than multiple collisions against road objects and other vehicles. Leather clothing will mostly protect against road abrasion but offers no protection against blunt trauma from secondary impacts. In a street crash, collisions usually occur against other larger vehicles or stationary objects.
+
+When assessing the scene of a motorcycle crash, look for deformity of the motorcycle, the side of most damage, the distance of skid in the road, the deformity of stationary objects or other vehicles, and the extent and location of deformity in the helmet. These findings can be helpful in estimating the extent of trauma sustained by a patient.
+
+Words of Wisdom
+
+If possible, bring the helmet to the hospital for the trauma staff to see. The helmet will provide them with critical information about the type and extent of potential head injury.
+
+There are four types of motorcycle impacts.
+
+Head-on crash. The motorcycle strikes another object and stops its forward motion while the rider and parts of the motorcycle that are broken off continue their forward motion until stopped by an outside force, such as drag from the road or another opposing force from a secondary collision.
+Angular crash. The motorcycle strikes an object or another vehicle at an angle so that the rider sustains direct crushing injuries to the lower extremity between the object and the motorcycle. This usually results in severe open and comminuted lower extremity injuries with severe neurovascular compromise, often resulting in traumatic amputation or otherwise requiring surgical amputation.
+Ejection. The rider will travel at high speed until stopped by a stationary object, another vehicle, or road drag. Severe abrasion injuries (road rash) down to bone can occur with drag. An unpredictable combination of blunt injuries can occur from secondary collisions.
+Controlled crash. A technique used to separate the rider from the body of the motorcycle and the object to be hit is referred to as laying the bike down. It was developed by motorcycle racers and adapted by street bikers as a means of achieving a controlled crash. As a crash approaches, the motorcycle is turned flat and tipped sideways at 90° to the direction of travel so that one leg is dropped to the grass or asphalt. This slows the occupant faster than the motorcycle, allowing the rider to become separated from the motorcycle. If properly protected with leather or synthetic abrasion-resistant gear, injuries should be limited to those sustained by rolling over the pavement and any secondary collision that may occur. When executed properly, this maneuver prevents the rider from being trapped between the bike and the object. However, a rider unable to clear the bike will continue into the vehicle, often with devastating results.
+Falls
+
+The injury potential of a fall is related to the height from which the patient fell. Falls are common MOIs for blunt trauma. The greater the height of the fall, the greater the potential for injury. A fall from more than 20 feet (6 m) is considered significant. The patient lands on the surface just as an unrestrained passenger smashes into the interior of a vehicle. The internal organs travel at the speed of the patient’s body before it hits the ground and stop by smashing into the interior of the body. Again, as in a motor vehicle crash, it is these internal injuries that are the least obvious during assessment but pose the gravest threat to life. Therefore, suspect internal injuries in a patient who has fallen from a significant height, just as you would in a patient who has been in a high-speed motor vehicle crash. Always consider syncope or other underlying medical causes of the fall.
+
+Patients who fall and land on their feet may have less severe internal injuries because their legs may have absorbed much of the energy of the fall (FIGURE 25-14). However, as a result, they may have serious injuries to the lower extremities and pelvic and spinal injuries from energy that was transmitted through the legs. Patients who impact head first, as in diving accidents, will likely have serious head and/or spinal injuries. In either case, a fall from a significant height is a serious event with great injury potential, and the patient should be evaluated thoroughly. Take the following factors into account:
+
+FIGURE 25-14 When a patient falls and lands on his or her feet, the energy is transmitted to the spine, sometimes producing a spinal injury in addition to injuries to the legs and pelvis.
+
+© Jones & Bartlett Learning.
+
+Special Populations
+
+When your patient is a child, the following constitute a significant MOI:
+
+Falls of greater than 10 feet (3 m; or two to three times the height of the child)
+Medium- to high-speed vehicle crash (>25 mph)
+
+Also note that young children are top-heavy, so they tend to land on their heads even from short falls. Triage children to a pediatric trauma center if possible.
+
+The height of the fall
+The type of surface struck
+The part of the body that hit first, followed by the path of energy displacement
+
+Many falls, especially those sustained by older patients, are not the result of high-energy trauma, even though broken bones may result. Older patients often have osteoporosis, a condition in which the bones can fail under relatively low stress because they are structurally weakened. Because of this condition, an older patient can sustain a fracture as a result of a fall from a standing position. These cases do not constitute true high-energy trauma unless the patient fell from a significant height.
+
+Special Populations
+
+Many older patients are seriously injured from standing, ground-level falls. Completely assess older patients for all possible injuries, even from low-impact falls.
+
+Penetrating Trauma
+
+Penetrating trauma is the second leading cause of trauma death in the United States after blunt trauma. In 2017, the CDC reported over 38,000 deaths from firearms, which is just under the number of deaths related to motor vehicles. Low-energy penetrating trauma may be caused accidentally by impalement or intentionally by a knife, ice pick, or other weapon (FIGURE 25-15). Often, it is difficult to determine the entrance and exit wounds from a projectile in a prehospital setting. First, determine the number of penetrating injuries and then combine that information with the important things you already know about the potential pathway of penetrating projectiles to form an index of suspicion about unseen life-threatening injuries. With low-energy penetrations, injuries are caused by the sharp edges of the object moving through the body and are, therefore, close to the object’s path. However, weapons such as knives may have been deliberately moved around internally, causing more damage than the external wound might suggest. Try to determine the length of the penetrating object.
+
+FIGURE 25-15 Injuries from low-energy penetrations, such as a stab wound, are caused by the sharp edges of the object moving through the body.
+
+© Andrew Pollak, MD. Used with permission.
+
+Words of Wisdom
+
+Do not waste time trying to determine whether a penetrating wound is an entrance or exit wound; this can be difficult. Instead, focus on identifying all wounds and providing appropriate care.
+
+In medium- and high-velocity (speed) penetrating trauma, the path of the projectile (usually a bullet) may not be as easy to predict. This is because the bullet may flatten out, tumble, or even ricochet within the body before exiting. The path the projectile takes is referred to as a trajectory. Fragmentation, especially frangible bullets that are designed to disintegrate into tiny particles on impact, will increase damage as multiple fragments increase the likelihood of multiple organs/vessels sustaining injury. Full metal jacket bullets cause less damage than fragmented rounds because of their tendency to pass through the body’s tissues. The bullet’s speed is another factor in the resulting injury pattern; there is often additional damage caused by the object moving inside the body, but not along the suspected pathway. This phenomenon, called cavitation, results from the rapid changes in tissue and fluid pressure that occur with the passage of the projectile, and it can result in serious injury to internal organs distant to the actual path of the bullet (FIGURE 25-16). Consequences of cavitation can be temporary or permanent. Temporary cavitation injury results from a stretching of the tissues that occurs with the pressure changes. Permanent cavitation injury results along the path where the projectile, such as a bullet, has passed through the tissue. Remain alert during assessment because patients will exhibit various signs and symptoms depending on the organ or organs affected.
+
+FIGURE 25-16 Two types of injury are caused by cavitation—temporary and permanent.
+
+© Jones & Bartlett Learning.
+
+Description
+
+YOU are the Provider
+
+The decision is made to transport the patient by helicopter based on injuries and based on information indicating that heavy traffic would result in a significant delay in ground transportation to the Level 1 trauma center. The patient is removed from the vehicle onto the backboard, and you perform a quick secondary assessment. Your partner applies high-flow oxygen via a nonrebreathing mask while one of the EMTs from one of the engine companies obtains the patient’s vital signs.
+
+Recording Time: 5 Minutes
+
+
+Respirations
+
+	
+
+22 breaths/min; labored
+
+
+Pulse
+
+	
+
+120 beats/min; weak radial pulses
+
+
+Skin
+
+	
+
+Cool, clammy, and pale
+
+
+Blood pressure
+
+	
+
+84/64 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+97% (with supplemental oxygen)
+
+The patient’s level of consciousness is still markedly decreased; he responds only to pain. He has a large hematoma and laceration to his forehead, which is covered with a sterile dressing. He also has crepitus and bruising to his chest. A Level I trauma center is 30 miles away, but there is a Level III trauma center only 15 miles away.
+
+Should the patient be transported to the Level I trauma center or the Level III trauma center? Why?
+What other transport factors should you consider with this patient?
+
+The relationship between distance and the severity of injury varies depending on the type of weapon involved, such as a rifle, pistol, or shotgun. Air resistance, often referred to as drag, slows the projectile, decreasing the depth of penetration and energy of the projectile and thus reducing damage to the tissues. Much like a boat moving through water, the bullet disrupts not only the tissues that are directly in its path but also those in its wake. Therefore, the area that is damaged by medium- and high-velocity projectiles is typically many times larger than the diameter of the projectile itself (FIGURE 25-17). This is one reason that exit wounds are often many times larger than entrance wounds.
+
+FIGURE 25-17 An entry wound from a gunshot injury.
+
+© Medicimage/Universal Images Group North America LLC/Alamy Stock Photo.
+
+As with motor vehicle crashes, the energy available for a bullet to cause damage is more a function of its speed than its mass (weight). If the mass of the bullet is doubled, the energy that is available to cause injury is doubled. If the velocity of the bullet is doubled, the energy that is available to cause injury is quadrupled. For this reason, it is important for you to try to determine the type of weapon that was used. Although it is not necessary (or always possible) for you to distinguish between medium- and high-velocity injuries, any information regarding the type of weapon that was used should be relayed to medical control. Medium-velocity injuries may be caused by handguns and some rifles, whereas high-velocity injuries may be caused by a military weapon. Police at the scene may be a useful source of information regarding the caliber of weapon. Most civilian gunshot wound injuries in the United States are the result of low-velocity weapons.
+
+An important factor for the seriousness of a gunshot wound is the type of tissue through which the projectile passes. Tissue of high elasticity, such as muscle, is better able to tolerate stretch than tissue of low elasticity, such as the liver. In a gunshot wound, shotgun wadding, bits of clothing, skin, and hair driven into the wound can cause massive contamination, leading to increased potential for infection should the patient survive the initial trauma.
+
+TABLE 25-1 summarizes how to recognize developing problems in trauma patients.
+
+TABLE 25-1 Recognizing Developing Problems in Trauma Patients
+
+Mechanism of Injury
+
+	
+
+Signs and Symptoms
+
+	
+
+Index of Suspicion
+
+
+Blunt or penetrating trauma to the neck
+
+	
+Noisy or labored breathing
+Increased respiratory rate
+Swelling of the face or neck
+Altered gag reflex
+Decreasing/low GCS score (<9 is severe)
+Decreasing/low Spo2
+Rapid, weak pulse
+Decreasing/low blood pressure
+	
+Significant bleeding or foreign bodies in the upper or lower airway, causing obstruction
+Be alert for airway compromise
+
+
+Significant chest wall blunt trauma from motor vehicle crashes, car-versus-pedestrian, and other crashes; penetrating trauma to the chest wall
+
+	
+Significant chest pain
+Shortness of breath
+Increased respiratory rate
+Asymmetric chest wall movement
+Subcutaneous emphysema
+Decreasing GCS score (<9 is severe)
+Decreasing/low Spo2
+Presence of jugular vein distention
+Rapid, weak pulse
+Decreasing/low blood pressure
+Loss of peripheral pulses during inspiration
+Narrowing pulse pressures
+	
+Cardiac or pulmonary contusion
+Pneumothorax (accumulation of air or gas in the pleural cavity) or hemothorax (accumulation of blood in the pleural cavity)
+Broken ribs, causing respiratory compromise
+
+
+Any significant blunt force trauma from motor vehicle crashes or penetrating injury
+
+	
+Blunt or penetrating trauma to the neck, chest, abdomen, or groin
+Blows to the head sustained during motor vehicle crashes, falls, or other incidents, producing loss of consciousness, altered mental status, inability to recall events, combativeness, or changes in speech patterns
+Inability to maintain airway
+Difficulty moving extremities; headache, especially with nausea and vomiting
+Decreasing GCS score (<9 is severe)
+Decreasing/low Spo2
+Rapid, weak pulse
+Decreasing/low blood pressure or increasing blood pressure with slow pulse
+	
+Injuries in these regions may tear and cause damage to the large blood vessels located in these body areas, resulting in significant internal and external bleeding
+Be alert to the possibility of bruising to the brain and bleeding in and around the brain tissue, which may cause the development of excess pressure inside the skull around the brain
+
+
+Any significant blunt trauma, falls from a significant height, or penetrating trauma
+
+	
+Severe back and/or neck pain, history of difficulty moving extremities, loss of sensation or tingling in the extremities
+Decreasing GCS score (<9 is severe)
+Rapid, weak pulse or slow pulse
+	
+Injury to the bones of the spinal column or to the spinal cord
+
+
+Abbreviation: GCS, Glasgow Coma Scale
+
+© Jones & Bartlett Learning.
+
+Multisystem Trauma
+
+Multisystem trauma is a term that describes a person who has been subjected to multiple traumatic injuries involving more than one body system, such as head and spinal trauma, chest and abdominal trauma, or chest and multiple extremity trauma. You must recognize patients who fit into this classification and provide rapid treatment and transportation, and alert medical control as to the nature of the patient’s injuries so that the trauma center is prepared prior to your arrival. Multisystem trauma patients have a high level of morbidity and mortality; therefore, they require teams of physicians to treat their injuries.
+
+Golden Principles of Prehospital Trauma Care
+
+As with any EMS call, your main priority in managing multisystem trauma is to ensure your safety and the safety of your crew and patient. Next, you must determine the need for additional personnel or equipment, evaluate the MOI, and identify and appropriately manage life threats. Once these steps have been completed, you can focus on patient care. Hemorrhage control has the highest priority. Severe bleeding from partial or complete amputations or other large wounds must be stopped. A tourniquet should be applied when bleeding from an extremity cannot be controlled using direct pressure (as discussed in Chapter 26, Bleeding). Assessing and managing the airway and breathing, including ventilatory support and high-flow oxygen, while maintaining appropriate spinal motion restriction is the second priority. Ensure that other shock therapy, such as keeping the patient warm, is completed. Initiate spinal motion restriction precautions as indicated.
+
+YOU are the Provider
+
+The decision is made to transport the patient by air based on his injuries and based on information indicating that heavy traffic would result in a significant delay in ground transportation to the Level 1 trauma center, the patient is loaded into the ambulance with appropriate spinal precautions and immediately reassessed.
+
+Recording Time: 10 Minutes
+
+
+Level of consciousness
+
+	
+
+Responds only to pain
+
+
+Respirations
+
+	
+
+30 breaths/min; extremely labored
+
+
+Pulse
+
+	
+
+130 beats/min; absent radial pulses
+
+
+Skin
+
+	
+
+Cool, clammy, and pale
+
+
+Blood pressure
+
+	
+
+80/50 mm Hg
+
+
+SpO2
+
+	
+
+89% (supplemental oxygen)
+
+Your partner begins assisting the patient’s ventilations with a bag-mask device and high-flow oxygen, and oral suctioning is performed as needed to keep the patient’s airway clear of blood. The patient flexes his arms in response to pain, but does not open his eyes or respond verbally when you talk to him. An EMT from one of the engine companies drives the ambulance to the landing zone, which is about a mile away.
+
+What trauma scoring systems are commonly used to assess the severity of a trauma patient’s condition? How would you apply them to this patient?
+
+If the patient is entrapped, consider the use of rapid extrication techniques. In most patients with multisystem trauma, definitive care requires surgical intervention; therefore, on-scene time should be limited to 10 minutes or less, referred to as the platinum 10. During transport, obtain a SAMPLE history and complete a secondary assessment. Most care can be provided during transport. However, keep in mind that your patient has sustained multisystem trauma, and the order in which you usually provide treatment and care may need to be adjusted depending on the needs of the patient. For critically injured patients, consider ALS intercept and/or air medical transportation. Regardless of the mode of transport, ensure that the patient is transported to an appropriate facility and that the facility is notified as soon as possible. Specific standards of care regarding multisystem trauma are addressed in detail in the respective chapters.
+
+Words of Wisdom
+
+Rapid transport decisions are needed for patients who have sustained significant trauma. If definitive care is not provided after the first 60 minutes from the time of injury, referred to as the Golden Hour, the body has increasing difficulty in compensating for shock and traumatic injuries. Because many injured patients require definitive care in less than 1 hour, this concept is also referred to as the Golden Period.
+
+Patient Assessment
+
+Identifying life-threatening illnesses and injuries as soon as possible has proven to improve patient outcomes. As an EMT, you must apply this knowledge as well as the appropriate assessment skills to assess, triage, manage, and transport patients with traumatic injuries to the most appropriate facility. The major components of patient assessment include the following:
+
+Scene size-up
+Primary assessment
+History taking
+Secondary assessment
+Reassessment
+
+When you are caring for a patient who has experienced a significant MOI and the patient is considered to be in serious or critical condition, you should rapidly perform a physical examination. With a patient who has experienced a nonsignificant MOI, focus on the chief complaint while assessing the patient as a whole. The human body is divided into areas (or systems) based on body function, and its internal organs are subject to unseen injuries when force is applied to the body. For example, the brain may have bruising, the heart and lungs may have bruising or unseen bleeding, and the organs of the abdomen may have life-threatening bleeding. The following sections discuss the assessment of various body systems.
+
+Street Smarts
+
+Work on building and maintaining strong communication skills within your team. With good communication, your entire team (and the patient) benefits from the observations of each member. Poor communication can lead to mistakes that at least one team member could have prevented.
+
+Injuries to the Head
+
+The brain lies well protected within the skull. However, when the head is injured from trauma, disability and unseen injury to the brain may occur. The brain itself may tear or become bruised, causing bleeding. The blood vessels around the brain may also tear and produce bleeding. Bleeding or swelling inside the skull from brain injury is often life threatening; therefore, your assessment must include conducting frequent neurologic examinations. Neurologic assessments, coupled with the patient’s level of consciousness, will often provide details on subtle changes in the patient’s condition. Some patients will not have obvious signs or symptoms, such as changes in pupillary size and reactivity, of unseen brain injury until minutes or hours after the injury has occurred.
+
+Injuries to the Neck and Throat
+
+The neck and throat contain many structures that are susceptible to injuries from trauma that could be serious or deadly to your patients. In this region of the human body, the trachea (or windpipe) may become torn or swell after an injury to the neck or deviate after an injury to the lungs. These types of injuries may result in an airway problem that could quickly become a serious life threat because they interfere with the patient’s ability to breathe; therefore, your assessment must include frequent physical examination looking for DCAP-BTLS in the neck region. In addition, you should assess for jugular venous (vein) distention and tracheal deviation (late sign of injury).
+
+The neck also contains large blood vessels that supply the brain with oxygen-rich blood. When a neck injury occurs, swelling may prevent blood flow to the brain and cause injury to the central nervous system, even though the brain may not have been directly affected by the initial force that caused the injury to the neck. If a penetrating injury to the neck results in an open wound, the patient may have significant bleeding or air may be drawn into the circulatory system. If air enters the veins, this may result in air embolism, which may lead to cardiac arrest if the air enters the heart. Occlusive 
+dressings must be used to keep this from happening. A crushing injury to the upper part of the neck may cause the cartilages of the upper airway and larynx to fracture. This can lead to air leaking into the soft tissue of the neck. When air is trapped in subcutaneous tissue (subcutaneous emphysema), it produces a crackling sound or feeling when palpated, called subcutaneous crepitation. Either air in the circulation or an airway cartilage fracture may cause rapid death.
+
+Injuries to the Chest
+
+The chest contains the heart, the lungs, and the large blood vessels of the body. When injury occurs to this area of the body, many life-threatening injuries may occur. For example, blunt trauma to the chest can fracture ribs or the sternum. When ribs are broken and the chest wall does not expand normally during breathing, this interferes with the body’s ability to obtain sufficient amounts of oxygen for the cells. Bruising may occur to the heart and cause an irregular heartbeat. Depending on the severity of the trauma, the large vessels of the heart may be torn inside the chest, causing massive unseen bleeding that can quickly kill the trauma patient. In some chest injuries the lungs become bruised, thus interfering with normal oxygen exchange in the body.
+
+Some chest injuries result in air collecting between the lung tissue and the chest wall. As air accumulates in this space, the lung tissue becomes compressed, again interfering with the body’s ability to effectively exchange oxygen. This injury is called a pneumothorax. If left untreated or unrecognized, the lung tissue becomes squeezed under pressure until the heart is also squeezed and can no longer pump blood. This condition is called a tension pneumothorax and is a life-threatening emergency. In some patients, bleeding develops in this portion of the chest. Instead of air collecting in this space, blood collects and causes interference with breathing. This condition is called a hemothorax, and it also poses a threat to the patient’s life.
+
+A penetration or perforation of the integrity of the chest is called an open chest wound. As air enters the chest cavity, the natural pressure balance within the chest cavity is no longer equal. If left untreated, shock and/or death will result. Regardless of the particular injury, it is imperative that you reassess a trauma patient’s chest region every 5 minutes. The assessment should include DCAP-BTLS, lung sounds, and chest rise and fall. Some patients will not have obvious signs or symptoms such as absent breath sounds or respiratory difficulty immediately.
+
+Injuries to the Abdomen
+
+The abdomen is an area of the human body that contains many organs vital to body function. These organs also require a high blood flow so they can perform the functions necessary for life. The organs of the abdomen and retroperitoneum (the space immediately behind the true abdomen) can be classified into two simple categories: solid and hollow. The solid organs include the liver, spleen, pancreas, and kidneys. The hollow organs include the stomach, large and small intestines, and urinary bladder.
+
+When injuries from trauma occur in this region of the body, serious and life-threatening problems may occur. The solid organs may tear, lacerate, or fracture. This causes serious bleeding into the abdomen that can quickly cause death. Be alert for a trauma patient who reports abdominal pain—it may be a symptom of abdominal bleeding. Also be alert to vital signs that begin to worsen; this can be a sign of serious, unseen bleeding inside the abdominal region of the body.
+
+When the hollow organs of the body have been injured, they may rupture and leak toxic chemicals used for digestion into the abdomen. This not only causes pain, but a life-threatening infection also may eventually develop.
+
+The abdomen also contains large blood vessels that supply the organs of this region and the lower extremities with oxygen-rich blood. Occasionally these vessels rupture or tear and cause serious 
+unseen bleeding that may cause death. Some patients, particularly healthy young adults, are able to compensate longer than others from blood loss; therefore, you should always maintain a high index of suspicion when the MOI suggests injury to the abdominal region. This is best accomplished by reassessing the abdominal region.
+
+Street Smarts
+
+Combine your assessment skills with critical thinking in order to provide the patient with excellent care. For example, remember that a multisystem trauma patient with associated traumatic brain injury (TBI) has twice the risk of death when compared with a trauma patient without associated TBI. Maintain a high index of suspicion for all multisystem trauma patients, especially those with associated TBI.
+
+Management: Transport and Destination
+
+Caring for victims of traumatic injuries requires a solid understanding of the trauma system in the United States. You need a good working knowledge of the resources available to you, including the most optimal methods of rapid transport and trauma centers that can best provide definitive care. Call for ALS and helicopter assistance early, possibly even before you arrive on scene, to avoid delays in treatment and transport.
+
+Scene Time
+
+Because survival of critically injured trauma patients is time dependent, limit on-scene time to the minimum amount necessary to correct life-threatening injuries and package the patient. Optimally, on-scene time for critically injured patients should be less than 10 minutes—the platinum 10. The following criteria will help you identify a critically injured patient:
+
+YOU are the Provider
+
+The air transport helicopter arrives at the landing zone approximately 5 minutes after your unit. After reassessing the patient, you give your verbal report to the flight paramedic and transfer patient care.
+
+Recording Time: 15 Minutes
+
+
+Level of consciousness
+
+	
+
+Responds only to pain
+
+
+Respirations
+
+	
+
+30 breaths/min; extremely labored
+
+
+Pulse
+
+	
+
+140 beats/min; absent radial pulses
+
+
+Skin
+
+	
+
+Cool, clammy, and pale
+
+
+Blood pressure
+
+	
+
+74/50 mm Hg
+
+
+SpO2
+
+	
+
+95% (supplemental oxygen)
+
+After further assessment and treatment, the helicopter crew loads the patient into the aircraft and departs the scene. You later learn that the patient had bleeding in the brain and chest and multiple rib fractures. He was taken to surgery, and was in critical condition in the surgical intensive care unit.
+
+How does the level of trauma care provided by the paramedic differ from that of the EMT?
+Dangerous MOI
+Decreased level of consciousness
+Any threats to airway, breathing, or circulation
+
+Patients who present with these criteria or who are very young or old or have chronic illnesses should also be considered to be high risk, thus requiring rapid treatment and transport.
+
+Destination Selection
+
+You will often be summoned to injury scenes to transport critically ill trauma patients to definitive care. For this reason, it is important for you to be familiar with how the American College of Surgeons Committee on Trauma (ACS-COT) classifies trauma care. Trauma centers are classified into Levels I through IV, with Level I having the most resources, followed by Levels II, III, and IV (TABLE 25-2).
+
+TABLE 25-2 Key Elements for Trauma Centers
+
+Level
+
+	
+
+Definition
+
+	
+
+Key Elements
+
+
+Level I
+
+	
+
+A comprehensive regional resource that is a tertiary care facility; capable of providing total care for every aspect of injury—from prevention through rehabilitation
+
+	
+24-hour in-house coverage by general surgeons
+Availability of care in specialties such as orthopaedic surgery, neurosurgery, anesthesiology, emergency medicine, radiology, internal medicine, and critical care
+Should also include cardiac, hand, pediatric, and microvascular surgery and hemodialysis
+Provides leadership in prevention, public education, and continuing education of trauma team members
+Committed to continued improvement through a comprehensive quality assessment program and organized research to help direct new innovations in trauma care
+
+
+Level II
+
+	
+
+Able to initiate definitive care for all injured patients
+
+	
+24-hour immediate coverage by general surgeons
+Availability of orthopaedic surgery, neurosurgery, anesthesiology, emergency medicine, radiology, and critical care
+Tertiary care needs such as cardiac surgery, hemodialysis, and microvascular surgery may be referred to a Level I trauma center
+Committed to trauma prevention and continuing education of trauma team members
+Provides continued improvement in trauma care through a comprehensive quality assessment program
+
+
+Level III
+
+	
+
+Able to provide prompt assessment, resuscitation, and stabilization of injured patients and emergency operations
+
+	
+24-hour immediate coverage by emergency medicine physicians and prompt availability of general surgeons and anesthesiologists
+Program dedicated to continued improvement in trauma care through a comprehensive quality assessment program
+Has developed transfer agreements for patients requiring more comprehensive care at a Level I or Level II trauma center
+Committed to continuing education of nursing and allied health personnel or the trauma team
+Must be involved with prevention and have an active outreach program for its referring communities
+
+
+Level IV
+
+	
+
+Able to provide advanced trauma life support before transfer of patients to a higher level trauma center
+
+	
+Includes basic emergency department facilities to implement ATLS protocols and 24-hour laboratory coverage
+Transfer to higher level trauma centers follows the guidelines outlined in formal transfer agreements
+Committed to continued improvement of these trauma care activities through a formal quality assessment program
+Involved in prevention, outreach, and education within its community
+
+
+© Jones & Bartlett Learning.
+
+A Level I facility is a regional resource center and generally serves large cities or heavily populated areas. Level I facilities must be capable of providing every aspect of trauma care from prevention through rehabilitation; therefore, the facility must have adequate personnel and resources. Because of the extensive requirements, most Level I facilities are university-based teaching hospitals.
+
+A Level II facility is typically located in less populated areas. Level II centers are expected to provide initial definitive care, regardless of injury severity. These facilities can be academic institutions or a public/private community facility. Because of its location and resources, a Level II trauma center may not be able to provide the same comprehensive care as a Level I trauma center.
+
+Level III facilities serve communities that do not have access to Level I or II facilities. Level III facilities provide assessment, resuscitation, emergency care, and stabilization. A Level III facility must have transfer agreements with a Level I or II trauma center and must have protocols in place to transfer patients whose needs exceed the resources of the facility.
+
+Level IV facilities are typically found in remote outlying areas where no higher level of care is available. These facilities provide ATLS prior to transfer to a higher level trauma center. Such a facility may 
+be a clinic urgent care facility, with or without a physician.
+
+Although an inclusive trauma system should leave no facility without a direct link to a Level I or II facility, all facilities are expected to provide the same high quality of initial care regardless of the classification level.
+
+Trauma centers are categorized as either adult trauma centers or pediatric trauma centers, but not necessarily both. Pediatric trauma centers are not nearly as common as adult trauma centers. When transporting a pediatric trauma patient, you must be certain to transport your patient to a pediatric trauma center if there is one in your area; do not make the mistake of transporting a pediatric patient to an adult trauma center when a pediatric trauma center is available.
+
+In 2011, the ACS-COT and the CDC published an updated field triage decision scheme (FIGURE 25-19). These criteria are intended to help prehospital care providers recognize injured patients who are likely to benefit from transport to a trauma center compared with transport to an emergency department. The decision scheme is not intended to serve as a mass-casualty or disaster triage tool; it is intended only for individual patients.
+
+FIGURE 25-19 2011 decision scheme for field triage of injured patients.
+
+Adapted from Centers for Disease Control and Prevention, Morbidity and Mortality Weekly Report, January 13, 2012.
+
+Description
+
+Words of Wisdom
+
+Trauma Scoring Systems
+
+The numeric scoring of trauma patients for determining the severity of their injury is common practice in the health care profession. When the various scoring systems were created, it was thought that the implementation of the scoring system would assist in rapidly identifying the severity of the patient’s injuries. There are several different trauma scoring systems.
+
+Trauma Score
+
+The trauma score calculates a number from 1 to 16, with 16 being the best possible score. It accounts for the Glasgow Coma Scale (GCS) score, respiratory rate, respiratory expansion, systolic blood pressure, and capillary refill. The GCS is an evaluation tool used to determine level of consciousness (TABLE 25-3). It evaluates and assigns point values (scores) for eye opening, verbal response, and motor response; these scores are then totaled and help to effectively predict patient outcomes. Note that the lower the score, the more severe the extent of brain injury.
+
+TABLE 25-3 Glasgow Coma Scalea
+
+Test
+
+	
+
+Response
+
+	
+
+Score
+
+
+Score: 15 indicates no neurologic disabilities.
+
+
+Score: 13–14 may indicate mild dysfunction.
+
+
+Score: 9–12 may indicate moderate dysfunction.
+
+
+Score: 8 or less is indicative of severe dysfunction.
+
+
+Eye opening
+
+	
+
+Spontaneous
+
+To sound
+
+To pressure
+
+None
+
+	
+
+4
+
+3
+
+2
+
+1
+
+
+Verbal
+
+	
+
+Oriented conversation
+
+Confused conversation
+
+Inappropriate words
+
+Incomprehensible sounds
+
+None
+
+	
+
+5
+
+4
+
+3
+
+2
+
+1
+
+
+Motor
+
+	
+
+Obeys commands
+
+Localizes to pressure
+
+Withdraws from pressure
+
+Abnormal flexion (decorticate)
+
+Abnormal extension (decerebrate)
+
+None
+
+	
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+
+aSome systems use a “Not testable (NT)” score for any element that cannot be tested. Eye opening cannot be tested in a patient whose eyes are closed due to a local factor, such as swelling; verbal response cannot be tested in a patient who has a preexisting factor interfering with communication, such as mutism; and motor response cannot be tested in a patient who has preexisting paralysis or other limiting factor.
+
+© Jones & Bartlett Learning.
+
+The trauma score relates to the likelihood of patient survival. However, this scoring system does not accurately predict survivability in patients with severe head injuries because motor and verbal deficits make those criteria difficult to assess; in its place, the Revised Trauma Score, discussed next, is used.
+
+Revised Trauma Score
+
+The Revised Trauma Score (RTS) is most commonly used for patients with head trauma because it is weighted to compensate for major head injury without multisystem injury or major physiologic changes.
+
+The RTS is a physiologic scoring system that is also used to assess the severity of a trauma patient’s injuries. Objective data used to calculate the RTS include the GCS score, systolic blood pressure (SBP), and respiratory rate (RR). In addition to assessing injury severity, the RTS has demonstrated reliability in predicting survival in patients with severe injuries. The highest RTS a patient can receive is 12; the lowest is 0. The RTS is calculated as shown in TABLE 25-4.
+
+TABLE 25-4 Revised Trauma Score
+
+Description
+
+Abbreviations: GCS, Glasgow Coma Scale; RR, respiratory rate; SBP, systolic blood pressure
+
+© Jones & Bartlett Learning.
+
+Type of Transport
+
+Modes of transport ultimately come in one of two categories: ground or air. Transport modes are discussed further in Chapter 15, Medical Overview.Ground transportation EMS units are generally staffed by EMTs and paramedics. Air transportation EMS units or critical care transport units are often staffed by critical care transport professionals such as critical care nurses and paramedics.
+
+You should be familiar with your local protocols defining indications for use of helicopter emergency medical services (HEMS) transport. In 2014, an expert panel developed evidence-based guidelines for the appropriate use of emergency air medical services for trauma patients.
+
+Field triage criteria for trauma patients should include anatomic, physiologic, and situational components based on the CDC’s 2011 Guidelines for the Field Triage of Injured Patients. These guidelines help predict injury severity to determine the need for helicopter or ground ambulance transport.
+When it is not clear that the patient meets the guidelines for severity, medical direction should be consulted to determine the appropriate means of transport for the patient.
+
+Factors to consider when determining whether the patient is seriously injured include the following:
+
+There is an extended period required to access or extricate a remote (eg, injured hiker, snowmobiler, or boater) or trapped patient (eg, in a crashed car) who has evidence of serious injury, and this access/extrication depletes the time window to get the patient to the trauma center by ground.
+The patient needs medical care and stabilization at the ALS level, and there is no ALS-level ground ambulance service available within a reasonable time frame.
+Traffic conditions or hospital availability make it unlikely that the seriously injured patient will get to a trauma center via ground ambulance within the ideal time frame for best clinical outcome.
+There is a mass-casualty incident with serious injuries.
+
+These recommendations are not to be understood as fully encompassing, but more as a guideline for local decision makers to develop more comprehensive protocols for the use of HEMS transport. Always follow your local protocols when determining what type of patient transportation is appropriate.
+
+Special Considerations
+
+Because traumatic injuries are as varied as the mechanisms that cause them, it is almost impossible to prepare for every possible situation that you may face during your career. In all situations, you must remain calm, complete an organized assessment, correct life-threatening injuries, and do no harm. You should never hesitate to contact ALS backup or medical control for guidance.
+
+Street Smarts
+
+Most EMS professionals will experience some type of traumatic incident while on duty. About one-third of EMS professionals will be diagnosed with depression or posttraumatic stress disorder. The risk of suicide among EMS professionals is double that of non–public safety personnel. Take care of yourself. Know the resources that are available to you. Seek help when needed.
+
+YOU are the Provider SUMMARY
+
+On the basis of the information provided by the EMD, can you predict the potential types of injuries the patient may have? If so, how?
+
+Although you will not ultimately know the type and severity of injuries the patient has until you arrive at the scene, information provided by the dispatch operator can influence your index of suspicion.
+
+En route to this scene, you know that the incident involves a head-on (frontal) crash with a tree, and the patient is still in the vehicle. What you do not know is the speed of the vehicle at the time of impact, whether the patient was restrained, or whether any airbags deployed. Just because the patient is still in the vehicle does not indicate that he was restrained. Until you arrive at the scene and gather more information, you should assume the worst.
+
+The patient has experienced three collisions: collision of the vehicle against another object, collision of himself against the interior of the vehicle, and collision of his internal organs against the solid structures of the body.
+
+Damage to the vehicle (the first collision) provides information about the severity of the collision. The greater the damage is to the vehicle, the greater the energy that was involved and, therefore, the greater the potential to cause injury. If there is significant damage to the vehicle, your index of suspicion for serious injury to the patient should increase, even if injuries are not immediately apparent.
+
+Just like the obvious damage that occurs to the exterior of the vehicle during the first collision, the injuries that result from the second collision are often obvious during the primary assessment. Common injuries that occur during the second collision include lower extremity and pelvic fractures (when the knees impact the dashboard), rib fractures, pneumothoraces (when the chest impacts the steering wheel), and head and neck trauma (when the head impacts the windshield).
+
+The type of injury experienced by the unrestrained occupant depends on the path he or she took at the time of impact. There may be injuries to the abdomen, pelvis, and lower extremities if the patient’s body took the down-and-under path causing the abdomen to impact the lower part of the steering wheel and the knees to impact the dashboard. Head, neck, or chest trauma may be present if the patient was propelled over the steering wheel. Blunt chest and/or abdominal trauma may result from direct impact with the steering wheel.
+
+The injuries that occur during the third collision may not be as obvious as external injuries, but these injuries may be the most life threatening. For example, if the chest impacts the steering wheel, the thoracic organs continue their forward motion until they collide with the inside of the chest cavity. As a result of these forces, shearing injuries of the great vessels (eg, aorta, vena cava) or injury to the heart as it impacts with the sternum may occur. If the occupant’s head strikes the windshield, the brain continues its forward motion until it strikes the inside of the skull; this results in compression injuries to the anterior part of the brain and stretching or tearing of the posterior part of the brain.
+
+Why is it important to determine the speed at which a vehicle was traveling at the time of impact?
+
+A vehicle’s speed affects the potential for injury to its occupant or occupants. According to the equation for kinetic energy (KE = ½mv2), the energy available to cause injury doubles when the object’s weight doubles, but quadruples when the object’s speed doubles.
+
+The relationship between a vehicle’s speed and its deceleration is best described in these terms: The faster the vehicle is traveling and the quicker it stops, the greater the potential for serious injury to the occupant(s).
+
+What damage in the vehicle’s interior may have caused the patient’s signs and symptoms?
+
+The patient’s signs and symptoms indicate, at a minimum, injury to his head and chest. He is bleeding from the head, face, and mouth; his level of consciousness is markedly decreased; and his respirations are rapid and labored.
+
+Inspection of the interior of the vehicle in this incident will most likely reveal a deformed steering wheel (top, bottom, or both) that occurred when the patient’s chest—and maybe abdomen—impacted it. You will also likely find an outward bulge of the windshield with a typical starburst fracture where the patient’s head and face made impact with it. You may also find some of the patient’s hair caught in the windshield, and this is a clear indicator of patient impact. Keep in mind that these may not be the only contact points; they are simply the most likely areas based on the patient’s injuries.
+
+Should the patient be transported to the Level I trauma center or the Level III trauma center? Why?
+
+You are caring for a multisystem trauma patient; that is, he has experienced trauma that affects more than one body system. The obvious trauma to his head 
+and his level of consciousness indicate a TBI. The bruising and crepitus to his chest and his labored breathing indicate intrathoracic trauma, and his vital signs indicate a general state of shock. He requires the highest level of trauma care available—a Level I trauma center if possible. There are several reasons you may consider the Level III center, however. If you are unable to achieve an adequate airway to be able to maintain ventilation throughout the time of transport to the Level I center, you should consider going to the Level III center first for stabilization prior to transfer to the Level I center. Similarly, if the patient’s condition is otherwise sufficiently grave from the standpoint of his head injury or blood pressure, going to the Level III center first might be warranted. Be familiar with transport times and options to minimize those times (ie, HEMS transport) in your area.
+
+What other transport factors should you consider with this patient?
+
+The patient should be transported to a Level I trauma center; however, the closest one is 30 miles away. Ground transport in heavy traffic will cause a delay in patient care.This situation requires you to make a decision regarding how to best transport the patient to a Level I facility in the most expedient manner.
+
+In this scenario, you are faced with two transport options: Try to coordinate a paramedic intercept and transport by ground to the Level I facility or request HEMS transport. Coordinating a paramedic intercept and transporting the patient by ground will get ALS care to the patient quicker, but it will not get him to the Level I facility and therefore to definitive care any quicker. Conversely, air medical transport via a helicopter will get ALS personnel (ie, paramedic, critical care nurse) to the patient and get him to the Level I facility in less time. You should also be prepared for the situation where you are faced with the same patient but no access to HEMS for some reason, such as bad weather. Your priorities remain the same, but the best option for achieving the fastest access to resuscitative care may be less obvious.
+
+What trauma scoring systems are commonly used to assess the severity of a trauma patient’s condition? How would you apply them to this patient?
+
+The two most commonly used numeric trauma scoring systems are the GCS and the RTS.
+
+To assess the patient in this scenario, you must first calculate his GCS. The patient does not open his eyes, even when a painful stimulus is applied; therefore, he receives a 1 for eye opening. For verbal response, he also receives a 1 because he does not respond when you talk to him. For motor response, he receives a 3; he responds to pain by flexing his arms (decorticate posturing). Currently, the patient’s GCS score is 5, which indicates a severe brain injury.
+
+To calculate the patient’s RTS, you will use his GCS, along with his systolic blood pressure and respiratory rate. He has already been assigned a GCS score of 5; therefore, he is assigned a numeric value of 1. His systolic blood pressure is 80 mm Hg; therefore, he is assigned a numeric value of 3. His respiratory value is 34 breaths/min; therefore, he is assigned a numeric value of 3. Given these parameters, the patient’s RTS is 7.
+
+Note that a single assessment of a trauma patient’s GCS and RTS scores cannot reliably capture his or her clinical progression. Obtain baseline scores and then frequently (at least every 5 minutes) reassess them. Document all scores you obtained in the field, including the times they were obtained.
+
+How does the level of trauma care provided by the paramedic differ from that of the EMT?
+
+The level of trauma care you provide as an EMT versus personnel with a higher level of training, such as AEMTs and paramedics, differs mainly in the emergency treatment interventions that can be performed. For example, paramedics are trained to provide advanced airway management and intravenous therapy, and to administer certain emergency medications, among others. Although these additional skills can be of great benefit to the patient, they are not definitive care interventions. Paramedics cannot repair a lacerated liver or stop bleeding in the brain; therefore, their focus on trauma care should not be significantly different from yours. Trauma care is based on identifying injuries, stabilizing the patient, and rapid transport to the appropriate medical facility, in this case, a trauma center. In many cases, you will be called on to assist the paramedic in performing advanced level skills. Depending on local protocols, you may even be able to perform additional skills as deemed necessary by the EMS system medical director.
+
+Dispatched for a motor vehicle versus tree head-on crash. Rescue assignment and law enforcement were dispatched as well.
+
+Chief Complaint: Multiple traumatic injuries
+
+History: Arrived at the scene and noted that a small passenger vehicle made frontal impact with a large tree. Damage to the front of the vehicle was significant. The driver, a 20-year-old man, was still in the vehicle; however, he was unrestrained. Driver- and passenger-side airbags both deployed, and patient was not entrapped. Medevac requested after initial assessment give ground transport time and patient condition. Partner accessed patient through backseat and manually stabilized his head. Engine 3 fire fighter reported interior damage to the steering wheel and a starburst fracture to the windshield with evidence of human hair.
+
+Assessment: Primary assessment revealed that the patient was responsive only to pain. He had blood in his oropharynx, a large hematoma and laceration with active bleeding to his forehead, and facial bleeding. His respirations were rapid and labored.
+
+Treatment (Rx): Suctioned the patient’s oropharynx, controlled the bleeding on his forehead, applied cervical collar, and rapidly extricated him from the vehicle. Applied oxygen @ 15 L/min via nonrebreathing mask and performed secondary assessment, which revealed diffuse bruising and crepitus to the chest. Breath sounds were diminished over the left side of the chest. Pelvis and upper and lower extremities were unremarkable for gross injury. Pupils were dilated to approximately 6 mm, and sluggish to react.
+
+Transport: Applied spinal motion restriction precautionsand a blanket for warmth, and loaded patient into the ambulance. Engine 3 EMT drove ambulance to landing zone (LZ) to meet with air transport helicopter.
+
+Reassessment: Reassessment revealed that his respiratory rate had increased, his breathing effort was more labored, and his oxygen saturation had decreased. Began assisting his ventilations with a bag-maskdevice and high-flow oxygen. Continued to reassess patient every 3 to 5 minutes and noted no change in his clinical status. Contacted air medical helicopter via radio and provided patient status update. Continued to assist patient’s ventilations and suctioned his oropharynx as needed to maintain airway patency. Vital signs were also reassessed, as noted above. After a 3-minute wait at the LZ, air transport helicopter arrived. Gave verbal report to flight paramedic, and transferred patient care to the flight crew.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+Determine the mechanism of injury (MOI) as quickly as possible; this will assist you in developing an index of suspicion for the seriousness of your patient’s unseen injuries.
+Three concepts of energy are typically associated with injury: potential energy, kinetic energy, and work.
+Traumatic injuries can be described as blunt trauma or penetrating trauma.
+Motor vehicle crashes are classified traditionally as frontal (head-on), lateral (T-bone), rear-end, rotational (spins), and rollover.
+In every crash, there are three collisions that occur:
+The collision of the vehicle against some type of object
+The collision of the passenger against the interior of the vehicle
+The collision of the passenger’s internal organs against the solid structures of the body
+Maintain a high index of suspicion for serious injury in the patient who has been involved in a motor vehicle crash with significant damage to the vehicle, has fallen from a significant height, or has sustained penetrating trauma to the body.
+Communicate MOI findings in the written patient care report and verbally to hospital staff; this will ensure that appropriate treatment of potential serious injuries continues for the patient at the hospital.
+People who are injured in explosions may have injuries that are classified as primary blast injuries, secondary blast injuries, tertiary blast injuries, and/or quaternary blast injuries.
+A patient who has sustained a significant MOI and is considered to be in serious or critical condition should receive a secondary assessment including a rapid examination of the entire body. Any patient who has sustained a nonsignificant MOI should receive an assessment more focused on the chief complaint while still assessing the patient as a whole.
+Caring for victims of traumatic injuries requires a solid understanding of the trauma system in the United States. This includes transport time, transport destination, and selection of type of transport.
+The criteria for transport to a trauma center vary from system to system. Key variables define the level rating of a trauma center. There are four categories of trauma centers. Your system may include a Level I trauma center, the highest-level trauma center.
+The field triage decision scheme from the American College of Surgeons Committee on Trauma and the Centers for Disease Control and Prevention outlines criteria to help prehospital care providers recognize injured patients who are likely to benefit from transport to a trauma center.
+
+Vital Vocabulary
+
+arterial air embolism Air bubbles in the arterial blood vessels.
+
+blunt trauma An impact on the body by objects that cause injury without penetrating soft tissues or internal organs and cavities.
+
+cavitation A phenomenon in which speed causes a bullet to generate pressure waves, which cause damage distant from the bullet’s path.
+
+coup-contrecoup brain injury A brain injury that occurs when force is applied to the head and energy transmission through brain tissue causes injury on the opposite side of original impact.
+
+deceleration The slowing of an object.
+
+drag Resistance that slows a projectile, such as air.
+
+Glasgow Coma Scale (GCS) score An evaluation tool used to determine level of consciousness, 
+which evaluates and assigns point values (scores) for eye opening, verbal response, and motor response, which are then totaled; effective in helping predict patient outcomes.
+
+index of suspicion Awareness that unseen life-threatening injuries may exist when determining the mechanism of injury.
+
+kinetic energy The energy of a moving object.
+
+mechanism of injury (MOI) The forces, or energy transmission, applied to the body that cause injury.
+
+medical emergencies Emergencies that require EMS attention because of illnesses or conditions not caused by an outside force.
+
+multisystem trauma Trauma that affects more than one body system.
+
+penetrating trauma Injury caused by objects, such as knives and bullets, that pierce the surface of the body and damage internal tissues and organs.
+
+potential energy The product of mass, gravity, and height, which is converted into kinetic energy and results in injury, such as from a fall.
+
+projectile Any object propelled by force, such as a bullet by a weapon.
+
+pulmonary blast injuries Pulmonary trauma resulting from short-range exposure to the detonation of explosives.
+
+Revised Trauma Score (RTS) A scoring system used for patients with head trauma.
+
+trajectory The path a projectile takes once it is propelled.
+
+trauma emergencies Emergencies that are the result of physical forces applied to a patient’s body.
+
+trauma score A score calculated from 1 to 16, with 16 being the best possible score. It relates to the likelihood of patient survival with the exception of a severe head injury. It takes into account the Glasgow Coma Scale (GCS) score, respiratory rate, respiratory expansion, systolic blood pressure, and capillary refill.
+
+tympanic membrane The eardrum; a thin, semitransparent membrane in the middle ear that transmits sound vibrations to the internal ear by means of auditory ossicles.
+
+work The measure of force over distance.
+
+References
+
+1.
+Achildi O, Betz RR, Grewal H. Lapbelt injuries and the seat belt syndrome in pediatric spinal cord injury. J Spinal Cord Med. 2007;30(Suppl 1):S21-S24.
+
+2.
+Centers for Disease Control and Prevention. Explosions and blast injuries: a primer for clinicians. http://www.cdc.gov/masstrauma/preparedness/primer.pdf. Accessed February 5, 2020.
+
+3.
+Centers for Disease Control and Prevention. Key injury and violence data. http://www.cdc.gov/injury/wisqars/overview/key_data.html. Updated June 10, 2016. Accessed November 12, 2019.
+
+4.
+Centers for Disease Control and Prevention. Policy impact: seat belts. https://www.cdc.gov/motorvehiclesafety/seatbeltbrief/index.html. Updated January 21, 2014. Accessed November 17, 2019.
+
+5.
+Centers for Disease Control and Prevention, National Center for Health Statistics. Firearm mortality by state. https://www.cdc.gov/nchs/pressroom/sosmap/firearm_mortality/firearm.htm. Reviewed January 10, 2019. Accessed February 5, 2020.
+
+6.
+Centers for Disease Control and Prevention, National Center for Injury Prevention and Control. Seat belts: get the facts. https://www.cdc.gov/motorvehiclesafety/seatbelts/facts.html. Reviewed June 5, 2018. Accessed February 5, 2020.
+
+7.
+Centers for Disease Control and Prevention. Ten leading causes of death by age group, United States—2017. https://www.cdc.gov/injury/wisqars/pdf/leading_causes_of_death_by_age_group_2017-508.pdf. Accessed February 9, 2020.
+
+8.
+Floccare DJ, Stuhlmiller DF, Brathwaite SA, et al. Appropriate and safe utilization of helicopter emergency medical services: a joint position statement with resource document. Prehospital Emergency Care. 2013. https://www.ncbi.nlm.nih.gov/pubmed/23834231. Accessed November 17, 2019.
+
+9.
+Laberge-Nadeau C, Bellavance F, Messier S, Vézina L, Pichette F. Occupant injury severity from lateral collisions: a literature review. J Safety Res. 2009;40(6):427-435.
+
+10.
+Masudi T, McMahon HC, Scott JL, Lockey AS. Seat belt–related injuries: a surgical perspective J Emerg Trauma Shock. 2017;10(2):70-73. Accessed March 25, 2020. https://www.ncbi.nlm.nih.gov/pubmed/28367011.
+
+11.
+McMahon C, Yates D, Campbell F, Hollis S, Woodford M. Unexpected contribution of moderate traumatic brain injury to death after major trauma. J Trauma. 1999;47(5):891-895.
+
+12.
+National Association of Emergency Medical Technicians. Guide to building an effective EMS wellness and 
+resilience program. http://www.naemt.org/docs/default-source/ems-preparedness/naemt-resilience-guide-01-15-2019-final.pdf?Status=Temp&sfvrsn=d1edc892_2. Accessed November 17, 2019.
+
+13.
+National Association of State EMS Officials. National model EMS clinical guidelines: version 2.2. https://nasemso.org/wp-content/uploads/National-Model-EMS-Clinical-Guidelines-2017-PDF-Version-2.2.pdf. Updated January 5, 2019. Accessed February 5, 2020.
+
+14.
+National Center for Health Statistics. All injuries. Centers for Disease Control and Prevention website. http://www.cdc.gov/nchs/fastats/injury.htm. Updated April 27, 2016. November 17, 2019.
+
+15.
+National Highway Traffic Safety Administration. Air bags. https://www.nhtsa.gov/equipment/air-bags. Accessed February 5, 2020.
+
+16.
+National Highway Traffic Safety Administration. National Emergency Medical Services Education Standards. Emergency Medical Technician Instructional Guidelines. DOT HS 811 077C. ems.gov.www.ems.gov/pdf/811077c.pdf. Published January 2009. Accessed November 17, 2019.
+
+17.
+National Registry of Emergency Medical Technicians. 2015 Paramedic Psychomotor Competency Portfolio (PPCP). Columbus, OH: National Registry of Emergency Medical Technicians Inc; 2015.
+
+18.
+National Registry of Emergency Medical Technicians. Emergency Medical Technician Psychomotor Examination. https://www.nremt.org/nremt/about/psychomotor_exam_emt.asp. Accessed November 12, 2019.
+
+19.
+Palanca S, Taylor DM, Bailey M, Cameron PA. Mechanisms of motor vehicle accidents that predict major injury. Emerg Med (Fremantle). 2003;15(5-6):423-428.
+
+20.
+Sasser SM, Hunt RC, Faul M, et al. Guidelines for field triage of injured patients: recommendations of the National Expert Panel on Field Triage, 2011. Centers for Disease Control and Prevention website. http://www.cdc.gov/mmwr/preview/mmwrhtml/rr6101a1.htm. Published January 13, 2012. Accessed January 19, 2015.
+
+21.
+Thomas SH, Brown KM, Oliver ZJ, et al. An evidence-based guideline for the air medical transportation of prehospital trauma patients. Prehosp Emerg Care. 2014;18(Suppl 1):35-44.
+
+22.
+Volunteer Firemen’s Insurance Service. Manage your risk. Vehicle rollovers: lessons learned from past incidents. https://www.vfis.com/Portals/vfis/fire-truck-safety/Vehicle-Rollover-Prevention-VFIS.pdf. Published 2019. Accessed February 5, 2020.

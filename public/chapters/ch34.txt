@@ -1,0 +1,919 @@
+Obstetrics and Neonatal Care
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Special Patient Populations
+
+Applies a fundamental knowledge of growth, development, and aging and assessment findings to provide basic emergency care and transportation for a patient with special needs.
+
+Obstetrics
+
+Recognition and management of:
+Normal delivery (pp 1256–1265)
+Vaginal bleeding in the pregnant patient (pp 1248–1251, 1253–1254, 1255)
+Anatomy and physiology of normal pregnancy (pp 1243–1247)
+Pathophysiology of complications of pregnancy (pp 1247–1251)
+Assessment of the pregnant patient (pp 1253–1255)
+Management of
+Normal delivery (pp 1256–1265)
+Abnormal delivery (pp 1270–1274)
+Nuchal cord (p 1263)
+Prolapsed cord (pp 1271–1272)
+Breech delivery (pp 1270–1271)
+Third-trimester bleeding (pp 1248–1250)
+Placenta previa (pp 1249–1250)
+Abruptio placentae (pp 1249–1250)
+Spontaneous abortion/miscarriage (p 1250)
+Ectopic pregnancy (p 1249)
+Preeclampsia/eclampsia (p 1248)
+
+Neonatal Care
+
+Assessment and management
+
+Newborn care (p 1264–1270)
+Neonatal resuscitation (pp 1265–1270)
+
+Trauma
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely injured patient.
+
+Special Considerations in Trauma
+
+Recognition and management of trauma in the:
+Pregnant patient (pp 1251–1252)
+Pediatric patient (Chapter 35, Pediatric Emergencies)
+Geriatric patient (Chapter 36, Geriatric Emergencies)
+Pathophysiology, assessment, and management of trauma in the:
+Pregnant patient (pp 1251–1255)
+Pediatric patient (Chapter 35, Pediatric Emergencies)
+Geriatric patient (Chapter 36, Geriatric Emergencies)
+Cognitively impaired patient (Chapter 37, Patients With Special Challenges)
+
+KNOWLEDGE OBJECTIVES
+
+Identify the anatomy and physiology of the female reproductive system. (pp 1243–1245)
+Explain the normal changes that occur in the body during pregnancy. (pp 1246–1247)
+Recognize complications of pregnancy including abuse, substance abuse, hypertensive disorders, bleeding, spontaneous abortion (miscarriage), and gestational diabetes. (pp 1247–1251)
+Discuss the need to consider two patients—the woman and the unborn fetus—when treating a pregnant trauma patient. (pp 1251–1252)
+Discuss special considerations involving pregnancy in different cultures and with teenage patients. (pp 1252–1253)
+Explain assessment of the pregnant patient. (pp 1253–1255)
+Explain the significance of meconium in the amniotic fluid. (p 1254)
+Differentiate among the three stages of labor. (pp 1255–1256)
+Describe the indications of an imminent delivery. (p 1256)
+Explain the steps involved in normal delivery management. (pp 1256–1265)
+List the contents of an obstetrics kit. (p 1257)
+Explain the necessary care of the fetus as the head appears. (p 1263)
+Describe the procedure followed to clamp and cut the umbilical cord. (p 1264)
+Describe delivery of the placenta. (pp 1264–1265)
+Explain the steps to take in neonatal assessment and resuscitation. (pp 1265–1270)
+Recognize complicated delivery emergencies, including breech presentations, limb presentations, umbilical cord prolapse, spina bifida, multiple gestation, premature newborns, postterm pregnancy, and fetal demise. (pp 1270–1274)
+Describe postpartum complications and how to treat them. (p 1274)
+
+SKILLS OBJECTIVES
+
+Demonstrate the procedure to assist in a normal cephalic delivery. (pp 1256–1265, Skill Drill 34-1)
+Demonstrate care procedures of the fetus as the head appears. (p 1263)
+Demonstrate how to clamp and cut the umbilical cord. (pp 1262–1264)
+Demonstrate the steps to follow in postdelivery care of the newborn. (p 1264)
+Demonstrate how to assist in delivery of the placenta. (pp 1264–1265)
+Demonstrate the postdelivery care of the woman. (p 1264)
+Demonstrate procedures to follow for complicated delivery emergencies including vaginal bleeding, breech presentation, limb presentation, and prolapsed umbilical cord. (pp 1270–1273)
+
+Introduction
+
+While most childbirths in the United States occur in a health care setting with trained medical personnel in attendance, the rate of births occurring in out-of-hospital settings has increased by approximately 77% since 2004. The most recent data available suggest that approximately 2 of every 100 births will occur outside of the hospital environment. In 2017, there were over 60,000 out of hospital births, with just over 38,000 of them taking place in the home. When responding to an obstetric emergency, the EMT is faced with a critical decision: delay transport and assist with the delivery on scene or initiate transport with minimal delay and plan for delivery at the hospital. Multiple factors affect this decision, such as trauma, weather, and distance to the hospital. This chapter explains how to make this decision and how to proceed if on-scene delivery is necessary. It describes the anatomy and physiology of a normal pregnancy and the normal process of childbirth. Also discussed are common complications, including trauma in a pregnant patient, so that you will be prepared to handle normal and abnormal deliveries. Finally, the chapter discusses the evaluation and care of the newborn and neonatal resuscitation.
+
+Anatomy and Physiology of the Female Reproductive System
+
+The female reproductive system includes the ovaries, fallopian tubes, uterus, cervix, vagina, and breasts. The ovaries are two glands located on 
+either side of the uterus that are similar in function to the male testes. Each ovary contains thousands of follicles, and each follicle contains an egg (the female contribution to conception). Females are born with all the eggs they will release in their lifetime.
+
+During puberty, the maturing female body undergoes multiple physical and hormonal changes, ultimately leading to menarche. After the first menstrual bleeding occurs, periods begin occurring with more regularity. Ultimately, a routine cycle is established, with an average duration of 28 days between menstrual periods. During the typical menstrual cycle, only one follicle (of 10 to 20 that attempt the process each month) will mature and release an egg. The remaining follicles die and are reabsorbed by the body. The processes that the follicle goes through and the actual release of the egg (ovulation) are stimulated by the release of specific hormones in the female body. Ovulation occurs approximately 2 weeks prior to menstruation. Immediately following ovulation, the endometrium (the lining of the inside of the uterus) begins to thicken in preparation for the potential implantation of a fertilized egg. If the egg is not fertilized within 36 to 48 hours after it has been released from the follicle, it will simply die, and the thickened endometrium will be shed because it is not needed. This shedding is the menstrual flow that occurs on the first day of a woman’s cycle.
+
+The fallopian tubes extend out laterally from the uterus, with one tube associated with each ovary. When an egg is released from the ovary, it travels through the fallopian tube to the uterus. Fertilization, which occurs when a sperm meets an egg, usually takes place when the egg is inside the fallopian tube. The fertilized egg then continues to the uterus where, if implantation occurs, the fertilized egg develops into an embryo (the stage from 0 to 10 weeks after fertilization) and then a fetus (the stage from 10 weeks until delivery) and grows until the time of delivery at approximately 9 months (40 weeks) of gestation (FIGURE 34-1). The uterus is a muscular organ that encloses and protects the developing fetus. During labor, it produces contractions and ultimately helps to push the fetus through the birth canal. The birth canal is made up of the vagina and the lower third, or neck, of the uterus, called the cervix. During pregnancy, the cervix contains a mucus plug that seals the uterine opening, preventing contamination from the outside. When the cervix begins to dilate, this plug is discharged into the vagina as pink-tinged mucus, sometimes called bloody show. This small amount of bloody discharge often signals the beginning of labor.
+
+FIGURE 34-1 Anatomic structures of the pregnant woman.
+
+© Jones & Bartlett Learning.
+
+Description
+
+Words of Wisdom
+
+Documentation of the last menstrual period (often noted as LMP) should be included in the history section of the patient’s chart. The last menstrual period is documented as the first day of the patient’s last menstrual bleeding. Documentation should also include the average number of days that the patient experiences bleeding and the average number of days between the start of each cycle. For women who have experienced menopause, the month and year of the last known menstrual period should be charted, if possible, particularly when relevant to the chief complaint (eg, vaginal bleeding, abdominal pain).
+
+The vagina is the outermost cavity of the female reproductive system and forms the lower part of the birth canal. It is about 3 to 5 inches (8 to 12 cm) in length, beginning at the cervix and ending as an external opening of the body. The vagina completes the passageway from the uterus to the outside world for the newborn. The area between the vagina and the anus is called the perineum.
+
+The breasts are also a part of the female reproductive system. Early signs of pregnancy include increased size and tenderness in the breasts. Shortly after the baby is born, mammary glands within the breasts begin to produce milk, which is carried through small ducts in the nipples.
+
+As the fetus continues to develop, it requires increasingly more nourishment and support. The placenta is a disk-shaped structure attached to the uterine wall that provides nourishment to the fetus through the umbilical cord. Blood normally does not mix between the fetus and the pregnant woman because of the placental barrier (FIGURE 34-2). This barrier consists of two layers of cells, keeping the circulations of the woman and the fetus separated but allowing nutrients, oxygen, waste, and carbon dioxide to pass between the fetus and woman. Many drugs and toxins are also able to pass through this barrier. Anything ingested by a pregnant woman therefore has the potential to affect the fetus. After delivery of the newborn, the placenta separates from the uterus and is delivered. The umbilical cord connects the woman and fetus through the placenta. Oxygenation, nutrition, and waste removal all rely on this connection remaining intact. The umbilical cord contains two arteries and one vein. The flow of oxygen through the fetal circulation is altered while in the womb and transitions to normal physiology within minutes after birth. The umbilical vein carries oxygenated blood from the placenta to the heart of the fetus, and the umbilical arteries carry deoxygenated blood from the heart of the fetus to the placenta. Oxygen and other nutrients cross from the woman’s circulation through the placenta and then through the umbilical cord to support the fetus as it grows.
+
+FIGURE 34-2 The placental barrier keeps the maternal and fetal blood separate but allows nutrients, oxygen, waste, carbon dioxide, toxins, and most medications to pass between the fetus and pregnant woman.
+
+© Jones & Bartlett Learning.
+
+Description
+
+YOU are the Provider
+
+At 0625 hours, you are dispatched to a residence at 2505 Landa Park Boulevard for a woman in labor. You and your partner proceed to the scene, which is located a short distance away. While en route, dispatch advises you that the patient is 38 weeks’ pregnant and her contractions are 3 minutes apart.
+
+What anatomic and physiologic changes occur during pregnancy? How will they affect your assessment of the patient?
+How will you determine whether delivery is imminent or if there is enough time to transport the pregnant patient?
+
+The fetus develops inside a fluid-filled, bag-like membrane called the amniotic sac, or bag of waters. The sac contains approximately 500 to 1,000 mL of amniotic fluid, which helps insulate and protect the fetus. When the sac ruptures, usually at the beginning of labor, the amniotic fluid is released in a gush. It is typical for the patient to tell you that her “water broke.” Some women may experience a small leak rather than a gush of fluid. This fluid helps to lubricate the birth canal and remove any bacteria.
+
+A pregnancy is considered full term when it reaches 39 weeks but has not gone beyond 40 weeks, 6 days. A pregnancy that has reached full term is referred to as term gestation.
+
+Words of Wisdom
+
+A baby’s “due date” is the predicted date of delivery based on the first day of a pregnant woman’s last menstrual period. Although many women have a general idea of the date their last menstrual cycle began, young women, women who have irregular cycles, and women who did not know they were pregnant may have difficulty determining when their last menstrual period started. Also, some women calculate their due date based on the number of weeks from conception rather than last menstrual period. It is important to remember that the due date is only a prediction of when a woman is likely to deliver her baby, and many factors can cause the actual date of delivery to be earlier or later than anticipated.
+
+Complications of Pregnancy
+
+Although most pregnant women are healthy, some may have preexisting medical conditions when they conceive or become ill during pregnancy. Administering oxygen to a pregnant patient with respiratory distress and/or cardiovascular compromise is safe and can reduce fetal distress.
+
+Diabetes
+
+Diabetes will develop in approximately 6% of pregnant women during the second half of their pregnancy. This condition, called gestational diabetes, resolves in most women after delivery. Treatment of a pregnant woman with diabetes is the same as treatment for any patient who has diabetes. A pregnant woman can control her blood glucose level with diet and exercise or take medication. In some cases, the woman will have to manage her condition with insulin injections. A pregnant woman experiencing hyperglycemia or hypoglycemia should be cared for in the same manner as any patient with diabetes. If a pregnant woman has an altered level of consciousness, your assessment should include determining whether she has a history of diabetes, and you should check the blood glucose level if local protocols permit.
+
+YOU are the Provider
+
+When you arrive at the scene, you are greeted at the door by the patient’s husband. He is obviously anxious and tells you, “She’s having the baby! I thought I could get her to the hospital in time, but I was wrong.” You find the patient, a 28-year-old woman, lying supine in her bed. You introduce yourself and your partner and perform a primary assessment.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Diaphoretic; in obvious pain
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Airway
+
+	
+
+Open; clear of secretions and foreign bodies
+
+
+Breathing
+
+	
+
+Increased rate; adequate depth
+
+
+Circulation
+
+	
+
+Increased pulse rate; strong and regular; no gross bleeding
+
+The patient tells you that she feels as if she needs to move her bowels and that her contractions are now about 2 minutes apart and last about 45 seconds. A brief visual examination of her perineum does not reveal crowning. According to the patient’s husband, this is her third delivery, and she has had gestational diabetes and preeclampsia with this pregnancy. Her amniotic sac ruptured about 5 hours ago.
+
+What are gestational diabetes and preeclampsia? How can they affect this delivery?
+Is there time to transport this patient, or should you prepare for imminent delivery?
+
+Many women experience nausea before labor and may not have eaten recently. These factors can lead to hypoglycemia and weakness. Consult with medical control if delivery is imminent.
+
+Hypertension in Pregnancy
+
+Hypertension in pregnancy generally manifests as one of three conditions: gestational hypertension, preeclampsia, or eclampsia. Elevated blood pressure is a feature of all three conditions; however, the degree of hypertension and the presence of systemic effects, such as protein in the urine, altered mental status, or seizures, will aid in determining the patient’s specific condition.
+
+Gestational hypertension is the presence of high blood pressure in the absence of other systemic effects. High blood pressure in this context is defined as systolic blood pressure higher than 140 mm Hg and diastolic blood pressure higher than 90 mm Hg. The condition is considered severe when the systolic blood pressure is higher than 160 mm Hg 
+and/or the diastolic blood pressure is higher than 110 mm Hg.
+
+Preeclampsia, a condition that occurs in the second half of pregnancy (after 20 weeks’ gestation), involves new-onset hypertension along with other systemic effects, such as protein in the urine. This condition occurs in approximately 3.4% of pregnancies in the United States. The risk of preeclampsia occurring is 1.5 to 2 times higher in a woman’s first pregnancy; however, if she experiences preeclampsia with her first pregnancy, the risk is increased in subsequent pregnancies. Preeclampsia is characterized by the following signs and symptoms:
+
+Hypertension (systolic blood pressure >140 mm Hg, diastolic blood pressure >90 mm Hg)
+Severe or persistent headache
+Visual abnormalities such as seeing spots, blurred vision, or sensitivity to light
+Swelling in the hands and feet (edema)
+Upper abdominal or epigastric pain
+Dyspnea and/or retrosternal chest pain
+Anxiety
+Altered mental status
+
+A related condition, eclampsia, is characterized by the presence of seizures. To treat a patient having seizures caused by eclampsia, lay the patient on her left side, maintain her airway, and administer supplemental oxygen. If vomiting occurs, suction the airway. Provide rapid transport for a pregnant patient having seizures, and call for an advanced life support (ALS) intercept, if available.
+
+Transporting the patient on her left side can also prevent supine hypotensive syndrome. This condition is caused by compression of the inferior vena cava by the pregnant uterus when the patient lies supine, reducing the amount of blood that is returned to the heart. Hypotension (low blood pressure) may result from this compression. Any patient in the third trimester of pregnancy should always be positioned at least leaning slightly to her left side during transport except during delivery.
+
+Street Smarts
+
+Differentiating between gestational hypertension, preeclampsia, and eclampsia can be difficult, but good clinical decision-making (or critical thinking) skills can help. It may be helpful to think of the conditions as existing along a continuous spectrum of the same disease process. For example, if you are transporting a pregnant patient who has a blood pressure of 148/96 mm Hg, but no other signs or symptoms are present at your initial examination, the patient’s condition suggests gestational hypertension. During reassessment, the patient tells you she has blurred vision, a severe headache, and abdominal pain. Her condition has worsened and progressed from gestational hypertension into preeclampsia. As you pull into the ambulance bay of the hospital, the patient begins to experience active seizures. Her condition is eclampsia, because seizure activity is present. This example underscores the importance of continually reassessing your patient, listening to your patient, and communicating changes in the patient’s condition to hospital personnel.
+
+Bleeding
+
+Vaginal bleeding during pregnancy can be the result of a number of conditions (TABLE 34-1). The timing 
+of the bleeding along with the presence and location of pain can help identify the patient’s condition.
+
+TABLE 34-1 Conditions That Can Cause Vaginal Bleeding
+
+Description
+
+© Jones & Bartlett Learning.
+
+An ectopic pregnancy is when an embryo develops outside of the uterus, most often in a fallopian tube. A patient with an ectopic pregnancy may present with signs of internal bleeding when the fallopian tube ruptures (FIGURE 34-3). It is estimated that ectopic pregnancies account for approximately 1.5% of reported pregnancies in the United States. Sudden onset of severe abdominal pain and vaginal bleeding in the first trimester of pregnancy should be considered ectopic pregnancy until proven otherwise. It is also important to consider the possibility of an ectopic pregnancy in a woman who has missed a menstrual cycle and reports sudden, severe, usually unilateral pain in the lower abdomen. A history of pelvic inflammatory disease, tubal ligation, or previous ectopic pregnancies should heighten your suspicion of a possible ectopic pregnancy. Vaginal bleeding in early pregnancy may also be a sign of a spontaneous abortion, which is discussed in more detail in the following section.
+
+FIGURE 34-3 In an ectopic pregnancy, a fertilized egg implants somewhere other than in the uterus. Here, it is implanted in one of the fallopian tubes, the most common location for an ectopic pregnancy.
+
+© Jones & Bartlett Learning.
+
+In the later stages of pregnancy, vaginal bleeding may indicate a serious condition involving the placenta. In abruptio placentae, the placenta separates prematurely from the wall of the uterus (FIGURE 34-4). The most common causes are hypertension and trauma. A patient with abruptio placentae often reports severe pain; however, vaginal bleeding may not be heavy. She may also present with signs of shock such as weak, rapid pulse and pale, cool, diaphoretic skin. In placenta previa, the placenta develops over and covers the cervix (FIGURE 34-5). When early labor begins and the cervix begins to dilate, the pregnant woman may experience heavy vaginal bleeding, often without significant pain. Both abruptio placentae and placenta previa are life-threatening conditions and require immediate rapid transport.
+
+FIGURE 34-4 In abruptio placentae, the placenta separates prematurely from the wall of the uterus.
+
+© Jones & Bartlett Learning.
+
+Description
+
+FIGURE 34-5 In placenta previa, the placenta develops over and covers the cervix.
+
+© Jones & Bartlett Learning.
+
+Description
+
+Street Smarts
+
+Regardless of the cause of the bleeding, the pregnant patient may be emotional and very concerned about her baby. Your professional approach in communicating with the patient will play a crucial part in calming her emotions and gaining control of the situation. Decreasing the patient’s anxiety can affect how she and the fetus respond during this emergency.
+
+Any bleeding from the vagina in a pregnant woman is a serious sign and should be treated promptly in the hospital. If the patient shows signs of shock, position her on her left side and administer high-flow oxygen per local protocols. Place a sterile pad or sanitary pad over the vagina, and replace it as often as necessary. Save the pads so that hospital personnel can estimate how much blood loss the patient experienced. Also save any tissue that may be passed from the vagina. Do not put anything into the vagina to control bleeding.
+
+Abortion
+
+Spontaneous abortion is the loss of a pregnancy prior to 20 weeks of gestation without any preceding surgical or medical intervention. The term is often used interchangeably with miscarriage. Spontaneous abortion is frequently associated with abdominal cramping and vaginal bleeding. Although trauma, drug use, underlying medical conditions, and certain sexually transmitted diseases may increase the risk of experiencing miscarriage, the direct cause is often unknown.
+
+An induced abortion is the elective termination of a pregnancy prior to the time of viability. Induced abortions are typically performed by a licensed health care provider by using a medication or performing a surgical procedure. The abortion may also be induced illegally by an untrained person or by the patient herself, at risk of great harm to the patient. Regardless of the reason or the cause of the abortion, complications are possible.
+
+The most serious complications of abortion, whether it be spontaneous or induced, are bleeding and infection. Bleeding can result when portions of the fetus or placenta remain inside the uterus (incomplete abortion) or when the wall of the uterus is injured (perforation of the uterus and possibly the adjacent bowel or bladder). Infection can result from perforation and from the use of nonsterile instruments. If the patient is in shock, treat and promptly transport her to the hospital. Collect and bring to the hospital any tissue that passes through the vagina. Never try to pull tissue out of the vagina. Place a sterile pad or sanitary pad on the vagina. In rare cases, massive bleeding may occur and cause severe hypovolemic shock. In these cases, treat for shock and provide immediate transport.
+
+Abuse
+
+Intimate partner violence often begins or worsens during pregnancy. Abuse during pregnancy increases the chance of spontaneous abortion, premature delivery, and low birth weight. The woman is at risk of bleeding, infection, and uterine rupture. A calm, professional approach is especially important if you suspect your patient has been abused. Pay attention to the environment for any signs of abuse. Your attention to detail will be helpful in your documentation and in informing the physicians and staff who will be caring for the patient at the hospital.
+
+Pregnant patients who are abused may be reluctant to explain how their injuries occurred. If possible, talk to the patient in a private area, away from the potential abuser. Suspect abuse when the story of how an injury happened does not make sense. An abused patient who is pregnant will be concerned about her baby. The best way for you to care for the fetus is to treat the pregnant woman. Reassure the patient as you provide treatment. Support the patient’s airway, breathing, and circulation (ABCs), control any bleeding, stabilize extremity injuries, treat for shock, and keep her warm.
+
+Substance Abuse
+
+Overall, drug abuse by pregnant women and the hospitalization of newborns who need care due 
+to intrauterine drug exposure are on the rise in the United States. The use of illicit substances has been reported in up to 6.3% of pregnant women. The incidence of illicit substance use was highest in pregnant females 17 years of age and younger. These women often have had little or no prenatal care. The effects of the addiction on the fetus can include prematurity, low birth weight, and severe respiratory depression. Some of these infants will die. Fetal alcohol syndrome is a condition seen in infants born to women who have abused alcohol.
+
+Words of Wisdom
+
+By 20 weeks of gestation, the top of the uterus has grown to the level of the patient’s belly button. That position makes the fetus more prone to injury. This is important to remember when managing a pregnant patient who has sustained trauma and to aid in your assessment of a pregnant patient’s abdomen.
+
+Opioid use disorder in pregnant women should be considered while obtaining the patient history. If the patient has disclosed her opioid use to her physician, she may be taking an opioid antagonist to treat her disorder and prevent ongoing use during her pregnancy. It is essential to report this history to the receiving facility.
+
+If you are called to handle a delivery of an addicted woman, pay special attention to your own safety. Follow standard precautions. As with all imminent deliveries, personal protective equipment (PPE) should include eye protection, a face mask, and gloves. Clues that you may be dealing with an addicted patient include the presence of drug paraphernalia, empty wine or liquor bottles, and statements made by family or bystanders or by the patient herself. The newborn of an addicted woman will probably need immediate resuscitation. Assist with the delivery, and be prepared to support the newborn’s respirations and administer oxygen during transport. Do not judge or lecture the patient. Your job is to help with the delivery, provide treatment to the mother and the newborn, and transport both to the hospital.
+
+Patient Assessment
+
+Childbirth is seldom an unexpected event, but there are occasions when it becomes an emergency. Dispatch protocols usually include the dispatcher asking simple questions to determine whether birth is imminent. Some of this information may be passed on to you to help you prepare for the situation. Trauma or medical conditions may cause premature contractions, or your patient may be at full term and experiencing contractions because it is time to deliver.
+
+Scene Size-up
+
+Take standard precautions; gloves and eye and face protection are a minimum if delivery has already begun or is complete. If the call is going to result in a field delivery and if time allows, a gown should also be used. Do not be lax in your safety observations and precautions because a delivery is in progress or the family is anxious. Rushing may endanger not only you but also the fetus and pregnant woman. Remain calm and professional. Consider calling for additional or specialized resources.
+
+Not every call to a pregnant patient will be because she is in labor, of course, so it is important to determine the MOI or nature of illness in a pregnant patient. Do not develop tunnel vision during a call, assuming that because the patient is pregnant, that is the reason for the call! Because a pregnant woman’s balance may be altered, trauma from falls and the need for spinal motion restriction must be considered.
+
+Words of Wisdom
+
+If the woman in labor is confirmed positive or highly suspicious for an airborne communicable disease, PPE requirements are enhanced. The EMT should wear an N95 mask plus the standard PPE needed in this situation: protective eyewear, a gown, and gloves.
+
+Primary Assessment
+
+Form a general impression as to whether the patient is in active labor and, if so, whether you have time to assess for imminent delivery and address other possible life threats. Perform a rapid examination of the patient to assess for airway, breathing, or circulation problems. The chief complaint may be, “The baby is coming!” Take a moment to confirm whether the fetus will be delivered in the next few minutes or whether you have time to continue to evaluate the situation. When trauma or medical problems such as vaginal bleeding or seizures are the presenting complaint, evaluate these first and then assess the effect of these problems on the fetus.
+
+During an uncomplicated birth, life-threatening conditions involving the woman’s airway and breathing usually are not an issue. However, a motor vehicle crash, an assault, or any number of medical conditions in a pregnant woman may cause a life threat to exist and may result in a complicated delivery. In these situations, assess the airway and breathing to ensure they are adequate. If needed, provide airway management and administer high-flow oxygen.
+
+External and internal bleeding are potential life threats to the patient and should be assessed early. Blood loss after delivery is expected, but significant bleeding is not. Recall that normal changes in pregnancy result in increased overall blood volume, increased heart rate, and changes in blood clotting. These changes can have a significant 
+effect on a pregnant patient who is bleeding, regardless of the cause. Quickly assess for any potential life-threatening bleeding, and begin treatment immediately. Assess the skin for color, temperature, and moisture, and check the pulse to determine whether it is too fast or too slow. Because skin paleness can be difficult to detect in patients with dark skin, you may need to check for pale mucous membranes inside the inner lower eyelid or slow capillary refill. If there are signs of shock, control the bleeding, administer oxygen, and keep the patient warm.
+
+If delivery is imminent, you must prepare to deliver the baby at the scene. The ideal place to deliver the baby is in your ambulance or the privacy of the woman’s home. The area should be warm and private, with plenty of room to move around.
+
+If the delivery is not imminent, prepare the patient for transport and perform the remainder of the assessment en route to the hospital. Administer oxygen if necessary. Women in the second and third trimesters of pregnancy should be transported leaning toward their left side when possible to prevent supine hypotensive syndrome. Provide rapid transport for pregnant patients who have significant bleeding and pain, are hypertensive, are having a seizure, or have an altered mental status.
+
+History Taking
+
+Regardless of whether the patient is in active labor, is having an obstetric emergency, or is a pregnant patient with another complaint (eg, trauma), obtain a thorough history that includes her expected due date, any complications she is aware of, if she has been receiving prenatal care, and a complete medical history. Obtain a SAMPLE history. Some pregnant women will have a history of medical problems for which they take prescription medications. Some women with no history of medical problems will require medications during pregnancy. Pertinent history should include questions related specifically to prenatal care. Identify any complications the patient may have had during the pregnancy or potential complications during delivery that her physician has identified. These complications may include the size or position of the fetus or the position and health of the placenta. Determine the due date, fetal movement, frequency of contractions, and history of previous pregnancies and deliveries and their complications, if any. Determine whether there is a possibility of more than one fetus. Ask whether the woman has taken any drugs or medications during the pregnancy. If her water has broken, ask whether the fluid was green. Green fluid is due to staining from meconium (fetal stool). The presence of meconium can indicate newborn distress.
+
+YOU are the Provider
+
+Shortly after your partner assesses the patient’s vital signs, you observe the fetus’s head crowning at the vaginal opening. As the head delivers, you can feel the umbilical cord wrapped around the fetus’s neck.
+
+Recording Time: 7 Minutes (Mother)
+
+
+Respirations
+
+	
+
+24 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+110 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and moist
+
+
+Blood pressure
+
+	
+
+122/82 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+98% (on room air)
+
+How should you manage the umbilical cord?
+What would you do if the amniotic sac were still intact?
+Secondary Assessment
+
+Perform a complete assessment of the major body systems as needed, with emphasis on the patient’s chief complaint. Ask the patient whether she can feel the fetus moving. If the patient is in labor, the physical examination should focus on contractions 
+and possible delivery. Assess the length and frequency of contractions by asking the patient and by placing your hand on the abdomen. Compare what you feel with the patient’s experience during each contraction. If at any point you suspect that delivery is imminent, check for crowning. This assessment should be performed only when appropriate and according to local protocol. If you do not suspect that delivery is imminent and the patient reports other problems unrelated to delivery, you should not visually inspect the vaginal area. Be sure to protect the woman’s privacy during the physical examination.
+
+The secondary assessment of a pregnant patient should include a complete set of vital signs and pulse oximetry. Vital signs should include pulse; respirations; skin color, temperature, and condition; and blood pressure. Be especially alert for tachycardia and hypotension (which could mean hemorrhage or compression of the vena cava) or hypertension (possibly indicating preeclampsia). A woman’s blood pressure typically drops slightly during the first two trimesters of pregnancy but returns to normal during the third trimester. Compare your findings with previous blood pressure readings the patient may know of from prenatal visits. Hypertension, even when mild, may indicate more serious problems.
+
+Reassessment
+
+As time allows, repeat the primary assessment with a focus on the patient’s ABCs and vaginal bleeding, particularly after delivery. Obtain another set of vital signs and compare the results with those obtained earlier. Frequent reassessment of vital signs may identify hypoperfusion from excessive blood loss as a result of delivery. Recheck interventions and treatments to determine whether they were effective. For example, is the vaginal bleeding slowing with uterine massage? Uterine massage, discussed later in this chapter, can slow vaginal bleeding after delivery by stimulating the uterus to contract back towards its prepregnancy size.
+
+In most cases, childbirth is a natural process that does not require your assistance. When childbirth is complicated by trauma or other conditions, however, any interventions you provide for the mother will benefit the fetus. For example, if a pregnant woman has a pulse oximetry level of 94% or lower, her fetus will be hypoxic, too. Administering oxygen to the mother will improve the oxygen level of the fetus. Administer oxygen if the assessment findings indicate a need, even in the absence of pulse oximetry readings.
+
+If your assessment determines that delivery is imminent, notify staff at the receiving hospital. Provide an update on the status of the woman and newborn after delivery. On the rare occasion that the delivery of the placenta does not occur within 30 minutes or you determine that a complication is occurring that cannot be treated in the field, notify the hospital staff of your findings as you transport. Be sure to notify staff at the receiving hospital of all relevant information so they have time to prepare. The information you provide may help the hospital staff determine whether the patient will be seen in the emergency department or the labor and delivery unit. When a pregnant woman has problems unrelated to childbirth (such as trauma or difficulty breathing), be sure to include the pregnancy status of your patient in your radio report. The hospital staff will want to know the patient’s number of weeks of gestation, her due date, and any known complications of the pregnancy.
+
+Thorough documentation is essential, especially in the case of a newborn where delivery occurred in the field. In this situation, you will have two patient care reports to complete. Obstetrics is among the most litigated specialties in medicine; therefore, scrupulous documentation is essential.
+
+Normal Delivery Management
+Preparing for Delivery
+
+Consider delivery at the scene when delivery is imminent (will occur within a few minutes) or when a natural disaster, inclement weather, or other environmental factor makes it impossible to reach the hospital. If the patient has delivered before, she may be able to tell you whether she is about to deliver. Otherwise, her answers to the following questions will help you determine whether delivery is imminent:
+
+How long have you been pregnant?
+When are you due?
+Is this your first pregnancy?
+Are you having contractions? How far apart are the contractions? How long do the contractions last?
+Have you had any spotting or bleeding?
+Has your water broken?
+Do you feel as though you need to have a bowel movement?
+Do you feel the need to push?
+
+Ask the following questions to help determine any potential complications:
+
+Were any of your previous deliveries by cesarean section?
+Have you had any problems in this or any previous pregnancy?
+Do you use drugs, drink alcohol, or take any medications?
+Is there a chance you are having more than one baby?
+Does your physician expect any other complications?
+
+If the patient says that she is about to deliver, says she has to move her bowels, or feels the need to push, immediately prepare for a delivery and consider calling for additional resources. The fetus’s head is probably pressing on the rectum, and delivery is about to occur. Otherwise, does the patient have an extremely firm abdomen? Visually inspect the vagina to check for crowning. Crowning is an indication that the delivery is occurring. Do not touch the vaginal area until you have determined that delivery is imminent. In general, you should touch the vaginal area only during the delivery and when your partner is present. Gently spread the pregnant woman’s legs apart, explaining that you are doing so to decide whether the baby should be delivered immediately or whether she should be transported to the hospital for the delivery.
+
+Once labor has begun, it cannot be slowed or stopped. Never attempt to hold the patient’s legs together, because this will only complicate the delivery. Do not let her go to the bathroom. Instead, reassure her that the sensation of needing to move her bowels is normal and that it means she is about to deliver.
+
+Street Smarts
+
+When a woman pushes during labor, it is not uncommon for her to have a bowel movement. If this happens, discreetly and rapidly remove the feces and place clean towels under her perineum.
+
+If your decision is to deliver the baby at the scene, remember that you are only assisting the woman with the delivery. Your part is to help, guide, and support the baby as it is born. Use standard precautions at all times. Administer oxygen to the patient if indicated. Limit distractions for yourself and the patient. You want to appear calm and reassuring while protecting the woman’s privacy. Most important, recognize when the situation is beyond your level of training. If there is any doubt, contact medical control for further guidance. Always recognize your own limitations. If you are unsure about what to do, transport the patient even if delivery might occur during transport.
+
+Your emergency vehicle should always be equipped with a sterile emergency obstetric (OB) kit containing the following items (FIGURE 34-6):
+
+FIGURE 34-6 Your unit should contain a sterile obstetric kit.
+
+© Jones & Bartlett Learning.
+
+Surgical scissors or a scalpel
+Umbilical cord clamps
+Towels, drapes, or sheets
+4 × 4–inch (10 × 10–cm) gauze sponges and/or 2 × 10–inch (5 × 25–cm) gauze sponges
+Sterile gloves
+Infant blanket
+Sanitary pads
+A plastic bag
+
+In addition, you should have appropriate PPE and equipment such as an infant bag-mask device to resuscitate the newborn if needed.
+
+Once you have determined that delivery is imminent and you have positioned the patient in an acceptable location, open the OB kit and continue to prepare for the delivery.
+
+Patient Position
+
+The patient’s clothing and undergarments should be removed or pushed up to her waist. Preserve the patient’s privacy as much as you can while helping her to move into position. If the emergency delivery is occurring at home, move the patient to a sturdy, flat surface or the floor if she will allow it. You will find it easier to work with the patient on a firm surface that is padded with blankets, folded sheets, or towels rather than on a bed. Put a pillow or blankets beneath her hips to elevate them about 2 to 4 inches (5 to 10 cm). It is sometimes more comfortable for the woman to put a pillow under one hip to allow her to turn to one side. Allow the patient to get comfortable. Support the patient’s head, neck, and upper back with pillows and blankets. Have her keep her legs and hips flexed, with her feet flat on the surface beneath her and her knees spread apart. Women who have delivered before may prefer another delivery position, such as on the side. Another position is acceptable if both you and the patient are comfortable with it. You should also begin preparing for the newborn’s arrival.
+
+Street Smarts
+
+If you are the team leader during a situation where birth is imminent, communication with your crew members is essential. Do not assume that other members on the crew know what you expect them to do. Communicate effectively and give clear instructions, such as, “I will assist with the delivery of the baby, I want you to stay by the mother’s head.” Directly point to crew members when addressing them so there is no ambiguity about whom you are speaking to. Communicate with your crew, and have a plan for where you will place the newborn after delivery, who will be responsible for drying the newborn and keeping the newborn warm, and who will be responsible for caring for the mother and the newborn after delivery. Effective communication and strong leadership will go a long way toward calming the nerves of your patient and the crew.
+
+Track the progression of the delivery closely at all times. You want to avoid an explosive delivery, in which the crowning head pops out too quickly and uncontrollably.
+
+Preparing the Delivery Field
+
+Take the following steps to prepare the area where the delivery will occur:
+
+Put on a protective face shield and gown. As time allows, place towels or sheets on the floor around the delivery area to help soak up body fluids and to protect the woman and the newborn.
+Carefully open the OB kit so its contents remain sterile.
+Put on the sterile gloves. After this, handle only sterile materials.
+Use the sterile sheets and drapes from the OB kit to make a sterile delivery field. Place one drape under the patient’s buttocks, and unfold it toward her feet. Wrap another behind the patient’s back and drape it over each thigh (FIGURE 34-7A). Finally, drape a third sheet across her abdomen (FIGURE 34-7B).
+
+FIGURE 34-7 Preparing the delivery field. A. Use sterile sheets and drapes from the OB kit to make a clean delivery field. Place one sheet under the woman’s buttocks. Wrap another sheet behind her back with either end draped over the thighs. B. Drape another sheet over the woman’s abdomen.
+
+A, B: © Jones & Bartlett Learning.
+
+Description
+The Delivery
+
+Your partner should be at the patient’s head to comfort, soothe, and reassure the woman during the delivery. The patient may want to grip someone’s hand. She may yell, cry, or say nothing at all. It is common for patients to become nauseated during delivery, and some may vomit. If this occurs, have your partner assist her and ensure that her airway remains clear.
+
+You must continually check for crowning. Some patients, especially those who have previously had children, may experience precipitous (fast) labor and birth. When labor is too fast, the tissues do not have time to stretch, and the patient is at risk for tears in the perineal area (see the section, Delivering the Head, in this chapter). Position yourself so that you can see the perineal area at all times. Time the patient’s contractions, starting at the beginning of one and ending with the beginning of the next, to determine the frequency of the contractions. In addition, time the duration of each contraction by feeling the patient’s abdomen from the moment the contraction begins (uterus and abdomen tightening) to the moment it ends (uterus and abdomen relaxing). Remind the patient to take quick, short breaths during each contraction but not to strain. Encourage the patient to rest and breathe deeply through her mouth between contractions.
+
+YOU are the Provider
+
+You have successfully slipped the umbilical cord from around the neck and have completed delivery of the rest of the body. It is a girl! As you assess the newborn, your partner reassesses the patient’s vital signs.
+
+Recording Time: 12 Minutes (Mother)
+
+
+Level of consciousness
+
+	
+
+Conscious and alert
+
+
+Respirations
+
+	
+
+22 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+114 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and moist
+
+
+Blood pressure
+
+	
+
+130/60 mm Hg
+
+
+SpO2
+
+	
+
+98% (on room air)
+
+After providing immediate postdelivery care to the newborn, including clamping and cutting the cord and drying and stimulating the infant, you assess her and note that she is breathing; has a heart rate of 80 beats/min; and has cyanosis of her face, trunk, and extremities.
+
+What is involved in the routine postdelivery care of a newborn?
+What immediate treatment is indicated for this newborn?
+
+Follow the steps in SKILL DRILL 34-1 to deliver the newborn:
+
+Skill Drill 34-1 Delivering the Newborn
+
+Description
+
+Step 1
+
+Crowning is the definitive sign that delivery is imminent and transport should be delayed until after the child has been born.
+
+Step 2
+
+Use your hands to support the bony parts of the head as it emerges. The child’s body will naturally rotate to the right or left at this point in the delivery. Continue to support the head to allow it to turn in the same direction.
+
+Description
+
+Step 3
+
+As the upper shoulder appears, guide the head down slightly to deliver the shoulder.
+
+Step 5
+
+Handle the newborn firmly but gently, support the head, and keep the neck in a neutral position to maintain the airway. Consider placing the newborn on the mother’s abdomen with the umbilical cord still intact, allowing skin-to-skin contact to warm the newborn. Otherwise, keep the newborn approximately at the level of the vagina until the cord has been cut.
+
+Step 4
+
+Support the head and upper body as the lower shoulder delivers, guide the head up if needed.
+
+Step 6
+
+After delivery and prior to cutting the cord, if the child is gurgling or shows other signs of respiratory distress, suction the mouth and oropharynx gently with a bulb syringe to clear any amniotic fluid and ease the infant’s initiation of air exchange.
+
+Description
+
+Step 7
+
+Wait 30 to 60 seconds for the umbilical cord to stop pulsing. Place a clamp on the cord. Place a second clamp 2 to 3 inches (5 to 8 cm) away from the first.
+
+Step 8
+
+Cut between the clamps.
+
+Step 9
+
+Allow the placenta to deliver itself. Do not pull on the cord to speed delivery.
+
+© University of Maryland Shock Trauma Center/MIEMSS.
+
+Crowning is the definitive sign that delivery is imminent and transport should be delayed until after the child has been born (Step 1).
+Allow the woman to push the head out. Use your hands to support the bony parts of the head as it emerges. The child’s body will naturally rotate to the right or left at this point in the delivery. Continue to support the head to allow it to turn in the same direction. Avoid the eyes and fontanelles (soft spots on the newborn’s skull). Feel at the neck to determine whether the umbilical cord is wrapped around it. If it is, gently lift it over the head without pulling hard on the cord (Step 2).
+Once the head is delivered, it will rotate on its own to one side. At the next contraction, the upper shoulder will be visible. Guide the head down slightly to help the upper shoulder deliver (Step 3).
+Support the head and upper body as the shoulders deliver. You may need to guide the head up slightly to help deliver the lower shoulder (Step 4).
+Once the body is delivered, support the newborn firmly but gently. The newborn will be very slippery. Support the newborn’s head with the neck in a neutral position to keep the airway open (Step 5).
+If the mother is willing and able, place the newborn directly on the mother’s abdomen, with the cord still intact. This skin-to-skin technique keeps the newborn warm and perfused; the mother’s skin provides warmth while the placental perfusion continues until the pulsations in the cord stop.
+After delivery and prior to cutting the cord, it is not necessary to suction the mouth and oropharynx to clear any amniotic fluid if the infant is vigorous unless the airway is obstructed by secretions. Remove visible secretions from the nose and mouth using a cloth. If secretions are obstructing the airway, clear them by gently suctioning the mouth and then the nose using a bulb syringe (Step 6).
+Place a clamp on the umbilical cord. Then place a second clamp 2 to 3 inches (5 to 8 cm) away from the first (Step 7).
+Cut between the two clamps (Step 8).
+The placenta will deliver itself, usually within 30 minutes of birth. Never pull on the end of the umbilical cord in an attempt to speed delivery of the placenta (Step 9).
+
+Words of Wisdom
+
+When a fetus is positioned headfirst in the birth canal, this is called the cephalic presentation. Most births are cephalic presentation.
+
+Delivering the Head
+
+Observe the head as it begins to exit the vagina so you can provide support as it emerges. It may take many contractions from the time the head begins to crown until the head delivers. Once it is obvious that the head is coming out farther with each contraction, place your sterile gloved hand over the emerging bony parts of the head, avoid the eyes and fontanelles, and, by exerting minimal pressure, control the delivery of the head. This will allow the head to come out smoothly and prevent it and the rest of the newborn from suddenly popping out during a strong contraction, possibly causing injury to the patient’s perineal area and/or to the newborn. Continue to support the head as it rotates.
+
+The risk of perineal tearing during labor can be reduced by applying gentle pressure across the perineum with a sterile gauze pad. Also be prepared for the possibility of the patient having a bowel movement because of the increased pressure on the rectum.
+
+As you assist with the delivery of the head, be careful that you do not poke your fingers into the newborn’s eyes or the fontanelles. The fontanelles are soft spots on the newborn’s skull that will eventually become covered with bone. At birth, the brain is covered only with skin and membranes at these areas. There are two primary fontanelles, one on the top of the head and one near the back of the head.
+
+Unruptured Amniotic Sac
+
+The amniotic sac will usually rupture at the beginning of labor; if not, it may rupture during contractions. If the amniotic sac has not ruptured by the time the fetal head is crowning, it will appear as a fluid-filled sac (comparable to a water balloon) emerging from the vagina. This situation is potentially life threatening for the fetus because the sac will suffocate the fetus if it is not removed. If the sac has not ruptured spontaneously, you may puncture it with a clamp or tear it by twisting it between your fingers. Make sure that the puncture site is away from the fetus’s face, and perform this procedure only as the head is crowning. Do not puncture the sac if the fetus’s head is not crowning. As the sac is punctured, amniotic fluid will gush out. Push the ruptured sac away from the fetus’s face as the head is delivered. Wipe the mouth and nose with gauze. If the airway is obstructed with fluid, clear the newborn’s mouth and nose using the bulb syringe. If the amniotic fluid is greenish (indicating meconium staining) instead of clear or has a foul odor, make sure you notify the receiving hospital. Meconium in the amniotic fluid may result in respiratory distress or an airway obstruction in the newborn.
+
+Umbilical Cord Around the Neck
+
+As soon as the head is delivered, use one finger to feel whether the umbilical cord is wrapped around the neck. This condition is called a nuchal cord, and it is present in 15% to 34% of term births. A nuchal cord that is wound tightly around the neck could strangle the fetus so it must be released immediately from the neck. Usually, you can slip the cord gently over the delivered head (or over the shoulder, if necessary). If this is not possible, you must cut the cord by placing two clamps about 2 inches (5 cm) apart on the cord and cutting between the clamps. Once the cord is cut, you must attempt to speed the delivery by encouraging the woman to push harder and possibly more often because the fetus will now have no oxygen supply until it is delivered and breathing spontaneously. Handle the cord very carefully; it is fragile and easily torn.
+
+Delivering the Body
+
+Once the head has been delivered, it usually rotates to one side or the other. This rotation places the body in a better position for delivery. By this time, the woman will most likely be ready to push again, and the upper shoulder will be visible in the vagina. The head is the largest part of the fetus. Once it is delivered, the body usually delivers easily. Support the head and upper body as the shoulders deliver. Make sure to always support the head with one hand. Lower the head a little to deliver the upper shoulder, and then very gently raise it to deliver the lower shoulder. Do not pull the fetus from the birth canal. Once the shoulders deliver, the abdomen and hips will appear and will slide out easily. The newborn will be extremely slippery, so make sure to support the body with your other hand as it delivers. The newborn may be covered with a white, cheesy substance called vernix caseosa. Support and hold the newborn with both of your hands. Handle the newborn firmly but carefully.
+
+Street Smarts
+
+With the delivery of a newborn, you must divide your attention between two patients. This can keep two EMTs busy, even when things go well. To ensure that possible special care needs do not result in neglect of one of the patients, designate one member of the crew to pay primary attention to each patient. Call for additional help early if you suspect that both will need special care or that one will require resuscitation.
+
+Postdelivery Care
+
+As soon as the newborn is delivered, if the mother is able and willing, hand the newborn to the mother or place the newborn on her chest or abdomen with skin-to-skin contact and cover with a blanket. As described earlier, this helps keep the newborn warm and may improve perfusion. Dry the newborn, then wrap him or her in a clean, dry blanket or towel to maintain warmth. Newborns are very sensitive to temperature, so warm the blanket or towel, if possible, before you use it. Wrap the newborn so that only the face is exposed, making sure that the top of the head is covered. Keep the neck in a neutral position so the airway remains open. Consider placing the newborn on one side. If circumstances prevent placing the newborn on the mother, cradle the newborn in your arms. Use a sterile gauze pad to wipe secretions from the newborn’s mouth and nose as needed. If your local protocols specify, keep the newborn at the same level as the woman’s vagina until the umbilical cord has been cut.
+
+Words of Wisdom
+
+Recording the time of birth is important because this information is needed for the birth certificate. It also provides you with a starting point from which to time the intervals for Apgar scores. This is even more important with multiple births. You will be busy, so you might consider asking a family member to act as “timekeeper.”
+
+Postdelivery care of the umbilical cord is important because infection is easily transmitted through the cord to the newborn. In a full-term newborn who is vigorous and not showing signs of respiratory distress, it has become generally accepted practice to place the newborn on the mother’s chest and delay cord clamping for approximately 60 seconds. In any newborn who requires immediate care for respiratory distress or other complication, prompt care takes priority over delayed cord clamping. Using the two clamps in the OB kit, clamp the cord between the woman and the newborn, preferably 6 inches (15 cm) from the newborn’s body. Place the clamps about 2 to 4 inches (5 to 10 cm) apart. When they are firmly in place, carefully cut the cord between them with sterile scissors or a scalpel. Remember, the cord is fragile; if handled roughly, it could be torn from the newborn’s abdomen, resulting in a fatal hemorrhage. Once the clamps are in place, there is no need to rush.
+
+By now, the newborn should be pink and breathing on his or her own (FIGURE 34-8). At this time, evaluate the newborn for term gestation, good muscle tone, and breathing/crying; also obtain the 1-minute Apgar score (see the section, The Apgar Score, in this chapter). If the mother is alert and in stable condition and you have not done so already, hand the newborn to her so that skin-to-skin contact can begin while you dry and wrap the newborn. If this is not possible, give the newborn, wrapped in a warm blanket, to your partner, who can monitor the newborn and complete the initial care. You need to return your attention to the woman and the delivery of the placenta.
+
+FIGURE 34-8 When you are holding the infant, use two hands to support the infant’s entire body, including the head. One hand should support the back, chest, and head without squeezing or otherwise placing excess pressure on the neck. The second hand should support the buttocks.
+
+© University of Maryland Shock Trauma Center/MIEMSS.
+
+Delivery of the Placenta
+
+The placenta is attached to the end of the umbilical cord, which is coming out of the woman’s vagina. The placenta usually delivers within a few minutes of the birth, although it may take as long as 30 minutes, so do not delay transport waiting for the placenta to deliver. Again, your job is only to assist. Never pull on the end of the umbilical cord in an attempt to speed delivery of the placenta. You may tear the cord, the placenta, or both and cause serious or perhaps life-threatening hemorrhage in the patient. A gush of bloody fluid, usually less than 500 mL, occurs before the placenta delivers and is normal and expected.
+
+The normal placenta is round, about 7 inches (18 cm) in diameter, and about 1 inch (2.5 cm) thick. One surface is smooth and covered with a shiny gray membrane. The other surface is rough, divided into lobes, and is a dark reddish-brown color similar to raw liver. Wrap the entire placenta and cord in a towel, place them into a plastic bag, and take them to the hospital. Hospital personnel will examine the placenta and the cord to make certain that the entire placenta has been delivered. If a piece of the placenta has been retained inside the woman, it could cause persistent bleeding or infection.
+
+After delivery of the placenta and before transport, place a sterile pad or sanitary pad over the vagina and straighten the woman’s legs. You can help to slow bleeding by massaging the woman’s abdomen using a firm, circular, kneading motion with one hand cupped over the top of the fundus and the other above the pubic bone (FIGURE 34-9). The abdominal skin will be wrinkled and very soft. You should be able to feel a firm, grapefruit-sized mass in the lower abdomen; this is called the fundus. The fundus is the upper end of the uterus. As you massage the fundus, the uterus will contract and become firmer. This may be uncomfortable for the woman. Reassure her and explain that it is necessary to help control the bleeding. Breastfeeding also stimulates the uterus to contract because, like massaging the uterus, it causes the production of oxytocin, a hormone that helps to contract the uterus and slow bleeding. Take a moment to congratulate the new mother and thank anyone who assisted. Be sure to record the time of birth in your patient care report.
+
+FIGURE 34-9 After delivery, massage the woman’s abdomen in a firm, circular motion.
+
+© Jones & Bartlett Learning.
+
+The following are emergency situations:
+
+The placenta has not delivered after 30 minutes.
+More than 500 mL of bleeding occurs before delivery of the placenta.
+Significant bleeding occurs after delivery of the placenta.
+
+If any of these events occur, promptly transport the woman and newborn to the hospital. Never put anything into the vagina. Place a sterile pad or sanitary pad over the woman’s vagina, administer oxygen, keep her and the newborn warm by preventing any heat loss, and monitor her vital signs closely.
+
+Postpartum Complications
+
+Some bleeding always occurs with delivery, but bleeding that exceeds approximately 1,000 mL is considered high risk for maternal mortality and morbidity. If bleeding continues after delivery of the placenta, continue to massage the uterus, but check your technique and hand placement. If the woman appears to be in shock, treat her accordingly and transport, massaging the uterus en route. Excessive bleeding after birth is usually caused by the muscles of the uterus not fully contracting. This can be from delivering more than one infant, a long labor process so the uterus is too “tired” to contract, or parts of the placenta still being inside the uterus. This condition is potentially life threatening for the woman. Cover the vagina with a sterile pad, changing the pad as often as necessary. Do not discard any blood-soaked pads; hospital personnel will use them to estimate the amount of blood loss. Also save any tissue that may have passed from the vagina.
+
+Administer oxygen if necessary, monitor vital signs frequently, and transport the patient immediately to the hospital. Never hold the woman’s legs together or pack the vagina with gauze pads in an attempt to control bleeding.
+
+Postpartum patients are also at increased risk of a venous embolism. One reason is the increased clotting ability that is a normal change of pregnancy. Also, a pregnant woman who has been on bed rest for any length of time is more prone to clots. The most common embolism seen in postpartum women is a pulmonary embolism, which is a clot that travels through the bloodstream and becomes lodged in the pulmonary circulation. This obstruction will block blood flow to the lungs and is potentially life threatening. If you deliver a newborn in the field and the woman begins to report sudden difficulty breathing or shortness of breath, consider the possibility that she has a pulmonary embolism.
+
+You should also suspect a pulmonary embolism in patients of childbearing age with respiratory complaints who have recently delivered, especially with the sudden onset of difficulty breathing or altered mental status. Women have died of a postpartum pulmonary embolism from days to several weeks or months after childbirth. Provide supportive care of the ABCs with high-flow oxygen and rapid transport to the hospital.
+
+YOU are the Provider SUMMARY
+
+What anatomic and physiologic changes occur during pregnancy? How will they affect your assessment of the patient?
+
+Most pregnancy-related changes are observed in the respiratory and cardiovascular systems. As the uterus enlarges during pregnancy, it is displaced upward from the pelvic cavity, where it is normally protected, and is therefore exposed to potential injury. The enlarged uterus pushes upward on the diaphragm. This decreases the woman’s ability to breathe deeply, so the respiratory rate increases slightly to maintain adequate minute volume. Pregnancy also increases maternal oxygen demand and consumption, and the body compensates with the increased rate as well. Blood volume increases throughout pregnancy. To accommodate the increase in total blood volume, the woman’s heart rate increases up to 20%, or about 20 beats/min, by the third trimester of pregnancy.
+
+Vital signs changes during pregnancy, such as an increase in heart rate and respiratory rate, should not be assumed to be pregnancy related if the woman experiences an acute illness or injury. Instead, assume them to be signs of shock until proven otherwise.
+
+How will you determine whether delivery is imminent or if there is enough time to transport the pregnant patient?
+
+Ask the patient how long she has been pregnant, when she is due to deliver, and if this is her first 
+pregnancy. As a general rule, labor is longer in women who are pregnant for the first time (primigravida). If the patient is experiencing contractions, ask her how far apart they are and how long they last. Ask if her bag of waters (amniotic sac) has ruptured. This typically occurs toward the end of the first stage of labor, but may not occur until the delivery itself. Ask her if she is experiencing any vaginal spotting or bleeding; during the first stage of labor a plug of mucus—sometimes mixed with blood (bloody show)—is expelled from the dilating cervix and discharged from the vagina. Ask the patient if she feels the urge to push or move her bowels as the pressure of the baby’s head on the perineum may be misinterpreted as the need to have a bowel movement. The presence of crowning is an obvious indicator that delivery is in progress. Perhaps one of the most reliable indicators of imminent delivery is when the patient states, “I’m having this baby now!” This is especially true in women who have given birth before.
+
+What are gestational diabetes and preeclampsia? How can they affect this delivery?
+
+Gestational diabetes, or diabetes of pregnancy, is a condition that develops during pregnancy and typically resolves on its own after delivery. Infants born to women with gestational diabetes are often large for their gestational age, which could lead to shoulder dystocia—a condition in which the fetus’s shoulders are too broad to fit through the woman’s pelvic opening—or other delivery complications caused by the fetus’s size. In addition, many women experience nausea before labor and have not eaten recently—factors that could lead to hypoglycemia and weakness in the woman and fetus.
+
+Preeclampsia, or pregnancy-induced hypertension, is characterized by hypertension; edema of the hands, feet, and face; and protein in the urine. Other symptoms may include visual disturbances (eg, seeing spots, blurred vision), headache, and anxiety.
+
+Untreated preeclampsia may lead to eclampsia, which is characterized by life-threatening seizures. The presence of preeclampsia, as with gestational diabetes, increases the risk of fetal distress, which may necessitate resuscitation of the newborn after delivery.
+
+Is there time to transport this patient, or should you prepare for imminent delivery?
+
+The patient is experiencing frequent (every 2 minutes) contractions that are lasting 45 seconds, and she has the urge to move her bowels, which indicates that the fetus is in the birth canal. On the basis of these factors, delivery will likely occur within the next few minutes; therefore, you and your partner should prepare for imminent delivery.
+
+How should you manage the umbilical cord situation?
+
+As soon as the head has delivered, you should assess for the location of the umbilical cord. If wrapped around the newborn’s neck, an umbilical cord must be managed immediately because if the cord is wrapped tightly around the newborn’s neck, the airway could be constricted. Usually, you can slip the cord gently over the head (or shoulders, if necessary). If not, place two clamps on the cord about 2 inches (5 cm) apart and cut between them. Delivery must proceed quickly if this is necessary, as the infant is no longer receiving oxygen from the mother once the cord is clamped. Handle the cord very carefully; it is fragile and easily torn.
+
+What would you do if the amniotic sac were still intact?
+
+If you notice that the amniotic sac seems to be intact after the head delivers or as the head is crowning, immediately puncture the membrane and allow the fluid to drain. Avoid using sharp objects to puncture the membrane; first attempt to use your gloved fingers to tear the membrane. Once the membrane ruptures and the fluid drains, wipe the traces of the membrane away from the newborn’s mouth and nose and continue with the delivery.
+
+What is involved in the routine postdelivery care of a newborn?
+
+Immediate postdelivery care of a newborn—regardless of his or her appearance—involves keeping the newborn dry and warm and facilitating effective breathing. The need for further treatment is based on assessment of the newborn’s respiratory effort, heart rate, and skin color.
+
+What immediate treatment is indicated for this newborn?
+
+The newborn is breathing; however, her heart rate is low (80 beats/min) and her trunk and extremities are cyanotic. These clinical signs indicate that she is hypoxemic and will require additional resuscitative measures. Begin positive-pressure ventilations with a bag-mask device. Newborn bradycardia is almost always the result of hypoxemia.
+
+Ventilate the newborn at a rate of 40 to 60 breaths/min for 30 seconds with room air, and 
+then reassess the heart rate. In most cases, a brief period of positive-pressure ventilation is all that is needed to increase the newborn’s heart rate. If the heart rate is still less than 100 beats/min after 30 seconds of positive-pressure ventilation, continue ventilations, slowly add oxygen, keep the newborn warm, and transport at once.
+
+What further treatment is indicated for the mother?
+
+After delivery and before transport, place a sterile pad or sanitary pad over the vaginal opening and straighten the mother’s legs. Never place any pads or dressings into the vagina. Gently massage the mother’s abdomen with a firm, circular kneading motion to cause the uterus to contract and help control bleeding.
+
+If severe bleeding occurs after placental delivery, transport immediately and treat the mother for shock. Place additional sterile pads or sanitary pads over the mother’s vaginal opening, administer high-flow oxygen if necessary, and keep her warm with blankets. Closely monitor her vital signs en route.
+
+What Apgar score should you assign to this newborn at 5 minutes after birth?
+
+This newborn has a pink body but cyanotic hands and feet; therefore, you should assign a score of 1 for appearance. Her heart rate is 120 beats/min; therefore, assign a score of 2 for the pulse. She moves her foot away when you flick the soles; therefore, assign a score of 2 for grimace. She resists your attempts to straighten her knees, which indicates good muscle tone; therefore, assign a score of 2 for activity. Finally, her respirations are rapid (40 to 60 breaths/min is a normal newborn respiratory rate); therefore, assign a score of 2 for respirations. On the basis of your assessment findings, you should assign the newborn an Apgar score of 9 at 5 minutes. Since you were busy with resuscitative measures at 1 minute, no APGAR would likely have been obtained at that time, but because of the low heart rate and generalized cyanosis, it would have been lower than the 5-minute score.
+
+Description
+
+Narrative
+
+Medic 44 is dispatched to a residence for a female in labor.
+
+Chief Complaint: Active labor
+
+History: On arrival, patient stated, “I am having my baby now!” She stated that this is her third baby. Her husband, who was present at the scene, advised that she has had gestational diabetes and preeclampsia with this pregnancy and has had regular prenatal care. The patient stated that her contractions were 2 minutes apart and lasting about 45 seconds each; she further stated that she had the urge to move her bowels and that her amniotic sac ruptured 5 hours ago.
+
+Assessment: Arrived on scene and found the patient, a 28-year-old female, lying supine in her bed. She was conscious and alert; her airway was patent, and her breathing, although increased in rate, was of adequate depth. Initial visual inspection of the vaginal area did not reveal crowning. After initial set of vital signs was obtained, reassessment of vaginal area revealed crowning.
+
+Treatment (Rx): Properly positioned patient, and prepared for delivery. Husband remained present and provided emotional support and respiratory coaching to his wife. Delivery of head revealed nuchal cord, which was easily corrected by sliding the cord over the shoulders. Delivered the rest of the female infant without difficulty at 0645. Allowed mother to hold the newborn. Clamped and cut the umbilical cord. Placental delivery occurred approximately 5 minutes after the birth of the baby. Reassessed mother’s vital signs, and provided fundal massage for mild postpartum bleeding.
+
+Transport: Assisted mother onto ambulance gurney and secured newborn in a car seat for movement to the same ambulance for transport to the hospital. En route, patient remained stable. Reassessment of vaginal bleeding revealed that it had stopped. Transported mother and her baby to the hospital without incident. Assisted mother onto a hospital bed and the infant was placed on a warming bed to be evaluated by nursery staff. Provided verbal report to attending physician. Medic 44 returned to service at 0753.
+
+**End of report**
+
+aNote: Even though the mother and newborn are transported together in the same ambulance, two patient care reports are needed—one for the mother and one for the newborn. The specific assessment findings for the infant are noted in the other report.
+
+Prep Kit
+
+Ready for Review
+
+Inside the uterus, the developing fetus is within the amniotic sac. The umbilical cord connects the woman and fetus through the placenta. Eventually, contractions of the uterus will propel the fetus through the birth canal.
+Throughout pregnancy, the body changes to accommodate the fetus. The primary systems involved with these changes are the respiratory, cardiovascular, and musculoskeletal systems.
+As a result of enlargement of the uterus, a pregnant patient’s respiratory capacity changes with increased respiratory rates and decreasing minute volumes.
+A pregnant woman’s blood volume increases by as much as 50%, and the heart rate increases by 20%.
+Increased hormone levels affect the musculoskeletal system by making the joints looser, or less stable.
+Complications of pregnancy include hypertensive disorders, bleeding, and diabetes.
+During a trauma call that involves a pregnant woman, you have two patients to consider—the woman and the unborn fetus. Trauma to the woman may have a direct effect on the condition of the fetus.
+The first stage of labor, dilation, begins with the onset of contractions and ends when the cervix is fully dilated. The second stage of labor, expulsion of the fetus, begins when the cervix is fully dilated and the fetus enters the birth canal; it ends with delivery of the 
+newborn. The third stage of labor, delivery of the placenta, begins with the delivery of the newborn and ends with the delivery of the placenta.
+Once labor has begun, it cannot be slowed or stopped; however, there is usually time to transport the patient to the hospital during the first stage of labor. During the second stage of labor, you must decide whether to deliver at the scene or transport the patient. During the third stage of labor, after delivery of the newborn, anticipate delivery of the placenta. This may occur after transport has been initiated and usually is within 30 minutes of delivery of the newborn. Warm, dry, and stimulate the infant after birth.
+Abnormal or complicated deliveries include breech deliveries (buttocks first), limb presentations (arm or leg first), and prolapse of the umbilical cord (umbilical cord first). Quickly transport the patient with a limb presentation or prolapsed umbilical cord to the hospital.
+You should place a finger or hand into the vagina for only two reasons: to keep the walls of the vagina from compressing the fetus’s airway during a breech presentation or to push the fetus’s head away from the cord when the cord is prolapsed.
+Assess a newborn for term gestation, good muscle tone, and breathing/crying to determine whether he or she requires resuscitation. Also obtain an Apgar score 1 minute and 5 minutes after birth.
+Excessive bleeding after delivery is a serious emergency. Begin fundal massage. Cover the vagina with a sterile pad. Change the pad as often as necessary and take all used pads to the hospital for examination.
+
+Vital Vocabulary
+
+abruptio placentae Premature separation of the placenta from the wall of the uterus.
+
+amniotic sac The fluid-filled, baglike membrane in which the fetus develops.
+
+anemic Describes a condition in which the patient has too few red blood cells, resulting in a decreased ability to transport oxygen throughout the body via the bloodstream.
+
+Apgar score A scoring system for assessing the status of a newborn that assigns a number value to each of five areas.
+
+birth canal The vagina and cervix.
+
+bloody show A small amount of blood in the vagina that appears at the beginning of labor and may include a plug of pink-tinged mucus that is discharged when the cervix begins to dilate.
+
+breech presentation A delivery in which the buttocks come out first.
+
+cervix The lower third, or neck, of the uterus.
+
+crowning The appearance of the fetus’s head at the vaginal opening during labor.
+
+eclampsia A pregnancy complication that is characterized by new-onset hypertension (systolic blood pressure >140 mm Hg or diastolic blood pressure >90 mm Hg) with seizure activity and preceding systemic effects, such as blurred vision, headache, or protein in the urine. It is differentiated from preeclampsia by the presence of seizure activity.
+
+ectopic pregnancy A pregnancy that develops outside the uterus, typically in a fallopian tube.
+
+embryo The early stage of development after the fertilization of the egg (first 10 weeks).
+
+endometrium The lining of the inside of the uterus.
+
+fetal alcohol syndrome A condition caused by the consumption of alcohol by a pregnant woman; characterized by growth and physical problems, mental retardation, and a variety of congenital abnormalities in her child.
+
+fetus The developing, unborn infant inside the uterus, from 10 weeks after fertilization until birth.
+
+fundus The dome-shaped top of the uterus.
+
+gestational diabetes Diabetes that develops during pregnancy in women who did not have diabetes before pregnancy.
+
+gestational hypertension A blood pressure greater than or equal to 140 mm Hg systolic or 90 mm Hg diastolic in a pregnant female in whom hypertension has not previously been diagnosed.
+
+induced abortion The elective termination of a pregnancy prior to the time of viability.
+
+lightening The movement of the fetus down into the pelvis late in pregnancy.
+
+limb presentation A delivery in which the presenting part is a single arm or leg.
+
+meconium Fetal stool. When appearing as a dark green material in the amniotic fluid, it can indicate distress or disease in the newborn; it can be aspirated into the fetus’s lungs during delivery.
+
+menarche The first menstrual cycle or onset of the first menstrual bleeding in females.
+
+menopause The cessation of menstruation, typically in the fourth or fifth decade of life.
+
+miscarriage The spontaneous passage of the fetus and placenta before 20 weeks; also called spontaneous abortion.
+
+multigravida A woman who has had previous pregnancies.
+
+nuchal cord An umbilical cord that is wrapped around the fetus’s neck.
+
+perineum The area of the skin between the vagina and the anus.
+
+placenta The tissue attached to the uterine wall that nourishes the fetus through the umbilical cord.
+
+placenta previa A condition in which the placenta develops over and covers the cervix.
+
+preeclampsia A pregnancy complication that is characterized by new-onset hypertension (systolic blood pressure >140 mm Hg or diastolic blood pressure >90 mm Hg) along with systemic effects, such as blurred vision, headache, or protein in the urine. Differentiated from eclampsia by the lack of seizure activity.
+
+presentation The position in which an infant is born; defined by the part of the body that appears first.
+
+primigravida A woman who is experiencing her first pregnancy.
+
+prolapse of the umbilical cord A situation in which the umbilical cord comes out of the vagina before the fetus.
+
+spina bifida A developmental defect in which a portion of the spinal cord or meninges may protrude outside of the vertebrae and possibly even outside of the body, usually at the lower third of the spine in the lumbar area.
+
+spontaneous abortion The loss of a pregnancy prior to 20 weeks of gestation without any preceding surgical or medical intervention. Often called a miscarriage.
+
+supine hypotensive syndrome Low blood pressure resulting from compression of the inferior vena cava by the weight of the pregnant uterus when the woman is supine.
+
+term gestation A pregnancy that has reached full term, between 39 weeks and 40 weeks, 6 days.
+
+umbilical cord The structure that connects the pregnant woman to the fetus via the placenta; contains two arteries and one vein.
+
+vernix caseosa A white, cheesy substance that covers the body of the fetus.
+
+vertex presentation A delivery in which the head of the newborn comes out first.
+
+References
+
+1.
+Abalos E, Cuesta C, Grosso AL, Chou D, Say L. Global and regional estimates of preeclampsia and eclampsia: a systematic review. Eur J Obstet Gynecol Reprod Biol 2013;170(1):1-7.
+
+2.
+American Academy of Pediatrics. Delayed umbilical cord clamping after birth. Pediatrics 2017;139(6):e20170957.
+
+3.
+American Academy of Pediatrics. To suction or not to suction: the meconium debate continues. NRP. 2019;28(1). https://downloads.aap.org/DOICH/NRP%20Instructor%20Update%20Spring_Summer%202019.pdf. Accessed February 15, 2020.
+
+4.
+American Academy of Pediatrics Committee on Fetus and Newborn, American College of Obstetricians and Gynecologists Committee on Obstetric Practice. The Apgar score. Pediatrics 2015;136(4):819-822.
+
+5.
+Ananth CV, Keyes KM, Wapner RJ. Pre-eclampsia rates in the United States, 1980–2010: age-period-cohort analysis. BMJ 2013;347:f6564.
+
+6.
+Balchin I, Whittaker JC, Lamont JF, Steer PJ. Maternal and fetal characteristics associated with meconium-stained amniotic fluid. Obstet Gynecol 2011;117(4):828-835.
+
+7.
+Beckman CRB, Ling FW, Herbert WNP, et al. Obstetrics and Gynecology. 7th ed. Baltimore, MD: Lippincott Williams & Wilkins; 2014.
+
+8.
+Branson RD, Johannigman JA. Pre-hospital oxygen therapy. Respir Care 2013;58(1):86-97.
+
+9.
+Centers for Disease Control and Prevention, National Center for Health Statistics. Multiple births. https://www.cdc.gov/nchs/fastats/multiple.htm. Reviewed January 18, 2014. Accessed February 15, 2020.
+
+10.
+Cheng HT, Wang YC, Lo HC, et al. Trauma during pregnancy: a population-based analysis of maternal outcome. World J Surg 2012;36(12):2767-2775.
+
+11.
+Combs CA, Laros RK Jr. Prolonged third stage of labor: morbidity and risk factors. Obstet Gynecol 1991;77(6):863-867.
+
+12.
+Committee on Obstetric Practice. Committee opinion no. 684: delayed umbilical cord clamping after birth. Obstet Gynecol 2017;129(1):e5-e10. doi:10.1097/AOG.0000000000001860.
+
+13.
+Committee on Practice Bulletins—Obstetrics. Practice bulletin no. 183: postpartum hemorrhage. Obstet Gynecol 2017;130(4):e168-e186. doi:10.1097/AOG.0000000000002351.
+
+14.
+Deputy NP, Kim SY, Conrey EJ, Bullard KM. Prevalence and changes in preexisting diabetes and gestational diabetes among women who had a live birth—United States, 2012–2016. MMWR 2018;67(43):1201-1207.
+
+15.
+Division of Reproductive Health, National Center for Chronic Disease Prevention and Health Promotion. Reproductive health: teen pregnancy. Centers for Disease Control and Prevention website. https://www.cdc.gov/teenpregnancy/about/index.htm. Reviewed March 1, 2019. Accessed February 15, 2020.
+
+16.
+Dombrowski MP, Bottoms SF, Saleh AA, Hurd WW, Romero R. Third stage of labor: analysis of duration and clinical practice. Am J Obstet Gynecol 1995;172(4 Pt 1):1279-1284.
+
+17.
+Gazmararian JA, Lazorick S, Spitz AM, et al. Prevalence of violence against pregnant women. JAMA 1996;275(24):1915-1920.
+
+18.
+Haydon ML, Gorenberg DM, Nageotte MP, et al. The effect of maternal oxygen administration on fetal pulse oximetry during labor in fetuses with nonreassuring fetal heart rate patterns. Am J Obstet Gynecol 2006;195(3):735-738.
+
+19.
+Hillard PJ. Physical abuse in pregnancy. Obstet Gynecol 1985;66(2):185-190.
+
+20.
+Hwang SS, Diop H, Liu CL, et al. Maternal substance use disorders and infant outcomes in the first year of life among Massachusetts singletons, 2003–2010. J Pediatr 2017;191:69-75.
+
+21.
+Jeejeebhoy FM, Zelop CM, Lipman S, et al. Cardiac arrest in pregnancy. Circulation 2015;132(18):1747-1773.
+
+22.
+Larson JD, Rayburn WF, Crosby S, Thurnau GR. Multiple nuchal cord entanglements and intrapartum complications. Am J Obstet Gynecol 1995;173(4):1228-1231.
+
+23.
+Larson JD, Rayburn WF, Harlan VL. Nuchal cord entanglements and gestational age. Am J Perinatol 1997;14(9):555-557.
+
+24.
+MacDorman MF, Declercq E. Trends and state variations in out-of-hospital births in the United States, 2004–2017. Birth 2019;46(2):279-288.
+
+25.
+Martin JA, Hamilton BE, Osterman MJK. Births in the United States, 2018. NCHS Data Brief. No. 346. July 2019. https://www.cdc.gov/nchs/data/databriefs/db346-h.pdf. Accessed February 15, 2020.
+
+26.
+Mendez-Figueroa H, Dahlke JD, Vrees RA, Rouse DJ. Trauma in pregnancy: an updated systematic review. Am J Obstet Gynecol 2013;209(1):1-10.
+
+27.
+Mhyre JM, Tsen LC, Einav S, et al. Cardiac arrest during hospitalization for delivery in the United States, 1998–2011. Anesthesiology 2014;120(4):810.
+
+28.
+National Association of State EMS Officials. National EMS Scope of Practice Model 2019. DOT HS 812-666. Washington, DC: National Highway Traffic Safety Administration. https://www.ems.gov/pdf/National_EMS_Scope_of_Practice_Model_2019.pdf. Accessed February 15, 2020.
+
+29.
+O’Reilly KB. One in three physicians has been sued; by age 55, 1 in 2 hit with suit. American Medical Association website. https://www.ama-assn.org/practice-management/sustainability/1-3-physicians-has-been-sued-age-55-1-2-hit-suit. Published January 26, 2018. Accessed February 15, 2020.
+
+30.
+Perlman JM, Wyllie J, Kattwinkel J, et al. Part 7: neonatal resuscitation: 2015 international consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations. Circulation 2015;132(16 Suppl 1):S204-S241.
+
+31.
+Schäffer L, Burkhardt T, Zimmermann R, Kurmanavicius J. Nuchal cords in term and postterm deliveries—do we need to know? Obstet Gynecol 2005;106(1):23-28.
+
+32.
+Sheiner E, Abramowicz JS, Levy A, et al. Nuchal cord is not associated with adverse perinatal outcome. Arch Gynecol Obstet 2006;274(2):81-83.
+
+33.
+Stewart DE. Incidence of postpartum abuse in women with a history of abuse during pregnancy. CMAJ 1994;151(11):1601-1604.
+
+34.
+Substance Abuse and Mental Health Services Administration. Key substance use and mental health indicators in the United States: results from the 2016 National Survey on Drug Use and Health. https://www.samhsa.gov/data/sites/default/files/NSDUH-FFR1-2016/NSDUH-FFR1-2016.pdf. Published September 2017. Accessed February 15, 2020.
+
+35.
+Wyckoff MH, Aziz K, Escobedo MB, et al. Part 13: neonatal resuscitation: 2015 American Heart Association guidelines update for cardiopulmonary resuscitation and emergency cardiovascular care. Circulation 2015;132(Suppl 2):S543-S560.

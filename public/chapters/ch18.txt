@@ -1,0 +1,1252 @@
+Neurologic Emergencies
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Medicine
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely ill patient.
+
+Neurology
+
+Anatomy, presentations, and management of
+
+Decreased level of responsiveness (pp 724–725, 735–737, 749)
+Seizure (pp 724–725, 732–735, 748–749)
+Stroke (pp 724–725, 727–731, 747–748)
+
+Anatomy, physiology, pathophysiology, assessment, and management of
+
+Stroke/transient ischemic attack (pp 724–731, 737–748)
+Seizure (pp 724–725, 737–745, 748–749)
+Status epilepticus (pp 724–725, 737–744, 744–749)
+Headache (pp 724–727, 737–741, 744–747)
+
+KNOWLEDGE OBJECTIVES
+
+Describe the anatomy, physiology, and functions of the brain and spinal cord. (pp 724–726)
+Discuss the different types of headaches, the possible causes of each, and how to distinguish a harmless headache from a potentially life-threatening condition. (pp 726–727)
+Explain the various ways blood flow to the brain may be interrupted and cause a cerebrovascular accident. (pp 727–728)
+Discuss the causes, similarities, and differences of an ischemic stroke, hemorrhagic stroke, and transient ischemic attack. (pp 728–730)
+List the general signs and symptoms of stroke and how those symptoms manifest if the left hemisphere of the brain is affected and if the right hemisphere of the brain is affected. (pp 730–731)
+List three conditions with symptoms that mimic stroke and the assessment techniques EMTs may use to identify them. (p 731)
+Define a general seizure, focal-onset seizure, and status epilepticus; include how they differ from each other and their effects on patients. (pp 732–733)
+Describe how the different stages of a seizure are characterized. (p 733)
+Discuss the importance for EMTs to recognize when a seizure is occurring or whether one has already occurred in a patient. (pp 734–735)
+Explain the postictal state and the specific patient care interventions that may be necessary. (p 735)
+Define altered mental status; include possible causes and the patient assessment considerations that apply to each. (pp 735–737, 749)
+Discuss scene safety considerations when responding to a patient with a neurologic emergency. (pp 737–738)
+Explain the special considerations required for pediatric patients who exhibit altered mental status. (p 737)
+Explain the primary assessment of a patient who is experiencing a neurologic emergency and the necessary interventions that may be required to address all life threats. (pp 738–739)
+Describe the process of history taking for a patient who is experiencing a neurologic emergency and how this process varies depending on the nature of the patient’s illness. (pp 739–741)
+Explain the secondary assessment of a patient who is experiencing a neurologic emergency. (pp 741–745)
+Explain how to use stroke assessment tools to rapidly identify a stroke patient; include two commonly used tools. (pp 741–744)
+Explain the concept of a stroke alert and the important time frame for the most successful treatment outcome for a patient who is suspected of having a stroke. (pp 745–746)
+List the key information EMTs must obtain and document for a stroke patient during assessment and reassessment. (pp 741–745)
+Explain the care, treatment, and transport of patients who are experiencing headaches, stroke, seizure, and altered mental status. (pp 745–749)
+Explain the special considerations required for geriatric patients who are experiencing a neurologic emergency. (p 747)
+
+SKILLS OBJECTIVE
+
+Demonstrate how to use a stroke assessment tool such as the Cincinnati Prehospital Stroke Scale, 3-Item Stroke Severity Scale (LAG), or BE-FAST mnemonic to test a patient for aphasia, facial weakness, and motor weakness. (pp 741–742)
+
+Introduction
+
+Stroke is the fifth leading cause of death and a leading cause of disability in the United States, according to the American Stroke Association. Although stroke is common in geriatric patients, it may happen to anyone. Contributing factors for stroke include family history and race and ethnicity; African Americans, Hispanics, and Asians have an increased risk of stroke. Fortunately, treatments are available for stroke, and many hospitals are certified stroke centers. Some patients can avoid the devastating consequences of an acute stroke if they reach a hospital in time for treatment.
+
+Seizures and altered mental status may occur in patients with brain disorders. Seizures may occur as a result of a recent or a prior head injury, a brain tumor, a metabolic disease, fever, or a genetic disposition. Your ability to recognize when a seizure has occurred or is occurring is a critical step because you can then provide the appropriate management.
+
+Altered mental status is common in patients with a wide variety of medical conditions. However, avoid making assumptions about the cause of a patient’s altered mental status. Many causes are possible, some obvious, some not: intoxication, head injury, hypoxia, stroke, metabolic disturbances, and many more. Treatment also varies based on what causes the altered mental status. Patients with altered mental status can be challenging in that they may be difficult to handle and frustrating to treat. This chapter will help you better understand, communicate with, and care for patients experiencing neurologic emergencies. Remember, your professionalism is paramount in these situations.
+
+This chapter describes the structure and function of the brain and reviews the most common causes of brain disorders, including stroke, transient ischemic attacks (TIAs), seizures, headaches, and altered mental status. The signs and symptoms of each condition are explained as well as how to approach and assess a patient with a neurologic emergency and why prompt transport to an appropriate medical facility is so important.
+
+Anatomy and Physiology
+
+The brain is the body’s computer. It controls breathing, speech, and all other body functions. All thoughts, memories, needs, and desires reside in the brain. Different parts of the brain perform different functions. For example, some parts of the brain receive input from the senses, including sight, hearing, taste, smell, and touch; some control the 
+muscles and movement; and some control the formation of speech.
+
+The brain is divided into three major parts: the brainstem, the cerebellum, and the cerebrum, which is the largest part (FIGURE 18-1). The brainstem controls the most basic functions of the body, such as breathing, blood pressure, swallowing, and pupil constriction. Located just behind the brainstem is the cerebellum, which controls muscle and body coordination. The cerebellum is responsible for coordinating complex tasks that involve many muscles, such as standing on one foot without falling, walking, writing, picking up a coin, and playing the piano.
+
+FIGURE 18-1 The brain is well protected within the skull. The brain’s major parts are the cerebrum, the cerebellum, and the brainstem.
+
+© Jones & Bartlett Learning.
+
+The cerebrum, located above the cerebellum, is divided down the middle into the right and left cerebral hemispheres. Each hemisphere controls activities on the opposite side of the body. The front part of the cerebrum controls emotion and thought, and the middle part controls sensation and movement. The back part of the cerebrum processes sight. In most people, speech is controlled on the left side of the brain, near the middle of the cerebrum.
+
+YOU are the Provider
+
+At 1823 hours, your unit is dispatched to 106 Scottie Drive. The dispatcher states that a 58-year-old woman is reported to be experiencing a seizure. Bystanders report the patient is unresponsive, with shaking of her extremities and torso. You respond to the scene, which is located approximately 4 miles from your station. The weather is cloudy, the traffic is moderate, and the temperature is 87°F (30.6°C). While en route, you and your partner discuss the different types of seizures.
+
+On the basis of the dispatch information, what type of seizure is the patient most likely experiencing?
+What are some common causes of seizures in this patient’s age group?
+
+Messages sent to and from the brain travel through nerves. Twelve pairs of cranial nerves run directly from the brain to various parts of the body, especially in the head, such as the eyes, ears, nose, and face. The remaining nerves join in the spinal cord and exit the brain through a large opening in the base of the skull called the foramen magnum (FIGURE 18-2). At each vertebra in the neck and back, two nerves, called spinal nerves, branch out from the spinal cord, one on each side, and carry signals to and from the body.
+
+FIGURE 18-2 The spinal cord is the continuation of the brainstem. It exits the skull at the foramen magnum and extends down to the level of the second lumbar vertebra.
+
+© Jones & Bartlett Learning.
+
+Pathophysiology
+
+Many different disorders may cause brain dysfunction or other neurologic symptoms and may affect the patient’s level of consciousness, speech, and voluntary muscle control. The brain is most sensitive to changes in oxygen, glucose, and temperature levels. A significant change in any one of these three levels will result in a neurologic change. In general, if the problem is caused primarily by disorders in the heart and lungs, the entire brain will be affected. For example, when blood flow is stopped (cardiac arrest), the patient will go into a coma, a state of profound unconsciousness, and permanent brain damage can result within minutes. However, if the primary problem is in the brain, such as a poor blood supply to one side of the brain, the patient may have signs and symptoms affecting only one side of the body. A low oxygen level in the bloodstream will affect the entire brain, often causing 
+anxiety, restlessness, and confusion. Low blood glucose levels (hypoglycemia) can cause a wide spectrum of symptoms ranging from mild confusion to symptoms that mimic stroke.
+
+Headache
+
+One of the most common complaints of pain you will hear from your patients is headache. Because a headache is subjective, it may be a symptom of another condition or it may be considered a neurologic condition on its own. Millions of people experience a headache every year, but only a small percentage of these are caused by a serious medical condition. The brain and skull do not actually sense pain because neither contains pain receptors. The pain associated with a headache is felt from the surrounding areas of the face; scalp; meninges (membranes that cover the brain and spinal cord); larger blood vessels; and muscles of the head, neck, and face.
+
+Tension headaches, migraines, and sinus headaches are the most common types of headaches. These types of headaches are not considered life threatening, although they may be debilitating for the patient. Tension headaches are caused by muscle contractions in the head and neck and are attributed to stress. Patients usually describe the pain as squeezing, dull, or an ache. This type of headache typically does not have any associated symptoms and usually does not require medical attention.
+
+Migraine headaches are thought to be caused by changes in blood vessel size in the base of the brain. Both adults and children can experience migraine headaches. Women are three times as likely as men to experience migraines. Frequently, the patient will have a history of migraines and will tell you that this episode is similar to one in the past. Pain from a migraine headache is usually described as pounding, throbbing, or pulsating. Migraines are often associated with nausea and vomiting and may be preceded by visual warning signs such as flashing lights or partial vision loss. These headaches can last for several hours to days.
+
+Sinus headaches are caused by pressure that is the result of fluid accumulation in the sinus cavities. Patients may also have coldlike signs and symptoms of nasal congestion, cough, and fever if they have a sinus infection. Patients may report increased pain when they bend over or when their heads are moved forward. This type of headache is usually self-limiting, and prehospital emergency care is not required.
+
+Although most headaches are not life threatening, some patients with a chief complaint of headache will require medical attention. Hemorrhagic stroke (bleeding in the brain), brain tumor, and meningitis are serious neurologic conditions that may include headache as a symptom. Be concerned if the patient reports a sudden-onset, severe headache or a sudden-onset headache that has associated symptoms. Headaches accompanied by fever, stiff neck, seizures, or altered mental status or following a head trauma are potentially life threatening and require a complete assessment and transport to the hospital (TABLE 18-1). A hemorrhagic stroke will often present with a complaint of headache that is described as “the worst headache of my life.” If a patient describes a headache this way, you should have a very high index of suspicion and transport expeditiously to the hospital. An incident with multiple patients reporting a headache may indicate carbon monoxide poisoning.
+
+TABLE 18-1 Headache Red Flags
+
+A patient who has a headache associated with any of the following should be evaluated for a potentially life-threatening condition:
+
+Sudden onset of symptoms
+Headache described by the patient as “the worst headache of my life”
+Explosive/thunderclap pain
+Altered mental status
+Age older than 50 years
+Depressed immune system (known to be at higher risk for infection)
+Neurologic deficits
+Neck stiffness/pain
+Fever
+Changes in vision
+One-sided paralysis or weakness
+
+
+© Jones & Bartlett Learning.
+
+A sudden, severe headache, often described as the worst pain the patient has ever had, could 
+be a sign of a hemorrhagic stroke. The blood from a ruptured blood vessel irritates the tissues of the brain and can cause increased intracranial pressure (ICP), resulting in severe headache pain. This type of pain may initially be localized and then become more diffuse as the irritation in the meninges spreads. You should suspect a hemorrhagic stroke in patients with a severe headache, seizures, and altered mental status. Early signs of increased ICP include headache, vomiting, altered mental status, and seizures. Increasing ICP may also be caused by a hemorrhagic stroke (a blood vessel swells and ruptures), a tumor, or head trauma that may have occurred hours or days before this event. During your patient assessment, ask if the patient has experienced any recent head trauma.
+
+YOU are the Provider
+
+You arrive at the scene, where you are greeted by the patient’s sister. She tells you they were having a conversation when the patient suddenly grabbed both sides of her head and then began “shaking all over.” The patient is lying on the floor in her living room with a pillow under her head. She is conscious but confused and reports a severe headache. You perform an assessment as your partner opens the jump bag.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Slightly pale; skin is dry
+
+
+Level of consciousness
+
+	
+
+Conscious, but confused
+
+
+Airway
+
+	
+
+Open; clear of secretions and foreign bodies
+
+
+Breathing
+
+	
+
+Rapid rate; adequate depth
+
+
+Circulation
+
+	
+
+Radial pulse rapid and bounding
+
+Your partner prepares to take the patient’s vital signs. The patient’s sister tells you her sister has never had a seizure before. The patient is wearing a medical alert bracelet, which identifies her medical history of high blood pressure, heart disease, and type 2 diabetes.
+
+What additional questions should you ask the patient’s sister?
+What prehospital assessments can you perform to determine the possible cause of the patient’s seizure?
+What treatment is indicated at this point?
+
+Bacterial meningitis, an inflammation of the meninges caused by a bacterial infection, is a central nervous system infection in which the patient may complain of a headache, stiff neck, fever, and sensitivity to light. This is a serious condition requiring prompt medical attention and is highly contagious. Use standard precautions and provide supportive care of the XABCs. Provide a quiet, darkened environment when possible and avoid using lights and siren.
+
+Stroke
+
+A cerebrovascular accident (CVA), or stroke, is an interruption of blood flow to an area within the brain that results in the loss of brain function. In the context of a total lack of oxygen, brain cells 
+stop functioning and begin to die within minutes. Medical science currently has little to offer in the way of treatment once brain cells are dead. However, when oxygen levels are decreased, but not absent, because an insufficient amount of blood is getting through, brain cells may be damaged more slowly. It may take several hours or more for brain cells to die in this situation. When brain cells die or are injured, severe disability may result. For example, if cells that are responsible for controlling the left arm are starved for oxygen, the patient will not be able to move that arm. The brain cells will develop ischemia, a reduction in blood supply that results in inadequate oxygen being supplied to the brain cells. This causes those cells to stop functioning properly. If normal blood flow is restored to that area of the brain in time, the cells will not die and the patient may regain full use and control of the arm.
+
+Unfortunately, many patients experiencing a stroke deny or ignore their symptoms and delay seeking medical attention. The delay in seeking care can result in devastating consequences, because “time is brain.”
+
+Words of Wisdom
+
+Stroke patients who receive treatment within the first few hours of the onset of stroke symptoms have a much greater chance of surviving and avoiding long-term brain damage. Patients with ischemic strokes, the most common type of stroke, may be candidates for treatment with medications to lyse or dissolve the clot that is causing the stroke or with treatment to remove the clot under x-ray control, but these treatments must be completed soon after a stroke to have the best chance of reversing the symptoms. Note the time of symptom onset and transport to a stroke center depending on local protocol. Sometimes the gap from last known well time to initiation of effective treatment can be 24 hours or longer, but sooner is better in terms of restoring long-term function.
+
+Types of Stroke
+
+The two main types of stroke are ischemic and hemorrhagic. An ischemic stroke occurs when blood flow through the cerebral arteries is blocked. In hemorrhagic stroke, a blood vessel ruptures and the accumulated blood causes increased pressure in the brain.
+
+Ischemic Stroke
+
+According to the American Stroke Association, ischemic stroke is the most common type of stroke, accounting for 87% of all strokes. When blood flow to a specific part of the brain is stopped by a blockage (blood clot) inside a blood vessel, the result is an ischemic stroke. Patients who experience an ischemic stroke may have dramatic symptoms, including loss of movement on the side of the body opposite the side where the occlusion has occurred.
+
+This blockage may be due to thrombosis, where a clot forms at the site of blockage, or an embolus, where the blood clot forms in a remote area (such as a diseased heart) and then travels to the site of the blockage. Patients with atrial fibrillation (a heart rhythm where the atria shake rather than squeeze) are prone to ischemic strokes caused by an embolus and often take blood thinners to reduce the risk of these events.
+
+As with coronary artery disease, atherosclerosis in the blood vessels is often the cause of ischemic stroke. Atherosclerosis is a disorder in which calcium and cholesterol build up, forming plaque inside the walls of the blood vessels. This plaque may obstruct blood flow and interfere with the vessels’ ability to dilate. Eventually, atherosclerosis may cause complete occlusion of an artery (FIGURE 18-3). In other cases, an atherosclerotic plaque in the carotid artery in the neck ruptures. 
+A blood clot forms over the crack in the plaque. Sometimes, it grows large enough to completely block all blood flow through that artery. The parts of the brain supplied by the artery are deprived of oxygen and stop functioning.
+
+FIGURE 18-3 Atherosclerosis can damage the wall of a cerebral artery, producing narrowing and/or a blood clot. When a vessel is narrowed or completely blocked, blood flow to part of the brain may be blocked, causing brain cells to die because of the lack of adequate oxygenation.
+
+© Jones & Bartlett Learning.
+
+Even if the blockage in the carotid artery is not complete, smaller pieces of the blood clot may embolize (break off and be carried by the normal flow of blood) deep into the brain, where they may become lodged in a smaller branch of a blood vessel. This cerebral embolism then blocks blood flow (FIGURE 18-4). Depending on the location of the lodged blood clot, the patient’s symptoms can vary widely, from nothing at all to complete paralysis or loss of function to the areas or functions of the body controlled by that portion of the brain.
+
+FIGURE 18-4 An embolus, a blood clot formed elsewhere in the body (for example, on a diseased heart valve), can travel through the body’s vascular system, lodge in a cerebral artery, and cause a stroke.
+
+© Jones & Bartlett Learning.
+
+Hemorrhagic Stroke
+
+Hemorrhagic stroke occurs as a result of bleeding inside the brain. According to the American Stroke Association, hemorrhagic strokes account for 13% of all strokes. In hemorrhagic stroke, a blood vessel ruptures and the accumulated blood then forms a blood clot, which compresses the brain tissue next to it. The compression prevents oxygenated blood from getting into the area, and the brain cells begin to die. Cerebral hemorrhages are often massive and rapidly fatal.
+
+Hemorrhagic stroke commonly occurs in people experiencing stress or exertion. The people at highest risk for hemorrhagic stroke are those with extremely high blood pressure or long-term untreated elevated blood pressure. Many years of high blood pressure weaken the blood vessels in the brain. If a vessel ruptures, the bleeding in the brain will increase the pressure inside the cranium. Proper treatment of high blood pressure can help prevent this long-term damage to the blood vessels, decreasing the risk of this devastating complication.
+
+Some people are born with a weakness in the walls of an artery. An aneurysm, a swelling or enlargement of the wall of an artery resulting from a defect or weakening of the arterial wall, may then develop. FIGURE 18-5 is an angiogram showing a cerebral aneurysm. The most notable symptom of a ruptured aneurysm is often a sudden-onset, severe headache, typically described by the patient as the worst headache he or she has ever had. The headache is caused by the irritation of blood on the brain tissue after the artery swells and ruptures. A hemorrhagic stroke in an otherwise healthy young person is often caused by a weakness in a blood vessel called a berry aneurysm. This type of aneurysm resembles a tiny balloon (or berry) that juts out from 
+the artery. When the aneurysm is overstretched and ruptures, blood spurts into an area between two of the coverings of the brain called the subarachnoid space. These types of strokes are called subarachnoid hemorrhages. If the patient gets to the hospital quickly, surgical repair of the aneurysm may be possible. However, like other brain bleeding and cerebral hemorrhage, this condition is often fatal.
+
+FIGURE 18-5 An angiogram showing a cerebral aneurysm.
+
+© Living Art Enterprises/Science Source.
+
+Transient Ischemic Attack
+
+In a patient with coronary artery disease, blood flow to the heart muscle may be obstructed, causing chest pain (angina), which is considered a warning sign of a potential myocardial infarction. Similarly, when blood flow to the brain is obstructed due to atherosclerosis or a small blood clot, the patient may exhibit signs of a stroke. When these strokelike symptoms resolve on their own in less than 24 hours, the event is called a transient ischemic attack (TIA). Some people call these mini strokes. As with angina, no actual death of tissue (infarction) occurs with a TIA. However, because symptoms of a TIA can last up to 24 hours, you may not be able to differentiate between a stroke and a TIA.
+
+Although most patients with TIAs do well, every TIA is an emergency. It may be a warning sign that a more significant stroke may occur in the future. Approximately one-third of patients who have a TIA will experience a stroke soon after the TIA. For this reason, all patients with a TIA should be evaluated by a physician to determine whether preventive action should be taken.
+
+Signs and Symptoms of Stroke
+
+The general signs and symptoms of stroke include the following:
+
+Facial drooping
+Sudden weakness or numbness in the face, arm, leg, or one side of the body
+Decreased or absent movement and sensation on one side of the body
+Lack of muscle coordination (ataxia) or loss of balance
+Sudden vision loss in one eye; blurred or double vision or abnormal eye movements
+Difficulty swallowing (a primary reason for good airway management in a patient with a stroke)
+Decreased level of responsiveness
+Speech disorders
+Aphasia; difficulty expressing thoughts or inability to use the right words (expressive aphasia) or difficulty understanding spoken words (receptive aphasia)
+Slurred speech (dysarthria)
+Sudden and severe headache
+Confusion
+Dizziness
+Weakness
+Combativeness
+Restlessness
+Tongue deviation
+Coma
+Left Hemisphere
+
+If the left cerebral hemisphere has been affected by a stroke, the patient may exhibit a speech disorder called aphasia, the inability to produce or understand speech. Speech problems can vary widely. Some patients will have trouble understanding speech but will be able to speak clearly. You can detect this problem by asking the patient a question such as “What day is today?” The patient may respond with an inappropriate answer such as “Green.” The speech is clear, but it does not make sense. Other patients will be able to understand the question but cannot produce the right sounds to provide an answer. Strokes that affect the left side of the brain can also cause paralysis of the right side of the body.
+
+Right Hemisphere
+
+If the right cerebral hemisphere of the brain is not getting enough blood, the patient will have trouble moving the muscles on the left side of the body. Usually, the patient will understand language and be able to speak, but the words may be slurred and hard to understand.
+
+Interestingly, patients with right-hemisphere strokes may be completely oblivious to their problems. If you ask these patients to lift their left arms and they cannot, they will lift their right arms instead. Patients will seem to have forgotten that their left arms even exist. This symptom is called neglect. Patients with conditions affecting the back part of the cerebrum may neglect certain parts of 
+their vision. Generally, this is hard to detect in the field because patients compensate without conscious effort. Nevertheless, be aware of the possibility. Sit or stand on the patient’s “good” side because he or she may be unable to see things on the “bad” side.
+
+Neglect and lack of pain cause many patients who have had strokes to delay seeking help. A patient may be unaware that he or she has a problem until someone points out that some part of the patient’s body is not functioning properly.
+
+Bleeding in the Brain
+
+Patients with bleeding in the brain (cerebral hemorrhage) may have very high blood pressure. High blood pressure can either cause the bleeding or be a compensatory response to the bleeding. Blood pressure increases as the body attempts to force more oxygen to the area of the brain where the damage is occurring. Remember, the brain is located inside a box (skull) with only a few openings. When bleeding occurs inside the brain, the pressure inside the skull increases. The body must increase the blood pressure to get blood to the brain’s tissues, increasing the pressure even further. A trend of increasing blood pressure is an important sign. Blood pressure may then taper off and return to normal. Significant drops in blood pressure may also occur as the patient’s condition worsens. Therefore, it is important to monitor the blood pressure for changes in these patients.
+
+Conditions That May Mimic Stroke
+
+The following conditions may appear to be a stroke:
+
+Hypoglycemia
+A postictal state (period following a seizure that lasts between 5 and 30 minutes, characterized by labored respirations and some degree of altered mental status)
+Subdural or epidural bleeding (a collection of blood near the skull that presses on the brain)
+
+Because oxygen and glucose are needed for brain metabolism, a patient with hypoglycemia may present in a manner similar to a patient who is experiencing a stroke. Good patient assessment includes finding out whether the patient’s medical history includes diabetes. Always check the blood glucose level in patients with altered mental status if allowed by your local protocol.
+
+A patient in a postictal state may look like a patient who is experiencing a stroke. However, in most cases, a patient who has had a seizure will recover rapidly, within several minutes.
+
+Subdural and epidural bleeding usually occur as a result of trauma. The dura is the leathery covering of the brain that lies next to the skull. A fracture near the temples may cause an artery to bleed on top of the dura, resulting in pressure on the brain (FIGURE 18-6A). The onset of epidural bleeding is usually very rapid after injury. When the veins just below the dura bleed, this is referred to as subdural bleeding (FIGURE 18-6B). Subdural bleeding is slower than epidural bleeding, sometimes occurring over a period of several days.
+
+FIGURE 18-6 Trauma to the head may result in intracranial bleeding. A. Bleeding outside the dura and under the skull is called epidural bleeding. B. Bleeding beneath the dura but outside the brain is called subdural bleeding.
+
+A, B: © Jones & Bartlett Learning.
+
+With subdural and epidural bleeding, the onset of strokelike signs and symptoms may be subtle. The patient or family may not even remember the original injury that is causing the bleeding.
+
+Words of Wisdom
+
+With epidural hemorrhage after a head injury, the patient may have normal mental status for a period of time (usually minutes to hours), only to deteriorate markedly. This period between injury and deterioration is called a lucid interval.
+
+Seizures
+
+EMS calls frequently involve seizures. A seizure is a neurologic episode caused by a surge of electrical activity in the brain. It can take the form of a convulsion, characterized by generalized, uncoordinated muscle activity, and/or possibly a temporary alteration in consciousness. Nearly 3.5 million people in the United States have epilepsy, which is a common cause of seizures. Seizures are classified as either generalized or focal, and their underlying cause can be either known (ie, secondary to a brain tumor or a metabolic disorder) or unknown (idiopathic).
+
+A generalized seizure results from abnormal electrical discharges from large areas of the brain, involving both hemispheres. It is typically characterized by unconsciousness and a generalized severe twitching of the body’s muscles that lasts several minutes or longer (identified as “motor”). In generalized motor seizures (sometimes classified as tonic-clonic), almost all of the muscles in the body are contracting at the same time, causing twitching or jerking motions. In other cases, the seizure may simply be characterized by a brief lapse of consciousness in which the patient seems to stare and not to respond to anyone. This type of seizure does not involve any changes in motor activity and is called a generalized-onset absence seizure.
+
+A focal seizure begins in one part of the brain. Focal-onset seizures are classified as either aware or impaired-awareness, and either type can be motor or nonmotor (absence).
+
+In a focal-onset aware seizure, no change occurs in the patient’s level of consciousness. Patients may report numbness, weakness, or dizziness. The senses may also be involved; the patient may report visual changes and unusual smells or tastes. A focal-onset aware (motor) seizure may also cause twitching of the muscles and the extremities that may spread slowly from one part of the body to another, but it is not characterized by the dramatic severe twitching and muscle movements seen in a generalized seizure. The patient may also experience brief paralysis.
+
+In a focal-onset, impaired-awareness seizure, the patient has an altered mental status and does not interact normally with his or her environment. This type of seizure results from abnormal discharges from the temporal lobe of the brain. Other signs may include lip smacking, eye blinking, and isolated convulsions or jerking of the body or one part of the body such as an arm. The patient may experience unpleasant smells and visual hallucinations, exhibit uncontrollable fear, or exhibit repetitive physical behavior such as constant sitting and standing. In impaired-awareness seizures, the patient usually does not remember events occurring during the seizure.
+
+Some focal-onset seizures remain on only one side of the body. Others begin on one side and gradually progress to the entire body. In focal-onset aware seizures, the patient may have no loss of consciousness but still experience body shaking or muscle tremors. Most people with lifelong or chronic seizures tolerate these events reasonably well without complications, but in some patients, seizures may signal life-threatening conditions.
+
+Often, a patient may experience a warning sign prior to the event. This is referred to as an aura. An aura can include visual changes (flashing lights or blind spots in the field of vision) or hallucinations (seeing, hearing, or smelling things that are not actually present). People with a history of seizures recognize their auras and usually take steps to minimize injury, such as sitting or lying down, knowing what is about to happen. However, be aware that auras do not occur prior to every seizure, and not all patients with a seizure disorder experience an aura.
+
+A generalized motor seizure may be characterized by sudden loss of consciousness followed by chaotic muscle movement and tone. The patient may experience a tonic phase, usually lasting only seconds, in which there is a period of extreme muscular rigidity. This period is usually followed immediately by a clonic phase, lasting much longer, of constant muscle contraction and trembling, tongue biting, bladder incontinence, or bowel incontinence. During a generalized seizure, the patient 
+typically may exhibit bilateral movement characterized by a cycle of muscle rigidity and relaxation. Throughout a generalized seizure, the patient exhibits tachycardia, hyperventilation, sweating, and intense salivation; however, other responses are also possible.
+
+Generalized motor seizures typically last less than 5 minutes and are followed by a lengthy period (5 to 30 minutes or more) called a postictal state, in which a patient is unresponsive at first and gradually regains consciousness. The postictal state is over when the patient regains a complete return of his or her normal level of consciousness. In most cases, the patient will gradually begin to recover and awaken but appear dazed, confused, and fatigued. In contrast, a generalized nonmotor or absence seizure may last for just seconds, after which the patient fully recovers with only a brief lapse of memory of the event.
+
+Seizures lasting more than 5 minutes are at risk for progressing to status epilepticus, which describes seizures that continue every few minutes without the person regaining consciousness or that last longer than 30 minutes.
+
+Recurring or prolonged seizures should be considered immediately life-threatening situations in which patients need emergency medical care. If the patient does not regain consciousness or the seizure continues, protect the patient from self-harm, and call for advanced life support (ALS) backup. These patients need advanced airway management and medication to stop the seizure.
+
+Causes of Seizures
+
+Some seizure disorders, such as epilepsy, are congenital. Other types of seizures may be caused by high fevers, structural problems in the brain, or metabolic or chemical problems in the body (TABLE 18-2). In addition, a percentage of the population will experience a seizure for which the cause cannot be determined (idiopathic). Epileptic seizures can usually be controlled with medications. Medications used most often to treat seizures include the following:
+
+TABLE 18-2 Common Causes of Seizures
+
+Type
+
+	
+
+Cause
+
+
+Epileptic
+
+	
+
+Congenital origin
+
+
+Structural
+
+	
+
+Tumor (benign or cancerous)
+
+Infection (brain abscess)
+
+Scar tissue from injury (within the skull)
+
+Head trauma
+
+Stroke
+
+
+Metabolic
+
+	
+
+Hypoxia
+
+Abnormal blood chemical values
+
+Hypoglycemia
+
+Poisoning
+
+Drug overdose
+
+Sudden withdrawal from alcohol or medications
+
+
+Febrile
+
+	
+
+Sudden high fever (primarily in children)
+
+
+© Jones & Bartlett Learning.
+
+Levetiracetam (Keppra)
+Phenytoin (Dilantin)
+Phenobarbital
+Carbamazepine (Tegretol)
+Valproate (Depakote)
+Topiramate (Topamax)
+Clonazepam (Klonopin)
+
+Patients with epilepsy will often have seizures if they stop taking their medications or if they do not take the prescribed dose on a regular basis.
+
+Seizures may also be caused by abnormalities in the brain, such as a benign or cancerous tumor, an infection (brain abscess, meningitis), or scar tissue from some type of injury within the skull. These seizures are said to have a structural cause. Seizures from a metabolic cause may result from abnormal levels of certain blood chemicals (eg, extremely low sodium level), hypoglycemia (low blood glucose level), hyperglycemia (high blood glucose level), poisons, drug overdoses, or sudden withdrawal from routine heavy alcohol or sedative drug use or even from prescribed medications. Phenytoin, a drug that is used to control seizures, may itself cause seizures if the person takes too much.
+
+Seizures may also result from sudden high fevers, primarily in children. These febrile seizures are frightening for parents but are generally well tolerated by the child. Always transport a child who has had a febrile seizure to the hospital, as the seizure may be a sign of a serious medical condition.
+
+The Importance of Recognizing Seizures
+
+Regardless of the type or the cause of a seizure, it is important for you to recognize when a seizure is occurring or whether one has already occurred. You must also determine whether this episode differs from any previous ones. For example, if the previous seizure occurred on only one side of the body and this seizure occurs over the entire body, an additional or new problem may be involved. In addition to recognizing that seizure activity has occurred and/or that something different may now be occurring, you must recognize the postictal state and the complications of seizures.
+
+Because most seizures involve a vigorous twitching of the muscles, the muscles use a lot of oxygen. This excessive demand consumes oxygen that is needed for the vital functions of the body. As a result, there is a buildup of acids in the bloodstream, and the patient may turn cyanotic (blue lips, tongue, and skin) from the lack of oxygen. Often, the seizures themselves prevent the patient from breathing normally, making the problem worse. In a patient with diabetes, the blood glucose level may decrease because of the excessive muscular contraction of a seizure. If possible, closely monitor the blood glucose level after a patient with diabetes has a seizure.
+
+YOU are the Provider
+
+Your partner reports the patient’s vital signs. The patient tells you she is nauseated and her headache, which is still severe, is located on both sides of her head. She further tells you the last thing she remembers was the sudden, severe headache. When she woke up, she was lying on the floor with a pillow under her head. She appears to be having difficulty moving her left side. Her sister tells you she caught the patient before she struck the ground.
+
+Recording Time: 4 Minutes
+
+
+Respirations
+
+	
+
+14 breaths/min; adequate depth
+
+
+Pulse
+
+	
+
+100 beats/min; strong and regular
+
+
+Skin
+
+	
+
+Pink, warm, and moist
+
+
+Blood pressure
+
+	
+
+200/112 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+96% (on ambient air)
+
+The patient’s blood glucose level is assessed and noted to be 97 mg/dL. Her sister hands you the patient’s medication list, which includes benazepril, hydrochlorothiazide, and metformin. The patient says she is noncompliant with her medication regimen.
+
+What is your field impression of this patient? Why?
+On the basis of your field impression, you should monitor the patient for which additional signs and symptoms?
+
+Recognizing seizure activity also means looking at other problems associated with the seizure. For example, the patient may have fallen during the seizure episode and been injured; head injury is the most serious possibility. Some patients may experience incontinence during a generalized seizure, meaning that they may have a loss of bowel or bladder control. Therefore, one clue that unresponsive or confused patients may have had a seizure is to find that they were incontinent. Although incontinence can occur with other medical conditions, 
+sudden incontinence is likely a sign of a seizure. When the patient regains consciousness, he or she is likely to be embarrassed by this temporary loss of control. Minimize the patient’s discomfort by covering the patient and assuring him or her that incontinence is part of the loss of control that accompanies a seizure.
+
+Words of Wisdom
+
+The physician’s examination of a patient who has had a seizure will be aided greatly by information you provide about the seizure pattern and changes in that pattern. Record all pertinent information about the seizure in terms of duration, areas of body movement, and possible triggering factors. This requires effective interviewing of available witnesses, family members, and/or caregivers.
+
+The Postictal State
+
+Once a seizure has stopped, the patient’s muscles relax, becoming almost flaccid, or floppy, and the breathing becomes labored (fast and deep) to compensate for the buildup of acids in the bloodstream. By breathing faster and more deeply, the body can balance the acidity in the bloodstream. With normal circulation and liver function, the acids clear away within minutes, and the patient will begin to breathe more normally. The longer and more intense the seizures, the longer it will take for this imbalance to correct itself. Likewise, longer and more severe seizures will result in longer postictal unresponsiveness and confusion. Once the patient regains a normal level of consciousness, the postictal state is over.
+
+Words of Wisdom
+
+Interventions during the postictal state are important. Patients may be unable to maintain an open airway because of their relaxed and exhausted state; therefore, patient positioning, clearing the airway of secretions, and preventing aspiration are critical steps for achieving the best patient outcomes.
+
+In some situations, the postictal state may be characterized by hemiparesis, or weakness on one side of the body, resembling a stroke. However, unlike a stroke, hypoxic hemiparesis soon resolves. Most commonly, the postictal state is characterized by lethargy and confusion to the point that the patient may be combative. Be prepared for these circumstances in your approach to scene control and in your treatment of the patient’s symptoms. If the patient’s condition does not improve, consider other possible underlying conditions such as hypoglycemia or infection.
+
+Special Populations
+
+Status epilepticus is harmful at any age, but because of physical changes caused by the normal aging process, geriatric patients are at greater risk of hypoxia, hypotension, and/or cardiac dysrhythmias.
+
+Syncope
+
+Seizures are often mistaken for syncope (fainting); however, fainting typically occurs while the patient is standing, whereas seizures may occur in any position. Fainting is not associated with a postictal state.
+
+Altered Mental Status
+
+Aside from stroke and seizures, the most common type of neurologic emergency you will encounter is a patient with altered mental status. Simply put, altered mental status means the patient is not thinking clearly or is incapable of being awakened. In some cases, the patient will be unconscious; other times, the patient may be alert but confused (FIGURE 18-7). The range of problems is wide and the causes are many, including hypoglycemia, hypoxemia, intoxication, delirium, drug overdose, unrecognized head injury, brain infection, body temperature abnormalities, brain tumors, and overdoses and/or poisonings.
+
+FIGURE 18-7 Some patients with altered mental status may be unconscious; others may be alert but confused.
+
+© Jones & Bartlett Learning.
+
+Causes of Altered Mental Status
+Hypoglycemia
+
+The clinical picture of patients with altered mental status caused by hypoglycemia is complex. Because oxygen and glucose are needed for brain function, hypoglycemia can mimic conditions in the brain associated with stroke. In these cases, the patient may have hemiparesis similar to that seen with a stroke. The principal difference is that a patient who has experienced a stroke may be alert and attempting to communicate normally, whereas a patient with hypoglycemia almost always has an altered or decreased level of consciousness (FIGURE 18-8).
+
+FIGURE 18-8 During your assessment of a patient with an altered or decreased level of consciousness, consider the possibility of hypoglycemia.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Patients with hypoglycemia commonly, but not always, take medications that lower their blood glucose level. Thus, if the patient appears to have signs and symptoms of stroke and altered mental status, report your findings to medical control and treat the patient accordingly. Remember, patients with a decreased level of consciousness should not be given anything by mouth.
+
+Patients with hypoglycemia may also experience seizures, and you may arrive at the scene to find a patient in a postictal state: confused and disoriented or unresponsive. The mental status of a patient who has had a typical seizure is likely to improve soon after the seizure stops. In a patient with hypoglycemia, however, mental status is not likely to improve, even after several minutes. Consider the possibility of hypoglycemia in a patient who has had a seizure, especially if the patient has a history of diabetes.
+
+Likewise, consider hypoglycemia in a patient who has altered mental status after an injury such as a motor vehicle crash, even when there is the possibility of an accompanying head injury. As with any other patient, look for medical identification jewelry or medications that might confirm your suspicions.
+
+Words of Wisdom
+
+Always remember that altered mental status is a symptom, not a disease.
+
+Words of Wisdom
+
+A helpful mnemonic to use when reviewing the possible causes of altered mental status is AEIOU TIPS:
+
+A	Alcohol
+E	Epilepsy, endocrine, electrolytes
+I	Insulin
+O	Opiates and other drugs
+U	Uremia (kidney failure)
+T	Trauma, temperature
+I	Infection
+P	Poisoning, psychogenic causes
+S	Shock, stroke, seizure, syncope, space-occupying lesion, subarachnoid hemorrhage
+Delirium
+
+Delirium is a symptom, not a disease. It presents as a new complaint, rather than a long-standing alteration in behavior. It is a temporary state that often has a physical or mental cause (eg, infection, changes in medications, hypoxia) and may be reversed with proper treatment.
+
+Signs and symptoms include confusion and disorientation, disorganized thoughts, inattention, memory loss, striking changes in personality and affect, hallucinations, delusions, or a decreased level of consciousness. The patient may experience a rapid alteration between mental states such as lethargy and agitation. Symptoms of delirium may mimic intoxication, drug abuse, or severe psychological disorders such as schizophrenia. Delirium is discussed in detail in Chapter 36, Geriatric Emergencies.
+
+Other Causes of Altered Mental Status
+
+Other causes of altered mental status include unrecognized head injury and severe alcohol intoxication. Considering other possibilities is important because a patient with altered mental status may be combative and may refuse treatment and transport. Be prepared for difficult patient encounters and follow local protocols for dealing with these situations.
+
+In most cases, a patient who appears intoxicated is just that; however, you must consider other causes as well. A person with chronic alcoholism may have decreased liver function, blood clotting, and immune system abnormalities, causing a predisposition to intracranial bleeding, brain and bloodstream infections, and hypoglycemia.
+
+Psychological disorders and medication complications are also possible causes of altered mental status. A person who appears to have a psychological disorder may also have an underlying medical condition.
+
+Infections, particularly those involving the brain or bloodstream, are another possible cause of altered mental status. Infections in the brain and bloodstream are life threatening and require immediate medical attention. Patients may not demonstrate the typical signs of infection, such as fever, particularly if they are very young or very old or have an impaired immune system. Altered mental status may also be caused by a drug overdose or poisoning.
+
+Patient Assessment
+Scene Size-up
+
+Your dispatcher may obtain a lot of information about your patient or very little. In some calls, the description of the patient’s signs and symptoms will give you a fairly good idea of what the problem may be (the patient has slurred speech or one-sided paralysis). In other calls, the description may be vague (the patient has a headache). Dispatchers are frequently given information regarding a seizure by the caller. Even if the caller has never seen a seizure before, on the basis of the caller’s description of the convulsions, the dispatcher will be able to convey this information to the responding crew.
+
+Patients with altered mental status may exhibit a wide range of signs and symptoms and behaviors. The most significant difference between a patient with altered mental status and other emergencies is that a patient with altered mental status cannot reliably tell you what is wrong, and there may be more than one cause. Make an early determination whether the call is medical or trauma related because this will help determine the approach of care for the patient.
+
+Special Populations
+
+Children can have altered mental status caused by strokes, seizures, high or low blood glucose levels, infection (eg, meningitis), poisoning, or tumors. Hemorrhagic strokes in children are usually caused by congenital defects in blood vessels, such as berry aneurysms. Ischemic strokes can be caused by disorders such as sickle cell anemia. Children who have sickle cell anemia are at a particularly high risk for ischemic stroke. Treat stroke and altered mental status in children the same way you do in adults.
+
+Remember that in children, seizures can result from sudden high fevers. Also remember that although febrile seizures are generally well tolerated by children, you must provide transport to the hospital to assess for the underlying cause of the seizure. The possibility of a second seizure makes transport mandatory for an evaluation of life-threatening conditions and so that if other problems develop, the child is in the hospital and can receive immediate definitive care.
+
+If you suspect that a patient with altered mental status has hypoglycemia and you are trained and approved to do so, use your glucometer to test the blood glucose level and treat the patient according to local protocols. The patient will require close monitoring, particularly of the airway, en route to the hospital.
+
+Do not be distracted by the seriousness of the situation or by frightened family members who want you to rush. Look first for threats to your safety, and follow standard precautions.
+
+Consider the need for spinal motion restriction based on dispatch information and your assessment of the scene as you approach the patient. Many calls involving a neurologic emergency would benefit from ALS assistance if it is available. Call for additional resources early.
+
+Look for clues to help you determine the nature of the illness. Special considerations for a patient with a suspected neurologic emergency include an evaluation of the patient’s environment, assessing for any signs of potential trauma (mechanism of injury), indications of a medical condition, such as diabetic supplies, medical alert tags, and evidence of a seizure. Answers to the following questions may help you determine the nature of the illness: Did anyone witness what happened? When was the last time the patient appeared normal? Is the patient’s bed or furniture in disarray? Most patients with a neurologic emergency display a change in their level of consciousness and their ability to interact with their environment and others.
+
+Primary Assessment
+
+Your first priority is to look for and treat any life-threatening conditions. Perform a rapid exam. Patients become unresponsive or have an altered level of consciousness, especially from a neurologic cause, for many reasons. Use a sound approach to assessing whether the patient is bleeding and the patient’s airway, breathing, and circulation to have significant effect on how well these systems respond to your care and treatment.
+
+As you approach the patient, gather information from the scene (is this medical or trauma related?) and note the patient’s body position and level of consciousness. This initial impression will help you determine the severity of the situation and help set the pace of your call. A patient lying on the ground in an unnatural position is more likely to have a potentially life-threatening condition than one sitting up in bed. In a call that indicates that a seizure is taking place, you should be able to tell whether the patient is still experiencing a seizure. Unless your arrival time is 1 minute or less, most seizures will be over by the time you arrive. If the seizure is still occurring, the potentially life-threatening condition of status epilepticus may be present. If the patient is in a postictal state, he or she may be unresponsive or starting to regain awareness of the surroundings. When you treat any patient with altered mental status, first determine the patient’s level of consciousness. To assess the patient’s level of consciousness, use the AVPU scale.
+
+As with any other situation, focus on the patient’s airway and breathing on arrival. Stroke affects how the body functions in many ways. Patients may have difficulty swallowing and are at risk for choking on their own saliva. Evaluate the airway of an unresponsive patient to make sure it is patent and will remain so (FIGURE 18-9). If the patient requires assistance maintaining an airway, consider an oropharyngeal or nasopharyngeal airway. Be prepared to provide suction, and position the patient to prevent aspiration. If you determine that the patient cannot protect his or her airway, place the patient in the recovery position to help prevent secretions from entering the airway.
+
+FIGURE 18-9 Securing and maintaining the airway in a patient who is unconscious is extremely important. Have suction readily available in case the patient vomits.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+A patient who has had or is experiencing a seizure may have been eating or chewing gum at the time of the seizure, so check for foreign body obstruction. Bystanders may have tried to put objects in the patient’s mouth to keep the person from “swallowing the tongue,” even though this practice is not advised, and swallowing the tongue is not something that is possible.
+
+Assess the patient’s breathing. Some causes of altered mental status, such as opioid overdose, can also cause alterations in the patient’s breathing and ability to manage his or her own airway. Alternatively, hypoxia can be the cause of an altered mental state, as in the case of unconsciousness from airway obstruction. Seizures cause patients to use oxygen quickly, resulting in hypoxia. Again, in the immediate postictal state following a seizure, you should anticipate rapid, deep respirations and an accompanying fast heart rate as a result of the stress of the severe convulsions. However, the respirations and the heart rate should begin to slow to normal rates after several minutes.
+
+If the patient’s breathing is absent or inadequate, it is important to ventilate the patient at the appropriate rate with the proper volume. Deliver each breath over a period of about 1 second (with just enough volume to produce visible chest rise) at a rate of 10 to 12 breaths/min. Do not hyperventilate the patient; doing so may have several negative consequences. Hyperventilation overinflates the lungs, which can impair blood return to the right atrium and cause a decrease in blood pressure and cardiac output. Hyperventilation also increases the risks of regurgitation and aspiration. In addition to the risks already discussed, hyperventilation may cause severe injury in patients with intracerebral bleeding and increased ICP; it causes cerebral vasoconstriction, which shunts blood (and oxygen) away from the brain. This decrease in cerebral perfusion may cause further injury to the brain.
+
+Circulation should be confirmed as normal or treated as necessary. Your assessment of the patient’s circulation should begin with checking the pulse if the patient is unresponsive. If no pulse is found, immediately begin CPR, and attach an AED. If a pulse is present, determine whether the pulse is fast or slow, weak or strong. Oxygen administration is helpful for limiting the effects of hypoperfusion of the brain. Evaluate the patient quickly for external bleeding. A patient experiencing a stroke is unlikely to have sustained trauma; it is more likely in a patient who has had a seizure. Consider this possibility and assess appropriately.
+
+Establish your priorities of care based on your assessment of the patient’s level of consciousness and the XABCs. How the patient presents will guide you as to whether you stay at the scene for further assessment or proceed to immediate transport. If you suspect the patient is experiencing a stroke, provide rapid transport to an appropriate facility. Prompt treatment is a critical action to minimize the disability caused by an ischemic stroke.
+
+YOU are the Provider
+
+An engine crew arrives shortly before you load the patient onto the stretcher. Shortly after loading her into the ambulance, you reassess her and note that her condition has deteriorated. One of the engine crew EMTs accompanies you in the back of the ambulance, and you proceed to the hospital.
+
+Recording Time: 10 Minutes
+
+
+Level of consciousness
+
+	
+
+Unconscious and unresponsive
+
+
+Respirations
+
+	
+
+6 breaths/min; snoring, irregular, and shallow
+
+
+Pulse
+
+	
+
+60 beats/min; bounding
+
+
+Skin
+
+	
+
+Pink, warm, and dry
+
+
+Blood pressure
+
+	
+
+198/110 mm Hg
+
+
+SpO2
+
+	
+
+78% (on ambient air)
+
+What should be your most immediate action?
+What additional treatment does this patient require?
+
+Street Smarts
+
+When caring for patients with neurologic issues such as stroke or seizures, good interpersonal skills are crucial. Good communication, including active listening with everyone involved, makes potentially difficult calls easier. Compassion and empathy are important in managing these patients. The patient and family may regard the emotional support you provide as more valuable than the physical skills you perform. Your ability to reassure the patient and make him or her comfortable during assessment and transport is always beneficial.
+
+History Taking
+
+If the patient is unresponsive, you will need to gather any history of the present illness from family or bystanders. If no one is around, quickly look for explanations for the altered mental status (eg, signs of trauma, medical alert tags, track marks resulting from intravenous drug injections, environmental clues such as empty alcohol or medication containers).
+
+To determine the chief complaint in a responsive patient, begin by asking the patient what happened. Look for signs and symptoms that may indicate a cause for the patient’s altered mental status, such as a stroke (eg, hemiparalysis or one-sided weakness), or any evidence of a seizure (eg, incontinence, bitten tongue). Evaluate the patient’s speech. Is the patient making sense? Is his or her speech slurred?
+
+If you know that the patient has had a seizure and is now in a postictal state, you will not be able to obtain a history from the patient. Look for any obvious trauma or explanations as to why the patient may have had a seizure.
+
+If the patient is responsive and breathing, obtain a SAMPLE history. Also speak with family or friends who may be able to explain the events leading up to the altered mental status (FIGURE 18-10), remembering that time is critically important in a neurologic emergency. Make a special effort to determine the exact time that the patient last appeared to be healthy. In the case of a patient experiencing a stroke, this information will help physicians decide whether it is safe to begin certain treatments that must be given within the first hours after the onset of stroke symptoms. You may be the only person with the opportunity to speak with bystanders to obtain this critical information. Many times, you will be able to find out only that the patient was healthy when he or she went to sleep the night before. In those cases, the time the patient was last seen to be healthy was at bedtime, not when the patient awoke with symptoms. Collect or list all medications the patient has taken. When possible, determine allergies and the patient’s last oral intake.
+
+FIGURE 18-10 Speak with family members or bystanders who may know what happened. They may be able to tell you when the patient last appeared healthy.
+
+© Jones & Bartlett Learning.
+
+Although a patient who has had a stroke may appear to be unconscious and unable to speak, the patient may still be able to hear and understand what is taking place. Therefore, avoid making unnecessary or inappropriate remarks. Communicate with the patient by looking for indications that the patient may understand you, such as a glance, gaze, motion or pressure of the hand, effort to speak, or head nod. Reassure your patient that you understand that communication between the two of you may be difficult at this point but that you will provide him or her with continuous information as to what you and the other team members are doing. Establish effective communication to help you calm the patient and lessen the fear that accompanies an inability to communicate (FIGURE 18-11). Keep in mind that the patient has just experienced a potentially life-threatening event and that anxiety, frustration, and embarrassment may inhibit communication with you.
+
+FIGURE 18-11 Make a special effort to establish communication with a patient who may have had a stroke, seizure, or other neurologic emergency that impairs the patient’s ability to communicate. Look for indications that the patient understands you, such as a glance, gaze, squeeze of the hand, efforts to speak, or nodding of the head.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+With patients who have had a seizure, your SAMPLE history should reveal if the patient has a history of seizures. If so, it is important to find out how the patient’s seizures typically occur and whether this episode differs in some way from previous episodes. Also, ask what medications the patient has been taking, and note medications used to treat a seizure disorder. You might find that the patient ran out of medication or stopped taking the medication for a time. A patient who has a history of seizures and diabetes may use up all the glucose in the body to fuel the seizure.
+
+If a patient with no history of seizures suddenly has a seizure, a serious condition should be suspected, such as a brain tumor, intracranial bleeding, or serious infection. This part of the patient assessment process is the time to determine whether the patient takes medications that lower blood glucose, such as insulin or oral hypoglycemic agents. In other situations, you may want to inquire about illicit drug use or exposure to poisons.
+
+Words of Wisdom
+
+When assessing a patient who might have had a stroke, it is important to pinpoint when the symptoms first started. Outcomes are best when treatment is initiated as soon after onset of symptoms as possible. In select cases, there may be a possibility of some recovery of neurologic function, with treatment initiated as long as 24 hours after onset of symptoms. During transport, notify the receiving hospital of when the patient’s symptoms first began. When appropriate, this will allow hospitals to activate stroke alerts and be ready to immediately start treating these patients as soon as they enter the ED. Follow your local protocols.
+
+Secondary Assessment
+
+Your assessment of the patient should continue with a secondary assessment of the entire body, paying particular attention to the system involved. If you suspect your patient is experiencing a stroke, then you should direct particular attention to the neurologic assessment. As always, your secondary assessment should include a complete set of vital signs using the monitoring devices you have available.
+
+Patients with significant intracranial bleeding (hemorrhagic stroke) may have a great deal of pressure in the skull that is compressing the brain, thus slowing the pulse and causing respirations to be erratic. Blood pressure is usually high to compensate for poor perfusion in the brain. Unequal pupil size and reactivity indicate significant bleeding and pressure on the brain. If the patient has altered mental status (regardless of the cause), check the blood glucose level if your local protocol allows. Most commonly, this is done using a portable blood glucose monitor (glucometer), similar to the one your patient may use at home. The portable blood glucose monitor measures the glucose level in whole blood, using capillary or venous samples. Chapter 10, Patient Assessment, discusses the use of a glucometer in more detail.
+
+Evaluating vital signs is impossible during most active seizures, and this should not be your priority. In most cases, the vital signs of a patient in a postictal state will be within normal limits. Obtain pulse rate, rhythm, and quality; respiratory rate, rhythm, and quality; blood pressure; skin color, temperature, and condition; oxygen saturation; and pupil size and reactivity. Although paleness, or a decrease in blood flow, can be difficult to detect in dark-skinned people, it may be observed by examining mucous membranes inside the inner lower eyelid, the lips, and the nail beds. On general observation, the patient may appear ashen or gray.
+
+It is recommended that the first blood pressure reading be taken manually, with a sphygmomanometer (blood pressure cuff) and a stethoscope. You may also use automated noninvasive methods to monitor blood pressure if they are available and you are approved to use them.
+
+Stroke Assessment
+
+A stroke assessment tool should be part of your secondary assessment in patients with a neurologic disorder. Many EMS units use stroke scales to rapidly identify stroke in the field. Stroke scales evaluate balance, eyes, the face, arms, speech, and time of onset, which can be remembered with the mnemonic BE-FAST (TABLE 18-3). If the patient does not have a normal response to these evaluations, you should strongly suspect a stroke. Rapid transport to a designated stroke center is indicated.
+
+TABLE 18-3 BE-FAST Stroke Assessment
+
+Balance
+
+	
+
+Did the patient experience a sudden loss of balance or inability to walk?
+
+
+Eyes
+
+	
+
+Is there a change in vision? Loss of vision, double vision, or no side or top vision?
+
+
+Facial droop
+
+(Ask patient to show teeth or smile.)
+
+	
+
+Does one side of the patient’s face droop when he or she smiles?
+
+
+Arm drift
+
+(Ask patient to close eyes and hold both arms out with palms up.)
+
+	
+
+Does the patient demonstrate weakness or the inability to move one of the arms?
+
+
+Speech
+
+	
+
+Is the patient slurring words or using words that do not make sense?
+
+
+Time
+
+	
+
+When did the symptoms first appear? Do not delay transport to an appropriate stroke facility.
+
+
+© Jones & Bartlett Learning.
+
+In the prehospital setting, the most commonly used stroke screening tools are the Cincinnati Prehospital Stroke Scale (TABLE 18-4) and the Los Angeles Prehospital Stroke Screen (TABLE 18-5). Hospitals most commonly use the National Institutes of Health (NIH) Stroke Scale.
+
+TABLE 18-4 Cincinnati Prehospital Stroke Scale
+
+Test
+
+	
+
+Normal Response
+
+	
+
+Abnormal Response
+
+
+Facial droop
+
+(Ask patient to show teeth or smile.)
+
+	
+
+Both sides of face move equally well.
+
+	
+
+One side of face does not move as well as the other (droops).
+
+
+Arm drift
+
+(Ask patient to close eyes and hold both arms out with palms up.)
+
+	
+
+Both arms move the same, or neither arm moves. (The latter response requires a retest because it may indicate the patient did not understand the instructions.)
+
+	
+
+One arm does not move, or one arm drifts down compared with the other side.
+
+
+Speech
+
+(Ask patient to say, “You can’t teach an old dog new tricks.”)
+
+	
+
+Patient uses correct words with no slurring.
+
+	
+
+Patient slurs words, uses inappropriate words, or is unable to speak.
+
+
+© Jones & Bartlett Learning.
+
+TABLE 18-5 Los Angeles Prehospital Stroke Screen
+
+© Jones & Bartlett Learning.
+
+Words of Wisdom
+
+In the hospital, the most commonly used instrument for evaluating a possible stroke is the NIH Stroke Scale. This 11-step numerical grading system provides the hospital with very specific information about the patient’s condition. In addition, the NIH evaluation can be repeated throughout the patient’s hospital stay to compare numerical values related to any changes in condition. This scale is rarely used in the prehospital setting due to its complexity; however, some components of this evaluation can be assessed by asking the patient to identify common objects in the room and to read a short, written passage.
+
+To test speech, ask the patient to repeat a simple sentence such as “You can’t teach an old dog new tricks.” If the patient does this correctly, you know the patient understands and can produce speech. If the patient cannot repeat the phrase, the problem may be with either understanding speech or producing it.
+
+To test facial movement, ask the patient to smile, showing his or her teeth (or gums if the patient does not have teeth). Watch whether both sides of the face around the mouth move equally. If only one side is moving well, you know something is wrong with the control of the muscles on the other side.
+
+YOU are the Provider
+
+You continue treatment en route to the hospital. You reassess the patient and note that her condition has deteriorated further. Her pupils are unequal, and she exhibits decorticate posturing (flexion posturing to painful stimulus). You call in your report to the receiving facility, with an estimated time of arrival of 6 minutes.
+
+Recording Time: 17 Minutes
+
+
+Level of consciousness
+
+	
+
+Unconscious and unresponsive
+
+
+Respirations
+
+	
+
+10 breaths/min via bag-mask device
+
+
+Pulse
+
+	
+
+64 beats/min; bounding
+
+
+Skin
+
+	
+
+Pink, warm, and dry
+
+
+Blood pressure
+
+	
+
+194/104 mm Hg
+
+
+SpO2
+
+	
+
+98% (on oxygen via bag-mask device)
+
+You arrive at the hospital and transfer patient care to the emergency department (ED) staff. After further treatment in the ED, a computed tomography (CT) scan of the patient’s brain was performed and revealed massive intracerebral hemorrhage. Despite aggressive treatment in the intensive care unit, the patient died the next day.
+
+What do unequal pupils indicate?
+On the basis of your last assessment, what is the patient’s Glasgow Coma Scale (GCS) score?
+
+To test arm movement, ask the patient to hold both arms in front of his or her body, palms up toward the sky, with eyes closed and without moving. During the next 10 seconds, watch the patient’s hands. If you see one side drift down toward the ground, you know that side is affected. If both arms stay up and do not move, you know both sides of the brain are functioning. If both arms fall to the ground, you have not really identified any problems. Perhaps the patient did not understand your instructions. Perform the arm test again, but this time move the patient’s arms into position yourself.
+
+In addition, a newer scoring system called the 3-Item Stroke Severity Scale, sometimes called the LAG scale, looks specifically at three items—level of consciousness, arm drift (motor function), and gaze. This system may be used to assess the likelihood your patient is experiencing a stroke. Each item is scored from 0 to 2, with zero (0) being normal and two (2) being a severe abnormality (TABLE 18-6). Data show that a score of 5 or 6 indicates a high probability the patient is experiencing a stroke. Become familiar with what is used in your local protocol.
+
+TABLE 18-6 3-Item Stroke Severity Scale (LAG)
+
+Item
+
+	
+
+Criteria
+
+	
+
+Score
+
+
+Level of consciousness
+
+	
+
+Normal
+
+Mild dysfunction
+
+Severe dysfunction (unconscious)
+
+	
+
+0
+
+1
+
+2
+
+
+Arm drift (hemiparesis)
+
+	
+
+Normal function
+
+Mild dysfunction
+
+Severe dysfunction (flaccid)
+
+	
+
+0
+
+1
+
+2
+
+
+Gaze
+
+	
+
+Normal gaze (follows pen/finger to left and right sides)
+
+Mild dysfunction
+
+Severe dysfunction (fixed gaze)
+
+	
+
+0
+
+1
+
+2
+
+
+Score (total)
+
+	 	
+
+>4 indicates stroke is likely
+
+
+© Jones & Bartlett Learning.
+
+Recently it has been determined that large vessel occlusion (LVO) strokes, which are a subtype of ischemic stroke, can be fairly reliably identified by EMS. These strokes, caused by an occlusion of a large blood vessel in the brain, respond well to fibrinolytics or mechanical thrombectomy but require rapid identification to provide the best results. The Los Angeles Motor Scale (LAMS), which is based on the Los Angeles Prehospital Stroke Screen, was developed to identify LVO strokes faster and more accurately to guide EMS to the best transport destination for the patient. The LAMS gives points for facial droop (absent = 0, present = 1), arm drift (absent = 0, slow drift = 1, rapid fall = 2), and grip strength (normal = 0, weak grip = 1, no grip = 2). A score of 4 or more is a strong indication of an LVO stroke and indicates consideration of transport to a comprehensive stroke center, if available.
+
+You should calculate the GCS score (TABLE 18-7) for all patients with altered mental status (stroke, TIA, seizure of unknown cause).
+
+TABLE 18-7 Glasgow Coma Scalea
+
+aSome systems use a “Not testable (NT)” score for any element that cannot be tested. Eye opening cannot be tested in a patient whose eyes are closed due to a local factor, such as swelling; verbal response cannot be tested in a patient who has a preexisting factor interfering with communication, such as mutism; and motor response cannot be tested in a patient who has preexisting paralysis or other limiting factor.
+
+Score: 13–15 may indicate mild dysfunction, although 15 is the score a person without neurologic disabilities would receive.
+
+Score: 9–12 may indicate moderate dysfunction.
+
+Score: 8 or less indicatives severe dysfunction.
+
+© Jones & Bartlett Learning.
+
+Reassessment
+
+The reassessment should focus on reassessing the XABCs, vital signs, and interventions provided so far. Patients who are experiencing a stroke may lose their airway, or their breathing may stop without warning. Multiple interventions may be necessary. The effectiveness of airway adjuncts, positive pressure ventilations, and other treatments can be determined only with immediate and continuous observation after providing the intervention. If an intervention is not working, try something else.
+
+You have already established baseline vital signs during your assessment, as well as a GCS score. Now is the time to compare that baseline information with updated information. Any changes may indicate if treatments are effective. Watch carefully for changes in pulse, blood pressure, respirations, and GCS scores.
+
+Words of Wisdom
+
+The following is key information to document for a patient who may have had a stroke:
+
+Time of onset of the signs and symptoms
+Score on the GCS
+Results of a stroke assessment tool (Cincinnati, Los Angeles, LAG, or BE-FAST)
+Changes noted on reassessment
+
+Establishing the time of onset is critical information because it helps determine whether the patient is a candidate for treatment with blood clot-dissolving drugs or clot-retrieval therapy. If the person who last saw the person well cannot come to the hospital, ask for his or her phone number to give to hospital personnel.
+
+Notify the receiving facility of your patient’s chief complaint and your assessment findings. Your local protocol will tell you if the designated stroke centers in your call area want you to call in a stroke alert for patients you have assessed and suspect to be experiencing a stroke. This will alert the stroke team members at the hospital and give them time to assemble their resources to be ready to treat the patient without delay. Report the time the patient last appeared to be healthy, the findings of your neurologic examination, and the time you anticipate arriving at the hospital.
+
+A key piece of information to document is the time of onset of the patient’s signs and symptoms. If the diagnosis is an ischemic stroke, time of onset of the signs and symptoms is critical information in determining whether the patient is a candidate for clot-retrieval or for blood clot-dissolving drugs. It is also important to document your findings from your stroke scale and the GCS score, along with any changes you found in your reassessment. Document airway management and interventions performed, including the position in which the patient was placed.
+
+For patients who have had a seizure, give a description of the seizure activity, if known. Include bystanders’ comments if they witnessed the seizure. Document the onset and duration of the seizure. Did the patient mention noticing an aura? Record any evidence of trauma and interventions performed. Document whether this is the patient’s first seizure or whether the patient has a history of seizures. If the patient has a history of seizure activity, determine how often the seizures occur and if there is any history of status epilepticus. Document your interventions and record the time the intervention was performed, the patient’s response to the intervention, and the findings of continued reassessments.
+
+Emergency Medical Care
+
+A patient experiencing stroke, seizure, hypoglycemia, or hypoxia typically shows relatively easily identifiable signs or symptoms, and treatment options are readily available. With other neurologic emergencies, the cause of the patient’s symptoms 
+will not always be obvious, and more time and diagnostic testing may be needed at the hospital to determine the cause. This may make it difficult for you to provide definitive treatment in the field. Most of your interventions will be based on your assessment findings. For example, if the blood glucose level is low, you may give oral glucose according to your local protocol; if a patient is unresponsive, you may need to position him or her in the recovery position to protect the airway. Remember, never give anything orally to a patient with altered mental status or to a patient who is unable to swallow normally, as this may result in aspiration. Your best treatment in these situations is to perform a thorough assessment and maintain the XABCs.
+
+In most patients suspected of experiencing stroke, the physicians in the ED will need to determine whether there is bleeding in the brain. If there is no bleeding, the patient may be a candidate for blood clot-dissolving medication that may help brain cells survive. However, if bleeding is present this medication will increase the bleeding, with disastrous consequences. The only reliable way to tell whether there is bleeding in the brain is with a special type of imaging test called a CT scan of the head. Blood is usually easy for the physician to see on the CT scan.
+
+Some EMS systems designate specific hospitals, typically accredited stroke centers, to receive patients who may be experiencing a stroke. These institutions have CT technicians, radiologists, and neurosurgeons on duty 24 hours per day. Most hospitals that are not accredited stroke centers have only one CT scanner and may not have CT technicians available 24 hours per day. It is important that you recognize the signs and symptoms of a stroke and notify the hospital staff as early as possible if you have a stroke alert patient. If the ED staff knows you are transporting a possible stroke patient, they can call in the technician if needed or may be able to free up the CT scanner so it is immediately available. Keep in mind that most treatments for stroke must be started as soon as possible after the onset of the event (TABLE 18-8). A limited number of treatments are available that are effective if started more than 3 hours after the stroke begins. Even if 3 hours has passed, prompt action on your part is essential. It is important to notify the hospital regarding the last time the patient was known to be well (without the current signs and symptoms of stroke).
+
+TABLE 18-8 Tips on Patient Care
+
+Patients who experience a TIA may exhibit most of the same signs and symptoms as patients who are experiencing a stroke. These signs and symptoms may last from minutes up to 24 hours. Therefore, the signs of stroke that you note on arrival may gradually disappear. Patients who appear to have experienced a TIA should be transported for further evaluation.
+Place the patient’s affected or paralyzed extremity in a secure and safe position during patient movement and transport.
+Some patients who have had a stroke may be unable to communicate, but they can often understand what is being said around them. Be aware of this possibility.
+New therapies for stroke are available but must be used as soon as possible after the start of symptoms. Minimize time on the scene, and notify the receiving hospital as soon as possible.
+
+
+Abbreviation: TIA, transient ischemic attack
+
+© Jones & Bartlett Learning.
+
+In most situations, patients who have had a seizure require definitive evaluation and treatment in the hospital. Unless the patient has a well-established history of seizures and is completely alert and oriented, supplemental oxygen is strongly advised, to provide extra oxygen.
+
+Seizures are usually short-lived. Most seizures will not require a significant amount of intervention on your part because the seizure will have ended by the time you arrive. For patients who are experiencing a seizure, protect them from harm, maintain a clear airway by suctioning as necessary, and administer oxygen as quickly as possible. If head or neck trauma is suspected, provide spinal motion restriction. In the case of recurrent seizures, protect the 
+patient from further injury, and manage the airway once the seizure ceases.
+
+Words of Wisdom
+
+Use the same process as with all other patients in determining whether an adequate airway is present and whether the patient is able to sufficiently maintain that airway on his or her own. Do not assume that a patient who has had a seizure is in need of an airway adjunct. Conversely, do not assume that a patient who has had a seizure has an airway that is intact. Conduct a thorough assessment, and then decide.
+
+For patients who continue to have a seizure, as in status epilepticus, suction the airway, provide positive-pressure ventilations (bag-mask ventilations), and transport quickly to the hospital. If you have the option to rendezvous with ALS, you should do so. ALS providers have medications that can stop a prolonged seizure.
+
+In all cases, show patience and tolerance because many of the patients are likely to be confused and occasionally frightened after a seizure. Many patients who experience seizures are frustrated with their condition and may refuse transport. Kindness and professional behavior are required to help convince the patient that transport is necessary for definitive care.
+
+Headache
+
+As discussed earlier, most headaches are harmless and do not require emergency medical care. However, be concerned if the patient complains of a sudden-onset, severe headache or a sudden headache that has associated symptoms. Headaches with fever, seizures, or altered mental status, or following head trauma, are potentially life threatening. Complete a thorough patient assessment, and transport the patient to the hospital.
+
+Special Populations
+
+The brain gradually deteriorates and shrinks as a part of the normal aging process. These processes increase the risk of brain injury from minor forces because the brain can more readily impact the inside of the skull as a result of the increased space and because the veins that connect the brain to the dura are stretched. A reduced brain mass may also reduce the patient’s mental status and capacity. A smaller brain can impair memory function. A geriatric patient with lapses in short-term memory may often ask the same or similar questions repeatedly.
+
+When you are called to care for a geriatric patient with altered mental status, consider the possibility of a stroke or TIA. At the scene of a motor vehicle crash involving an older driver, consider a stroke or TIA as a possible cause in the crash. Be alert for altered mental status and unusual pupil responses (eg, constricted pupils in dim light, unequal pupils).
+
+Take special note of complaints of a headache. Although geriatric patients get tension headaches, they are far less common in the older population. Consider any headache as potentially serious.
+
+As with the general population, older people can experience seizures. Remember, seizures are not necessarily caused by epilepsy. Consider and assess for the possibility of a drug overdose, stroke, head injury, or central nervous system infection. Status epilepticus in a geriatric patient increases the risk of hypoxia, irregular heart rhythm, hypotension, elevated body temperature, low blood glucose level, and, if the patient vomits, aspiration.
+
+Remember, geriatric patients are at a higher risk for central nervous system illnesses and injuries, including brain injury, TIA, stroke, and seizures. Do not be surprised to find a serious head injury from what you might consider a simple bump on the head.
+
+Migraine
+
+Treatment of a migraine headache is supportive; however, always assess the patient for other signs and symptoms that might indicate a more serious condition. Applying high-flow oxygen, if tolerated, may help ease the patient’s condition. When possible, provide a darkened and quiet environment because patients with migraines are sensitive to light and sound. Do not use lights and siren during transport.
+
+Stroke
+
+Management of a patient experiencing a stroke in the field is based on supporting the XABCs and providing rapid transport to a stroke center. Depending on the location of the stroke in the brain and the signs and symptoms, the patient may require manual airway positioning. Patients may have difficulty swallowing and controlling their own secretions; therefore, use suction as needed. Provide oxygen to maintain an SpO2 level of at least 94%, and monitor the patient’s oxygen saturation with a pulse oximeter. Routine use of oxygen therapy in a stroke patient is not recommended if the patient clearly demonstrates no evidence of respiratory distress and has no signs of hypoxia. If there is any doubt, however, err on the side of providing oxygen therapy as the 
+adverse consequences of hypoxemia, even for brief periods of time, are far greater than the potential consequences of excess oxygenation for brief periods. If the patient’s extremities are paralyzed, they will require protection from injury because the patient may not be able to feel the extremities or move them out of harm’s way as you prepare and move the patient for transport. Continuously talk to the patient and inform him or her of what is going on. Many patients who are experiencing or who have had a stroke understand what is going on, even though they may not be able to communicate with you. The patient may not be able to speak, or when he or she does, inappropriate words may come out. Regardless, the patient will be scared. Reassure the patient and provide emotional support throughout the call.
+
+Fibrinolytic therapy (blood clot-dissolving drugs) and methods to mechanically remove the blood clot may reverse stroke symptoms and even stop the stroke if implemented within 3 hours (drugs) or 6 hours (mechanical methods) of the onset of symptoms. In some very specific situations at centers with advanced capabilities, the window during which mechanical removal of the clot may offer benefit may extend as long as 24 hours after the time at which the patient was last seen to be normal. These therapies may not work for all patients, and they cannot be given to patients with bleeding-type (hemorrhagic) strokes. Comprehensive stroke centers are able to offer advanced stroke care, and in some cases, may be able to provide thrombolytic therapy even well after the 3- to 6-hour window and in some specific cases up to 24 hours after onset of symptoms. Because hospital personnel will ultimately make these treatment decisions, you should proceed under the assumption that the affected area of the brain may be saved. The sooner the treatment is begun, the better the prognosis for the patient.
+
+Spend as little time on scene as possible. Remember, stroke is an emergency and “time is brain.” Treatment may be available for the patient at the hospital, and rapid transport is essential to maximize the possibility of recovery. If you have a choice of hospitals, transport the patient to one that is a designated stroke center.
+
+Seizure
+
+Most patients who have had a seizure will be in a postictal state on your arrival. For those patients who are still experiencing a seizure, continue to assess and treat the XABCs. It may be necessary to maintain the patient’s airway with manual airway positioning. Use suction to clear the airway of any excessive secretions or vomitus. Oxygen is rapidly consumed by the body during seizure activity, so you should monitor the patient’s oxygen saturation level with a pulse oximeter and apply high-flow oxygen. Administer oxygen even if you are unable to get an accurate pulse oximetry reading because of the patient’s seizure activity, shaking, or tremors. Provide emotional support.
+
+It is difficult to safely prepare a patient for transport when he or she is experiencing a seizure. Assess the patient for trauma and restrict movement of the spine if indicated. Protect the patient from his or her surroundings. Never attempt to tightly restrain a patient experiencing a seizure. Injury could result from tonic-clonic movement. Use soft materials for padding, and move any objects out of the way that may harm your patient.
+
+Not every patient who has had a seizure wants to be transported, but it is usually in the best interest of the patient to be evaluated by a physician in the ED after a seizure. Your goal is to encourage the patient to be seen by a physician. Should the patient refuse transport, be prepared to discuss the situation with the hospital staff on the radio before releasing the patient. Ask yourself the following questions if a patient who was in a postictal state now refuses transport:
+
+Is the patient fully awake and completely oriented after the seizure (GCS score of 15)?
+Does your assessment reveal no indication of trauma or complications from the seizure?
+Has the patient ever had a seizure before?
+Was this seizure the “usual” seizure in every way (length, activity, recovery)?
+Is the patient currently being treated with medications and receiving regular evaluations by a physician?
+
+If the answer to all of these questions is “yes,” you can consider agreeing to a patient’s refusal for transport if the patient can be released to a responsible person and monitored. If the patient responds “no” to any questions, strongly encourage the patient to be transported and evaluated. In all cases where a patient refuses transport after a seizure, contact online medical direction and ask them to 
+speak directly to the patient to encourage the patient to consent to transport. Follow your local protocols for patients who refuse care and transport.
+
+Altered Mental Status
+
+The signs and symptoms of altered mental status can vary widely, from simple confusion to coma. No matter what the cause, consider altered mental status to be an emergency that requires immediate attention, even when it appears that it may be caused by alcohol intoxication or minor head trauma. Determine the cause (mechanism of injury versus nature of illness) and provide spinal motion restriction as indicated, airway and ventilation support, and transport to the appropriate facility.
+
+YOU are the Provider SUMMARY
+
+On the basis of the dispatch information, what type of seizure is the patient most likely experiencing?
+
+Given the patient’s age (58 years), loss of consciousness, and the fact that the convulsions affect her extremities and torso, the patient is most likely experiencing a generalized seizure.
+
+What are some common causes of seizures in this patient’s age group?
+
+Seizures in adults are typically caused by one of three underlying problems: epilepsy, structural brain problems (eg, brain tumors and abscesses, head trauma, and stroke), or metabolic derangements (eg, cerebral hypoxia, hypoglycemia, hyperglycemia, drug overdose, poisoning, and alcohol withdrawal). Febrile seizures are rare in adults. However, fever may be a sign of brain infection, such as meningitis.
+
+What additional questions should you ask the patient’s sister?
+
+Important questions that need to be answered include: What was the patient doing and what position was she in when the seizure began? Was she sitting or standing? Did she hit her head during the episode? Did the patient describe experiencing an aura? If neither the patient nor her sister mentioned an aura, this does not rule out a seizure.
+
+How long did the seizure last? Was the patient unconscious following the seizure? If so, how long was she unconscious? Does the patient have a history of recent head trauma?
+
+What prehospital assessments can you perform to determine the possible cause of the patient’s seizure?
+
+In most cases, you will not be able to determine the underlying cause of the patient’s seizure in the prehospital setting. However, there are a few assessments you can perform and observations you can make that may increase your index of suspicion. Assess the patient’s blood glucose level to rule out hypoglycemia as the cause of her seizure. If the patient is conscious and able to follow commands, test the patient by using a stroke scale, such as the Cincinnati Prehospital Stroke Scale. You should also assess and closely monitor the patient’s vital signs and assess her neurologic status using the GCS. In some cases, taking a temperature may help to uncover an underlying illness that may have caused the seizure.
+
+What treatment is indicated at this point?
+
+Unless the patient was injured during the seizure or you have identified an underlying cause of her seizure that can be treated in the prehospital setting (eg, hypoglycemia), additional treatment is mainly supportive. Maintaining a patent airway and ensuring adequate oxygenation and ventilation are your highest priorities. Provide a calm, quiet environment; reassure and reorient the patient as needed; avoid any loud or bright stimuli, which may cause another seizure; and safely transport her to the hospital. Continuously monitor the patient’s XABCs, level of consciousness, and vital signs.
+
+What is your field impression of this patient? Why?
+
+From the sister’s description, it is likely that the patient experienced a seizure. Her present signs and symptoms (confusion; sudden, severe headache; nausea; left-sided weakness) and medical history (poorly controlled hypertension) should make you suspicious that she is experiencing a hemorrhagic stroke, which likely caused the seizure. Signs of increased ICP include changes in level of consciousness, nausea and vomiting, seizures, and high blood pressure, among others; your patient is experiencing all of these signs and symptoms.
+
+On the basis of your field impression, you should monitor the patient for which additional signs and symptoms?
+
+Your patient’s present condition suggests that a cerebral artery may be leaking and blood is slowly accumulating in her brain tissue, which will increase ICP. As the ICP increases, the patient’s level of consciousness will deteriorate; therefore, the level of consciousness is the single most important assessment parameter to monitor. Because of the cerebral ischemia caused by the increased ICP, the patient may experience another seizure. As the ICP increases further, the blood pressure often increases and the heart rate commonly decreases. Pressure on the brainstem may cause irregular and ineffective breathing; therefore, assisted ventilation may be necessary. It is important to continuously monitor your patient’s condition and be prepared to intervene if her condition deteriorates.
+
+What should be your most immediate action?
+
+Airway, airway, airway! Snoring respirations indicate partial obstruction of the airway by the tongue. Performing the head tilt–chin lift maneuver is the quickest way to correct the problem. The patient is now unconscious and unresponsive; insert an airway adjunct (eg, oral or nasal airway) to help maintain airway patency. Patients with increased ICP often vomit; remain alert to this possibility and have suction readily available. Regardless of the situation, you must ensure the patient’s airway remains patent at all times. No airway, no patient—it’s that simple!
+
+What additional treatment does this patient require?
+
+After establishing a patent airway, your next priority is to assist the patient’s breathing. A slow (6 breaths/min), irregular breathing pattern will not support adequate minute volume; therefore, deliver positive pressure ventilation with a bag-mask device. Be sure to attach 100% oxygen to the ventilation device you will be using.
+
+What do unequal pupils indicate?
+
+In the context of a traumatic brain injury or hemorrhagic stroke, unequal pupil size is an ominous sign. It indicates significantly increased ICP and compression of one of the oculomotor nerves (the nerves that control the pupillary response). The affected pupil is often fully dilated (blown) and does not constrict when a light source is shone into it.
+
+On the basis of your last assessment, what is the patient’s GCS score?
+
+The GCS assesses three parameters: eye opening, verbal response, and motor response. Your last assessment revealed that the patient was unconscious and unresponsive (she did not open her eyes and was unresponsive to all stimuli) and was exhibiting decorticate (abnormal flexion) posturing. Therefore, she would receive a GCS score of 5, based on the following values (the numeric value for each component is in bold):
+
+Eye opening:
+
+Spontaneous: 4
+Responsive to speech: 3
+Responsive to pain: 2
+None: 1
+
+Best verbal response:
+
+Oriented conversation: 5
+Confused conversation: 4
+Inappropriate words: 3
+Incomprehensible sounds: 2
+None: 1
+
+Best motor response:
+
+Obeys commands: 6
+Localizes pain: 5
+Withdraws from pain: 4
+Abnormal flexion: 3
+Abnormal extension: 2
+None: 1
+
+Dispatched for a 58-year-old woman experiencing a seizure.
+
+Chief Complaint: Severe headache and nausea
+
+History: Per the patient’s sister, they were having a conversation when the patient suddenly grabbed both sides of her head and then began “shaking all over.” Her sister indicated she caught her sister before the patient fell to the ground. The patient had never experienced a seizure before today. The patient reports nausea and the “worst headache of my life.” Past medical history significant for hypertension, heart disease, and type 2 diabetes mellitus. Medications listed above; patient admits to being noncompliant with her prescribed medications.
+
+Assessment: On arrival at the scene, found the patient lying supine on her living room floor with a pillow under her head. She was conscious but confused. She was also having trouble moving her left-sided extremities. There was no trauma noted.
+
+Treatment (Rx): Administered oxygen and obtained vital signs. Blood glucose level was assessed and noted to be 97 mg/dL. Further assessment did not reveal any trauma or urinary incontinence. Engine 60 arrived at the scene to provide assistance. Patient was lifted onto ambulance stretcher using a soft stretcher for movement to the ambulance. As the patient was being loaded into the ambulance, she became unconscious and unresponsive. Reassessment revealed that her respirations were slow, irregular, and shallow. Inserted an oral airway and began assisting the patient’s ventilations with a bag-mask device and high-flow oxygen.
+
+Transport: Requested assistance from Engine 60 EMT and began transport to the hospital. Continued to assist the patient’s ventilations en route and reassessed her vital signs. Shortly before arriving at the hospital, reassessed the patient and noted her pupils were unequal and she began exhibiting decorticate posturing. Assigned a Glasgow Coma Scale score of 5. Quickly transferred patient to the ED staff and gave verbal report to attending physician, Emerson.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+The cerebrum, the largest part of the brain, is divided into right and left cerebral hemispheres, each controlling the opposite side of the body.
+Different areas of the brain control different functions. The front part of the cerebrum controls emotion and thought; the middle part controls touch and movement; and the back part of the cerebrum is involved with vision. In most people, speech is controlled on the left side of the brain, near the middle of the cerebrum.
+Many different disorders can cause brain or other neurologic symptoms. In general, if the problem is primarily in the brain, only part of the brain will be affected. If the problem is in the heart or lungs, the whole brain will be affected.
+Stroke is a common brain disorder and is a leading cause of death and disability. The most effective treatment is time dependent. Seizures and altered mental status are also common brain disorders. You must learn to recognize the signs and symptoms of each condition.
+Other causes of neurologic dysfunction include coma, infections, and tumors.
+Strokes occur when part of the blood flow to the brain is suddenly cut off; within minutes, brain cells begin to die.
+Signs and symptoms of stroke include receptive and/or expressive aphasia, slurred speech, muscle weakness or numbness on one side of the body, facial droop, and sometimes high blood pressure.
+Always perform at least three neurologic tests on a patient you suspect of experiencing a stroke: testing speech, facial movement, and arm movement. Also observe the patient’s balance and ask about vision changes.
+In a TIA, normal body processes break up the blood clot, restoring blood flow and ending symptoms in less than 24 hours. However, patients experiencing a TIA are at a higher risk for a repeat episode or a more serious stroke.
+Because current treatments for stroke must be administered within 3 hours of the onset of symptoms to be most effective, provide prompt transport.
+Always notify the hospital as soon as possible that you are bringing in a patient with a possible stroke, so staff can prepare to test and treat the patient without delay.
+Generalized seizures are usually characterized by unconsciousness and generalized jerking or twitching of all or part of the body.
+Most generalized seizures last less than 5 minutes and are followed by a postictal state in which the patient may be unresponsive and have labored breathing or hemiparesis. The patient may have a loss of bladder or bowel control as a result of the seizure.
+Recognize the signs and symptoms of seizures so you can provide the ED staff with information as you transport the patient.
+Altered mental status is a common neurologic disorder that you will encounter as an EMT. Signs and symptoms vary widely, as do the causes for this condition.
+Among the most common causes of altered mental status are hypoglycemia, intoxication, drug overdose, and poisoning.
+Do not always assume intoxication when you assess a patient with an altered mental status; hypoglycemia is just as likely a cause. Prompt transport with close monitoring of vital signs en route is indicated.
+
+Vital Vocabulary
+
+altered mental status Any deviation from alert and oriented to person, place, time, and event, or any deviation from a patient’s normal baseline mental status.
+
+aneurysm A swelling or enlargement of a part of an artery, resulting from weakening of the arterial wall.
+
+aphasia The inability to understand and/or produce speech.
+
+atherosclerosis A disorder in which cholesterol and calcium build up inside the walls of blood vessels, eventually leading to partial or complete blockage of blood flow.
+
+aura A sensation experienced before a seizure; serves as a warning sign that a seizure is about to occur.
+
+cerebrovascular accident (CVA) An interruption of blood flow to the brain that results in the loss of brain function; also called a stroke.
+
+coma A state of profound unconsciousness from which the patient cannot be roused.
+
+delirium A temporary change in mental status characterized by disorganized thoughts, inattention, memory loss, disorientation, striking changes in personality and affect, hallucinations, delusions, or a decreased level of consciousness.
+
+dysarthria Slurred speech.
+
+embolus A blood clot or other substance in the circulatory system that travels to a blood vessel where it causes a blockage of blood flow.
+
+epilepsy A disorder in which abnormal electrical discharges occur in the brain, causing seizures and possible loss of consciousness.
+
+febrile seizures Seizures that result from sudden high fevers; most often seen in children.
+
+focal seizure A seizure affecting a limited portion of the brain.
+
+generalized seizure A seizure characterized by severe twitching of all of the body’s muscles that may last several minutes or more; formerly known as a grand mal seizure.
+
+hemiparesis Weakness on one side of the body.
+
+hemorrhagic stroke A type of stroke that occurs as a result of bleeding inside the brain.
+
+hyperglycemia An abnormally high blood glucose level.
+
+hypoglycemia An abnormally low blood glucose level.
+
+incontinence Loss of bowel and/or bladder control; may be the result of a generalized seizure.
+
+ischemia A lack of oxygen that deprives tissues of necessary nutrients, resulting from partial or complete blockage of blood flow; potentially reversible because permanent injury has not yet occurred.
+
+ischemic stroke A type of stroke that occurs when blood flow to a particular part of the brain is cut off by a blockage (eg, a blood clot) inside a blood vessel.
+
+postictal state The period following a seizure that lasts 5 to 30 minutes; characterized by labored respirations and some degree of altered mental status.
+
+seizure A neurologic episode caused by a surge of electrical activity in the brain; can be a convulsion characterized by generalized, uncoordinated muscular activity, and can be associated with loss of consciousness.
+
+status epilepticus A condition in which seizures recur every few minutes or last longer than 30 minutes.
+
+stroke An interruption of blood flow to the brain that results in the loss of brain function; also called a cerebrovascular accident (CVA).
+
+syncope A fainting spell or transient loss of consciousness.
+
+thrombosis A blood clot, either in the arterial or venous system. When the clot occurs in a cerebral artery, it may result in the interruption of cerebral blood flow and subsequent stroke.
+
+transient ischemic attack (TIA) A disorder of the brain in which brain cells temporarily stop functioning because of insufficient oxygen, causing strokelike symptoms that resolve completely within 24 hours of onset.
+
+References
+
+1.
+American Stroke Association. Hemorrhagic strokes (bleeds). American Stroke Association website. http://www.strokeassociation.org/STROKEORG/AboutStroke/TypesofStroke/HemorrhagicBleeds/Hemorrhagic-Strokes-Bleeds_UCM_310940_Article.jsp. Updated March 28, 2016. Accessed April 13, 2020.
+
+2.
+American Stroke Association. Stroke treatment. American Stroke Association website. http://www.strokeassociation.org/STROKEORG/AboutStroke/Treatment/StrokeTreatments_UCM_310892_Article.jsp. Updated 2020. Accessed April 13, 2020.
+
+3.
+American Stroke Association. Types of stroke. American Stroke Association website. http://www.strokeassociation.org/STROKEORG/AboutStroke/TypesofStroke/Types-ofStroke_UCM_308531_SubHomePage.jsp. Accessed April 13, 2020.
+
+4.
+Aroor S, Singh R, Goldstein LB. BE-FAST (balance, eyes, face, arm, speech, time): reducing the proportion of strokes missed using the FAST mnemonic. Stroke 2017;48(2):479–481.
+
+5.
+Fisher RS, Cross H, D’Souza C, et al.; ILAE Commission for Classification and Terminology. Instruction manual for the ILAE 2017 Operational Classification of Seizure Types. Epilepsia 2017;58(4):531–542.
+
+6.
+National Association of State EMS Officials. National EMS Scope of Practice Model 2019. Washington, DC: National Highway Traffic Safety Administration; February 2019. Report No. DOT HS 812-666. https://www.ems.gov/pdf/National_EMS_Scope_of_Practice_Model_2019.pdf.
+
+7.
+National Center for Chronic Disease Prevention and Health Promotion, Division of Population Health. Epilepsy data and statistics. Centers for Disease Control and Prevention website. https://www.cdc.gov/epilepsy/data/index.html. Reviewed January 25, 2019. Accessed April 13, 2020.
+
+8.
+National Emergency Medical Services Education Standards. U.S. Department of Transportation. National Highway Traffic Safety Administration. DOT HS 811 077A. January 2009. www.ems.gov/pdf/811077a.pdf. Accessed April 13, 2020.
+
+9.
+National Emergency Medical Services Education Standards. Emergency Medical Technician Instructional Guidelines. U.S. Department of Transportation. National Highway Traffic Safety Administration. DOT HS 811 077C. January 2009. www.ems.gov/pdf/811077c.pdf. Accessed April 13, 2020.
+
+10.
+National Institutes of Health, National Institute of Neurological Disorders and Stroke. NIH stroke scale. Know Stroke website. https://www.stroke.nih.gov/documents/NIH_Stroke_Scale_508C.pdf. Accessed April 13, 2020.
+
+11.
+On behalf of the American Heart Association Stroke Council: Powers WJ, Rabinstein AA, Ackerson T, et al. 2018 guidelines for the early management of patients with acute ischemic strok: a guideline for healthcare professionals. From the American Heart Association/American Stroke Association. Stroke. 2018; 49 (3):e46–e99.
+
+12.
+Ozkurt B, Cinar O, Cevik E, et al. Efficacy of high-flow oxygen therapy in all types of headache: a prospective, randomized, placebo-controlled trial. Am J Emerg Med 2012;30(9):1760–1764.
+
+13.
+Shafer PO, Sirven JI. Epilepsy statistics. Epilepsy Foundation website. http://www.epilepsy.com/learn/epilepsy-statistics. Published October 2013. Accessed April 13, 2020.
+
+14.
+Theodore WH, Spencer SS, Wiebe S, et al. Epilepsy in North America: a report prepared under the auspices of the Global Campaign Against Epilepsy, the International Bureau for Epilepsy, the International League Against Epilepsy, and the World Health Organization. Epilepsia 2006;47(10):1700–1722.
+
+Ischemic vs Hemorrhagic Stroke

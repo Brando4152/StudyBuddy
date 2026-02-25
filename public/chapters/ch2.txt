@@ -1,0 +1,1944 @@
+Workforce Safety and Wellness
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Medicine
+
+Applies fundamental knowledge to provide basic emergency care transportation based on assessment findings for an acutely ill patient.
+
+Infectious Diseases
+
+Awareness of
+
+How to decontaminate equipment after treating a patient (pp 50–51)
+
+Assessment and management of
+
+How to decontaminate the ambulance and equipment after treating a patient (pp 50–51)
+
+Preparatory
+
+Applies fundamental knowledge of the emergency medical services (EMS) system, safety/well-being of the emergency medical technician (EMT), medical/legal, and ethical issues to the provision of emergency care.
+
+Workforce Safety and Wellness
+
+Standard safety precautions (p 41–49)
+Personal protective equipment (p 38, 41–49, 61–65)
+Stress management (pp 32–35, 69–75)
+Dealing with death and dying (pp 67–69)
+Prevention of response-related injuries (pp 54–61)
+Prevention of work-related injuries (p 54–61)
+Lifting and moving patients (p 35)
+Disease transmission (pp 38–40)
+Principles of wellness and resilience (pp 31–38)
+
+KNOWLEDGE OBJECTIVES
+
+Explain the steps that contribute to wellness and resilience and their importance in managing stress. (pp 31–38)
+Differentiate infectious disease and communicable disease. (p 38)
+Identify the risks and hazards of sleep deprivation in EMS. (pp 35–36)
+State the routes of disease transmission. (pp 38–40)
+Describe the specific routes of transmission and the steps to prevent and/or deal with an exposure to hepatitis, tuberculosis, or human immunodeficiency virus (HIV)/acquired immunodeficiency syndrome (AIDS). (pp 38–49)
+Apply the standard precautions used in treating patients to prevent infection. (p 41–49)
+Explain the steps to take for personal protection from airborne and bloodborne pathogens. (pp 41–49)
+Demonstrate proper handwashing techniques. (pp 41–43)
+Explain the ways in which immunity to infectious diseases is acquired. (pp 51–53)
+Summarize postexposure management of exposure to patient blood or body fluids, including completing a postexposure report. (pp 53–54)
+Discuss the steps necessary to determine scene safety and to prevent work-related injuries at the scene. (pp 54–61)
+Describe the different types of protective clothing worn to prevent injury. (pp 61–65)
+Differentiate issues concerning care of the dying patient, death, and the grieving process of family members. (pp 67–69)
+Recognize the physiologic, physical, and psychological responses to stress. (pp 69–70)
+Explain posttraumatic stress disorder (PTSD) and steps that can be taken, including critical incident stress management, to decrease the likelihood that PTSD will develop. (pp 71–72)
+Identify the emotional aspects of emergency care. (pp 73–74)
+Recognize the stress inherent in many situations, such as mass-casualty scenes. (pp 74–75)
+Recognize the possibility of violent situations and the steps to take to deal with them. (pp 60–61)
+Identify behavioral emergencies. (pp 60–61)
+Discuss workplace issues such as cultural diversity, sexual harassment, and substance abuse. (pp 75–77)
+Identify resources for positive mental health and suicide prevention. (pp 72–73)
+
+SKILLS OBJECTIVES
+
+Demonstrate how to properly remove gloves. (p 44, Skill Drill 2-1)
+Demonstrate the steps necessary to take to manage a potential exposure situation. (p 49, Skill Drill 2-2)
+
+Introduction
+
+Work as an emergency responder carries with it a level of increased risk compared to other professions. EMTs often work under demanding, strenuous, and rapidly changing circumstances. As part of their work, EMTs may be exposed to infectious disease, occupational injury, physical violence, and more. They may be called on to respond to scenes of sudden tragedy and violence, and during the course of caring for others, they themselves may suffer physical, mental, or emotional harm.
+
+Recent years have brought an improved understanding of the threats and stressors that affect EMTs, including sleep deprivation, physical violence, compassion fatigue, posttraumatic stress disorder, and responder suicide. Recent studies have found that 84% of first responders have experienced traumatic events on the job and that 34% have received a formal diagnosis of a mental health disorder such as depression or posttraumatic stress disorder. Moreover, the rate among EMTs and paramedics of either contemplating or committing suicide is far higher than the rate among other adult Americans. Although such concerns for EMS providers have always existed, they are now being discussed more openly. As an EMT, you must care for yourself—not just physically, but also mentally and emotionally—before you can expect to care for your patients.
+
+As part of your training, you will learn how to recognize threats to your health, safety, and well-being and that of your partners and your patients. You will also learn how, when possible, you can avoid such hazards, protect yourself and others from them, or minimize their effect. Finally, you will learn how best to manage the mental, physical, and emotional health conditions that result from operating in emergency environments and caring for the sick and injured.
+
+General Health, Wellness, and Resilience
+
+Although most people might think of health simply as the absence of disease or physical injury, we now understand that health is a complex interaction between physical, mental, and emotional conditions. Because they are intertwined, chronic physical, mental, or emotional stresses can worsen or increase the chances of developing combinations of physical, mental, or emotional health conditions. Fortunately, the opposite is also true. Supporting 
+good physical, mental, and emotional health can significantly lower the risk of chronic and acute health problems.
+
+Wellness and Stress Management
+
+In daily life we often use the word stress to describe difficult, harmful, or negative conditions. In fact, not all reactions to stress are negative. A stressor that produces a positive response is called eustress. One example might be a dispatch to a high-speed motor vehicle collision. Characteristics of eustress following such a dispatch may include increased focus, energy in the short term, and, in the long term, increased job satisfaction and self-image from performing well under a challenging situation. In contrast, distress is stress that produces negative responses. For example, the same motor vehicle collision may result in short-term feelings of being overwhelmed, increased anxiety, and loss of focus, along with numerous long-term psychological and physiologic difficulties (TABLE 2-1).
+
+TABLE 2-1 Examples of Events Likely to Cause Distress or Eustress
+
+Distress
+
+	
+
+Eustress
+
+
+Death of a family member or friend
+
+	
+
+Receiving a promotion
+
+
+Divorce
+
+	
+
+Taking a vacation
+
+
+Financial problems
+
+	
+
+Moving
+
+
+Interpersonal conflict
+
+	
+
+Participating in a culture of challenge and debate
+
+
+Health issues
+
+	
+
+Undertaking a physical fitness regimen
+
+
+Responding to a scene of violence
+
+	
+
+Receiving an award or recognition
+
+
+Responding to a mass-casualty incident
+
+	
+
+Giving birth
+
+
+Responding to the death of a child
+
+	
+
+Taking a new certification class
+
+
+Illness or injury of a friend or coworker
+
+	
+
+Taking a new job or joining a new organization
+
+
+© Jones & Bartlett Learning.
+
+Strategies for Wellness and Resilience
+
+Understanding how stress affects you physically, mentally, and emotionally can help you manage the effects of distress. Stress may be experienced in the short term as a single, isolated event, or it may be a chronic or long-term issue. Likewise, how a person responds to a stressor can depend greatly on factors such as the person’s overall mood, health, and other sources of stress that may be present at the same time. Because so many factors come into play, different people will react differently to the same stressors. Moreover, a person may react differently to the same stressor under different circumstances. While one EMT may not be adversely affected by the stress of a difficult emergency call, his or her partner on the same call may experience serious aftereffects. Also, although an EMT may be able to handle a certain amount of stress one day, he or she may not have the capacity to handle that much stress on another day or in other circumstances.
+
+A significant challenge is that one source of distress can often lead to another. An EMT experiencing personal issues at home may become more sensitive to stressors at work. The troubles at work can, in turn, lead to more distress at home, leading to a vicious cycle that can be difficult to break. A key goal of workforce safety and wellness is to set yourself up for success by creating conditions that can help you better deal with stress in both the short term and the long term.
+
+Wellness is the active pursuit of a state of good health. It is crucial for EMS providers to understand that they must work to maintain their wellness in the same way that they must work to maintain their knowledge, skills, and attitudes to be effective emergency responders. Wellness is multifaceted. Maintaining good physical fitness is important, but by itself it is not enough to ensure wellness for an EMS provider.
+
+Resilience is the capacity of an individual to cope with and recover from distress. Although some people tend to be more resilient than others, a person’s resilience may change. The following practices can help increase resilience:
+
+Eat a healthy and well-balanced diet.
+Ensure a minimum of 7 to 9 hours of sleep per day.
+Strengthen positive relationships with close family and friends.
+Build relationships with peers and colleagues.
+Incorporate daily stretching, movement, and exercise.
+Build habits of mindfulness and positivity.
+
+The term stress management refers to the tactics that have been shown to alleviate or eliminate stress reactions (TABLE 2-2).
+
+TABLE 2-2 Strategies to Manage Stress
+
+Minimize or eliminate stressors as much as possible.
+Change partners to avoid a negative or hostile personality.
+Change work hours.
+Change the work environment.
+Cut back on overtime.
+Change your attitude about the stressor.
+Talk about your feelings with people you trust.
+Seek professional counseling if needed.
+Do not obsess over frustrating situations that you are unable to change, such as relapsing alcoholics and nursing home transfers; focus on delivering high-quality care.
+Try to adopt a more relaxed, philosophical outlook.
+Expand your social support system beyond your coworkers.
+Develop friends and interests outside emergency services.
+Minimize the physical response to stress by using various techniques, including:
+Periodic stretching or yoga
+Slow, deep breathing
+Regular physical exercise (150 min per week, including cardiovascular effort)
+Progressive muscle relaxation
+Meditation
+Limit intake of caffeine, alcohol, and tobacco use
+
+A clue to the management of stress comes from the fact that it is not the event itself but the individual’s reaction to it that determines how much it will strain the body’s resources.
+
+Words of Wisdom
+
+Attitudes toward wellness are as important as knowledge and behaviors. An EMT can know the right way to deal with stress, but this knowledge will not help if the person’s attitude is, “That doesn’t apply to me. I’m fine.”
+
+The following sections provide some suggestions for how to prevent the effects of stress from adversely affecting you.
+
+Nutrition
+
+As an EMT, you have little control over what stressors you will face on the job on any given day. Consequently, stress in one form or another is an unavoidable part of your life. Just as you would study for a test, dress properly for a day of snow skiing, or train for a sporting event, you should physically prepare your body for stress. Physical conditioning and proper nutrition are the two variables over which you have control. Muscles and bones will weaken without sufficient activity. Regular, well-balanced meals are essential to provide the nutrients that are necessary to keep your body fueled (FIGURE 2-1). Vitamin-mineral preparations that provide a balanced mix of all the nutrients may be necessary to supplement a less than perfectly balanced diet.
+
+FIGURE 2-1 The USDA’s MyPlate icon emphasizes healthy portions of vegetables, fruits, grains, proteins, and dairy.
+
+Courtesy of the USDA Center for Nutrition Policy and Promotion.
+
+Description
+
+YOU are the Provider
+
+You became a certified EMT less than 6 months ago and have been working a shift of 24 hours on and 48 hours off. You receive a call at 0840 hours to 6 Catoonah Street for an unconscious child who is not breathing. You and your paramedic partner respond to the scene; a law enforcement EMR unit is dispatched at the same time. This is your first call involving a critically ill child.
+
+How can you psychologically prepare yourself for this call?
+
+The physical exertion and stress that are a part of your job require a high energy output. If you do not have a ready source of fuel, your performance may be less than satisfactory. This can be dangerous 
+for you, your partner, and your patients. Therefore, it is important for you to understand and follow the guidelines of good nutrition.
+
+In general, you should limit your total consumption of sugar, fats, sodium, and alcohol. These foods are quickly absorbed and converted to fuel by the body. However, simple sugars also stimulate the body’s production of insulin, which reduces blood glucose levels. For some people, eating a lot of sugar can actually result in lower energy levels.
+
+Complex carbohydrates are comparable to simple sugars in their ability to produce energy. Complex carbohydrates such as pasta, rice, and vegetables are among the safest, most reliable sources for long-term energy production. However, some carbohydrates take hours to be converted into usable body fuel. The proteins in meat, fish, chicken, beans, and cheese can also take several hours to convert to energy.
+
+Fats are also easily converted to energy, but eating too much fats, or eating the wrong fats, can lead to obesity, cardiac disease, and other long-term health problems. Consumption of fats should be limited to 10% of calories and should focus on monounsaturated and polyunsaturated fats while avoiding saturated fats or trans fats. It is also important to limit cholesterol intake and salt (sodium) intake.
+
+Carry an individual supply of your own high-energy food to help you maintain your energy levels (FIGURE 2-2). Eating several small, healthy meals throughout the day can keep your energy resources at constant high levels and help you cope with the stresses inherent in EMS work. However, overeating may reduce your physical and mental performance. After a large meal, the blood that is needed for the digestive process is not available for other activities.
+
+FIGURE 2-2 Carry a supply of high-energy food with you so you can maintain your energy levels.
+
+© Monika Adamczyk/ShutterStock.
+
+You must also maintain an adequate fluid intake (FIGURE 2-3). Hydration is important for proper functioning. Fluids can be easily replenished by drinking any nonalcoholic, caffeine-free fluid. Water is generally the best fluid available 
+because the body absorbs it faster than any other fluid. Avoid fluids that contain high levels of sugar. These can actually slow the rate of fluid absorption by the body and cause abdominal discomfort. One indication of adequate hydration is frequent urination. Infrequent urination or urine that has a deep yellow color indicates dehydration.
+
+FIGURE 2-3 Maintain an adequate fluid intake by drinking plenty of water or other nonalcoholic, caffeine-free fluids.
+
+© Jones & Bartlett Learning.
+
+Exercise and Relaxation
+
+Regular exercise will enhance the benefits of maintaining good nutrition and adequate hydration. When you are in good physical condition, you can handle job stress more easily. Regular exercise will increase your strength and endurance. To maintain good health, you should engage in at least 30 minutes of physical activity at least 5 days per week. Exercise should be moderate or vigorous to have good health benefits. In other words, you should break a sweat (FIGURE 2-4).
+
+FIGURE 2-4 A regular program of exercise will increase strength and endurance.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Your exercise routine should involve aspects of cardiovascular endurance, muscular strength building, and muscle flexibility. Endurance will ensure your cardiovascular system is able to provide your muscles and brain with needed oxygen. Strength and flexibility building ensures the body is able to handle the requirements that you will place on it by lifting patients, performing CPR, and moving heavy equipment.
+
+Street Smarts
+
+You are preparing to enter a profession replete with stressors. Chronic stress can impair your brain functions both in the moment and long after the event. Both your physical and mental well-being are at risk due to frequent exposure to chronic stress at work. Sustained occupational stress leads to burnout, as well as physical and emotional exhaustion. It is critical that you are able to recognize when you are stressed and develop healthy coping skills to manage stress.
+
+Remember, if you do not use it, you will lose it. Plan activities ahead of time and use strategies that make your exercise sessions convenient. Is there a gym or exercise facility near your home or on your route to work? Is there a walking path or a running track? Where possible, join or gather a group of other people to exercise with you. This can increase your chances of exercising consistently, increase your enjoyment of exercising, and build enjoyable social relationships, which can also increase your resilience.
+
+Safe Lifting Practices
+
+We have already discussed the physical requirements of being an EMT. Lifting 125 lb (57 kg) can be difficult if you do not exercise regularly. Lifting is one of the things you will do often, so safe lifting techniques are critical to your health and well-being. Back injuries are common in EMS work. Chapter 8, Lifting and Moving Patients, discusses good techniques for lifting and moving that can decrease your risk of injury. For your health and well-being, remember these tips:
+
+Preplan the move.
+Bend your legs, not your waist.
+Keep the weight close to your body.
+Lift straight up, using your legs, not your back.
+Sleep
+
+Because of the nature of shift work and the intensity and “around-the-clock” nature of emergency medical care, many EMS practitioners find themselves chronically fatigued and experiencing sleep deprivation issues. The National Sleep Foundation and the American Academy of Sleep Medicine 
+recommend that adults sleep a minimum of 7 to 9 hours per night. Research has found that half of EMS personnel get less than 6 hours of sleep per 24 hours and report severe mental and physical fatigue. In the short term, such fatigue can lead to medical errors, vehicle crashes, and other harm to patients, bystanders, and EMS providers. In the long term, such sleep deprivation can lead to hypertension, sleep apnea, respiratory issues, diabetes, depression, and other medical conditions. Sleep deprivation and fatigue issues can increase stress, and, in turn, increased stress can contribute to sleep deprivation and fatigue issues. These problems may be compounded in EMS systems where workload is particularly high.
+
+Evidence-based guidelines for fatigue management have been developed under the US Department of Transportation through the National Association of State EMS Officials. They include the following recommendations:
+
+Fatigue/sleepiness survey instruments should be used to measure and monitor fatigue among EMS personnel.
+EMS personnel should work shifts shorter than 24 hours in duration.
+EMS personnel should have access to caffeine to help stave off fatigue.
+EMS personnel should have the opportunity to nap while on duty to mitigate fatigue.
+EMS personnel should receive education and training to mitigate fatigue and fatigue-related risks.
+
+Recommendations for individual providers to combat fatigue include the following:
+
+Get an adequate duration (more than 7 hours) and quality of sleep.
+Where allowed, take 20- to 30-minute naps or rest breaks during shift work.
+Increase physical exercise such as stretching, walking, and jogging in place.
+Be careful about caffeine consumption. Caffeine can increase alertness but is not a replacement for sleep and in large quantities can contribute to cardiac dysrhythmias, seizures, and increased stress and anxiety.
+Engage in mental exercise, such as having a conversation or playing a game.
+
+Of course, the most effective way to combat fatigue is to ensure good sleep in the first place. Productive sleep is as important as eating well and exercise in the maintenance of good health. Sleep should be regular and uninterrupted. Recommendations to improve sleep quality include the following:
+
+Avoid caffeine, alcohol, nicotine, and other chemicals that interfere with sleep for at least 4 hours before bedtime.
+Ensure your sleep environment is dark, quiet, and cool. If necessary, use blackout shades or an eye mask to block light, or earplugs or devices that produce “white noise” to reduce noise.
+Exercise early, but with enough time to relax before you try to fall asleep.
+If you nap, nap early. Avoid naps before your regular sleep.
+Avoid heavy presleep meals.
+Balance fluid intake. Stay hydrated, but avoid overhydration; you don’t want your sleep to be interrupted by trips to the bathroom.
+Establish a calming presleep routine. This could include taking a bath, reading a book, or practicing meditation or relaxation exercises.
+Sleep when truly tired. If not asleep after approximately 20 minutes, try additional calming presleep activities rather than “fighting” to get to sleep.
+Don’t watch the clock before bed or if you wake up in the middle of your sleep cycle.
+Keep your sleep schedule as consistent as possible.
+Where possible, expose yourself to natural light during your waking hours to maintain healthy sleep–wake cycles.
+Disease Prevention and Health Promotion
+
+Another aspect of wellness involves disease prevention and health promotion. Strictly speaking, although both of these efforts involve personal practices and medical services, disease prevention focuses more on medical care and prevention to avoid or reduce the effect of disease on an individual. Health promotion is more focused on personal practices and social habits to improve one’s health.
+
+Examples of disease prevention include preventive and postexposure vaccinations, dental hygiene 
+services, disease screening, and education and counseling relating to physical, mental, and emotional health risks. Examples of health promotion include education about and support for proper diet and nutrition, physical exercise, tobacco and vaping cessation, and use of mental health and substance abuse services.
+
+Smoking, Vaping, or Chewing Nicotine
+
+If you don’t already use tobacco or vape, don’t start. Use of tobacco products produces many of the most horrible cardiovascular and lung disasters that you will confront during your career. Use of smokeless tobacco (dry or moist snuff) is associated with cancers of the throat, mouth, and pancreas. Vaping has been shown to produce significant negative effects on the cardiovascular and respiratory systems. It has been cited as the cause of death for dozens of users, from a condition termed e-cigarette, or vaping product, use-associated lung injury.
+
+When trying to quit using products containing nicotine, several strategies may help, including the following:
+
+Create a plan that addresses the challenges that may trigger you to smoke, chew, or vape.
+Set a quit date, preferably within 2 weeks of setting your plan.
+Tell friends, family, and coworkers your plan to quit.
+Remove tobacco and vaping products from your home, car, and work, and, where possible, avoid places where they may be present.
+Talk to your doctor about other resources that may be available to help you quit.
+Alcohol Abuse
+
+Acceptable alcohol consumption is described to be one drink per day for women and two drinks per day for men. Definitions of excessive drinking are shown in TABLE 2-3. In most cases, people who drink excessively are not necessarily alcoholics or have a diagnosis of alcohol substance use disorder; however, they may still experience adverse effects.
+
+TABLE 2-3 Definitions of Excessive Drinking
+
+ 	
+
+Binge Drinking
+
+	
+
+Heavy Drinking
+
+
+Men
+
+	
+
+5 or more drinks during a single occasion
+
+	
+
+15 or more drinks per week
+
+
+Women
+
+	
+
+4 or more drinks during a single occasion
+
+	
+
+8 or more drinks per week
+
+
+Data From: National Center for Chronic Disease Prevention and Health Promotion, Division of Population Health. Alcohol use and your health. Centers for Disease Control and Prevention website. http://www.cdc.gov/alcohol/pdfs/alcoholyourhealth.pdf. Accessed March 5, 2020.
+
+According to the Centers for Disease Control and Prevention (CDC), excessive alcohol use causes approximately 88,000 deaths per year in the United States with an economic cost of more than $200 billion per year. Approximately 75% of the total cost of alcohol abuse is attributed to binge drinking.
+
+Some studies have touted the health benefits related to moderate consumption of alcohol, such as improved heart health from drinking red wine. The CDC notes that no one should start drinking or drink more frequently based on potential reported health benefits. Although these benefits may exist, increased alcohol use may adversely affect other body systems, including the cardiovascular, hepatic, immune, and central nervous systems. Excessive alcohol use may also increase the risk of the development of various cancers, including those of the mouth, throat, breast, esophagus, and liver.
+
+Drug Use
+
+Both prescription medications and illegal, or illicit, drugs may be abused or misused. Both are potentially dangerous and may lead to numerous additional health problems. According to the CDC, drug abuse costs the United States more than $190 billion annually in lost work productivity, health care, and crime.
+
+Illicit drug use is both illegal and unhealthy, typically resulting in a snowball effect of bad outcomes. Many EMS agencies drug test their employees. Those who test positive for illegal drugs, or even for prescription drugs when a bona fide medical use cannot be verified by a physician, face suspension and/or dismissal. Therefore, avoid all illegal drugs; take only those drugs prescribed for you personally by a physician, and take them only as directed. In 
+certain cases, even a drug prescribed by a physician should not be taken if the EMT plans to work. The benefits of the drug versus the chance that its effects could impair the performance and safety of the EMT, the crew, the patient, and the public must always be considered. If any type of restricted scheduled or narcotic drug is prescribed (usually while you are off duty), be sure to notify your employer of the situation.
+
+Balancing Work, Family, and Health
+
+As an EMT, you will often be called to assist the sick and injured at any time of the day or night. Unfortunately, there is no way to predict the timing of illness, injury, or interfacility transfer. Volunteer EMTs may often be called away from family or friends during social activities. Shift workers may be required to be apart from loved ones for long periods of time. You should never let the job interfere excessively with your own needs. Find a balance between work and family; you owe it to yourself and to your family. It is important to make sure you have the time that you need to relax with family and friends.
+
+It is also important to realize that coworkers, family, and friends often may not understand the stress caused by responding to EMS calls. As a result of a “bad call,” you might not feel like going out to a movie or attending a planned family event. In these situations, help from a formal peer support group or critical incident stress management team, or information sessions conducted by your EMS unit’s employee assistance program may assist you in resolving these issues.
+
+When possible, rotate your schedule to give yourself time off. If your EMS system allows you to move from station to station, rotate to reduce or vary your call volume. Take vacations to lower stress and improve your physical health so you will be able to better respond the next time you are needed. If at any point you feel the stress of work is more than you can handle, seek help. You may want to discuss your stress informally with your family or coworkers. Help from more experienced team members can be invaluable. You may also want to get help from peer counselors or other professionals. Seeking help does not make you weak in the eyes of others. Rather, it shows that you are in control of your life.
+
+Infectious and Communicable Diseases
+
+As an EMT, you will be called on to treat and transport patients with a variety of infectious or communicable diseases. An infectious disease is a medical condition caused by the growth and spread of harmful organisms within the body. A communicable disease is a disease that can be spread from one person or species to another. Immunizations, simple handwashing, and other protective techniques can dramatically reduce the health care provider’s risk of infection.
+
+Familiarize yourself with the following terminology related to infectious diseases. A pathogen is a microorganism that is capable of causing disease in a susceptible host. Contamination is the presence of pathogens or foreign bodies on or in objects such as dressings, water, food, needles, wounds, or a patient’s body. Exposure is a situation in which a person has had contact with blood, body fluids, tissues, or airborne particles in a manner that may allow disease transmission to occur. Personal protective equipment (PPE) is protective equipment that an individual wears to prevent exposure to a pathogen or other hazardous condition.
+
+Words of Wisdom
+
+All communicable diseases are infectious, but not all infectious diseases are easily communicable. For example, Salmonella is an infectious bacterium that causes food poisoning, but the infection is not communicable to others. Hepatitis B is an infectious disease that is communicable to others. Airborne- or droplet-spread infectious diseases such as COVID-19 are particularly dangerous because they are easily spread to others.
+
+Routes of Transmission
+
+Whereas all infections result from an abnormal invasion of body spaces and tissues by germs, different germs use different means of attack, or mechanisms of transmission. Transmission is the way an infectious disease is spread. There are several ways infectious diseases can be transmitted: contact (direct or indirect), aerosolized (in droplets), foodborne, and vector-borne (transmitted through insects or parasitic worms).
+
+Contact transmission is the movement of an organism from one person to another through physical touch. There are two types of contact transmission: direct and indirect.
+
+Direct contact occurs when an organism is moved from one person to another through touching without any intermediary.
+
+The scenario of a vehicle crash can help you understand how transmission occurs through direct contact. The driver of the vehicle has hepatitis B and is bleeding uncontrollably from an arm injury. The EMT caring for the patient will need to make contact with the blood to control the patient’s bleeding. The EMT has a small unnoticed cut on her own arm and accidentally makes direct contact between the patient’s bleeding arm and her own cut arm. As she touches the patient, the hepatitis B virus moves from the victim’s blood into the EMT’s body through the cut on her arm, thus infecting her (FIGURE 2-5). This is an example of direct contact, where blood is the vehicle. Bloodborne pathogens are microorganisms that are present in human blood and can cause disease in humans. Another example of direct contact is sexual transmission. Patients who are infected with the human immunodeficiency virus (HIV) can transfer the virus to their partners during sexual intercourse.
+
+FIGURE 2-5 Finger infection resulting from not wearing gloves during contact with a patient.
+
+© DermQuest.com. Used with permission of Galderma S.A.
+
+Indirect contact involves the spread of infection from the patient with an infection to another person through an inanimate object. The object that transmits the infection is called a fomite. Using the same patient from the previous example, as the EMT was caring for the patient, some blood got onto the ambulance stretcher. If the stretcher is not properly cleaned afterward, the virus remains on the stretcher and can be transmitted to someone else days later.
+
+Words of Wisdom
+
+Fungi are small, plantlike organisms such as yeast. Fungi cause many common conditions such as athlete’s foot and jock itch. Protozoa are single-cell, animal-like microorganisms. Protozoa cause malaria. Helminths are worms such as roundworms, pinworms, and hookworms. These worms are parasites that can infect people and cause serious health problems.
+
+Needlesticks are another example of how infection spreads through indirect contact. In this case, the virus moves from the patient to the needle to the health care provider. This route of transmission was more common many years ago before the advent of safety equipment such as needleless intravenous systems.
+
+Airborne transmission involves spreading an infectious agent through mechanisms such as droplets or dust. The common cold is caused by a type of virus called coronavirus that moves from person to person by coughing and sneezing. Interestingly, when a person sneezes, the moisture from the airway moves forcefully and quickly through a narrow opening. If the moisture droplets are large, they travel short distances and can be involved in direct contact transmission. If the moisture droplets are tiny, they are turned into an airborne particle and can float in the air for long distances. Sneezing can actually transmit disease through direct contact and airborne routes (FIGURE 2-6). When the virus lands on a surface, it can survive for some period of time. If someone touches the surface and then touches his or her face or mouth, infection can also occur via indirect contact. A type of coronavirus known as SARS-CoV-2 is responsible for the disease known as COVID-19. Its transmission is via the same routes as the coronavirus that causes the common cold.
+
+FIGURE 2-6 Coughing and sneezing create droplets and aerosols.
+
+© James Klotz/ShutterStock.
+
+Because of airborne transmission, it is unsanitary to use your hands to cover a cough or sneeze because the organisms travel onto your hands. If you then touch a cellphone, doorknob, or a patient, the organisms will travel. Using a tissue when coughing or sneezing is better for controlling the spread of organisms, but you then have a piece of paper full of organisms. One of the best techniques to avoid contaminating your hands is to cough or sneeze into your arm. Because you do not touch objects with your inner arms, the risk of moving organisms to an object or person is reduced (FIGURE 2-7). The organisms are trapped in the fabric and will eventually die.
+
+FIGURE 2-7 Coughing and sneezing techniques. A. Poor coughing and sneezing technique allows for spread of germs. B. Acceptable coughing and sneezing technique limits the spread of germs somewhat. C. Best coughing and sneezing technique minimizes the extent to which germs can spread.
+
+A: © Denis Pepin/ShutterStock; B: © Zsolt Biczó/Dreamstime.com; C: © Sebarnes/Dreamstime.com.
+
+Description
+
+Foodborne transmission involves the contamination of food or water with an organism that can cause disease. When food is prepared, it is important to ensure raw meats do not come into contact with other foods to prevent the spread of bacteria. It is also important that food is prepared and stored properly at all times to minimize the possibility of illness. Proper cleaning of food preparation surfaces before and after use also helps to decrease the likelihood of transmitting foodborne bacteria.
+
+Vector-borne transmission involves the spread of infection by animals or insects that carry an organism from one person or place to another. The Black Death in Europe and Asia in the Middle Ages killed more than 25 million people. This bacterial disease was caused by infected fleas that live on rats. As the rats moved, so did their fleas, carrying the bubonic plague. Other vector-borne diseases include rabies and Lyme disease.
+
+Risk Reduction and Prevention for Infectious and Communicable Diseases
+Standard Precautions
+
+The Occupational Safety and Health Administration (OSHA) develops and publishes guidelines concerning reducing hazards in the workplace. It is also responsible for enforcing these guidelines. OSHA requires all EMTs to be trained in handling bloodborne pathogens and in approaching a patient who may have an infectious or communicable disease. Training must be provided for issues including blood and body fluid precautions, airborne precautions, and contamination precautions.
+
+Because health care workers are exposed to so many different types of infections, the CDC developed a set of standard precautions for health care workers to use in treating patients. Standard precautions are protective measures designed to prevent health care workers from coming into contact with objects, blood, body fluids, and other potential risks that could lead to exposure to germs. The CDC recommendation from 2016 is to assume that every person is potentially infected or can spread an organism that could be transmitted in the health care setting; therefore, you must apply infection control procedures—procedures to reduce infection in patients and health care personnel. OSHA refers to the same concept using the term universal precautions. TABLE 2-4 summarizes the CDC recommendations. You must also notify your designated officer if you are exposed.
+
+TABLE 2-4 Standard Precautions for the Care of All Patients, Including Those With Confirmed or Suspected COVID-19, in All Health Care Settings—Centers for Disease Control and Prevention
+
+Component
+
+	
+
+Recommendations
+
+
+Hand hygiene
+
+	
+After touching blood, body fluids, secretions, excretions, or contaminated items
+Immediately after removing gloves
+Between patient contacts
+
+For patients with confirmed or suspected COVID-19 or other highly communicable diseases, perform hand hygiene using an alcohol-based hand rub before putting on gloves.
+
+
+Personal Protective Equipment (PPE)
+
+
+Gloves
+
+	
+For touching blood, body fluids, secretions, excretions, or contaminated items
+For touching mucous membranes and nonintact skin
+
+For patients with confirmed or suspected COVID-19 or other highly communicable diseases, a pair of clean, nonsterile gloves is required for all patient contact.
+
+
+Gown
+
+	
+During procedures and patient care activities when contact of the EMT’s clothing/exposed skin to blood, body fluids, secretions, excretions, or contaminated items is anticipated.
+
+For patients with confirmed or suspected COVID-19 or other highly communicable diseases, a gown is required for all patient contact.
+
+
+Mask, eye protection, face shield
+
+	
+During procedures and patient care activities likely to generate splashes or sprays of blood, body fluids, secretions, or excretions. Examples include suctioning or endotracheal intubation
+
+For patients with confirmed or suspected COVID-19 or other highly communicable respiratory diseases, N95 or higher respirators, or powered air-purifying respirators (PAPRs), are preferred but N95 facemasks, are an acceptable alternative if respirators are not available. A face shield or goggles are required.
+
+
+Patient Care Environment
+
+
+Soiled patient care equipment
+
+	
+Wear gloves
+Handle in a manner that prevents transfer of microorganisms to others and to the environment
+Practice hand hygiene
+
+
+Environmental controls
+
+	
+Have procedures for the routine care, cleaning, and disinfection of environmental surfaces
+Pay special attention to frequently touched surfaces within the ambulance (handrails, seats, cabinets, doors)
+
+
+Textiles and laundry
+
+	
+Handle in a manner that prevents transfer of microorganisms to others and to the environment
+
+
+Needles and other sharp objects
+
+	
+Do not recap, bend, break, or hand-manipulate used needles
+Use safety features when available (needleless intravenous systems)
+Place sharps in puncture-resistant containers
+
+
+Special Circumstances
+
+
+Patient resuscitation
+
+	
+Use a resuscitation bag or other ventilation devices to prevent contact with mouth and oral secretions
+
+
+Respiratory hygiene/cough etiquette
+
+	
+Instruct symptomatic patients to cover mouth/nose when sneezing or coughing
+Place surgical mask on patient
+If mask cannot be used, maintain special separation (> 6 feet, 2 meters [> 1 m]) if possible
+
+
+© Jones & Bartlett Learning.
+
+Words of Wisdom
+
+In some cases when standard N95 masks are not available or long periods of care for a highly infectious patient are needed, a powered air-purifying respirator (PAPR) may be used. A PAPR provides positive airflow into a loose-fitting hood or tight-fitting facepiece through a filter or cartridge powered by a battery. Although these devices are often more comfortable to work in than the standard goggles and masks, they are expensive, take considerable room to store, and require special training. PAPRs may also limit the EMT’s ability to have a full field of vision and to hear using a stethoscope. Because of these facts, the PAPR is typically only deployed to special response teams in EMS systems rather than being readily available on every ambulance.
+
+Donning and Doffing Full PPE
+
+Putting on (donning) and taking off (doffing) the full complement of PPE in a consistent sequence is essential to reduce the risk of contamination. Although there are some variations, and additional PPE used in certain situations, the most common components of PPE are a mask, eyewear or full face shield, gloves, and gown. To ensure proper donning and doffing, the EMT should have a partner observe and assist with the process. Always don the PPE in the same order based on your departmental policies. Regardless of the process used to doff PPE, the mask is the last PPE to be removed.
+
+Donning PPE
+
+Apply the gown and secure the ties at the neck and waist. Then put on the N95 mask and assure there is a tight seal. Don appropriate wraparound eyewear, googles or full face shield next, to protect your eyes. Gloves are donned last. Be sure to pull the cuffs up and over the sleeves of your gown.
+
+Doffing PPE
+
+Remove PPE carefully to assure you do not contaminate yourself. Take off the gloves as described previously and discard. Remove eye protection from the back, tilting it forward to remove and then decontaminate it later. Next, remove the gown by reaching around and untying it or breaking the ties. Then pull your arms out while pulling the gown inside out, being careful not to touch the contaminated side of the gown. Discard the gown and then clean your hands with an alcohol-based hand sanitizer. To remove the mask, reach around the back and pull the bottom strap over your head and then remove the top strap to pull the mask away from your face and then discard it. Clean your hands again thoroughly.
+
+Proper Hand Hygiene
+
+Proper handwashing is the simplest yet most effective way to control disease transmission (FIGURE 2-8). You should always wash your hands before and after contact with a patient, even if you wear gloves. The longer the germs remain with you, the greater the chance they will get through your barriers. Any breaks in the skin such as tiny cuts and abrasions are potential access points for pathogens. Although soap and water are not protective in all cases, in certain cases they provide excellent protection against further transmission from your skin to others.
+
+FIGURE 2-8 When washing your hands, rub your hands together for at least 20 seconds to work up a lather. Pay particular attention to your fingernails, the areas between fingers, and the back of the hands.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Rinse your hands using warm water. If running water is not available, you may use waterless handwashing substitutes (FIGURE 2-9). These solutions can prevent many potential bacterial infections. If you use a waterless substitute in the field, make sure you wash your hands using soap and water at the hospital. Finally, dry your hands with a paper towel, and use the paper towel to turn off the faucet.
+
+FIGURE 2-9 Use a waterless handwashing solution if running water is not available. Be sure to wash your hands with soap and water once you arrive at the hospital.
+
+© Svanblar/ShutterStock.
+
+Gloves
+
+Gloves and eye protection are the minimum standard for all patient care if there is any possibility of exposure to blood or body fluids. Vinyl, nitrile, and latex gloves provide adequate protection. Your department may prefer one type of glove over the other, or you may have the freedom to choose for yourself. You should evaluate each situation and choose the glove that works best. (Some patients and EMTs are allergic to latex. If you suspect you are allergic, consult your supervisor for options.) Vinyl gloves may be best for situations with minimal patient contact or nonsterile procedures, and nitrile or latex gloves may be best for invasive procedures where sterility is required. Change gloves if they have been exposed to motor oil, gasoline, or any petroleum-based product. Do not use petroleum jelly with latex gloves. Wear double gloves if there is substantial bleeding. You may also wear double gloves if you will be exposed to large volumes of other body fluids. Be sure to change gloves as you move from patient to patient. For cleaning and disinfecting the ambulance, you should use heavy-duty utility gloves (FIGURE 2-10). You should never use lightweight latex or vinyl gloves for cleaning.
+
+FIGURE 2-10 Use heavy-duty utility gloves to clean the unit. You should not use lightweight latex or vinyl gloves for cleaning.
+
+© Jones & Bartlett Learning.
+
+Removing used latex or nitryl gloves requires following a methodical technique to avoid contaminating yourself with the materials on the outside of the gloves (SKILL DRILL 2-1).
+
+Skill Drill 2-1 Proper Glove Removal Technique
+
+Step 1
+
+Partially remove the first glove by pinching at the wrist. Be careful to touch only the outside of the glove.
+
+Step 2
+
+Remove the second glove by pinching the exterior with your partially gloved hand.
+
+Step 3
+
+Pull the second glove inside out toward the fingertips.
+
+Description
+
+Step 4
+
+Grasp both gloves with your free hand, touching only the clean, interior surfaces.
+
+© Jones & Bartlett Learning.
+
+Begin by partially removing one glove. With your other gloved hand, pinch the first glove at the wrist—being certain to touch only the outside of the first glove—and start to roll it back off your hand, inside out. Leave the exterior of the fingers on that first glove exposed (Step 1).
+Use the gloved fingers to pinch the wrist of the second glove and begin to pull it off, rolling it inside out toward the fingertips as you did with the first glove (Step 2).
+Continue pulling off the second glove until you can pull the second hand free (Step 3).
+With your now-ungloved second hand, grasp the exposed inside of the first glove and pull it free of your first hand and over the now-loose second glove. Be sure that you touch only clean, interior surfaces with your ungloved hand (Step 4).
+
+Gloves are the most common type of PPE. In many EMS rescue operations, you must also protect your hands and wrists from injury. You may wear puncture-proof leather gloves, with latex gloves underneath. This combination will allow you free use of your hands with added protection from blood and body fluids. Remember that soiled latex or nitryl gloves are considered medical waste and must be properly disposed. Leather gloves must be treated as contaminated material until they can be properly decontaminated.
+
+Eye Protection and Face Shields
+
+Eye protection is important in case blood or airborne droplets toward your eyes (FIGURE 2-11). Blood splatters are a significant possibility in most trauma situations, and airborne droplets can cause disease transmission in many viral infections such as COVID-19. Wearing goggles, or a full face shield is your best protection. Providers who wear prescription eyeglasses will also need additional protection for their eyes. Prescription eyeglasses offer little side protection and are not considered appropriate for PPE. Contact lenses do not offer any added protection from splashing. Face shields will also provide good eye protection (FIGURE 2-12).
+
+FIGURE 2-11 Wear eye protection with side shields to prevent blood splatter or airborne droplets from getting into your eyes.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+FIGURE 2-12 The surgical mask/face shield combination.
+
+© Dr. P. Marazzi/Science Source.
+
+Gowns
+
+Occasionally, you may need to wear a gown. A gown provides protection from extensive blood or other body fluids splatter. Gowns may be worn in situations such as aerosol-generating procedures such as endotracheal intubation, field delivery of a baby, or major trauma. Your department will likely have a policy regarding gowns. Be sure you know your local policy. There are times when a change of uniform is preferred because trying to clean off contaminants is difficult and sometimes impossible without professional cleaning and disinfection or disposing of the uniform entirely.
+
+Masks, Respirators, and Barrier Devices
+
+Wearing masks is a complex issue. You should wear a standard surgical mask if blood or body fluid spatter is a possibility. If you suspect a patient has an airborne- or droplet-spread disease such as tuberculosis or influenza, or in situations such as the COVID-19 pandemic, place a surgical mask on the patient and a particulate air respirator, such as an N95 mask, on yourself (FIGURE 2-13). Protective eyewear using safety glasses with side shields, goggles, or a full face shield is also needed. If the patient needs oxygen, place a nonrebreathing mask instead of a surgical mask on the patient and set the oxygen flow rate at 10 to 15 L/min. Do not place a particulate respirator on the patient; it is unnecessary and uncomfortable. A simple surgical mask will reduce the risk of transmission of germs from the patient into the air. Use of a particulate respirator should comply with OSHA standards, which state facial hair, such as long sideburns or a mustache, will prevent a proper fit. Particulate respirators must be fit-tested to ensure their efficacy.
+
+FIGURE 2-13 Wear a particulate respirator to protect yourself from airborne disease transmission.
+
+© European Centre for Disease Prevention and Control (ECDC) 2020.
+
+Although there are no documented cases of disease transmission to rescuers as a result of performing unprotected mouth-to-mouth resuscitation on a patient with an infection, you should use a pocket mask (FIGURE 2-14). Neither mouth-to-mouth nor mouth-to-mask resuscitation are recommended in a situation where there is an active community spread of a virus that can be transmitted by airborne route. Bag-mask ventilation is an aerosol-generating procedure that should be avoided in epidemic scenarios such as COVID-19.
+
+FIGURE 2-14 Barrier devices such as a pocket mask provide protection when providing mouth-to-mask ventilation. These devices should not be used, however, if there is active community spread of virus by airborne route.
+
+© Bart J/ShutterStock.
+
+Remember, outside surfaces of these devices are considered contaminated after they have been exposed to the patient. You must make sure gloves, masks, gowns, and all other PPE items that have been exposed to infectious processes or blood are properly disposed of according to local guidelines. If you are stuck by a needle, get blood or body fluids in your eye, or have significant body fluid contact with the patient, immediately report the incident to your supervisor.
+
+Proper Disposal of Sharps
+
+Be careful when handling needles, scalpels, and other sharp items. The spread of HIV and hepatitis in the health care setting can usually be traced back to careless handling of sharps.
+
+Do not recap, break, or bend needles. Even the most careful providers may expose themselves through an accidental needlestick.
+Dispose of all sharp items that have been in contact with human secretions in approved, closed, rigid containers (FIGURE 2-15).
+
+FIGURE 2-15 Properly dispose of sharps in a closed, rigid, marked container.
+
+© Jones and Bartlett Publishers. Courtesy of MIEMSS.
+
+Employer Responsibilities
+
+Your employer cannot guarantee a 100% risk-free environment. The risk of being exposed to a communicable disease is a hazard of your job. You have a right to know about diseases that may pose a risk to you. Remember, though, your risk for infection is not high; however, OSHA regulations, especially for private and federal agencies, require that all employees be offered a workplace environment that reduces the risk for exposure. Note that in some states that have their own OSHA plans, state and municipal employees must also be covered.
+
+In addition to OSHA guidelines, other national guidelines and standards, including those from the CDC and National Fire Protection Agency Infection Control Standard 1581, address reducing the risk of exposure to bloodborne pathogens (disease-causing organisms) and airborne diseases. These agencies set a standard of care for all fire and EMS personnel and apply whether you are a full-time paid employee or a volunteer. It is your responsibility to know your department’s infection control plan and to use it (TABLE 2-5).
+
+TABLE 2-5 Components of an Infection Control Plan
+
+Determination of Exposure Risk
+
+
+Determines who is at risk for ongoing contact with blood and other body fluids
+Creates a list of tasks that pose a risk for contact with blood or other body fluids
+Includes PPE required by OSHA
+
+
+Education and Training
+
+
+Explains why a qualified individual is required to answer questions about communicable diseases and infection control, rather than relying on packaged training materials
+Allows for an instructor able to train EMTs regarding bloodborne and airborne pathogens, such as hepatitis B and C, HIV, syphilis, and tuberculosis
+Ensures the instructor provides appropriate education, which is the best means for dispelling many myths surrounding these issues
+
+
+Personal Protective Equipment
+
+
+Lists the PPE offered and why it was selected
+Lists how much equipment is available and where to obtain additional PPE
+States when each type of PPE is to be used for each risk procedure
+
+
+Cleaning and Disinfection Practices
+
+
+Describes how to care for and maintain vehicles and equipment
+Identifies where and when cleaning should be performed, how it is to be done, what PPE to use, and what cleaning solution to use
+Addresses medical waste collection, storage, and disposal
+
+
+Tuberculin Skin Testing/Fit Testing
+
+
+Addresses how often employees should undergo skin testing
+Addresses how often fit testing should be done to determine the proper-size mask to protect the EMT from airborne disease transmission
+Addresses all issues dealing with particulate respirator masks
+
+
+Hepatitis B Vaccine Program
+
+
+Describes the vaccine offered, its safety and efficacy, record keeping, and tracking
+Addresses the need for postvaccine antibody titers to identify patients who do not respond to the initial three-dose vaccination series
+
+
+Postexposure Management
+
+
+Identifies who to notify when an exposure occurs, forms to be filled out, where to go for treatment
+
+
+Compliance Monitoring
+
+
+Addresses how the service or department evaluates employee compliance with each aspect of the plan
+Ensures employees understand what they are to do and why it is important
+States that noncompliance should be documented
+Indicates what disciplinary action to take in the face of continued noncompliance
+
+
+Communication of Hazards to Employees and Training
+
+
+Ensures all employees (including volunteers) who have risk of occupational exposure to bloodborne pathogens receive initial and annual training by a designated person that includes the following elements:
+
+
+A copy and explanation of the OSHA bloodborne pathogen standard
+An explanation of the individual service’s exposure control plan and how to obtain a copy
+An explanation of methods to recognize tasks and other activities that may involve exposure to blood and OPIM, including what constitutes an exposure incident
+An explanation of the use and limitations of engineering controls, work practices, and PPE
+An explanation of the types, uses, location, removal, handling, decontamination, and disposal of PPE
+An explanation of the basis for PPE selection
+Information on the hepatitis B vaccine, including information on its efficacy, safety, and method of administration; description of the benefits of being vaccinated; and assurance that the vaccine will be offered free of charge
+Information on the appropriate actions to take and persons to contact in an emergency involving blood or OPIM
+An explanation of the procedure to follow if an exposure incident occurs, including the method of reporting the incident and the medical follow-up that will be made available
+Information on the postexposure evaluation and follow-up that the employer is required to provide for the employee following an exposure incident
+An explanation of the signs and labels and/or color coding required by the standard and used at this facility
+An opportunity for interactive questions and answers with the person conducting the training session
+
+
+Record Keeping
+
+
+Lists all records to keep, how confidentiality will be maintained, and how, when, and by whom records can be accessed, including the following:
+
+
+Dates of training sessions
+Summary of the contents of the training sessions
+Names and qualifications of those conducting training
+Names and job titles of those attending training
+Occupational exposure records
+OSHA records of all exposures
+Sharps injury logs
+
+Abbreviations: HIV, human immunodeficiency virus; OPIM, other potentially infectious material; OSHA, Occupational Safety and Health Administration; PPE, personal protective equipment.
+
+© Jones & Bartlett Learning.
+
+Establishing an Infection Control Routine
+
+Infection control should be an important part of your daily routine. Follow the steps in SKILL DRILL 2-2 to manage potential exposure situations:
+
+Skill Drill 2-2 Managing a Potential Exposure
+
+Step 1
+
+En route to the scene, make sure that PPE is out and available.
+
+Description
+
+Step 2
+
+On arrival, identify and address safety hazards, then perform a rapid scan of the patient, noting whether any blood or body fluids are present. Select the proper PPE according to the tasks you are likely to perform. Typically, gloves and protective eyewear will be used for all patient contacts.
+
+© Jones & Bartlett Learning.
+
+En route to the scene, make sure that PPE is out and available (Step 1).
+On arrival, identify and address safety hazards, then perform a rapid scan of the patient, noting whether any blood or body fluids are present.
+Select the proper PPE according to the tasks you are likely to perform. Typically, gloves and protective eyewear will be used for all patient contacts (Step 2). A disposable gown, and masks are often required during epidemic or pandemic situations, and the type of mask will depend on the transmission mode of the relevant pathogen.
+Change gloves or remove the topmost layer of gloves if wearing multiple layers of gloves.
+Wash hands or at the very least use hand sanitizer between patients; don PPE as quickly as possible to minimize time spent before initiating care. Remove gloves and other gear after contact with the patient, unless you are in the patient compartment. Remember that good hand hygiene is always necessary.
+Limit the number of people who are involved in patient care if there are multiple injuries and a substantial amount of blood at the scene.
+If you or your partner is exposed while providing care, try to relieve one another as soon as possible so that you can seek care, including basic first aid care such as cleaning and dressing a wound. Notify the designated officer and report the incident. This will also help to maintain confidentiality for both the patient and for you.
+
+Words of Wisdom
+
+Aerosol-generating procedures (AGPs) are treatments that increase the risk for transmission of infections that are spread through the air or by droplets. During AGP treatments, small particles and droplets from the patient’s respiratory tract become airborne. Nearby EMTs or paramedics who are not wearing appropriate PPE can inhale those particles or droplets or get them into their eyes or mouth, exposing themselves to virus or bacteria. When a patient has an infectious respiratory disease or in situations of community spread of communicable diseases, AGPs pose a high risk for caregivers. Examples of AGPs include CPR and some basic and advanced airway procedures.
+
+Cleaning and Decontaminating the Ambulance and Equipment
+
+Be sure to routinely clean the ambulance after each run and on a daily basis. Cleaning is an essential part of the prevention and control of communicable diseases, ensuring removal of surface organisms that may remain in the unit. You should clean your unit as quickly as possible so it can be returned to service. Address the high-contact areas, including surfaces that were in direct contact with the patient’s blood or body fluids or surfaces that you touched while caring for the patient after having contact with the patient’s blood or body fluids. More information about decontaminating the ambulance can be found in Chapter 38, Transport Operations.
+
+Whenever possible, cleaning should be done at the hospital. If you clean the unit back at the station, make sure you have a designated area with good ventilation. Any medical waste should be placed in a red biohazard bag and disposed of at the hospital whenever possible. Any contaminated equipment that is left with the patient at the hospital should be cleaned by hospital staff or placed in a red bag for transport and cleaning at the station.
+
+You can use a bleach and water solution at a 1:10 dilution to clean the unit. The solution you mix should not have a strong odor of bleach if mixed correctly. A hospital-approved disinfectant that is effective against Mycobacterium tuberculosis also can be used. Use the cleaning solution in a bucket or use a pistol-handled spray container. Do not use alcohol or aerosol spray products to clean the unit. Pay attention to disinfectant directions.
+
+YOU are the Provider
+
+You arrive at the scene, enter the residence, and find two EMRs performing CPR on the child, a 4-year-old girl. The child’s mother tells you that when she went to wake up her daughter, she was unconscious and not breathing. She called 9-1-1 and started CPR. Your partner quickly assesses the child and asks you to open the jump kit.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Cyanotic; motionless
+
+
+Level of consciousness
+
+	
+
+Unconscious and unresponsive
+
+
+Airway
+
+	
+
+Small amount of vomitus in her mouth
+
+
+Breathing
+
+	
+
+Absent
+
+
+Circulation
+
+	
+
+Carotid pulse absent; skin cool and cyanotic
+
+With CPR continuing, your partner prepares the cardiac monitor and asks you to suction the child’s mouth and manage her airway. You quickly and effectively accomplish your assigned task, but notice that your hands are shaking somewhat, you are breathing rapidly, and can feel your heart racing.
+
+What is stress? How does it manifest?
+What phase of the stress response are you experiencing right now?
+
+Bleach solutions and most disinfectant agents will require air drying to be effective. Do not routinely go back over sprayed surfaces and dry them. Allow the sprayed surfaces to air dry unless otherwise indicated in the product directions.
+
+Remove contaminated linen and place it into an appropriate bag for handling. Each hospital may have a different system for handling contaminated linen; you should learn hospital or department protocols (FIGURE 2-16).
+
+FIGURE 2-16 Contaminated linen and other wastes should be bagged appropriately and disposed of according to your local protocols.
+
+© Jones & Bartlett Learning.
+
+Any reusable medical equipment should be properly cleaned and sterilized per your department’s standard operating procedures. Keep in mind that in hospitals entire departments are devoted to sterilizing medical instruments. Proper sterilization requires the right tools and the right skills, so always carefully follow your department’s procedures.
+
+Learn the regulations defining medical waste in your area. The disposal of infectious waste, such as needles, sharps, and heavily soiled dressings, may vary from hospital to hospital and from state to state.
+
+Immunity
+
+Even if pathogens do reach you, you are not necessarily at risk for infection. For example, you may be immune, or resistant, to those particular germs. Immunity is a major factor in determining whether a host (the organism or the individual who is attacked by the infecting agent) will become ill from a particular germ (TABLE 2-6). One way to gain immunity from many diseases is to be immunized, or vaccinated, against them. Vaccinations have nearly eliminated some childhood diseases, such as measles and polio.
+
+TABLE 2-6 Immunity to Infectious Diseases
+
+© Jones & Bartlett Learning.
+
+Another way in which the body becomes immune to a disease is when it recovers from an infection from that germ. Afterward, the body’s immune system recognizes and repels that pathogen when it shows up again. After healthy people are exposed, lifelong immunity to many common pathogens will develop. For example, a person who contracts and becomes infected with the hepatitis A virus may be ill for several weeks, but because immunity will develop, the person will not get the illness again; however, sometimes the immunity is only partial. Partial immunity protects against new infections. But pathogens that remain in the body from the first illness still may be able to cause the same disease again when the body is stressed or has some impairment in its immune system. For example, tuberculosis can cause a mild, unnoticeable infection before the body builds up a partial immunity. If the infection is never treated, the infection may be reactivated when immunity is weakened; however, these people are protected against a new infection from another person.
+
+Humans seem unable to mount an effective immune response to some infections, such as HIV, which is an infection with the human immunodeficiency virus that can progress to AIDS.
+
+Although hepatitis A immunization is not required by OSHA, you may want to be vaccinated as a preventive measure. Hepatitis A vaccination is not necessary if you have had hepatitis A in the past. All these vaccines are effective and rarely cause side effects.
+
+Remember, germs that cause no symptoms in one person may cause serious illness in another.
+
+Immunizations
+
+As an EMT, you are at risk for acquiring an infectious or communicable disease. Using basic protective measures can minimize the risk. You are responsible for protecting yourself, so take an active role in achieving that goal.
+
+Prevention begins by maintaining your personal health. Annual health examinations should be required for all EMS personnel. A history of all your childhood infectious diseases should be recorded and kept on file. Childhood infectious diseases include chickenpox, mumps, measles, rubella, and whooping cough. You must be immunized against these diseases unless you already had the disease or have previously been vaccinated against it.
+
+OSHA has developed requirements for protection from occupational exposure to bloodborne pathogens and needlesticks. Each employer whose employees may reasonably be expected to come in contact with blood or other potentially infectious materials must create an infection control plan designed to minimize occupational exposure. As part of these requirements, employers are required to offer the hepatitis B vaccine at no cost to employees with risk of occupational exposure. Employees who decline the vaccine must sign a waiver indicating their refusal to take the vaccine and may later decide to take the vaccine at the employer’s expense. Furthermore, the CDC recommends the following immunizations for health care workers:
+
+Hepatitis B (required by OSHA)
+Influenza (yearly)
+Measles, mumps, and rubella (MMR) (typically one-time vaccination)
+Varicella (chickenpox) vaccine or having had chickenpox
+Tetanus, diphtheria, pertussis (Tdap) (every 10 years)
+
+Most of these vaccinations are given to infants and children as part of their routine series of immunizations. It is imperative that you keep all these vaccinations up to date to help protect you as well as your family and patients. Health care workers who are routinely exposed to meningitis (often those who work in an institutional setting) should receive one dose of meningococcal vaccine.
+
+In December 2020, vaccines for SARS-CoV-2 (COVID-19) were approved for emergency use authorization by the FDA. You should also have a skin test for tuberculosis before you begin working as an EMT. The purpose of this test is to identify anyone who has been exposed to tuberculosis in the past. Testing should be repeated yearly.
+
+If you know you will be transporting a patient who has a communicable disease, you have a definite advantage. This is when information in your health record will be valuable. If you have already had the disease or been vaccinated, you are not at risk. However, you will not always know whether a patient has a communicable disease. Therefore, you should always follow standard precautions if there is the possibility of exposure to blood or other body fluids.
+
+General Postexposure Management
+
+The likelihood of you becoming infected during routine patient care is low. In the event that you are exposed to blood or other body substances despite all of your precautions, there are still measures that you can take to protect your health. If you are exposed to a patient’s blood or body fluids, you should first turn over patient care to another EMS provider. When it is safe to do so, clean the exposed area with soap and water. If your eyes were exposed, rinse them with water for at least 20 minutes as soon as possible.
+
+Next, activate your department’s infection control plan. This usually involves contacting a supervisor or your department’s infection control officer to assist you. This person will help you to navigate the postexposure protocols.
+
+You will need to be screened to determine whether there was a significant exposure to possible bloodborne pathogens. Just because you were exposed to a patient’s blood or body fluids does not mean that there is a risk of infection. Typically, you will need a follow-up evaluation by a physician to determine whether a significant exposure occurred. If the exposure was significant, blood may be drawn from both you and the patient to determine whether any infectious agents were present.
+
+You will have to complete an exposure report. Questions in the report may include: When did the event happen? What were you doing when you were exposed? What PPE were you wearing? What did you do after you were exposed? Completing this paperwork will help relay critical information to the right people, resulting in help for you and possibly new protocols to help prevent another incident in the future.
+
+Time is important! If you are exposed, let your supervisor or infection control officer know immediately. Some diseases will act quickly, whereas others may lay dormant for a long time. The best way to reduce your risk of contracting a work-related disease is through early activation of your department’s infection control plan.
+
+In the case of diseases spread in the air or by droplets, you may not realize you have been exposed to the disease until the hospital notifies you. If you were wearing full PPE including gloves, gown, eye protection, and N95 mask, no further follow-up may be needed. In other cases, specific postexposure care or prophylaxis may be indicated. In the event that you have been exposed to a highly communicable airborne disease such as COVID-19 without proper PPE, you may be required to quarantine for a predetermined period of time (usually 14 days). During that time public health officials may require you to report your temperature and other symptoms daily.
+
+Postexposure Prophylaxis and Treatment for Significant Exposure
+
+The last defense for an EMT who has a significant exposure to an infectious disease is postexposure preventive measures or treatment. Unfortunately, these are not available for all diseases and are only offered if an investigation determines that you have had a significant exposure. Postexposure treatment for HIV includes treatment with a specific combination of antiviral medications. In the case of hepatitis B exposure, you will be tested to see if you already have antibodies if you have been vaccinated for the disease. If you have antibodies, no treatment is needed. If you do not have antibodies, you will receive an injection with hepatitis B immune globulin, which contains antibodies that will attack the virus in your body. However, this injection only confers temporary protection, so it is followed up with the series of three hepatitis B immunization shots. There is no treatment to prevent you from getting hepatitis C infection after an exposure.
+
+Postexposure treatment for tuberculosis will not begin unless your tuberculin skin test is positive during the monitoring period. In those cases a long period of treatment with oral antituberculin medicines will begin.
+
+There are very few infectious exposures for which you will receive antibiotics. Significant exposure to pertussis and some types of bacterial meningitis would be included.
+
+Street Smarts
+
+You should be aware of the procedures you are required to follow if you are involved in an exposure during your clinical or field experience. If you don’t know, ask your instructor.
+
+Scene Safety
+
+The personal safety of all those involved in an emergency situation is very important. In fact, it is so important that it is best that you internalize the steps necessary to preserve personal safety so your actions become automatic. A scene that appears safe initially can develop into a hazardous situation at any moment. Take care to notice any suspicious person or activity at the scene, because your first priority must be your own safety. A second accident at the scene or an injury to you or your partner creates more problems. Delays in emergency medical care for patients increase the burden on other EMTs and may result in unnecessary injury or death.
+
+You should begin protecting yourself as soon as you are dispatched. Before you leave the scene, begin preparing yourself mentally and physically. Make sure you wear seat belts (including both the lap belt and shoulder harness) en route to the scene. Also make sure to wear seat belts and shoulder harnesses at all times during transport unless patient care makes it impossible (FIGURE 2-17). Many EMS units have mandatory seat belt policies for the driver at all times, for all EMTs during transit to the scene, and for anyone who is riding with a patient. Don the appropriate PPE prior to departing the ambulance.
+
+FIGURE 2-17 Wear seat belts whenever you are riding in the ambulance, including when you are responding on a call.
+
+© Jones & Bartlett Learning.
+
+Safety Tips
+
+An important safety measure is to always wear seat belts in the ambulance, including when you are en route to the scene and during transport.
+
+Protecting yourself at the scene is also very important. A second accident may damage the ambulance and may result in injury to you or your partner, or additional injury to the patient. The scene must be well marked (FIGURE 2-18). If law enforcement has not already done so, you should make sure the proper warning devices are placed at a sufficient distance from the scene to properly warn, slow, and divert oncoming traffic. This will alert motorists coming from both directions that a crash has occurred. When you must work in a traffic lane, park a heavy vehicle such as a fire engine (if available) in a position that blocks traffic in the lane where you are working. Park the ambulance at a safe but convenient distance from the scene. Before attempting to access patients who are trapped in a vehicle, check the vehicle’s stability. Then take any necessary measures to secure it. Do not rock or push on a vehicle to find out whether it will move. This can overturn the vehicle or send it crashing into a ditch. If you are uncertain about the safety of a crash scene, wait for appropriately trained personnel to arrive before approaching. It may not be your primary responsibility to ensure safe management of traffic flow, vehicle stabilization, and similar tasks, but it is always your responsibility to see that it has been properly accomplished.
+
+FIGURE 2-18 Make sure the crash scene is well marked to prevent a second crash that may damage the ambulance or result in injury to you, your partner, or the patient.
+
+© Glen E. Ellman.
+
+When working at night, you must have plenty of light. Poor lighting increases the risk of injury to both you and the patient. It also results in poor emergency medical care. Wearing a reflective vest or clothing will help to make you more visible at night and decrease your risk of injury (FIGURE 2-19).
+
+FIGURE 2-19 The American National Standards Institute (and International Safety Equipment Association) require EMS personnel to wear reflective vests or clothing that meets class 2 or 3 standards on roadways. You can also wear emblems or clothing to help make you more visible at night and improve your safety in the dark.
+
+© Murray Wilson/Fotolia.com.
+
+Scene Hazards
+
+In the course of your career as an EMT, you will be exposed to many hazards. Some situations will be life threatening. In these cases, you must be properly protected, or you must take steps to avoid the hazard completely.
+
+Hazardous Materials
+
+Your safety is the most important consideration at a hazardous materials incident. Upon your arrival, you should look at the scene and try to read any labels, placards, and identification numbers from a distance, perhaps using binoculars. Placards are used on transportation vehicles and buildings, and labels are used on individual packages containing hazardous materials. The placards or labels are colored and diamond-shaped (FIGURE 2-20). You should never approach any object marked with a placard or label. Remember, some hazardous materials may not be properly marked.
+
+FIGURE 2-20 Hazardous materials safety placards and labels are colored and diamond-shaped.
+
+Courtesy of the U.S. Department of Transportation.
+
+Description
+
+Specially trained and equipped hazardous materials responders will handle disposal of materials and removal of patients. You should not begin caring for patients until they have been moved away from the scene and are decontaminated or the scene is safe for you to enter.
+
+Safety Tips
+
+All types of things can injure you when you are caring for patients. Your best protection against being injured is to carefully size up the scene and constantly check for potential hazards. Don’t be foolish and blindly rush in before conducting a proper assessment.
+
+The US Department of Transportation’s Emergency Response Guidebook (ERG) is an important resource when dealing with a hazardous materials incident (FIGURE 2-21). The ERG lists common hazardous materials and the proper procedures for scene control and the emergency care of patients. Some state and local government agencies may also have information about hazardous materials commonly present in their areas. A paper or electronic copy of the ERG and other information relevant to your area should be available in your unit. Smartphone and tablet apps with hazmat resource materials are also available. Using these references, you should be able to begin proper emergency management as soon as the hazardous material is identified. Do not go into an area and risk exposure to yourself or your partner.
+
+FIGURE 2-21 The US Department of Transportation’s Emergency Response Guidebook lists many hazardous materials and the proper procedures for scene control and emergency care of patients.
+
+Courtesy of the US Department of Transportation.
+
+The following are general guidelines you should follow when dealing with scenes involving hazardous materials:
+
+Do not enter the scene if there is evidence of hazardous materials.
+Remain upwind and uphill of the scene.
+Keep your distance. This may mean retreating if you become aware of the true nature of the situation.
+Quickly contact dispatch.
+Request additional resources.
+Do not enter the scene until instructed by trained hazardous materials responders.
+Electricity
+
+Electrical shock can be produced by human-made sources (power lines) or natural sources (lightning). No matter the source, you must evaluate the risk to you and your patient before you begin patient care.
+
+Power Lines
+
+Do not touch downed power lines. Dealing with power lines is beyond the scope of EMT training. You should mark off a danger zone around the downed lines. Energized, or live, power lines, especially high-voltage lines, behave in unpredictable ways. You need in-depth training to operate the equipment that is used in an electrical emergency. The equipment has specific storage needs and requires careful cleaning. Dirt or other contaminants can make this equipment useless or dangerous.
+
+At the scene of a motor vehicle crash, above-ground and below-grade power lines may become hazards. Disrupted overhead wires are usually a visible hazard. You must be very careful even if you do not see sparks coming from the lines. Visible sparks are not always present in charged wires. The area around downed power lines is always a danger zone. This danger zone extends well beyond the immediate accident scene.
+
+Use the utility poles as landmarks for establishing the perimeter of the danger zone. The danger zone must be a restricted area. The safety zone is one span of the utility pole’s distance. Only emergency personnel, equipment, and vehicles are allowed inside this area. Do not approach downed wires or touch anything with which downed wires are in contact until qualified personnel have concluded that no risk of electrical injury exists. This may mean you are unable to access a severely injured victim of a motor vehicle crash even though you can see and talk to the victim.
+
+If you must enter this type of situation, be sure to wear the proper protective equipment according to the type of incident. A helmet and turnout gear (FIGURE 2-22) are typically required, but you cannot count on turnout gear for protection from electrical hazards. Other protective equipment may be needed.
+
+FIGURE 2-22 Wear a helmet made of a certified electrical nonconductor material, making sure that the chin strap is fastened securely.
+
+© Jones & Bartlett Learning. Photographed by Glen E. Ellman.
+
+Lightning
+
+Lightning is a complex natural phenomenon. It is untrue that lightning never strikes in the same place twice.
+
+Lightning is a threat in two ways: through a direct hit and through ground current. After the lightning bolt strikes, the current drains along the earth, following the most conductive pathway. Although you should avoid high ground to avoid a direct strike, to avoid being injured by a ground current stay away from drainage ditches, moist areas, small depressions, and wet ropes. If you are involved in a rescue operation, you may need to delay rescue until the storm passes. Recognize the warning signs just before a lightning strike. As your surroundings become charged, you may feel a slight tingling sensation on your skin, or your hair may even stand on end. In this situation, a strike may be imminent. Move immediately to the lowest possible area.
+
+If you are caught in an open area, make yourself the smallest possible target for a direct hit or for ground current. To avoid being hit by the initial strike, stay away from projections from the ground, such as a single tree. Drop all equipment, particularly metal objects, that project above your body. Avoid fences and other metal objects. These structures can transmit current from the initial strike over a long distance. Position yourself in a low crouch. This position exposes only your feet to the ground current. If you sit, both your feet and your buttocks are exposed. Place an object made of nonconductive material, such as a blanket, under your feet. Get inside a car or your unit, if possible, as vehicles will protect you from lightning.
+
+Fire
+
+You will often be called to the scene of a fire. Therefore, you should understand some basic information about fire, if you do not know it already. There are seven common hazards in a fire:
+
+Smoke
+Oxygen deficiency
+High temperatures
+Toxic gases
+Building collapse
+Equipment
+Explosions
+
+Smoke is made up of particles of tar and carbon. These particles irritate the respiratory system on contact. Most smoke particles are trapped in the upper respiratory system, but many smaller particles enter the lungs. Some smoke particles not only irritate the airway, but may also be deadly. If you are a firefighter, you will have a self-contained breathing apparatus to use at fire scenes (FIGURE 2-23).
+
+FIGURE 2-23 EMTs who are also firefighters should be trained in the use of self-contained breathing apparatus and have it available if working near fire scenes.
+
+© Courtesy of Lance Cpl. Brian Kester/U.S. Marines.
+
+Fire consumes oxygen. Particularly in confined spaces, fire may consume most of the available oxygen. This will make breathing difficult for anyone in that space. The high ambient temperatures in a fire can result in thermal burns and damage to the respiratory system. Breathing air that is heated above 120°F (49°C) can damage the respiratory system.
+
+A typical building fire emits a number of toxic gases, including carbon monoxide, cyanide, and carbon dioxide. Carbon monoxide is a colorless, odorless gas that is responsible for more fire deaths each year than any other by-product of combustion. Carbon monoxide combines with the hemoglobin in your red blood cells about 200 times more readily than does oxygen. It blocks the ability of the hemoglobin to transport oxygen to your body tissues. Cyanide is a product of the combustion of many materials that burn. Inhaling cyanide prevents cells from using oxygen. In sufficiently high concentrations, it causes signs and symptoms of shock and severe hypoxia leading to death. Carbon dioxide is also a colorless, odorless gas. Exposure causes increased respirations, dizziness, and sweating. Breathing concentrations of carbon dioxide greater than 10% to 12% will result in death within a few minutes.
+
+During and after a fire, there is always a possibility that all or part of the burned structure will collapse. Often, there are no warning signs. As an EMS provider, you should never enter a burning building without proper protective gear, breathing apparatus, and approval. Always follow the instructions of the incident commander and safety officer at the scene, and never undertake any task (ie, enter a burning structure or initiate search and rescue) unless you have been properly trained to do so. Hasty entry into a burning structure may result in serious injury and possibly death. Once inside a burning building, you are subject to an uncontrolled, hostile environment. Fires are not selective about their victims. You must be extremely cautious whenever you are near a burning structure or one in which a fire has just been placed under control.
+
+Fuel and fuel systems of vehicles that have been involved in crashes are also a hazard. Although this rarely happens, any leaking car fuel may ignite under the right conditions. If you see or smell a fuel leak, or if people are trapped in the vehicle, you must coordinate appropriate fire protection equipment. Gasoline and other auto fluids are considered hazardous materials.
+
+Make sure you are properly protected if there is or has been a fire in the vehicle. Wear appropriate respiratory protection and thermal protection because the smoke from a vehicle fire contains many toxic by-products. The use of appropriate protective gear at a crash scene can reduce your risk of injury. Avoid using oxygen in or near a vehicle that is smoking, smoldering, or leaking fuel.
+
+Vehicle Crashes
+
+Vehicle crashes are common events for EMS providers. These environments provide some of the most unstable and potentially lethal situations you will face. Traffic hazards are the first risk to consider. As you drive your ambulance to the scene of the crash, it is important to keep several things in mind. What is the flow of traffic near and around the crash? How will you safely leave and move about the scene? Ideally, you should park your ambulance in a manner where you can easily leave the scene. Keep in mind that additional fire, rescue, and police vehicles may also be parked in the same area or they may be blocking your exit. Hydraulic and hose lines are just two examples of common blockages you may encounter.
+
+If you are the first to arrive at the scene, use the ambulance itself as a shield to protect the scene. The ambulance can be relocated for easier exit once additional help arrives. Park at least 100 ft (30.5 m) away from all crash sites.
+
+As you approach the scene, be very conscious about the flow of traffic. If needed, request assistance to control traffic. Traffic control will help ensure a safe scene as you work with patients.
+
+How is the vehicle positioned? Is it stable? Cars and trucks can come to rest in a wide array of positions. As the center of gravity of the vehicle is raised, its ability to fall onto you increases. The standard approach for all vehicle crashes should be for firefighters to first stabilize the vehicle to ensure safety for the passengers and any EMS providers.
+
+Identify any other hazards such as fluids leaking from the vehicles, which can be flammable. Fluids, dirt, sand, gravel, glass, and other materials on or around the roadway may cause slip and driving hazards. Additional hazards include power lines. Downed lines can generate lethal electrical charges many feet away from vehicle crashes. If there are lines down, you should assume they are power lines and do not approach. Call for additional resources to manage this hazard. Be aware that most electric companies will not shut down power to the grid. Although this seems like a logical solution, many injuries can be caused by an unscheduled power outage. If people in their homes are on ventilators or other life-saving medical devices, this could create another emergency situation if the power were shut off.
+
+With proper equipment and training, you may enter the vehicle. If the vehicle is still running, put it in park and turn off the ignition. If the airbag has not deployed, there is a risk that it may accidently activate while you are in the vehicle. Likewise, alternative-fuel vehicles, including hybrid or electric vehicles and vehicles powered by propane, natural gas, or fuel cells, present their own unique hazards when damaged in collisions. Although it may not be your primary job to resolve all of the hazards associated with every type of vehicle, it is important for you to be aware of issues and seek to identify clues such as marked warnings, smoke or smells in or around the vehicle, or other signs of danger. When you identify a concern, speak up to your partner and other emergency response colleagues.
+
+Your personal clothing will help you to remain safe while working in and around a vehicle crash. The risk of injuries from glass and sharp metal objects cannot be underestimated. If you are working inside the vehicle, make sure you have sufficient protective gear.
+
+Scenes of Violence
+
+Sometimes EMTs will be at a scene where a clearly dangerous situation is under way, such as an assault, a shooting, a hostage situation, a riot, or other disturbance. Assessment of the scene should begin while you are en route. Once on scene or at your staging location, continue your assessment using your personal observations—what you see and hear—as well as information that you can gather from other responders. Your safety and that of your team is of primary concern. You must thoroughly understand the risks of each environment you enter. Whenever you are in doubt about your safety, do not put yourself at risk.
+
+Mass Violence
+
+Scenes of mass violence such as shootings or bombings, civil disturbances, and large gatherings of hostile or potentially hostile people can create many hazards for EMS personnel. Several agencies will respond to large civil disturbances. In these instances, it is important for you to know who is in command and will be issuing orders (FIGURE 2-24). In some cases, especially if the violence has only just occurred, other responders may not be aware of the situation. In other cases, the dispatch information may not reflect the potential for violence at all. In these situations you should call for law enforcement immediately if they are not already present.
+
+FIGURE 2-24 Several agencies may respond to a scene that involves a large number of people, such as the Boston Marathon bombings on April 15, 2013. It is important for you to know who is in command and will be issuing orders.
+
+© John Tlumacki/The Boston Globe/Getty Images.
+
+YOU are the Provider
+
+Your partner coordinates effective, high-quality CPR with a responding police officer. You place a semiautomatic defibrillator, but it reads, “No shock advised. Continue CPR.” The child’s mother, who is standing back watching your efforts, is crying and keeps yelling at you, “Why isn’t my daughter waking up! Why aren’t you saving her!”
+
+Recording Time: 5 Minutes
+
+
+Respirations
+
+	
+
+Absent
+
+
+Pulse
+
+	
+
+Absent
+
+
+Skin
+
+	
+
+Cool and cyanotic
+
+
+Blood pressure
+
+	
+
+Not obtainable
+
+
+Oxygen saturation (SpO2)
+
+	
+
+Not obtainable
+
+How should you respond to the mother?
+What stage of the grieving process is the mother experiencing?
+
+It is not unusual to find yourself on a call where the potential for violence is present but is not immediately clear. You must remain vigilant for the potential for violence at all times. As part of your scene size-up, evaluate the scene for the potential for violence. When appropriate, allow law enforcement personnel to secure the scene before you approach; they have the necessary experience and expertise in handling these situations. They may ask you to stage, to remain in a safe location, until the scene is more secure and you can proceed. Remember, addressing your personal safety is your first task. You must attempt to understand the risks of each environment you enter. Whenever you are in doubt about your safety, do not put yourself at risk.
+
+At scenes involving projectiles such as bullets, bottles, and rocks, you may need to find protection. When approaching the scene, look for areas of concealment or cover. Cover involves the tactical use of an impenetrable barrier for protection, whereas concealment involves hiding behind objects to limit a person’s ability to see you. Do not depend on someone else for your safety. Remember, you and your partner must be protected from the dangers at the scene before you can provide patient care.
+
+A crime scene often poses potential problems for EMS personnel. Perpetrators may be on the scene or reappear and threaten you, your partner, or the patient. Bystanders or family members may interfere with your emergency medical care. Be sure you have adequate assistance from the appropriate public safety agency in these situations. If you believe an event is a crime scene, you must attempt to maintain the chain of evidence. Do not disturb the scene unless it is absolutely necessary in caring for the patient.
+
+Violence Against Responders
+
+In some cases, emergency responders might be the direct target of violence. The rate of violence-related injuries with work loss for emergency responders is 22 times higher than the overall rate for other employees in the United States. Ensuring health and wellness in the face of violence against EMS providers demands strategies of prevention and strategies of protection.
+
+Recommendations for the prevention of violence include the following:
+
+Training and practice in identifying scenes of potential violence
+Training and practice in deescalation strategies and techniques
+Training and practice to improve interpersonal communications
+Practice in ongoing scene assessment
+Dispatch identification and alerting of past or potential threats of violence
+
+Recommendations for protection against violence include the following:
+
+Training and practice in self-defense and escape techniques
+Training and practice in physical and chemical restraint techniques
+Fitting and use of body armor
+Training and practice in operations with law enforcement personnel
+
+EMTs who experience physical or verbal violence should report this on the appropriate incident form. Follow your state laws and department policies to report instances of physical assault.
+
+Protective Clothing: Preventing Injury
+
+Wearing protective clothing and other appropriate gear is critical to your personal safety. Become familiar with the protective equipment that is available to you. Then you will know what clothing and gear are needed for the job. You will also be able to adapt or change items as the situation and environment change. Remember, protective clothing and gear provide protection only when they are in good condition. It is your responsibility to inspect your clothing and gear. Learn to recognize how wear and tear can make your equipment unsafe. Be sure to inspect equipment before you use it; ideally, this is done before reaching the scene so care is not delayed.
+
+Clothing that is worn for rescue must be appropriate for the activity and the environment where the activity will take place. For example, turnout gear worn for firefighting may be too restrictive for working in a confined space. In every situation involving blood and/or other body fluids, follow standard precautions. You must protect yourself and your patient by wearing gloves and eye protection, as well as any additional protective clothing that may be needed. EMS coats should provide a barrier to body fluids if they were purchased after 1998.
+
+Safety Tips
+
+The American National Standards Institute requires all EMS providers to wear a high-visibility public safety vest while on or near the roadway.
+
+Cold Weather Clothing
+
+When dressing for cold weather, you should wear several layers of clothing. Multiple layers provide much better protection than a single thick cover. You have more flexibility to control your body temperature by adding or removing a layer. Cold weather protection should consist of at least the following three layers:
+
+A thin inner layer (sometimes called the transport layer) next to your skin. This layer pulls moisture away from your skin, keeping you dry and warm. Underwear made of polypropylene or polyester material works well. Wool is the best natural fiber. The goal is to wick moisture away from the skin.
+A thermal middle layer of bulkier material for insulation. Wool has been the material of choice for warmth, but newer materials, such as polyester fleece, are also commonly used.
+An outer layer that resists chilling winds and wet conditions, such as rain, sleet, or snow. The two top layers should have zippers to allow you to vent some body heat if you become too warm.
+
+When choosing protective clothing, you should pay attention to the type of material from which it is made. Cotton should be avoided in cold, wet environments. Cotton tends to absorb moisture, causing chilling from wetness. However, cotton is appropriate in warm, dry weather because it absorbs moisture and pulls heat away from the body.
+
+As an outer layer in cold weather, you might consider plastic-coated nylon, as it provides good waterproof protection. However, it can also hold in body heat and perspiration, which makes you wet both inside and out. Newer, less airtight materials allow perspiration and some heat to escape while the material retains its water resistance. Avoid flammable or meltable synthetic materials anytime there is any possibility of fire.
+
+Turnout Gear
+
+Turnout gear, or bunker gear, is a fire service term for protective clothing designed for use in structural firefighting environments (FIGURE 2-25). Turnout gear provides some protection by using different layers of fabric or other material to provide protection from the heat of fire. It also helps to reduce trauma from impact or cuts and keeps water away from the body. Like most protective clothing, turnout gear adds weight and reduces range of motion to some degree.
+
+FIGURE 2-25 Turnout gear, or bunker gear, is protective clothing designed for use in firefighting.
+
+© Jones & Bartlett Learning. Photographed by Glen E. Ellman.
+
+The exterior fabrics provide increased protection from cuts and abrasions. They also act as a barrier to high external temperatures. In cold weather, an insulated thermal inner layer of material that helps to retain body heat is recommended.
+
+Turnout gear or a bunker jacket provides minimal protection from electrical shock. However, it does protect you from heat, fire, possible flashover, and flying sparks. The front opening of the jacket should be fastened, and the jacket should be worn with the collar up and closed in front to protect your neck and upper chest. Proper fit is important so that you can move freely.
+
+Gloves
+
+Firefighting gloves provide the best protection from heat, cold, and cuts (FIGURE 2-26). However, these gloves reduce manual dexterity. In addition, firefighting gloves will not protect you from electrical hazards. In rescue situations, you must be able to freely use your hands to operate rescue tools, provide patient care, and perform other duties. Wearing puncture-proof leather gloves and latex gloves underneath will permit free use of your hands and offer added protection from both injury and body fluids.
+
+FIGURE 2-26 Firefighting gloves protect your hands and wrists from heat, cold, and injury.
+
+© Jones & Bartlett Learning. Photographed by Glen E. Ellman.
+
+Words of Wisdom
+
+Keep in mind that gloves or gear contaminated with blood or other potentially infectious materials can cross-contaminate equipment, patients, other responders, and you.
+
+Helmets
+
+You should wear a helmet anytime you are working in a fall zone. A fall zone is an area where you are likely to encounter falling objects. The helmet should provide top and side impact protection. It should also have a secure chin strap (FIGURE 2-27). Objects will often fall one after another. If the strap is not secure, the first falling object may knock off your helmet. This leaves your head unprotected as the remaining objects fall.
+
+FIGURE 2-27 A helmet with top and side impact protection.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Construction-type helmets are not well suited for rescue situations. They offer minimal impact protection and have inadequate chin straps. Modern fire helmets offer impact protection. However, the projecting brim at the back of the neck may get in your way in a rescue situation. In cold weather, a great loss of body heat occurs if you are not wearing a hat or helmet. An insulated hat made from wool or a synthetic material can be pulled down over the face and the base of the skull to reduce heat loss in extremely cold weather.
+
+You should always wear a helmet with a chin strap and face shield in situations involving electrical hazards. The shell of the helmet should be made of a certified electrical nonconductor. The chin strap should not stretch. In fact, it should fasten securely so the helmet stays in place if you are knocked down or a power line hits your head. You should also be able to lock the face shield on the helmet. This will protect your face and eyes from power lines and flying sparks. A standard fire turnout helmet should meet all of these needs.
+
+Boots
+
+Boots should protect your feet. They should be water resistant, fit well, and be flexible so that you can comfortably walk long distances. If you will be working outdoors, you should choose boots that cover and protect your ankles, keeping out stones, debris, and snow. Steel-toed boots are preferred (FIGURE 2-28). In cold weather, your boots must also protect you from the cold. Leather is one of the best materials for boots. However, other materials, such as any waterproof, windproof, and breathable fabrics, are also very good. The soles of your boots must provide traction. Lug-type soles may grip well in snow, but they become very slippery when caked with mud.
+
+FIGURE 2-28 Boots should cover and protect your ankles, keeping out stones, debris, and snow. Steel-toed boots are preferred.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+Properly fitted boots and shoes are extremely important, because a minor annoyance can develop into a disabling injury. Painful blisters may develop if your feet slip around inside your boots, so make sure you have enough room to wiggle your toes.
+
+Boots should be puncture-resistant, protect the toes, and provide foot support. It may be difficult to obtain a good fit with firefighting boots; shoe inserts or sock layering may be needed to ensure a comfortable fit. Make sure the tops of your boots are sealed off to keep rain, snow, glass, or other materials from getting into your boots. Moisture increases blistering—wool or wicking socks help prevent feet from becoming wet.
+
+Socks will keep your feet warm and provide some cushioning for you as you walk. In cold weather, two pairs of socks are generally preferable to one thick pair. A thin sock next to the foot helps to wick perspiration away to a thicker outer sock. This tends to keep your feet warmer, drier, and generally more comfortable. When you purchase new shoes or boots, you may want to try them on while wearing the two pairs of socks to ensure a proper fit.
+
+Eye Protection
+
+The human eye is very fragile, and permanent loss of sight can occur from minor injuries. You need to protect your eyes from blood and other body fluids, foreign objects, plants, insects, and debris from extrication. You may wear eyeglasses with side shields during routine patient care.
+
+However, when tools are being used during extrication, you should wear a face shield or goggles. In these instances, prescription eyeglasses do not provide adequate protection. In snow or white sand, particularly at higher altitudes, you must protect your eyes from ultraviolet exposure. Specially designed eyeglasses or goggles can provide this. In addition, your eye protection must be adaptable to the weather and the physical demands of the task. It is critical that you have clear vision at all times.
+
+Words of Wisdom
+
+Remember to wear your face shield or goggles at helicopter landing and takeoff zones on emergency scenes. The aircraft rotors often cause large amounts of dirt and debris to become airborne, posing a risk for eye injury.
+
+Ear Protection
+
+Exposure to loud noises for long periods of time can cause permanent hearing loss. Certain equipment, such as helicopters, some extrication tools, and sirens, produces high levels of noise. Wearing soft foam industrial-type earplugs usually provides adequate protection.
+
+Skin Protection
+
+Your skin needs protection against sunburn while you are working outdoors. Long-term exposure to the sun increases the possibility of skin cancer. It may be considered simply an annoyance, but sunburn is a type of burn injury. In reflective areas such as sand, water, and snow, your risk of sunburn increases. Protect your skin by applying sunscreen with a minimum sun protection factor of 15.
+
+Hair, Rings, and Jewelry
+
+You need to be careful when wearing long, unsecured hair, loose rings, and jewelry. For example, these items can become caught in machinery during extrication. Due to the multitude of unusual situations in which EMTs may find themselves, many EMS agencies have restrictive policies regarding hair, rings, and jewelry. You should neatly secure long hair, limit the number of rings worn, and wear only a watch on the wrist.
+
+Body Armor
+
+Some EMS responders wear body armor on-shift for personal protection from firearms. Several types of body armor are available, offering different features and levels and types of protection. They range from soft, lightweight, and flexible to hard-plated armor that is heavier and bulkier. Lighter vests are commonly worn concealed under a uniform shirt or jacket. The larger, heavier vests are typically worn on the outside of a uniform. Often, lighter body armor for daily wear differs from the heavier, higher levels of protection that are worn for response to scenes of violence. It is important to know what level of protection your body armor provides and to store it properly to ensure it retains its ability to protect you.
+
+Caring for Critically Ill and Injured Patients
+
+When you are caring for a critically ill or injured patient, the patient needs to know who you are and what you are doing. Let the patient know you are attending to his or her immediate needs and these are your primary concerns at this moment (FIGURE 2-29). As soon as possible, explain to the patient what is going on. Confusion, anxiety, and other feelings of helplessness will be decreased if you keep the patient informed from the start. Never assume a patient cannot hear you. Avoid making unprofessional comments during resuscitation, and treat all patients with dignity and respect.
+
+FIGURE 2-29 Let the patient know immediately that you are there to help.
+
+© Jessica Rinaldi/Boston Globe/Getty Images.
+
+Techniques for Communicating With the Critical Patient
+
+Patients who are dying as a result of trauma, an acute medical emergency, or a terminal disease will feel threatened. That threat may be related to their concern about survival. These concerns may involve feelings of helplessness, disability, pain, and separation. Saying the wrong thing may further distress the patient or the patient’s family. Knowing how to effectively communicate in these situations can bring the patient needed comfort, which may in turn allow you to provide better care.
+
+Avoid Sad and Grim Comments
+
+EMTs, other safety personnel, family members, and bystanders must avoid making grim comments about a patient’s condition. Remarks such as “This is a bad one” or “The leg is badly damaged. I think he’ll lose it” are inappropriate. These remarks may upset or increase the patient’s anxiety and compromise possible recovery outcomes. This is especially true for a patient who may be able to hear but cannot respond.
+
+Orient the Patient
+
+You should expect a patient to be disoriented in an emergency situation. The aura of the emergency situation—lights, sirens, smells, and strangers—is intense. The impact and effect of injuries or acute illness may cause the patient to be confused or unsettled. It is important for you to orient the patient to his or her surroundings (FIGURE 2-30). Use brief, concise statements such as, “Mr. Rosa, you’ve had 
+an accident, and I am now splinting your arm. I’m Mike Short of Ridgefield EMS. I’ll be caring for you.”
+
+FIGURE 2-30 Emergency situations can be confusing and frightening to patients.
+
+© Tom Carter/age fotostock.
+
+Be Honest
+
+When approaching any patient, you must decide how much information each patient is able to understand and accept. You should be honest without further alarming the patient or giving unnecessary information or information that may not be understood. Simply explain what you are doing and allow the patient to be part of the care being given; this can relieve feelings of helplessness as well as some of the fear.
+
+Allow for Hope
+
+In trauma and acute medical conditions, patients may ask you whether they are going to die. At these times, you may feel at a loss for words. You may also know, on the basis of past experience or in view of the seriousness of the current situation, that the prognosis is poor. However, it is not your decision to tell the patient that he or she is dying. If there is the slightest chance of hope remaining, you want that message transmitted in your attitude and in the statements you make to the patient.
+
+Locating and Notifying Family Members
+
+Many patients will be concerned and ask you to notify their family or others close to them. The patient may not be able to assist you in doing this. In these cases, you should make sure an appropriate and responsible person makes an effort to locate the desired persons. Assuring the patient that someone is going to make these notifications may be an important aspect of the patient’s care because it will help to calm the patient.
+
+Injured and Critically Ill Children
+
+Injured and critically ill children who have life-threatening conditions should be cared for the same as any adult patient would, insofar as assessing airway, breathing, and circulation and addressing immediate life threats (XABCs). Due regard should be given to variations in height, weight, and size when providing emergency medical care to pediatric patients. Because of the increased commotion and the extraordinary nature of the emergency scene for a child, it is important that a relative or responsible adult accompany the child at all times to relieve anxiety and assist in care as appropriate.
+
+Coping With the Death of a Child
+
+The death of a child is a tragic and dreaded event. It will not be unusual for you to think about the fact that the dead or dying child still has a lot more to do in life and should have many more years to live. In our society, we often assume only older people are supposed to die. Many people are unprepared for what they will feel when a child dies. You may think about your own children, related children, and children of close friends.
+
+Answering the difficult questions of your own mortality will help you deal with the death of a child. Still, the death of a child will never be an easy subject to talk about. This will be especially so for the child’s family, and as an EMT involved in a call that involves the death of a child, you will also likely experience stress.
+
+One of your responsibilities may be to help the family through the initial period after the death. As an EMT, until more definitive and professional help can be arranged, you may be in the best position to help the family begin to cope with their loss. How a family initially deals with the death of a child will affect its stability and endurance. You can help a family through their initial period of grief and provide information about follow-up counseling and support services that are available.
+
+Helping the Family
+
+Whether the child has just died in your presence or was dead when you arrived, acknowledging the death is important. This should be done in a private place, even if that is inside an ambulance. Often, the parents cannot believe the death is real, even if they have been preparing for it, as in the case of a terminal illness such as leukemia.
+
+Reactions vary, but shock, disbelief, and denial are common emotions and reactions. Some parents show little emotion at the initial news. If it is possible and appropriate, find a place where the mother and father can hold or touch the child. This is important in the parents’ grieving process; it helps to lessen the sense of disbelief and makes the death real. Even if the parents do not ask to see the child, you should tell them that they may do so; however, this may not be possible if it is a crime scene. Your decision in permitting the parents to see the child may require some discretion on your part. For example, in the case of a traumatic death in which there is significant disfigurement of the body, the decision whether to see the child might have to be delayed. The delay may involve waiting for support services or contacting the family physician or others who can help the parents through this difficult situation. This situation may also involve preparing the parents for what they will see and the changes brought on by rigor mortis or asphyxiation, for example.
+
+YOU are the Provider
+
+The child is placed onto the stretcher and loaded into the ambulance. Her mother is secured in the front seat of the ambulance. One of the first responders drives the ambulance so that both you and your partner can continue attending to the child. With resuscitative efforts continuing, you depart the scene and proceed to the hospital. The child’s condition is reassessed en route.
+
+Recording Time: 11 Minutes
+
+
+Level of consciousness
+
+	
+
+Unconscious and unresponsive
+
+
+Respirations
+
+	
+
+Absent
+
+
+Pulse
+
+	
+
+Absent
+
+
+Skin
+
+	
+
+Cool and cyanotic
+
+
+Blood pressure
+
+	
+
+Not obtainable
+
+
+SpO2
+
+	
+
+Not obtainable
+
+How can poorly managed stress affect your physical well-being?
+How can you mitigate the stress associated with the job?
+
+Sometimes, you do not need to say much. In fact, silence can sometimes be more comforting than words. You can express your own sorrow. Do not overload grieving parents with a lot of information; at this point, they cannot handle it. Nonverbal communication, such as holding a hand or touching a shoulder, may be more valuable. Let the family’s actions be your guide to what is appropriate. If you sense the parents want to talk, it is important for you to encourage them to talk about their feelings.
+
+Street Smarts
+
+Patients don’t care what you know until they know that you care. Patients will judge your treatment based on how you care for them.
+
+Death and Dying
+
+Death can occur in the hospital, a hospice facility, or convalescent home, at the workplace, or on the highway, and death is likely to occur either quite suddenly or after a prolonged illness. Illness can be much more drawn-out and much more removed 
+from daily life. Life support systems and impersonal care remove the whole experience of death from most people’s awareness. The mobility of families also makes it less likely there will be extended family support when death does occur.
+
+You may have painful personal experience with death. No matter what the frequency of response to emergency calls, death is something that every EMT will face at some point. For some of you, it may be infrequent. Others, in urban settings, may see death many times in responding to motor vehicle crashes, drug overdoses, suicides, or homicides. You may have to deal with the mass-casualty incident of an airplane crash or a hazardous materials incident. In all of these situations, coming to grips with your thoughts, understanding, and adjustment to death is not only important personally, but also a function of delivering emergency medical care.
+
+The Grieving Process
+
+Everyone working as an EMT will experience grief at one time or another. This section discusses how to handle patient grief, as well as how to cope with your own grief that may result from a difficult call.
+
+The death of a human being is one of the most difficult events for another human being to accept. For a relative or close friend of the deceased, it is even more difficult. Emotional responses to the loss of a loved one or friend are appropriate and should be expected. In fact, it is expected you will feel emotional about the death of a patient. Feelings and emotions are part of the grieving process. All of us experience these feelings after a stressful situation that causes us personal pain.
+
+In 1969, Dr. Elisabeth Kübler-Ross published On Death and Dying, which revealed her theory on the stages of grief people go through. They are as follows:
+
+Denial. Refusing to accept diagnosis or care, unrealistic demands for miracles, or persistent failure to understand why there is no improvement.
+Anger, hostility. Projecting bad news onto the environment and commonly in all directions, at times almost at random. The person lashes out. Someone must be blamed, and those who are responsible must be punished. This is usually an ugly phase, and it may even be inappropriately directed toward the EMT.
+Bargaining. Attempting to negotiate a favorable outcome for good behavior or promising to change. “I promise to be a ‘perfect patient’ if only I can live until ‘x’ event.”
+Depression. Internalizing anger, hopelessness, and the desire to die. It rarely involves suicidal threats, complete withdrawal, or giving up long before the illness seems terminal. The patient is usually silent.
+Acceptance. Accepting the impending death of the patient, or accepting the death of a loved one.
+
+The stages may follow one another, they may occur simultaneously, or a person may jump back and forth between stages. The stages may last different amounts of time.
+
+Even though the event (death) has not yet happened, the patient knows that it will happen. The patient has no control over this process. The patient will die whether or not he or she is ready to die. As an EMT, you may encounter situations in which the patient is close to death, and you may need to provide reassurance and emotional care.
+
+What Can the EMT Do?
+
+As patients and bystanders are grieving, you can do helpful things and make simple suggestions. Ask whether there is anything that you can do that will be of help, such as calling a relative or religious advisor. Provide gentle and caring support. Reinforcing the reality of the situation is important. This can be accomplished by merely saying to a grieving person, “I am so sorry for your loss.” It is not important that you have a well-rehearsed script, for it is not likely that your exact words or consolations will be remembered. Being honest and sincere are important.
+
+Some statements of consolation tend to be trite. Although these statements may be said with the intention of making the person feel better about a situation, they can also be viewed as an attempt to diminish the person’s grief. The grieving person needs to be validated. Statements like these can indicate our inability to comprehend the profound sadness of grief because you have not experienced that kind of loss. If you have not experienced a death, it is okay to say so; do not pretend you have.
+
+Attempts to take grief away too quickly are not good. If you do not know how the person really feels, 
+you should not say so. People may be offended by responses that give advice or explanations about the death. Statements such as “Oh, you shouldn’t feel that way” are judgmental. If you judge what the grieving person is feeling, it is likely that he or she will stop talking with you. People feel what people feel. Remember, anger is a stage of grieving. The anger may be directed at you. The anger seems irrational to everyone except the person grieving; therefore, it is necessary that you maintain a professional attitude and let the person grieve in his or her own way (TABLE 2-7).
+
+TABLE 2-7 Words of Comfort When Responding to Grief
+
+I’m sorry for your loss.
+It is okay to be angry.
+It must be hard to accept.
+That must be painful for you.
+Tell me how you are feeling.
+If you want to cry, it’s okay.
+People really cared for . . .
+
+
+© Jones & Bartlett Learning.
+
+Statements and comments that suggest action on your part are generally helpful. These statements imply a sense of understanding; they focus on the grieving person’s feelings. It is not necessary to go into an extensive discussion. All you need to do is be sincere and say, “I am so sorry for your loss. I just want you to know that I am thinking about you.” What people really appreciate is somebody who will listen to them. Simply ask, “Would you like to talk about how or what you are now feeling?” Then accept the response.
+
+Assisting Patient and Family Members
+
+There is no right or wrong way to grieve. Each person will experience grief and respond to it in his or her own way. Family members may express rage, anger, and despair. Many people will be rational and cooperative. Their concerns will usually be relieved by your calm, efficient manner. Your actions and words, even a simple touch, can communicate caring. Although you must treat all patients with respect and dignity, use special care with dying patients and their families. Be concerned about their privacy and their wishes, and let them know you take their concerns seriously. However, it is best to be honest with patients and their families; do not give them false hope.
+
+Stress Management on the Job
+
+EMS is a high-stress job. Understanding the causes of stress and knowing how to deal with stress are critical to your job performance, health, and interpersonal relationships. To prevent stress from negatively affecting your life, you need to understand what stress is, its physiologic effects, what you can do to minimize these effects, and how to deal with stress on an emotional level.
+
+Stress is the effect of stressors on your physical and mental well-being. Stressors include emotional, physical, and environmental situations or conditions that may cause a variety of physiologic, physical, and psychological responses. The body’s response to stress begins with an alarm response, followed by a stage of reaction and resistance. These stages are followed by recovery, or, if the stress is prolonged, exhaustion. This three-stage response is referred to as the general adaptation syndrome.
+
+The physiologic responses involve the interaction of the endocrine and nervous systems, resulting in chemical and physical responses. This is commonly known as the fight-or-flight response. Positive stress, such as exercise, as well as negative forms of stress, such as shift work, long hours, or the frustration of losing a patient, all have the same physiologic manifestations. These responses include the following:
+
+Increased respirations and heart rate
+Increased blood pressure
+Constricted venous vessels near the skin surface (causes cool, clammy skin)
+Dilated pupils
+Tensed muscles
+Increased blood glucose levels
+Perspiration
+Decreased blood flow to the gastrointestinal tract
+
+Situations that are stressful for EMS providers include the following:
+
+Dangerous situations
+Physical and psychological demands
+Critically ill or injured patients
+Dead and dying patients
+Overpowering sights, smells, and sounds
+Multiple-patient situations
+Angry or upset patients, family, or bystanders
+Unpredictability and demands of EMS
+Noncritical/nonemergency patients
+
+As you examine this list, you will see some situations are clearly stressful: a car crash where a child is killed or a terrorist attack. Other situations may seem confusing—you may ask yourself why caring for noncritically ill patients would be considered stressful. You will need to manage several patients, and one person’s definition of an emergency may be quite different from that of another. As you begin your career in EMS, you may envision that all of your calls will be exciting life-and-death calls where you are able to save lives. In reality, most patients are not critically ill and the care they need can become rather routine. This can create stress in people who are unable to make the transition from the TV image of emergency medicine to its reality.
+
+Words of Wisdom
+
+Not all of the patients you care for will be critically ill or injured. This does not mean that they do not need care, only that they need a different type of care. A thoughtful word or a hand on a shoulder can be powerful medicine. Care for each person, regardless of his or her complaint, as a person. This is what it means to be a caregiver.
+
+Reactions to stress can be categorized as acute, delayed, or cumulative. Acute stress reactions occur during a stressful situation. You feel nervous and excited, and your ability to focus increases. This focus can be very helpful in managing a crisis situation. But if the stress of the situation becomes too great, you are at risk of being caught up in the emotional and physical reactions to stress. Picture stress as a wave in the ocean. If the crest of the wave is too high, you can potentially become overwhelmed and drown. If stress goes unrecognized and is not relieved, you can be overcome by it.
+
+Delayed stress reactions manifest after the stressful event. During the crisis, you are able to focus and function, but after things have calmed down, you may be left with nervous, excited energy that continues to build and becomes a distraction. With both acute and delayed reactions, the important question to ask yourself is: How did you manage these feelings during the stressful event? Were you able to continue, managing the stress well and taking it in stride? Or, were you unable to manage the stress well, resulting in a delayed stress reaction?
+
+Cumulative stress reactions are the most important to understand. After the stressful event is over, are you able to shake off the effects? Are you still tired? Cumulative stress occurs when you are exposed to prolonged or excessive stress. You fight to remain in control and you are successful, but you are starting to grow tired. Now the next stressful situation occurs. Each time, you find it harder to recover because the effects of the previous stress are tiring.
+
+Cumulative stress can cause physical symptoms such as fatigue, changes in appetite, gastrointestinal problems, or headaches. It may cause insomnia or hypersomnia, irritability, inability to concentrate, and hyperactivity or underactivity. Additionally, it may present with psychological reactions such as fear, dull or nonresponsive behavior, depression, guilt, oversensitivity, anger, irritability, and frustration. A fast-paced lifestyle compounds these effects by not allowing a person to rest and recover after periods of stress. Prolonged or excessive stress has been proven to be a strong contributor to heart disease, hypertension, cancer, alcoholism, and depression.
+
+Many people are subject to cumulative stress, whereby insignificant stressors accumulate to create a larger stress-related problem. In the emergency services environment (EMS personnel, law enforcement officers, firefighters), stressors may also be sudden and severe. Some events are unusually stressful or emotional, even by EMS standards. These acute severe stressors result in what is referred to as critical incident stress. Events that can trigger critical incident stress include the following:
+
+Mass-casualty incidents
+Serious injury or traumatic death of a child
+Crashes with injuries caused by an emergency services provider while traveling to or from a call
+Death or serious injury of a coworker in the line of duty
+Posttraumatic Stress Disorder
+
+Posttraumatic stress disorder (PTSD) may develop after a person has experienced a psychologically distressing event. It is characterized by reexperiencing the event and overresponding to stimuli that recall the event. Stressful events in EMS are sometimes psychologically overwhelming. Some of the symptoms include depression, startle reactions, flashback phenomena, and dissociative episodes (eg, amnesia of the event).
+
+A process called critical incident stress management (CISM) was developed to address acute stress situations and potentially decrease the likelihood that PTSD will develop after such an incident (FIGURE 2-31). The process theoretically is used to confront the responses to critical incidents and defuse them, directing the emergency services personnel toward physical and emotional equilibrium. CISM can occur formally, as a debriefing for those who were on scene. In such situations, trained CISM teams of peers and mental health professionals may facilitate this. Additionally, CISM can occur at an ongoing scene in the following circumstances:
+
+FIGURE 2-31 Critical incident stress management is sometimes used to help providers manage stress.
+
+© Jones & Bartlett Learning. Courtesy of MIEMSS.
+
+When personnel are assessed for signs and symptoms of distress while resting
+Before reentering the scene
+During a scene demobilization in which personnel are educated about the signs of critical incident stress and given a buffer period to collect themselves before leaving
+
+Safety Tips
+
+Coworkers often notice a change in behavior or attitude before a supervisor does. This is especially true in EMS, where close relationships develop between people who work together and share rooms, meals, and social interactions. Being a friend means helping a friend. Talk to your partner about changes in his or her behavior you may notice. If you are the EMT having trouble dealing with a crisis, remember, you are not alone. Talk with your partner.
+
+Defusing sessions are the first to occur. These sessions are held during the event or immediately afterward. A group informally discusses events that they experienced together. Defusing sessions are designed to educate the participants as to the expectations over the next few days and give guidance on proper techniques to manage the feelings they may be experiencing. One example is to discourage drinking alcohol during this stressful time.
+
+Debriefing sessions are held within 24 to 72 hours of a major incident. These meetings are held by a CISM team consisting of peers and mental health professionals. At the debriefing session, pent-up emotions can be properly expressed. It is more likely you will be ready to express your emotions more freely a few days following the event.
+
+One of the important rules associated with the debriefing session is to not turn it into an operational critique. No one is right. No one is wrong. No one is to blame. Only emotions about the specific event are to be relayed. These debriefing sessions may have to be repeated at a later time.
+
+CISM programs are located throughout the United States. You can locate a CISM in your area via the Internet, or it can be requested through your employer. The International Critical Incident Stress Foundation is dedicated to limiting the effects of stress on EMS providers through education and support services. For more information, go to the Foundation’s website at www.icisf.org.
+
+CISM is a helpful service for many providers, but it is not effective for everyone. Some providers are not receptive to helped by openly discussing psychologically traumatic memories with peers. If an EMT does not wish to participate in the CISM program, other services such as an employee assistance program or departmental peer support should be offered. When the individual’s behavior is noticeably different after the event and CISM is not an option, private counseling by a mental health professional may be valuable.
+
+Burnout
+
+Burnout is a term first coined in the 1970s to describe a combination of exhaustion, cynicism, and reduced performance resulting from long-term job stresses in health care and other high-stress professions. Like other negative aspects of distress, burnout affects not only the personal well-being of the EMT, but also the well-being of his or her colleagues and patients, through increased errors and decreased performance. In addition to the sources of stress mentioned, too much time at work or volunteering, and excessive nonpatient care administrative tasks have been specifically identified as contributors to burnout.
+
+Burnout can result in increased major medical errors, increased likelihood of being involved in a lawsuit, increased rates of health care–associated infection, and increased patient mortality. In addition, burnout contributes to decreases in work morale, overall work effort, effective teamwork, and patient satisfaction, and an increase in job turnover.
+
+Compassion Fatigue
+
+Sometimes described as “the cost of caring,” compassion fatigue is common among those who work in health care and disaster and emergency services. Compassion fatigue, also known as secondary stress disorder, is a disorder characterized by gradual lessening of compassion over time. It differs from PTSD in that PTSD is caused by direct exposure to a traumatic incident or series of traumatic incidents, whereas compassion fatigue is a reaction to caring for others who have experienced trauma. Symptoms of compassion fatigue include the following:
+
+High absenteeism
+Difficult relationships with colleagues and coworkers
+Inability to work in teams
+Aggressive behavior toward patients
+Strong negative attitudes toward work
+Lack of empathy for patients
+Judgmental attitude toward patients
+Preoccupation with nonwork issues while on duty
+Other symptoms of increased stress
+
+Supporting patients in emergency situations is difficult. It is stressful for them and for you. You are vulnerable to all the stresses that go with your profession. It is critical that you recognize the signs of cumulative stress so it does not interfere with your work or life away from work, including your family life. The signs and symptoms of cumulative stress may not be obvious at first. Rather, they may be subtle, and they may not be present all of the time (TABLE 2-8).
+
+TABLE 2-8 Warning Signs of Cumulative Stress
+
+Irritability toward coworkers, family, and friends
+Inability to concentrate
+Difficulty sleeping, increased sleeping, or nightmares
+Feelings of sadness, anxiety, or guilt
+Indecisiveness
+Loss of appetite (gastrointestinal disturbances)
+Loss of interest in sexual activities
+Isolation
+Loss of interest in work
+Increased use of alcohol
+Recreational drug use
+Physical symptoms such as chronic pain (headache, backache)
+Feelings of hopelessness
+
+
+© Jones & Bartlett Learning.
+
+Responder Risk for Suicide
+
+Whereas suicide is the 10th leading cause of death in the United States, the rate among emergency responders is much higher. Firefighters and law enforcement personnel are more likely to die by suicide than from death in the line of duty. Although statistics like these are shocking, it must be kept in mind that suicides are estimated to be highly underreported, meaning that actual rates of suicide among responders are likely even higher.
+
+Job stress is widely considered to be the largest contributing factor to suicide. In addition, the stigma of mental illness can keep responders from taking action to help others or to seek help themselves. In professions where being tough, brave, and reliable under any circumstances are key virtues, it can be extremely challenging for responders to seek help to cope with stress and trauma. It is crucial for EMTs to recognize the signs of stress and trauma not only in friends and colleagues, but also in themselves. Moreover, it is crucial to seek consultation and assistance. Many emergency response organizations offer their own access to stress management and mental health services along with peer support teams and employee assistance programs. In addition, numerous national services are available to first responders. The Code Green Campaign is a mental health and advocacy organization for first responders. Its website directs those in need of emotional support to many resources, including the following:
+
+Fire/EMS Helpline (Share the Load): www.crewcarelife.com/crisis-support/, 1-888-731-FIRE (3473)
+National Suicide Prevention Lifeline: https://suicidepreventionlifeline.org, 1-800-273-TALK (8255)
+Center for Firefighter Behavioral Health: www.cffbh.org
+Safe Call Now: www.safecallnow.org
+Emotional Aspects of Emergency Care
+
+At times, even the most experienced health care provider has difficulty overcoming personal reactions and proceeding without hesitation. You may have patients who need to be removed from life-threatening situations, or you need to provide life support measures to patients who are severely injured. You may also be called on to recover human remains from highway accidents, aircraft disasters, or explosions (FIGURE 2-32). In all of these situations, you must be calm and act responsibly as a member of the EMS team. You must also realize that even though your personal emotions must be kept under control, these are normal feelings. You must deal with these feelings. The struggle to remain calm in the face of horrible circumstances contributes to the emotional stress of the job.
+
+FIGURE 2-32 As an EMT, you may be asked to recover and remove bodies from incident sites.
+
+© James Schaffer/PhotoEdit, Inc.
+
+YOU are the Provider
+
+Full resuscitative efforts are continued en route; however, the child has failed to respond to appropriate treatment. The child is reassessed, and a radio report is called in to the receiving facility.
+
+Recording Time: 18 Minutes
+
+
+Level of consciousness
+
+	
+
+Unconscious and unresponsive
+
+
+Respirations
+
+	
+
+Absent
+
+
+Pulse
+
+	
+
+Absent
+
+
+Skin
+
+	
+
+Cool and cyanotic
+
+
+Blood pressure
+
+	
+
+Not obtainable
+
+
+SpO2
+
+	
+
+Not obtainable
+
+The child is delivered to the emergency department (ED) and care is transferred to the attending physician. After an additional 15-minute period of resuscitative efforts in the ED, the child is pronounced dead. Later that evening, you find your partner in his dorm; he is crying and tells you he does not want to talk right now.
+
+Does the death of a child affect the EMT differently than the death of an adult? If so, how?
+How can you help your partner?
+Stressful Situations
+
+Many situations, such as mass-casualty scenes; serious vehicle crashes; excavation cave-ins; house fires; infant and child trauma; amputations; abuse of an infant, child, spouse, or older person; or the death of a coworker or other public safety personnel will be stressful for everyone involved. During these situations, you must exercise extreme professional care in both your words and your actions at the scene. Words that do not seem important, or that are said jokingly, may hurt someone. Conversations at the scene must be professional. You should not say, “Everything will be all right,” or “There is nothing to worry about.” A person who is trapped in a wrecked car, hurting from head to foot and worried about a loved one, knows that all is not well. What will reassure the patient is your calm and caring approach to the emergency situation. Whether you are a brand-new EMT or a seasoned veteran, patients expect you to bring some sense of order and stability to the terrifying chaos that has suddenly engulfed them. Briefly explain your plan of action to assist the patient in the crisis. Inform the patient that you need his or her help and the assistance of family members or bystanders to carry out your plan of action.
+
+How a patient reacts to injury or illness may be influenced by certain personality traits. Some patients may become highly emotional over what may seem to be a minor problem. Others may show little or no emotion, even after serious injury or illness. Many other factors influence how a patient reacts to the stress of an EMS incident. Among these factors are the following:
+
+Socioeconomic background
+Fear of medical personnel
+Alcohol or substance use disorders
+History of chronic disease
+Mental disorders
+Reaction to medication
+Age
+Nutritional status
+Feelings of guilt
+Past experience with illness or injury
+
+You are not expected to always know why a patient is having an unusual emotional response. However, you can quickly and calmly assess the actions of the patient, family members, and bystanders. This assessment will help you to gain the confidence and cooperation of everyone at the scene. In addition, you should use a professional tone and show courtesy, along with sincere concern and efficient action. These simple considerations will go far to relieve worry, fear, and insecurity on the part of everyone involved. Your calm reassurance will inspire confidence and cooperation. Compassion is also important, but you must be careful. Your professional judgment takes priority over compassion. For example, suppose a screaming child with no obvious life-threatening injuries is covered with another patient’s blood. This frightened child appeals to your sense of compassion and thus gets your attention. In the meantime, an unconscious, nonbreathing adult nearby could die from lack of care.
+
+Special Populations
+
+When children are seriously ill or injured, family members and other people at the scene may be frantic. You should remain calm and confident in your skills because this may be all that is needed to provide reassurance to those at the scene.
+
+Patients must be given the opportunity to express their fears and concerns. You can easily relieve many of these concerns at the scene. Usually, patients are concerned about the safety or well-being of others who are involved in the accident and about the damage or loss of personal property. Your responses must be discreet and diplomatic, giving reassurance when appropriate. If a loved one has been killed or critically injured, you should wait, if possible, until clergy or the ED staff can give the patient the news. They can provide the necessary psychological support the patient needs after receiving this type of news.
+
+Words of Wisdom
+
+Calm reassurance on your part will inspire confidence and cooperation. Compassion can also be an important component of your care, but you must be careful that your compassion does not misdirect you to provide inappropriate care. Your professional judgment needs to take priority.
+
+Some patients, especially children and older adults, may be terrified or feel rejected when separated from family members by uniformed EMS providers. Other patients may not want family members to share their stress, see their injury, or witness their pain. It is usually best if parents are transported with their children and relatives accompany older patients. Medical attention for a child often requires adult consent. Treatment may be delayed if a caregiver is not transported with the child.
+
+Religious customs or needs of the patient must also be respected. Some people will cling to religious medals or charms, especially if you make any attempt to remove them. Other people will express a strong desire for religious counsel, baptism, or last rites if death is imminent. You must try to accommodate these requests. Some people have religious convictions that strongly oppose the use of medications, blood, and blood products. If you obtain such information about your patient, it is imperative that you report it to the next level of care.
+
+In the event of a death, you must handle the body with respect and dignity. It must be exposed as little as possible. Learn your local regulations and protocols about moving the body or changing its position, especially if you are at a possible crime scene. Even in these situations, CPR and appropriate treatment must be given unless there are obvious signs of death.
+
+Workplace Issues
+
+As our society grows more culturally diverse, so do EMS workplaces. You are required to provide an equal standard of care to all patients and also need to be able to work efficiently and effectively with other health care professionals from a variety of different backgrounds.
+
+Cultural Diversity on the Job
+
+For many years, EMS and public safety have been dominated by Caucasian men. Currently 75% of EMS personnel are male and 85% identify as nonminority. The proactive EMT understands the benefits of a culturally diverse workforce to eliminate disparities in patient care. Socially equitable care is one of the EMS Agenda 2050 principles. EMTs should expect to work alongside coworkers with varying backgrounds, attitudes, beliefs, and values and to accept their differences.
+
+Cultural diversity in EMS allows you to enjoy the benefits of accentuating the skills of a broad range of people. When you accept each coworker as an individual, the need to fit them into rigid roles is eliminated. To be more sensitive to cultural diversity issues, you must first be aware of your own cultural background. Ask yourself, “What are my own issues relative to race, color, religion, and ethnicity?” Because culture is not restricted to different nationalities, you should also consider age, disability, sex, sexual orientation, marital status, work experience, and education.
+
+In sports, you play to your team’s strengths. For example, in football, offensive lines have a fast side and a strong side, and they run plays toward either side depending on the situation. As part of an effective EMS team, you can make it part of your team’s culture to play to your strengths.
+
+Each individual is different, and you should communicate with coworkers and patients in a way that is sensitive to everyone’s needs (FIGURE 2-33). Look at cultural diversity as an asset, and make the most of the differences among people in EMS, thus improving our ability to provide optimum patient care. As the public safety workplace becomes more culturally diverse, changes may occur that could be considered disruptive.
+
+FIGURE 2-33 Communicate with coworkers in a way that is sensitive and respectful to individual differences.
+
+© Helen H. Richardson/MediaNews Group/The Denver Post via Getty Images/Contributor/Denver Post/Getty Images.
+
+Alternatively, failure to diversify the workforce in the face of a culturally diverse patient population can lead to cultural incompetence. Diversity is an effective way to strengthen a public safety workforce. It is important to strive for cultural competency with coworkers as well as patients. Your ultimate goal should be cultural humility. This requires that you remain curious about others and continuously reflect on your viewpoints with an open mind. This process will allow you to constantly 
+monitor your attitudes toward others, remain aware of your biases, and adapt your viewpoints if needed. It is sometimes difficult to be open and accepting of others who are different from yourself. To achieve cultural humility, you must first recognize the differences between yourself and those of other cultures, accept the differences, and in some cases adapt your behaviors based on them. This process is difficult for some, requiring much self-awareness and self-reflection, but it can yield rich rewards.
+
+Your Effectiveness as an EMT
+
+To be an effective EMT, you need to discover the diverse cultural needs of your coworkers, as well as your patients and their families. Although it is unrealistic to expect you to become a cross-cultural expert with knowledge about all ethnicities, you should learn how to relate effectively.
+
+Teamwork is essential in public safety and EMS. To work effectively as a team, you need to communicate to resolve cultural diversity issues.
+
+When you are working with patients or calling the hospital on the radio, other EMTs may be sensitive to how you treat patients from their cultural group. Therefore, when referring to patients, you should use the appropriate language. Do not use terms such as, “cripple,” “deformed,” “drunk,” “crazy,” and “retard” to describe patients. The word “handicapped” even has a negative connotation. Instead, use the term “disabled,” and describe the specific disability.
+
+You might want to consider taking multilingual training classes. This will not only be useful in communicating with your coworkers; it will also help improve communication with your patients and sensitize you to the cultural richness of the people who are using the language.
+
+Even the perception of discrimination can weaken morale and motivation and negatively affect the goal of EMS. Therefore, to achieve the benefits of cultural diversity in the EMS workplace, you must understand how to communicate effectively with coworkers from various backgrounds.
+
+Sexual Harassment
+
+The number of reports of sexual harassment has increased in recent years because of increased scrutiny, along with guilty verdicts that have encouraged others to bring lawsuits concerning conduct that previously would have gone unchallenged.
+
+Sexual harassment is any unwelcome sexual advance, request for sexual favors, or other verbal or physical conduct of a sexual nature when submitting is a condition of employment, submitting or rejecting is a basis for an employment decision, or such conduct substantially interferes with performance and/or creates a hostile or offensive work environment. Remember, even an overheard conversation can be construed as sexual harassment.
+
+There are two types of sexual harassment: quid pro quo (the harasser requests sexual favors in exchange for something else, such as a promotion) and hostile work environment (jokes, touching, leering, requests for a date, talking about body parts).
+
+Sexual harassment incidents include complaints of a hostile work environment. Remember, the intent of the harasser does not matter. What matters is the perception of the act and the effect the behavior has on someone else. For many years, it was not uncommon to walk into a fire station and see sexually suggestive posters, calendars, or cartoons and to hear sexual jokes or comments. This situation has changed because it is not acceptable professional practice.
+
+Because EMTs and other public safety professionals depend on each other for their safety, it is especially important for you to develop nonadversarial relationships with coworkers. If you are 
+concerned about a particular behavior, it may be helpful to ask yourself these questions: “Would I do or say this in front of my spouse, significant other, or parents?” “Would I want my family members to be exposed to this behavior?” “Would I want my behavior videotaped and shown on the evening news?”
+
+If you have been harassed, you should report it according to local policy and procedure and keep notes of what happened and what was said.
+
+Substance Abuse
+
+Drug and alcohol use in the workplace causes an increase in accidents and tension among workers, but most important, it can lead to poor treatment decisions. EMS personnel who use or abuse substances such as alcohol or marijuana are more likely to have problems with their work habits, and their driver’s licenses may be revoked as a result. They may be absent from work more often than other workers. If the use of drugs or alcohol has occurred within hours before the start of their shift, the ability of EMS personnel to render emergency medical care may be diminished because of mental or physical impairment. Because of the seriousness of substance abuse, or misuse, many EMS systems now require personnel to undergo periodic random tests for illegal drug use and have “for cause” testing when it is believed that individuals are under the influence of alcohol or drugs. If you observe a coworker who appears impaired, it is your responsibility to immediately report to a supervisor. Covering for this type of behavior is not appropriate and has the potential to cause irreversible harm.
+
+As a member of the EMS team, you are responsible for responding to the community’s emergency medical needs. Hazards in the EMS workplace are many. If you or one of the members of your team has an alcohol or other drug problem, these risks are increased. Furthermore, drug use that occurs off the job does not necessarily decrease the risk if a team member is showing up at work still under the influence of a substance. Although it varies from state to state, a drug-related or alcohol-related arrest can result in the revocation of some or all driving privileges and even loss of EMT licensure.
+
+Safety Tips
+
+Trust is your business. You will be given the privilege—and it is a privilege—to care for patients in their time of highest need. You must demonstrate that trust through consistent professionalism. Remember, you have support to help you make the right choice: your partner, your supervisor, your family.
+
+Employee assistance programs are often available for EMS personnel. These agencies are contracted with the EMS department to provide a wide array of mental health, substance abuse, crisis management, and counseling services. Talk with your supervisor about resources that are available at your EMS department. Early intervention is the best bet to ensure a safe, alcohol- and drug-free workplace.
+
+Injury and Illness Prevention
+
+According to the Bureau of Labor Statistics, approximately 4.1 million serious injuries and 4,500 deaths occur in US workplaces, with a direct cost of more than $50 billion each year. EMS providers visit EDs for work-related injuries and exposures over 20,000 times each year. As an EMT, you are most at risk for sprains and strains, exposures to blood and body fluids, and falls. Simple measures such as practicing safe lifting, using appropriate PPE, and wearing slip-resistant footwear can reduce the incidence of these visits.
+
+Many companies, as well as EMS departments, have established injury and illness prevention programs to determine workplace hazards and implement a plan to mitigate those hazards. Each injury and illness prevention program should involve management and workers and include hazard identification, prevention, and control; education and training; and program evaluation.
+
+Data show that injury and illness prevention programs pay dividends for the companies that implement them. Find out if your company has an injury and illness prevention program and learn how you can participate.
+
+YOU are the Provider SUMMARY
+
+How can you psychologically prepare yourself for this call?
+
+Regardless of your years of experience in EMS, you must prepare yourself psychologically and logistically when responding to every call.
+
+You will experience anxiety during your response to the scene; this is a normal human reaction to a stressful event. The key is to recognize this and to remain focused on the critical tasks that lie ahead. Instead of reacting negatively, channel your anxiety into a positive psychological drive that will make you even more determined to provide the best emergency medical care possible.
+
+You and your partner should have a plan; clearly delineate each of your roles when you arrive at the scene. Discuss the skills and interventions that may need to be performed, the equipment that will be required, and whether additional resources will be needed. Doing so will help minimize confusion at the scene and the psychological stress it causes.
+
+What is stress? How does it manifest?
+
+Stress is the body’s physiologic response to any type of demand—good or bad—and is triggered by one or more stressors. A stressor is any emotional, physical, or environmental situation that causes a variety of physiologic, physical, and psychological responses. Although eustress prompts helpful reactions such as excitement and positivity, distress prompts negative reactions such as anxiety and self-destructive behaviors.
+
+The body’s response to stress begins with an alarm response. When stress is placed on the body—in this case, attempting to resuscitate a child in cardiac arrest—the nervous system releases adrenaline into the bloodstream, causing the fight-or-flight response. The alarm response is followed by a phase of reaction and resistance, and then recovery, or, if the stress is prolonged and ineffectively managed, exhaustion. This three-stage response to stress is called the general adaptation syndrome.
+
+What phase of the stress response are you experiencing right now?
+
+You are in an acutely stressful situation—attempting to resuscitate a child in cardiac arrest—and are experiencing the alarm response. Your nervous system is releasing adrenaline into the bloodstream, which is triggering the fight-or-flight response and causing your symptoms (eg, sweating, heart racing). As a result, your body has responded with a burst of energy that allows you to carry out your assigned task of suctioning the child’s mouth and managing her airway (the “fight” response). If you were experiencing the “flight” response, you would either freeze or try to escape the situation altogether. The ability to effectively do your job—despite experiencing the symptoms of stress—indicates you are able to work under pressure.
+
+How should you respond to the mother?
+
+Anger is often expressed by very demanding behavior and/or yelling. In this case, anger is a predictable response given the seriousness of the situation.
+
+Clearly, the situation looks grim, so in a calm, professional, and caring manner, reassure her that, although the situation is serious, you and your team are doing everything possible to save her child’s life. Be honest, do not give her false hope, and do not make promises you cannot deliver. Your actions and words, even a simple touch, can communicate caring.
+
+What stage of the grieving process is the mother experiencing?
+
+The child’s mother is actually simultaneously experiencing two stages of the grieving process—denial and anger. There are five stages of the grieving process: denial, anger, bargaining, depression, and acceptance. Not all people grieve in this order, and not all people experience all stages of the grieving process in the same way.
+
+A person in denial refuses to accept the seriousness of the situation, makes unrealistic demands for miracles, or persistently fails to understand why there is no improvement in his or her loved one’s condition.
+
+Anger is usually the ugliest stage of the grieving process. During this phase, the person lashes out—usually at the EMS provider. Someone must be blamed, and those who are responsible must be punished. Anger often manifests as hostility toward the provider. Some people may become physically abusive, in which case law enforcement should be summoned to the scene.
+
+How can poorly managed stress affect your physical well-being?
+
+Most people can respond to sudden stress for a short time. However, prolonged or poorly managed stress can quickly drain the body of its reserves. This 
+leaves it depleted of key nutrients, weakened, and more susceptible to disease.
+
+In addition to the emotional damage that poorly managed stress can cause (eg, depression, guilt, persistent anxiety), it has been proven to be a strong contributor to heart disease, hypertension, cancer, alcoholism, and drug abuse, among other conditions.
+
+How can you mitigate the stress associated with the job?
+
+Before you can manage stress, you must first recognize its signs and symptoms and identify the stressors involved. Some stressors can be changed or eliminated altogether; others cannot. Caring for critically sick or injured patients is difficult. It is stressful for them, but also for you. It is critical to recognize the manifestations of stress so it does not interfere with your job or personal life.
+
+The signs of chronic stress are not always obvious at first—they may be subtle, and they may not be present all the time. Warning signs include irritability toward coworkers, family, and friends; difficulty concentrating; insomnia, hypersomnia, or nightmares; anxiety; indecisiveness; loss of appetite; decreased sex drive; and loss of interest in work.
+
+There are many useful and healthy strategies for managing stress; they may involve changing a few habits or your attitude. Behavioral tactics that have been shown to alleviate or eliminate the body’s stress response include changing or eliminating the stressors (this is not always possible, especially in EMS), changing work hours, cutting back on overtime, changing your attitude about the stressor, developing a social network that does not involve your coworkers, and spending more time with your family.
+
+There are also a number of exercises you can use to minimize the physical response to stress, such as periodic stretching; slow, deep breathing; regular physical exercise; and progressive muscle relaxation. If you are experiencing difficulty managing the stress associated with your job, you should consider seeing a professional counselor.
+
+The key to successful stress management is to find a strategy that works for you and to use that strategy frequently and consistently. Remember, the signs of stress are not always present; you may not feel stressed, despite the fact that you are.
+
+Does the death of a child affect the EMT differently than the death of an adult? If so, how?
+
+The death of any patient is a tragic event. However, in our society, we often assume only older people are supposed to die, so most people are unprepared for what they will feel when a child’s death does occur—including EMS personnel. It is common for EMS providers to feel they did not do everything possible for the child, despite the fact that they indeed provided their best resuscitative efforts.
+
+It is normal to feel sadness and depression following the death of a child; however, unlike the death of an older person, these feelings are often more profound. Children only account for approximately 10% of all EMS calls; therefore, the death of a child—expected or not—often catches the EMT off guard, resulting in a greater degree of stress and anxiety compared to what is experienced following the death of an adult.
+
+How can you help your partner?
+
+Your partner’s behavior is consistent with a critical incident stress reaction. Many people are prone to cumulative stress. In the emergency services field, stressors are often sudden and more severe; therefore, many events are unusually stressful or emotional, even by emergency services standards.
+
+So, how do you help your partner? If he or she does not wish to talk, do not force the issue. He or she needs time to collect his or her thoughts and to grieve—just like the parents. However, you should reassure your partner that you are willing to listen; some people experience relief just by talking to a coworker, family member, or friend. In other cases, your partner may need to speak to a counselor.
+
+You should alert your supervisor to your partner’s crisis. If your partner is not emotionally fit to provide safe and effective emergency care, he or she should be replaced for the rest of the shift. In some cases, a grieving EMT or paramedic will become angry if his or her crisis is reported to the supervisor. However, you should reassure your partner that you reported the incident out of concern for his or her physical and emotional well-being. EMS personnel do not just look out for each other during an EMS call; they should also look out for each other after the call—even if it is just as a “sounding board.”
+
+Description
+
+9-1-1 dispatch for an un conscious child not breathing.
+
+Chief Complaint: Cardiopulmonary arrest
+
+History: The child’s mother stated when she went to wake up her child, she was unconscious, unresponsive, and not breathing; she called 9-1-1 and began CPR. The mother denies her child has any significant past medical history or drug allergies. She further denies any recent trauma or potentially toxic ingestion.
+
+Assessment: On arrival, EMS found a 4-year-old girl pulseless and apneic.
+
+Treatment (Rx): Two EMRs performing CPR on arrival. EMS providers took over CPR. EMS applied an automated external defibrillator. AED advised no-shock and CPR was immediately resumed. After 2 minutes of CPR, confirmed effective by observation and carotid pulse, reassessment revealed the child remained apneic and pulseless. Cardiac monitor was applied, revealing asystole. Paramedic performed resuscitative efforts at the scene for approximately 12 minutes, and then loaded the child into the ambulance and began transport.
+
+Transport: The child’s mother accompanied her to the hospital and was secured in the passenger’s seat of the ambulance. Continued CPR and appropriate medication therapy en route. The child’s condition remained unchanged; she remained apneic and pulseless and the electrocardiogram continued to show asystole. Delivered the child, whose condition remained unchanged, to the ED staff and gave verbal report to the attending physician. Provided emotional support to the child’s mother and then returned to service.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+Your health and wellness are the foundation for your career; without these, you cannot provide care. Wellness includes your mental, physical, and social well-being.
+Components of wellness include protecting yourself from communicable diseases and scene hazards; maintaining proper nutrition; getting sufficient exercise, relaxation, and sleep; refraining from use of tobacco and inappropriate use of drugs and alcohol; and taking time to relax, engage with others, and enjoy life.
+Every patient encounter should be considered potentially dangerous. It is essential that you take all available precautions to minimize exposure and risk to scene hazards and infectious and communicable diseases.
+A communicable disease is any disease that can be spread from person to person or animal to person.
+Infectious diseases can be transmitted by contact (direct or indirect), or they can be airborne, foodborne, or vector-borne.
+Even if you are exposed to an infectious disease, your risk of becoming ill is small.
+Whether or not an acute infection occurs depends on several factors, including the amount and type of infectious organism and your resistance to that infection.
+You can take several steps to protect yourself against exposure to infectious diseases, including:
+Keeping up to date with recommended vaccinations
+Following standard precautions at all times
+Handling all needles and other sharp objects with great care
+Because it is often impossible to tell which patients have infectious diseases, you should avoid direct contact with the blood and body fluids of all patients.
+You should know what to do if you are exposed to an airborne or bloodborne disease. Your department’s designated officer will be able to help you follow the protocol set up in your area.
+Infection control should be an important part of your daily routine. Be sure to follow the proper steps when dealing with potential exposure situations.
+If you think you may have been exposed to an infectious disease, see your physician (or your employer’s designated physician) immediately.
+Scene hazards include potential exposure to the following:
+Hazardous materials
+Electricity
+Fire
+At a hazardous materials incident, your safety is the most important consideration. Never approach an object labeled with a hazardous materials placard or label. Use binoculars to read the placards or labels from a safe distance.
+Do not begin caring for patients until they have been moved away from the scene and decontaminated by the hazardous materials team or the scene has been made safe for you to enter.
+Wearing protective clothing and specialized gear is another important component in preventing injury.
+Part of your role is to know how to care for critically ill and injured patients. Becoming familiar with interpersonal communication techniques to use in these situations will allow you to communicate with patients and their families in an optimal way.
+You will encounter death, dying patients, and the families and friends of those who have died. Your appropriate response to grief can have a significant effect on those with whom you work.
+Recognizing the signs of stress is important for all EMTs. When signs of stress such as fatigue, anxiety, or anger; feelings of hopelessness, worthlessness, or guilt; and other such indicators are present, behavioral problems can develop.
+Violent situations can create many hazards for EMS personnel. If you see the potential for violence during a scene size-up, call for additional resources.
+Common workplace issues include cultural diversity, sexual harassment, and substance abuse. You should know what to do to avoid or address these situations.
+
+Vital Vocabulary
+
+acute stress reactions Reactions to stress that occur during a traumatic situation.
+
+aerosol-generating procedure Treatments that increase the risk for transmission of infections that are spread through the air or by droplets; CPR is an example.
+
+airborne transmission The spread of an organism via droplets or dust.
+
+bloodborne pathogens Pathogenic microorganisms that are present in human blood and can cause disease in humans. These pathogens include, but are not limited to, hepatitis B virus and human immunodeficiency virus (HIV).
+
+burnout A combination of exhaustion, cynicism, and reduced performance resulting from long-term job stresses in health care and other high-stress professions.
+
+Centers for Disease Control and Prevention (CDC) The primary federal agency that conducts and supports public health activities in the United States. The CDC is part of the US Department of Health and Human Services.
+
+communicable disease A disease that can be spread from one person or species to another.
+
+compassion fatigue A stress disorder characterized by gradual lessening of compassion over time.
+
+concealment The use of objects to limit a person’s ability to see you.
+
+contamination The presence of infectious organisms on or in objects such as dressings, water, food, needles, wounds, or a patient’s body.
+
+cover The tactical use of an impenetrable barrier for protection.
+
+critical incident stress management (CISM) A process that confronts the responses to critical incidents and defuses them, directing the emergency services personnel toward physical and emotional equilibrium.
+
+cumulative stress reactions Prolonged or excessive stress.
+
+delayed stress reactions Reactions to stress that occur after a stressful situation.
+
+designated officer The individual in the department who is charged with the responsibility of managing exposures and infection control issues.
+
+direct contact Exposure or transmission of a communicable disease from one person to another by physical contact.
+
+distress A negative response to a stressor.
+
+eustress A beneficial response to a stressor.
+
+exposure A situation in which a person has had contact with blood, body fluids, tissues, or airborne particles in a manner that suggests disease transmission may occur.
+
+foodborne transmission The contamination of food or water with an organism than can cause disease.
+
+general adaptation syndrome The body’s response to stress that begins with an alarm response, followed by a stage of reaction and resistance, and then recovery or, if the stress is prolonged, exhaustion.
+
+hepatitis Inflammation of the liver, usually caused by a viral infection, that causes fever, loss of appetite, jaundice, fatigue, and altered liver function.
+
+host The organism or individual that is attacked by the infecting agent.
+
+human immunodeficiency virus (HIV) Acquired immunodeficiency syndrome (AIDS) is caused by HIV, which damages the cells in the body’s immune system so that the body is unable to fight infection or certain cancers.
+
+immune The body’s ability to protect itself from acquiring a disease.
+
+indirect contact Exposure or transmission of disease from one person to another by contact with a contaminated object.
+
+infection The abnormal invasion of a host or host tissues by organisms such as bacteria, viruses, or parasites, with or without signs or symptoms of disease.
+
+infection control Procedures to reduce transmission of infection among patients and health care personnel.
+
+infectious disease A medical condition caused by the growth and spread of small, harmful organisms within the body.
+
+Occupational Safety and Health Administration (OSHA) The federal regulatory compliance agency that develops, publishes, and enforces guidelines concerning safety in the workplace.
+
+pathogen A microorganism that is capable of causing disease in a susceptible host.
+
+personal protective equipment (PPE) Protective equipment that blocks exposure to a pathogen or a hazardous material.
+
+posttraumatic stress disorder (PTSD) A delayed stress reaction to a prior incident. Often the result of one or more unresolved issues concerning the incident, and may relate to an incident that involved physical harm or the threat of physical harm.
+
+resilience The capacity of an individual to cope with and recover from distress.
+
+standard precautions Protective measures that have traditionally been developed by the CDC for use in dealing with objects, blood, body fluids, and other potential exposure risks of communicable disease.
+
+transmission The way in which an infectious disease is spread: contact, airborne, by vehicles, or by vectors.
+
+vector-borne transmission The use of an animal to spread an organism from one person or place to another.
+
+wellness The active pursuit of a state of good health.
+
+References
+
+1.
+Barber E, Newland C, Young A, Rose M. Survey reveals alarming rates of EMS provider stress and thoughts of suicide. JEMS website. https://www.jems.com/2015/09/28/survey-reveals-alarming-rates-of-ems-provider-stress-and-thoughts-of-suicide/. Published September 28, 2015. Accessed March 6, 2020.
+
+2.
+Centers for Disease Control and Prevention, National Center for Emerging and Zoonotic Infectious Diseases, Division of Healthcare Quality Promotion. Infection control basics. CDC website. https://www.cdc.gov/infectioncontrol/basics/index.html. Reviewed January 5, 2016. Accessed March 6, 2020.
+
+3.
+Centers for Disease Control and Prevention, National Institute for Occupational Safety and Health. EMS providers: how to stay safe on the job. https://www.ems.gov/pdf/workforce/Provider-Resources/NIOSH_EMS_Provider_Safety_Infographic.pdf. Accessed March 6, 2020.
+
+4.
+Collingwood J. The relationship between mental and physical health. PsychCentral website. https://psychcentral.com/lib/the-relationship-between-mental-and-physical-health/. Updated October 8, 2018. Accessed March 6, 2020.
+
+5.
+Compassion Fatigue Awareness Project. https://compassionfatigue.org/. Published 2017. Accessed March 6, 2020.
+
+6.
+Division of Sleep Medicine, Harvard Medical School. Twelve simple tips to improve your sleep. Healthy Sleep website. http://healthysleep.med.harvard.edu/healthy/getting/overcoming/tips. Reviewed December 18, 2007. Accessed March 6, 2020.
+
+7.
+Dyrbye LN, Shanafelt TD, Sinsky CA, et al. Burnout among health care professionals: a call to explore and address this underrecognized threat to safe, high-quality care. NAM Perspectives. https://doi.org/10.31478/201707b. Published July 5, 2017. Accessed March 6, 2020.
+
+8.
+Gormley MA, Crowe RP, Bentley MA, Levine R. A national description of violence toward emergency medical services personnel. Prehosp Emerg Care. 2016;20(4):439-447.
+
+9.
+Grant L, Kinman G. Emotional resilience in the helping professions and how it can be enhanced: health and social care education. J Health Soc Care Ed. 2015;3(1):3(1):23-34.
+
+10.
+Hayeman M, Dill J, Douglas R. Police officers and firefighters are more likely to die by suicide than in line of duty. Ruderman Family Foundation website. https://rudermanfoundation.org/white_papers/police-officers-and-firefighters-are-more-likely-to-die-by-suicide-than-in-line-of-duty/. Accessed March 6, 2020.
+
+11.
+Khalsa S, Barnes L, Audet R, et al. The impact of cultural humility in prehospital healthcare delivery and education a position paper from the National Association of EMS Educators (NAEMSE). Prehosp Emerg Care. 2020;27:1-5. doi:10.1080/10903127.2019.1709001.
+
+12.
+Maguire BJ, Browne M, O’Neill BJ, Dealy MT, Clare D, O’Meara P. International survey of violence against EMS personnel: physical violence report. Prehosp Disaster Med. 2018;33(5):526-531.
+
+13.
+National Association of Emergency Medical Technicians. 2016 Mental Health Survey Report. http://www.naemt.org/docs/default-source/ems-health-and-safety-documents/mental-health-grid/2016-naemt-mental-health-report-8-14-16.pdf. Published 2016. Accessed March 6, 2020.
+
+14.
+National Association of Emergency Medical Technicians. New guide to building an effective EMS wellness and resilience program. http://www.naemt.org/WhatsNewALLNEWS/2019/01/18/new-guide-to-building-an-effective-ems-wellness-and-resilience-program. Published January 18, 2019. Accessed March 6, 2020.
+
+15.
+National Highway Traffic Safety Administration. EMS Agenda 2050: envision the future. EMS.gov website. http://emsagenda2050.org. Accessed March 6, 2020.
+
+16.
+Patterson PD, Higgins JS, Dongen HPAV, et al. Evidence-based guidelines for fatigue risk management in emergency medical services. Prehosp Emerg Care. 2018;22(Suppl 1):89-101.
+
+17.
+Patterson PD, Weaver MD, Guyette FX. Studying sleep health and fatigue in EMS. EMS1.com website. https://www.ems1.com/ems-products/consulting-management-and-legal-services/articles/studying-sleep-health-and-fatigue-in-ems-3narld42peye9MHM/. Updated August 2, 2017. Accessed March 6, 2020.
+
+18.
+Reith TP. Burnout in United States healthcare professionals: a narrative review. Cureus. 2018;10(12):e3681. https://doi.org/10.7759/cureus.3681
+
+19.
+Rutherford B, Krueger GP. General effects of EMS fatigue. Markel Specialty website. https://www.markelinsurance.com/resources/medical-transportation/general-effects-of-ems-fatigue. Published 2019. Accessed March 6, 2020.
+
+20.
+Simon S. How to quit smoking. American Cancer Society website. https://www.cancer.org/latest-news/how-to-quit-smoking.html. Published January 2, 2020. Accessed March 6, 2020.
+
+21.
+University of Phoenix. Majority of first responders face mental health challenges. https://www.phoenix.edu/about_us/media-center/news/uopx-releases-first-responder-mental-health-survey-results.html. Published April 18, 2017. Accessed March 6, 2020.
+
+22.
+US Fire Administration. Preventing suicide among first responders. https://www.usfa.fema.gov/operations/infograms/080819.html. Published August 8, 2019. Accessed March 6, 2020.
+
+23.
+US Fire Administration. Violence against EMS responders. https://www.usfa.fema.gov/current_events/083117.html. Published August 31, 2017. Accessed March 6, 2020.
+
+24.
+Vigil NH, Grant AR, Perez O, et al. Death by suicide—the EMS profession compared to the general public. Prehosp Emerg Care. 2019;23(3):340-345.
+
+25.
+World Health Organization. Health promotion and disease prevention through population-based interventions, including action to address social determinants and health inequity. http://www.emro.who.int/about-who/public-health-functions/health-promotion-disease-prevention.html. Accessed March 6, 2020.

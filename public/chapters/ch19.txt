@@ -1,0 +1,874 @@
+Gastrointestinal and Urologic Emergencies
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Medicine
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely ill patient.
+
+Abdominal and Gastrointestinal Disorders
+
+Anatomy, presentations, and management of shock associated with abdominal emergencies
+
+Gastrointestinal bleeding (pp 756–757, 762, 766–768, 770–772)
+
+Anatomy, physiology, pathophysiology, assessment, and management of
+
+Acute and chronic gastrointestinal hemorrhage (pp 756–757, 762, 766–770)
+Peritonitis (pp 756–760, 766–771)
+Ulcerative diseases (pp 756–757, 760–761, 766–770)
+
+Genitourinary/Renal
+
+Blood pressure assessment in hemodialysis patients (pp 771–772)
+
+Anatomy, physiology, pathophysiology, assessment, and management of
+
+Complications related to
+Renal dialysis (pp 764–765, 771–772)
+Urinary catheter management (not insertion) (p 772)
+Kidney stones (pp 764–765)
+
+KNOWLEDGE OBJECTIVES
+
+Describe the basic anatomy and physiology of the gastrointestinal, genital, and urinary systems. (pp 756–758)
+Define the term acute abdomen. (p 758)
+Describe pathologic conditions of the gastrointestinal, genital, and urinary systems. (pp 758–766)
+Explain the concept of referred pain. (p 760)
+Describe other organ systems that can cause abdominal pain. (pp 759–760, 765–766)
+Identify the signs and symptoms, and common causes, of an acute abdomen. (pp 760–764)
+Describe the assessment and management of acute and chronic gastrointestinal hemorrhage, peritonitis, and ulcerative diseases. (pp 758–764, 766–770 )
+List the most common abdominal emergencies, along with the most common locations of direct and referred pain. (p 760)
+Describe the assessment of a patient with a gastrointestinal or urologic emergency. (pp 766–770)
+Describe the procedures to follow in managing the patient with shock associated with abdominal emergencies. (pp 767–768)
+Describe the emergency medical care of the patient with a gastrointestinal or urologic emergency. (pp 770–772)
+Explain the principles of kidney dialysis. (pp 771–772)
+
+SKILLS OBJECTIVE
+
+Demonstrate the assessment of a patient’s abdomen. (pp 769–770)
+
+Introduction
+
+Abdominal pain is a common complaint; however, the cause is often difficult to identify, even for a physician. As an EMT, you do not need to determine the exact cause of acute abdominal pain, but it is helpful for you to understand the pathophysiology and the signs and symptoms of common illnesses. You need to be able to recognize a life-threatening problem and act swiftly in response. Remember, the patient is in pain and is probably anxious, requiring your skills of rapid assessment and emotional support.
+
+Anatomy and Physiology
+
+The abdominal cavity contains solid and hollow organs that make up the gastrointestinal (GI), genital, and urinary systems (FIGURE 19-1). Solid organs include the liver, spleen, pancreas, kidneys, and ovaries (in women). Technically, organs such as the kidneys, ovaries, and the pancreas are retroperitoneal (behind the peritoneum). However, because they lie next to the peritoneum, they can cause abdominal pain. An injury to a solid organ can cause shock and bleeding because of the amount of blood vessels contained in the organ.
+
+FIGURE 19-1 The solid and hollow organs of the abdomen. A. Solid organs include the liver, spleen, pancreas, kidneys, and ovaries (in women). B. Hollow organs include the gallbladder, stomach, small intestine, large intestine, and bladder.
+
+A, B: © Jones & Bartlett Learning.
+
+Description
+
+Hollow organs include the gallbladder, stomach, small intestine, large intestine, and urinary bladder. If there is a perforation of these hollow organs, the contents of the organ will leak and contaminate the abdominal cavity.
+
+The GI System
+
+The GI system is responsible for the digestion process. Digestion begins when food is put into the mouth and chewed; the salivary glands secrete saliva and begin to break down the food, then it is swallowed. The food travels down the esophagus to the stomach. The stomach is the main organ of the digestive system. Absorption of nutrients occurs at various places along the digestive tract. Sugars start to be absorbed while in the mouth. Most digestion takes place in the stomach, where gastric juices break down food to a form that can be used by the body.
+
+The liver secretes bile, which aids in the digestion of fats. The liver also filters toxic substances produced by digestion, creates glucose stores, and produces substances necessary for blood clotting and immune function. The gallbladder is a hollow pouch located beneath the liver that acts as a reservoir for bile.
+
+From the stomach, food travels down into the small intestine, which consists of three sections: the duodenum, jejunum, and ileum. The duodenum is where digestive juices from the pancreas and liver mix together. The pancreas secretes juice containing enzymes that help break down starches, fats, and proteins. Amylase, which breaks down starches into sugar, is one enzyme the pancreas secretes. The pancreas also produces bicarbonate, insulin, and glucagon. Bicarbonate neutralizes the stomach acid in the duodenum. Insulin and glucagon help regulate the levels of glucose in the bloodstream.
+
+The jejunum, the next part of the small intestine, plays a major role in the absorption of digestive products. The jejunum comprises a large amount of the surface area of the small intestine and does much of the work. The final part of the small intestine is the ileum, which absorbs the remaining nutrients. It also absorbs bile acids so they can be returned to the liver for future use and vitamin B12 for making nerve cells and red blood cells.
+
+The food that was not broken down and used as nutrients then moves into the colon, or large intestine, as waste products. A wavelike contraction of smooth muscle called peristalsis moves the waste matter through the intestines. Water is absorbed and stool is formed. The stool passes through the rectum to the anus, where it is defecated.
+
+YOU are the Provider
+
+At 0320 hours, you and your partner are dispatched to 1500 East River Road, Apartment 5, for a 79-year-old man with abdominal pain. You proceed to the scene, which is approximately 8 miles from your station. The weather is clear, the temperature is 67°F (19.4°C), and the traffic is light.
+
+What is the definition of an acute abdomen?
+What is your role as an EMT in treating a patient with abdominal pain?
+Additional Abdominal Organs
+
+The spleen is also located in the abdomen but has no digestive system function. The spleen is part of the lymphatic system and plays a significant role in relation to red blood cells and the immune system. It assists in the filtration of blood, removes old red blood cells, recycles iron, and serves as a blood reservoir. The spleen also produces antibodies to help the body fight off disease and infection.
+
+The Genital System
+
+The abdominal space also holds the male and female reproductive organs. The male reproductive system consists of the testicles, epididymis, vasa deferentia, seminal vesicles, prostate gland, and penis. The female reproductive system includes the ovaries, fallopian tubes, uterus, cervix, and vagina.
+
+The Urinary System
+
+The urinary system controls the discharge of certain waste materials filtered from the blood by the kidneys. In the urinary system, the kidneys are solid organs, and the ureters, bladder, and urethra are hollow organs (FIGURE 19-2). Ordinarily, the urinary and genital systems are referred to jointly as the genitourinary system because they share many organs. One system can directly affect the other. For example, if the prostate gland in the male genital system enlarges, then the urethra will narrow, impairing emptying of the bladder, and eventually leading to urinary retention.
+
+FIGURE 19-2 The urinary system lies in the retroperitoneal space behind the organs of the digestive system. The urinary system in men and women includes the kidneys, ureters, bladder, and urethra. This diagram shows the male urinary system.
+
+© Jones & Bartlett Learning.
+
+Description
+
+The body contains two kidneys, one on each side, which lie on the posterior muscular wall of the abdomen behind the peritoneum in the retroperitoneal space. The kidneys play an important role in the regulation of the acid–base balance (the body’s pH) and blood pressure. Blood pressure regulation is associated with the kidney’s ability to remove sodium chloride from the body. Kidney disease is a common cause of secondary hypertension. Most patients with chronic kidney disease also have hypertension. The kidneys also rid the body of toxic wastes and control the body’s balance of fluid and electrolytes. Blood flow in the kidneys is high. Nearly 20% of the output of blood from the heart passes through the kidneys each minute. Large vessels attach the kidneys directly to the aorta and the inferior vena cava. Waste products and water are constantly filtered from the blood to form urine. The kidneys continuously concentrate this filtered urine by reabsorbing the water as it passes through a system of specialized tubes within them. The tubes eventually unite to form the renal pelvis, a cone-shaped collecting area that connects the ureter and the kidney.
+
+A ureter passes from the renal pelvis of each kidney along the surface of the posterior abdominal wall behind the peritoneum to drain into the urinary bladder. The ureters are small (0.2 inch in diameter), hollow, muscular tubes. Peristalsis occurs in these tubes to move the urine to the bladder.
+
+The urinary bladder is located immediately behind the pubic symphysis in the pelvic cavity and is composed of smooth muscle with a specialized lining membrane. The two ureters enter posteriorly at its base on either side. The bladder empties to the outside of the body through the urethra. In the male body, the urethra passes from the anterior base of the bladder through the penis. In the female body, the urethra opens at the front of the vagina. The healthy adult forms 1.5 to 2 liters of urine every day, which is held in the urinary bladder until it is excreted through the urethra.
+
+Pathophysiology
+
+The abdominal cavity is lined by a membrane called the peritoneum. The peritoneum also covers the organs of the abdomen. The parietal peritoneum lines the walls of the abdominal cavity, and the visceral peritoneum covers the organs themselves. The abdominal space normally contains a small amount of peritoneal fluid to bathe and lubricate the organs in the abdominal cavity. Any foreign material, such as blood, pus, bile, pancreatic juice, or amniotic fluid, can cause irritation of the peritoneum, called peritonitis.
+
+Acute abdomen is a medical term referring to the sudden onset of abdominal pain, often associated with severe, progressive problems that require medical attention. Peritonitis is usually associated with the acute abdomen, which, if not treated, can be fatal.
+
+Peritonitis typically causes ileus, or paralysis of the muscular contractions that normally propel material through the intestine. The retained gas and 
+feces, in turn, cause abdominal distention. Distention usually begins after the muscular contractions cease. In the presence of such paralysis, nothing that is eaten can pass normally out of the stomach or through the bowel. In this situation, the only way the stomach can empty itself is by emesis, or vomiting. For this reason, peritonitis is frequently associated with nausea and vomiting. These symptoms do not point to a particular cause because they can accompany almost every type of gastrointestinal disease or injury.
+
+Peritonitis can be associated with a loss of body fluid into the abdominal cavity. The loss of fluid usually results from abnormal shifts of fluid from the bloodstream into body tissues. This fluid shift decreases the volume of circulating blood and may lead to decreased blood pressure or even shock. The patient may have normal vital signs or, if the peritonitis has progressed further, the patient may present with tachycardia and hypotension. When peritonitis is accompanied by hemorrhage, the signs of shock are much more apparent.
+
+Fever may or may not be present, depending on the cause of the peritonitis. Patients with diverticulitis (inflammation in small pockets at weak areas in the muscle walls of the intestines) or cholecystitis (inflammation of the gallbladder) may have a substantial elevation in body temperature. However, patients with acute appendicitis may have a temperature within normal limits until the appendix ruptures and contaminates the peritoneal cavity.
+
+YOU are the Provider
+
+When you arrive at the scene and enter the patient’s residence, you find him lying on the couch on his side in obvious discomfort. He is notably diaphoretic (sweaty) and pale and is in obvious severe discomfort. You introduce yourself and begin your assessment.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Lying on his side, diaphoretic, in obvious pain
+
+
+Level of consciousness
+
+	
+
+Conscious and alert; restless
+
+
+Airway
+
+	
+
+Open; clear of secretions or foreign bodies
+
+
+Breathing
+
+	
+
+Rapid, shallow respirations; SaO2 unobtainable
+
+
+Circulation
+
+	
+
+Radial pulse weak and rapid; skin is pale and diaphoretic
+
+Your partner administers oxygen at 15 L/min via a nonrebreathing mask as you continue your assessment. The patient tells you that his abdominal pain began suddenly and has been severe from the onset. He describes the pain as like something being pulled apart and indicates that it radiates to his lower back. He denies nausea, vomiting, fever, or any other symptoms. As you examine his abdomen, your partner prepares to take his vital signs.
+
+What is the proper technique of assessing a patient’s abdomen? What should you assess for?
+What is the difference between radiating pain and referred pain?
+Abdominal Pain
+
+Abdominal pain can have different qualities because two different types of nerves supply the peritoneum. The nerves from the spinal cord that supply the skin of the abdomen also supply the parietal peritoneum. Therefore, the parietal peritoneum and the skin of the abdomen can perceive much the same sensations: pain, touch, pressure, heat, and cold. These sensory nerves can easily identify and localize a point of irritation. In contrast, the visceral peritoneum is supplied by the autonomic nervous system. These nerves are far less able to localize sensation. This means that your patient will not be able to describe exactly where the pain is located. The visceral peritoneum is stimulated when distention or contraction of the hollow abdominal organs activates the stretch receptors. Patients sometimes describe it as a deep pain. Other painful sensations 
+that occur because of an irritated visceral peritoneum may be perceived at a distant point on the surface of the body, such as the back or shoulder. This phenomenon is called referred pain.
+
+Referred pain is the result of connections between the body’s two separate nervous systems. The nerves connecting the somatic nervous system and autonomic nervous system cause the stimulation of the autonomic nerves to be perceived as stimulation of the spinal sensory nerves. For example, acute cholecystitis may cause pain in the right shoulder because the autonomic nerves serving the gallbladder lie near the spinal cord at the same anatomic level as the spinal sensory nerves that supply the skin of the shoulder (FIGURE 19-3).
+
+FIGURE 19-3 Acute cholecystitis causes referred pain in the right shoulder as well as in the abdomen.
+
+© Jones & Bartlett Learning.
+
+Description
+
+The most common abdominal emergencies, with the most common locations of direct and referred pain, are listed in TABLE 19-1.
+
+TABLE 19-1 Common Abdominal Conditions
+
+Condition
+
+	
+
+Localization of Pain
+
+
+Appendicitis
+
+	
+
+Right lower quadrant (direct); around navel (referred); rebound tenderness (pain felt on the rebound after palpation)
+
+
+Cholecystitis
+
+	
+
+Right upper quadrant (direct); right shoulder (referred)
+
+
+Ulcer
+
+	
+
+Upper midabdomen or upper part of back
+
+
+Diverticulitis
+
+	
+
+Left lower quadrant
+
+
+Abdominal aortic aneurysm (ruptured or dissecting)
+
+	
+
+Low part of back and lower quadrants
+
+
+Cystitis (inflammation of the bladder)
+
+	
+
+Lower midabdomen (retropubic)
+
+
+Kidney infection
+
+	
+
+Costovertebral angle
+
+
+Kidney stone
+
+	
+
+Right or left flank, radiating to genitalia
+
+
+Pancreatitis
+
+	
+
+Upper abdomen (both quadrants); back
+
+
+Hernia
+
+	
+
+Anywhere in the abdominal area
+
+
+Peritonitis
+
+	
+
+Diffuse abdominal pain area
+
+
+© Jones & Bartlett Learning.
+
+Causes of Acute Abdomen
+
+Almost any problem with an abdominal organ can cause an acute abdomen. Some of the more common causes are discussed here. It is rare for the EMT to determine the exact cause. Because the visceral peritoneum is usually irritated first, early abdominal pain tends to be vague and poorly localized. As the parietal peritoneum becomes irritated, pain becomes more severe and may be more specifically located.
+
+Ulcers
+
+The stomach and duodenum are subjected to high levels of acidity. To prevent damage to these organs, protective layers of mucus line both organs. In peptic ulcer disease (PUD), the protective layer is eroded, allowing the acid to eat into the organ itself over the course of weeks, months, or even years.
+
+Most peptic ulcers are the result of infection of the stomach with Helicobacter pylori bacteria. Another major cause is chronic use of nonsteroidal anti-inflammatory drugs (NSAIDs), such as aspirin 
+and ibuprofen. Alcohol and smoking can also affect the severity of PUD by increasing gastric acidity.
+
+PUD affects men and women equally, but tends to occur more often in the older population. As people age, the immune system’s ability to fight infection decreases, making infection more likely. The geriatric population, in general, also uses NSAIDs more frequently for arthritis and other musculoskeletal conditions.
+
+Patients with PUD experience a classic sequence of burning or gnawing pain in the stomach that subsides or diminishes immediately after eating and then reemerges 2 to 3 hours later. The pain usually presents in the upper abdomen, but sometimes may be found below the sternum. With some patients, the pain occurs immediately after eating. Nausea, vomiting, belching, and heartburn are common symptoms. If the erosion is severe, gastric bleeding can occur, resulting in hematemesis (vomiting blood) and melena (black, tarry stools containing blood).
+
+Some ulcers will heal without medical intervention, but often complications can occur from bleeding or perforation (a hole through the wall of the stomach). More serious ulcerative conditions can cause severe peritonitis and an acute abdomen.
+
+Gallstones
+
+The gallbladder is a storage pouch for digestive juices and waste from the liver. Gallstones can form and block the outlet of the gallbladder, causing pain. Sometimes the blockage will pass, but if not, it can lead to severe inflammation of the gallbladder, called cholecystitis. This is a condition in which the wall of the gallbladder becomes inflamed. In severe cases, the gallbladder may rupture, causing inflammation to spread and irritating surrounding structures such as the diaphragm and bowel.
+
+This condition presents as a constant, severe pain in the right upper or midabdominal region and may refer to the right upper back, shoulder area, or flank. The pain may steadily increase for hours or may come and go. Cholecystitis commonly produces symptoms about 30 minutes after a particularly fatty meal and usually at night. Other symptoms include general GI distress such as nausea and vomiting, indigestion, bloating, gas, and belching. People at a higher risk for the development of cholecystitis include women, older adults, obese people, and people of Scandinavian, Native American, and Hispanic descent. Older adults may present without the normal symptoms described here. Localized tenderness may be the only finding.
+
+Street Smarts
+
+When assessing older adults, asking questions and gathering information becomes even more important because they often do not present with typical signs and symptoms of abdominal emergencies. If your patient is stable, take a few extra moments to ask more questions regarding current symptoms, past medical history, and medications. Important details can be uncovered if you take a moment to look.
+
+Pancreatitis
+
+The pancreas forms digestive juices and is also the source of insulin and glucagon. Inflammation of the pancreas is called pancreatitis. Pancreatitis can be caused by an obstructing gallstone, alcohol abuse, and other diseases. Severe pain may present in the upper left and right quadrants and may often radiate to the back. In addition, the patient may report that the pain is worse after eating. Other signs and symptoms accompanying the pain are nausea and vomiting, abdominal distention, and tenderness. Complications such as sepsis or hemorrhage can occur, in which case assessment may also reveal fever or tachycardia.
+
+Appendicitis
+
+The appendix is a small recess in the large intestine. Inflammation or infection in the appendix is called appendicitis, and it is a frequent cause of acute abdomen. This inflammation can eventually cause the tissues to die and/or rupture, causing an abscess, peritonitis, or shock. Initially, the pain caused by appendicitis is generalized, dull, and diffuse and may center in the umbilical area. The pain later localizes to the right lower quadrant of the abdomen. Appendicitis can also cause referred pain. The patient may also report nausea and vomiting, anorexia (lack of appetite for food), fever, and chills. A classic symptom of appendicitis is rebound tenderness. Rebound tenderness is a result of peritoneal irritation. This can be assessed by pressing down gently and firmly on the abdomen and then 
+quickly releasing the pressure. The patient will feel pain when the pressure is released. Women with appendicitis who are also pregnant may not exhibit this symptom. Because the pain often increases when the patient’s legs are straightened, the patient is often more comfortable in the fetal position.
+
+Gastrointestinal Hemorrhage
+
+Bleeding within the GI tract is a symptom of another disease, not a disease itself. GI hemorrhage can be acute, which may be shorter term and more severe, or chronic, which may be of longer duration and less severe. All complaints of bleeding should be considered serious.
+
+A GI hemorrhage can occur in the upper or lower GI tract. Bleeding in the upper GI tract occurs from the esophagus to the upper small intestine. In the esophagus, problems might include esophagitis, esophageal varices secondary to liver failure, or a Mallory-Weiss tear, which results from excessive retching or vomiting. Hematemesis is frequently seen in patients with upper GI bleeding. The blood is either bright red or has the appearance of coffee grounds, depending on where in the GI tract it originated and how briskly it is occurring. In upper GI bleeding, the bleeding often manifests as melena, or dark tarry stools, as a result of partial digestion of the blood.
+
+Lower GI bleeding occurs between the upper part of the small intestine and the anus. Bowel inflammation, diverticulosis, diverticulitis, cancer, and hemorrhoids are common causes of bleeding in the lower GI tract. When bleeding originates in the lower GI tract, the stools are often bright red or maroon in color.
+
+Esophagitis
+
+Esophagitis occurs when the lining of the esophagus becomes inflamed by infection or from the acids in the stomach (gastroesophageal reflux disease [GERD]). GERD is a condition in which the sphincter between the esophagus and the stomach opens, allowing stomach acid to move up into the esophagus. Also referred to as acid reflux disease, this condition can cause a burning sensation within the chest (heartburn). It is estimated that 60 million people in the United States have GERD. This is approximately 18% of the total population, making GERD extremely common. People diagnosed with GERD may use antacids, proton pump inhibitors (eg, omeprazole [Prilosec], lansoprazole [Prevacid]), and H2 blockers (eg, nizatidine [Axid], famotidine [Pepcid]) to treat their condition.
+
+The patient with esophagitis may report pain with swallowing and feeling as if an object is stuck in his or her throat. Additional symptoms include heartburn, nausea, vomiting, and sores in the mouth. In the worst cases, bleeding can occur from the small capillary vessels within the esophageal lining or the main blood vessels.
+
+Esophageal Varices
+
+Esophageal varices occur when the pressure within the blood vessels surrounding the esophagus increases, frequently as a result of liver failure. The esophageal blood vessels eventually drain their blood into the liver. If the liver becomes damaged and blood cannot flow through it easily, blood begins to back up into these portal vessels, dilating the vessels and causing the capillary network of the esophagus to begin leaking. If pressure continues to build, the vessel walls may fail, causing massive upper GI bleeding and, quickly afterward, hematemesis.
+
+In industrialized countries, alcohol is the main cause of liver damage. Long-term alcohol consumption damages the interior of the liver (cirrhosis), leading to slower blood flow. In developing countries, viral hepatitis is the main cause of liver damage.
+
+Presentation of esophageal varices takes two forms. Initially, the patient shows signs of liver disease—fatigue, weight loss, jaundice, anorexia, edema in the abdomen, abdominal pain, nausea, and vomiting. This gradual disease process takes months to years before the patient reaches a state of extreme discomfort.
+
+By contrast, the rupture of the varices is far more sudden. The patient may report sudden-onset discomfort in the epigastric region or sternum. He or she may have severe difficulty swallowing, vomiting of bright red blood, hypotension, and signs of shock. If the bleeding is less dramatic, hematemesis and melena are likely. Regardless of the speed of bleeding, damage to these vessels can be life threatening. Spontaneous rupture is often life threatening and significant blood loss at the scene may be evident. Major ruptures can lead to death in a matter of minutes.
+
+Mallory-Weiss Tear
+
+A Mallory-Weiss tear is a tear in the junction between the esophagus and the stomach, causing severe bleeding and potentially death. Primary risk factors include alcoholism and eating disorders.
+
+Violent coughing or vomiting is the principal cause. In women, this syndrome may be associated with severe vomiting related to pregnancy. The extent of the bleeding can range from minor bleeding, resulting in little blood loss, to severe bleeding and extreme fluid loss. In extreme cases, patients may experience signs and symptoms of shock, upper abdominal pain, hematemesis, and melena.
+
+Safety Tips
+
+Infection from the bacterium Clostridium difficile (commonly referred to as C diff) presents with GI symptoms such as diarrhea. You can spread C difficile to other patients if proper hand hygiene is not employed and proper decontamination is not performed after each call.
+
+Transmission of C difficile occurs in susceptible patients by contact with surfaces contaminated with feces. The bacterium can occasionally be transmitted to patients by contact with the unwashed hands of health care providers. Infections with C difficile are generally related to use of antibiotics in patients who are being treated for other infections.
+
+C difficile is not inactivated by alcohol-based hand products. Glove use, good handwashing technique, and cleaning of contaminated surfaces with a chlorine-based cleaning agent are important in preventing spread of this bacterium.
+
+YOU are the Provider
+
+The patient’s vital signs are obtained and recorded. Your assessment of his abdomen reveals that it is tender to palpation and that you are able to palpate a pulsatile mass. As your partner retrieves the stretcher from the ambulance, the patient tells you that he has high blood pressure, depression, and had his appendix removed 30 years ago. He says he takes Toprol and Diovan for high blood pressure. You note that he is becoming more restless and is still experiencing intense pain, which he describes as a 10 on a scale of 0 to 10 (10/10).
+
+Recording Time: 3 Minutes
+
+
+Respirations
+
+	
+
+28 breaths/min; shallow
+
+
+Pulse
+
+	
+
+124 beats/min; regular
+
+
+Skin
+
+	
+
+Pale, cool, and diaphoretic
+
+
+Blood pressure
+
+	
+
+98/60 mm Hg
+
+
+Oxygen saturation (SpO2)
+
+	
+
+96% (on oxygen)
+
+What do the patient’s vital signs indicate?
+What do you suspect is the cause of the patient’s abdominal pain?
+Gastroenteritis
+
+Acute gastroenteritis comprises a family of conditions revolving around a central theme of infection combined with diarrhea, nausea, and vomiting. Bacterial and viral organisms can cause this condition. These organisms typically enter the body through contaminated food or water. Patients may begin to experience an upset stomach and diarrhea as soon as several hours or several days after contact with the contaminated matter. The disease can then run its course in 2 to 3 days or continue for several weeks.
+
+Gastroenteritis may also be caused by noninfectious conditions such as adverse reactions to medications, exposure to certain toxins, or chemotherapy. The symptoms are similar regardless of the underlying cause.
+
+Diarrhea is the principal symptom in both infectious and noninfectious gastroenteritis. Patients may experience large dumping-type diarrhea or frequent small liquid stools. The diarrhea may contain 
+blood and/or pus, and it may have a foul odor or be odorless. Abdominal cramping is frequently reported. Nausea, vomiting, fever, and anorexia are also present. If the diarrhea continues, dehydration will result. As the volume of fluid loss increases, the likelihood of shock increases.
+
+Diverticulitis
+
+As the amount of fiber consumed as part of the diet decreases, the consistency of the normal stool becomes more solid. This hard stool requires more intestinal contractions, subsequently increasing pressure within the colon. In this environment, small defects within the colonic wall that would otherwise never pose a problem now fail, resulting in bulges in the wall. These small outcroppings eventually turn into pouches, called diverticula. Feces may become trapped within these pouches. When bacteria grow there, they cause localized inflammation and infection.
+
+The most common cause of lower GI bleeding in the United States is diverticulosis. Bleeding from diverticulosis is usually bright red (as the blood products do not have time to be digested) and typically painless.
+
+The main symptom of diverticulitis is abdominal pain, which tends to be localized to the left side of the lower abdomen. Classic signs of infection include fever, malaise, body aches, chills, nausea, and vomiting. Bleeding is rare with this condition. Because of the local infections of these pouches, scar tissue forms, causing the tissue to stick together. This narrows the diameter of the colon and results in constipation and bowel obstruction. In severe cases, these infected outcroppings may burst, causing perforation of the affected segment of colon. This may lead to peritonitis, severe infection, and if left untreated, septic shock.
+
+Hemorrhoids
+
+Hemorrhoids are created by swelling and inflammation of the blood vessels surrounding the rectum. They are a common problem, with almost half the population having at least one hemorrhoid by age 50 years. Hemorrhoids may result from conditions that increase pressure on the rectum or irritation of the rectum. Pregnancy, straining at stool, and chronic constipation cause increased pressure. Diarrhea can cause irritation.
+
+Hemorrhoids may be internal (high in the rectum, usually not visible, often painless, and often associated with bright red, brisk bleeding) or external (low in the rectum, often clearly visible, and painful).
+
+Hemorrhoids present as bright red blood during defecation. This bleeding tends to be minimal and is easily controlled. Additionally, patients may experience itching and a small mass on the rectum. Typically, this mass is a clot formed in response to the mild bleeding.
+
+Urinary System
+
+Issues in the urinary system can cause acute abdominal pain. Bladder inflammation, called cystitis, is common, especially in women. This condition is generally caused by a bacterial infection and can be referred to as a urinary tract infection (UTI). A bladder infection can be painful. Patients with cystitis usually have midline lower abdominal pain. They may also report blood in the urine, an urgency and frequency in urination, and pressure and pain around the bladder. If the infection is severe, the urethra can become inflamed, causing urinary retention. When you are assessing a patient with cystitis, the patient may report tenderness when you are palpating the abdomen over the bladder (just above the pubic bone). Cystitis can become a serious health problem if the infection spreads to the kidneys.
+
+Kidneys
+
+The kidneys play a major role in maintaining homeostasis, or keeping all body systems in balance. The kidneys preserve this balance by eliminating waste from the blood. When the kidneys fail, the patient loses the ability to excrete waste from the body, leading to a condition called uremia. This means that the waste product, urea, which is normally excreted into the urine, remains in the blood.
+
+Chemicals may crystallize in the urine and form kidney stones (renal calculi). Kidney stones can grow over time, and if a stone passes into the ureter, it can cause a blockage. Pressure will build up behind the kidney stone and cause swelling in the kidney. Patients with a kidney stone blockage may initially report vague discomfort in the flank, but the pain can become quite intense and typically will radiate to the groin. These patients are often agitated and restless as they try to get into a comfortable position to relieve the pain. They may also report nausea 
+and vomiting. The pain from kidney stones is often caused when the stone moves within the ureter. Stones cause blockage that prevent urine from passing, stretching and dilating the ureter behind the location of the stone, which is the source of the pain. In many cases, the stone will pass on its own, but in other cases it may have to be surgically removed (or broken up). A slight amount of blood in the urine (hematuria) before or after the stone passes may be present because of irritation of the ureter.
+
+Kidney (renal) failure can be acute or chronic. Acute kidney injury (AKI) is a sudden (possibly over a period of days) decrease in function. It occurs from a variety of causes including hemorrhage, dehydration, trauma, shock, sepsis, heart failure, medications, drug abuse, and kidney stones. AKI very often can be reversed with prompt diagnosis and treatment.
+
+Chronic kidney disease (CKD) is irreversible. It is progressive and develops over months and years. It is often caused by diabetes or hypertension. The kidney tissue shrinks and function diminishes. Eventually the patient requires dialysis or a kidney transplant to remove waste products from the bloodstream.
+
+Patients with untreated CKD or patients with CKD who have missed scheduled dialysis may exhibit a wide variety of symptoms ranging from simply not feeling well to an altered level of consciousness. In later stages, seizures and coma are possible. Additional signs and symptoms include lethargy, nausea, headaches, cramps, and edema in the extremities and face because of fluid imbalances. Patients with CKD have a high incidence of heart disease and tend to bleed easily. There is an increased risk of heart failure and cardiac arrest in these patients.
+
+Female Reproductive Organs
+
+Gynecologic problems are a common cause of acute abdominal pain. Always consider that a woman with lower quadrant abdominal pain and tenderness may have a problem related to her ovaries, fallopian tubes, or uterus. Chapter 24, Gynecologic Emergencies, covers gynecologic emergencies in depth.
+
+Other Organ Systems
+
+The aorta lies immediately behind the peritoneum. In older people, the wall of the aorta sometimes develops weak areas that swell to form an abdominal aortic aneurysm (AAA). A pulsating mass may be felt in the abdomen, although this is a rare sign and is often hard to detect. Use extreme caution when trying to assess or detect this condition. The development of an aneurysm is rarely associated with symptoms because it occurs slowly, but if the aneurysm tears and ruptures, massive hemorrhage may occur, and the patient will present with signs of acute peritoneal irritation and hemorrhagic shock. The patient may also report radiation of severe pain to the back because the peritoneum can be stripped away from the wall of the main abdominal cavity by the hemorrhage. Back pain is a common symptom when an aneurysm has started to expand and the aortic linings begin to tear. Back pain that cannot be easily explained should be investigated closely in patients who are suspected of having an AAA. The patient may describe the pain as tearing, which is different than most other descriptions of abdominal pain. The association of acute abdominal signs and symptoms of shock requires prompt transportation. Because this is a fragile situation with a large, leaking artery, avoid unnecessary or vigorous palpation of the abdomen. If the patient develops signs of shock, avoid any actions that can cause a small tear to expand. At the EMT level, aggressive treatment for shock includes administering oxygen, covering the patient with a blanket, and providing rapid transport. Remember to handle the patient gently during transport.
+
+A hernia is a protrusion of an organ or tissue through a hole or opening into a body cavity where it does not belong. Hernias can occur as a result of the following:
+
+A congenital defect, as around the umbilicus
+A surgical wound that has failed to heal properly
+A natural weakness in an area, such as in the groin
+
+Hernias do not always produce a mass or lump that the patient will notice. At times, the mass will disappear back into the body cavity in which it belongs. In this case, the hernia is said to be reducible. If the mass cannot be pushed back within the body, it is said to be incarcerated.
+
+A hernia that can gently be pushed back through the abdominal wall is reducible. Reducible hernias pose little risk to the patient; some people 
+live with them for years. When a hernia is incarcerated, however, its contents may become seriously compressed by the surrounding tissue, eventually compromising the blood supply. This situation, called strangulation, is a serious medical emergency. Immediate surgery is required to remove any dead tissue and repair the hernia.
+
+Special Populations
+
+Geriatric patients are as susceptible to acute abdomen. However, the signs and symptoms in geriatric patients might be different than in younger patients. Because of altered pain sensation, geriatric patients with an acute abdomen may not feel any discomfort or may describe the discomfort as mild, even in severe conditions. Be mindful that older patients may not exhibit rigidity or guarding as would a younger adult.
+
+Because the older patient has decreased body temperature regulation and response, the patient with an acute abdomen, including peritonitis, may have little or no fever at all.
+
+Also keep in mind that abdominal pain can be suggestive of other problems. It is sometimes related to cardiac conditions, and it is frequently caused by bowel impaction or obstruction. Obstructions can be very serious and can lead to bowel ruptures that often are life threatening.
+
+Because of the older patient’s response to the acute abdomen, a delay in identifying the condition and seeking medical attention is possible, putting the patient at risk for complications. You should ask about the patient’s medical history, especially the history of recent illness, to identify a potential illness. Ask about abdominal discomfort, when the patient last had a bowel movement, and whether she or he was constipated or had diarrhea. Inquire if the patient has had previous bowel obstructions. Inquire as to when the patient last ate, how much fluid he or she has consumed, and whether he or she has vomited. A geriatric patient may think a few cups of coffee a day is adequate fluid intake, but coffee (especially caffeinated) causes vasoconstriction and dehydration within the digestive system.
+
+Quickly determining the severity of the patient’s problem can hasten proper treatment and recovery. Provide transport to an appropriate facility that can meet the needs of a geriatric patient.
+
+The following signs and symptoms indicate a serious hernia problem:
+
+Reducible mass that is no longer reducible
+Pain at the hernia site
+Tenderness when the hernia is palpated
+Red or blue skin discoloration over the hernia
+
+Any of these signs and symptoms is cause for prompt transport to the emergency department (ED).
+
+Special Populations
+
+Causes of abdominal pain are difficult enough to determine in adults who can provide a good history, but for children who can only tell you they have a stomachache it is even more problematic. It is hard for a parent or caregiver to provide accurate information when pain is so subjective. Confirm with the parent or caregiver the details of the medical history and whether the current problem could be an exacerbation (worsening) of a chronic problem. Chapter 35, Pediatric Emergencies, covers the acute abdomen in pediatric patients in depth.
+
+Abdominal pain could be caused by an infection, be related to something the child ate, or indicate a poisoning. Look for clues that may indicate if the child ingested something poisonous. Consider environmental causes like spider bites (black widow or brown recluse) or metabolic issues like diabetic complications. Confirm the duration and location of the pain and if there has been vomiting.
+
+Assess the child’s appearance. Ask if there has been diarrhea or any kind of rash. It is always wise to transport a child with abdominal pain for further assessment.
+
+Words of Wisdom
+
+An acute abdomen usually indicates peritonitis, in which generalized signs can make it challenging to determine exactly where the problem lies, even for physicians. Knowing abdominal assessment steps well and recording your findings in detail are important early factors in the process that results in diagnosis.
+
+Patient Assessment
+Scene Size-up
+
+As always, ensure that the scene is safe and follow standard precautions with a minimum of gloves and eye protection. Consider donning a face shield, gown, and covering your shoes with disposable, protective covers because there may be feces and urine on the floor and some patients may have active projectile vomiting.
+
+Determine the number of patients at the scene. If your call involves going to the patient’s home and 
+he or she does not come to the door, the patient may have had a syncopal episode (fainted). Request police assistance to help you gain access to the patient. Consider the need for additional or specialized medical resources and request them early.
+
+Be alert for clues to help you determine the nature of illness (NOI) or the mechanism of injury. Acute abdomen can be the result of violence, such as blunt or penetrating trauma, so always be vigilant. Chapter 31, Abdominal and Genitourinary Injuries, discusses traumatic injuries in detail. Clues will help you develop an early index of suspicion for life threats. For example, a pale and sweating patient who reports tearing pain may have an AAA. Observe the scene closely and interview bystanders or family members if the NOI is not obvious. In some cases, your senses can help give you a clue as to the NOI. For example, GI bleeding often has a characteristic odor that you will learn to recognize.
+
+Primary Assessment
+
+Begin assessing the patient by first looking for and treating any life-threatening conditions. Assess the patient’s level of consciousness and ABCs; threats to airway, breathing, or circulation are considered life threatening and must be treated immediately. Rapidly observe the patient and the environment. Note the position of the patient. Commonly the patient will have his or her knees drawn up to help alleviate the pain associated with acute abdomen. Consider necessary treatment and transport options and the need for early advanced life support (ALS) assistance.
+
+YOU are the Provider
+
+After providing further assessment, you place the patient onto the stretcher, load him into the ambulance, and proceed to the closest appropriate hospital, which is located 20 miles away. En route, you reassess the patient.
+
+Recording Time: 12 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious and alert; restless
+
+
+Respirations
+
+	
+
+28 breaths/min; shallow
+
+
+Pulse
+
+	
+
+130 beats/min; weak and regular
+
+
+Skin
+
+	
+
+Cool, pale, and diaphoretic
+
+
+Blood pressure
+
+	
+
+100/62 mm Hg
+
+
+SpO2
+
+	
+
+98% (on oxygen)
+
+Are there any special considerations for this patient? If so, what are they?
+
+If the chief complaint indicates a life-threatening problem, assess and treat it immediately. If the chief complaint is a minor problem, it should wait until you have had a chance to assess for and treat any potential life threats.
+
+Ensure that the patient’s airway is clear and that the patient’s respirations are adequate. Administer oxygen to the patient when needed. As a result of the abdominal pain, the patient may show shallow or inadequate respirations because deep breaths often intensify the pain.
+
+When you are assessing the patient’s circulation, remember to assess for major bleeding. Ask the patient about amount and frequency of blood in the vomit (hematemesis); black, tarry stools (melena); or bright red, bloody stools. The patient’s pulse rate and quality, as well as skin condition, may indicate shock. Because skin paleness can be difficult to detect in patients with dark skin, check for pale mucous membranes inside the inner lower eyelid or slow capillary refill. On general observation, the patient may appear ashen or gray. Check the pulses in both feet because a difference in pulse strength may indicate AAA. The abdomen should be inspected for wounds or bruising. Bruising around the umbilicus or on the flanks may indicate internal abdominal bleeding.
+
+Shock may be caused by hypovolemia or may be the result of a severe infection (septic). If evidence 
+of shock (inadequate perfusion) is present, interventions should include high-flow oxygen, placing the patient supine, and keeping the patient warm. Ensure that you provide prompt treatment for life threats and do not delay transport.
+
+Certain patients should be transported quickly. These include patients who have airway, breathing, or circulation problems, including problems with pulse and perfusion, and patients with suspected internal bleeding. Included in the group to call for ALS intercept and to package quickly and transport rapidly are patients who have a poor general impression, especially pediatric and geriatric patients. Pale, cool, diaphoretic skin; tachycardia; hypotension; and altered level of consciousness are all signs of significant illness.
+
+Ensure that the ride during transport is as gentle as possible for the patient. Drive smoothly and steadily. A rough drive can result in increased vehicle movement, potentially aggravating and possibly worsening the patient’s abdominal pain.
+
+History Taking
+
+If the patient is responsive, begin with obtaining the SAMPLE history. When you are obtaining the medication history, ask if the patient has taken antibiotics or pain relievers such as ibuprofen or aspirin recently. Inquire about recent use of alcohol. Ask the following questions specific to the signs and symptoms of a gastrointestinal or urologic emergency:
+
+Nausea and vomiting. Do you feel nauseous? Have you vomited? How many times? Over what period of time? Was there red blood? Did it look like coffee grounds?
+Changes in bowel habits. Has there been any change in your bowel habits? Have you been constipated? Did the stool look dark and tarry? Have you had diarrhea? How many times and over what period of time? Was there any red blood in it?
+Urination. Have you been urinating more or less often? Is there pain when you urinate? Is the color dark or unusual? Is there an unusual odor?
+Weight loss. Have you had unexplained weight loss recently? How many pounds?
+Belching or flatulence. Have you experienced belching or flatulence? For how long?
+Pain. What does the pain feel like? How long have you had this pain? Is the pain constant or intermittent? Have you had similar pain in the past? Have you done anything to relieve the pain? For any abdominal discomfort, use OPQRST to ask the patient what makes the pain better or worse.
+Other. Ask about any other signs or symptoms related to this complaint, such as “Are there any changes you have noted recently that may be contributing to your pain?” “Have you had a fever?”
+Concurrent chest pain. If the patient reports chest pain, use OPQRST to ask the patient what makes the pain better or worse.
+
+Continue with the SAMPLE history. If the patient is a woman and of childbearing age, determine the date of her last menstrual period. This will determine if the patient could possibly be pregnant or raise the suspicion of other obstetric emergencies.
+
+Ask the patient about his or her last oral intake. It is important to determine whether the patient has ingested any substance that could be causing the acute abdomen. If eating causes pain, discomfort, vomiting, or diarrhea, the patient will eat less frequently or stop eating altogether. Do not give the patient anything by mouth. Food or fluid may only aggravate many of the symptoms. Also, the presence of food in the stomach increases the risk of aspiration.
+
+Words of Wisdom
+
+Consider and document pertinent negatives, which are a record of normal findings that warrant no care or intervention. It is important to know and document that the patient denies shortness of breath or radiation of abdominal pain.
+
+Finally, determine the events that led up to the patient’s present illness. Question the patient about any recent trauma.
+
+The SAMPLE history may not affect the interventions you perform, but it will help provide needed information for the physician in the ED to aid in determining the cause of the acute abdomen.
+
+Secondary Assessment
+
+In some situations, patients are comfortable only when lying in one particular position, which tends 
+to relax muscles adjacent to the inflamed organ and thus lessen the pain. Therefore, the position of the patient may provide you with an important clue. For example, a patient with appendicitis may draw up the right knee. A patient with pancreatitis may lie curled up on one side.
+
+Information gathered in the history-taking portion of the patient assessment may be used to focus your physical examination of the abdomen. A normal abdomen is soft and not tender to the touch. Pain and tenderness are the most common symptoms of an acute abdomen. The pain may be sharply localized or diffuse and will vary in its severity. Localized pain gives a clue to the problem organ or area causing it. Tenderness may be minimal or so great that the patient will not allow you to touch the abdomen. In some instances, the muscles of the abdominal wall become rigid in an involuntary effort to protect the abdomen from further irritation. This boardlike muscle spasm, called guarding, can be seen with major problems such as a perforated ulcer or pancreatitis.
+
+Remember, the patient with peritonitis usually has abdominal pain, even when lying quietly. The patient may have difficulty breathing and may take rapid, shallow breaths because of the pain. Usually, you will find tenderness on palpation of the abdomen or when the patient moves. The degree of pain and tenderness is usually related directly to the severity of peritoneal inflammation.
+
+Use the following steps to assess the abdomen:
+
+Explain to the patient how you will assess the abdomen.
+Place the patient in a supine position with the legs drawn up and flexed at the knees to relax the abdominal muscles, unless there is any trauma, in which case the patient will remain supine and stabilized. Determine whether the patient is restless or quiet, and whether motion causes pain.
+Expose the abdomen and visually assess it. Does the abdomen appear distended (enlarged)? Do you see any pulsating masses (indicates an AAA)? Is there bruising to the abdominal wall? Are there any surgical scars?
+Ask the patient where the pain is most intense. Palpate in a clockwise direction beginning with the quadrant after the one the patient indicates is tender or painful; end with the quadrant the patient indicates is tender or painful. If the most painful area is palpated first, the patient may guard against further examination, making your assessment more difficult and less reliable.
+Remember to be very gentle when palpating the abdomen. Occasionally, an organ within the abdomen will be enlarged and very fragile. Rough palpation could cause further damage. If you see a pulsating mass, do not touch it; manipulating an aortic aneurysm could cause it to rupture.
+Palpate the four quadrants of the abdomen gently to determine whether each quadrant is tense (guarded) or soft when palpated (FIGURE 19-4).
+
+FIGURE 19-4 Check for tenderness or rigidity by gently palpating the abdomen.
+
+© Jones & Bartlett Learning.
+
+Note whether the pain is localized to a particular quadrant or diffuse (widespread).
+Palpate and wait for the patient to respond, looking for a facial grimace or a verbal “ouch.” Do not ask the patient, “Does it hurt here?” as you palpate.
+Determine whether the patient exhibits rebound tenderness (may be tender when direct pressure is applied, but very painful when pressure is released). This is an indicator of peritonitis. When you are palpating for rebound tenderness, you should use extreme caution.
+Determine whether the patient can relax the abdominal wall on command. Guarding or rigidity may be present, which can indicate peritoneal irritation.
+
+Findings of a high respiratory rate with a normal pulse rate and blood pressure may indicate the patient is unable to ventilate properly because deep 
+breathing causes pain. A high respiratory rate and pulse rate with signs of shock, such as pallor and diaphoresis (profuse sweating), may indicate septic or hypovolemic shock. When treating a patient who has a dialysis shunt or fistula in his or her arm, it is important not to take a blood pressure in the same arm as the shunt to avoid damaging it.
+
+Reassessment
+
+Because it is often difficult to determine the cause of an acute abdominal emergency, it is extremely important to reassess your patient frequently to determine whether the patient’s condition has changed. Remember, the condition of a patient with an acute abdomen can change rapidly from stable to unstable.
+
+Vital signs must be reassessed and compared with the patient’s baseline vital signs. If anything changes en route to the hospital, manage the problem and document any changes or additional treatment.
+
+Reassess the patient and then ask the following questions (where appropriate):
+
+Has the patient’s level of consciousness changed?
+Has the patient become more anxious?
+Has the appearance of the skin changed?
+Has the pain gotten better or worse?
+Has bleeding increased or decreased?
+Is current treatment improving the patient’s condition?
+Has an already identified problem gotten better or worse?
+What is the nature of any newly identified problems?
+
+YOU are the Provider
+
+With an estimated time of arrival at the hospital of 22 minutes, you reassess the patient and then call in your radio report. The patient remains conscious and alert, but restless, and is still experiencing 10/10 abdominal pain.
+
+Recording Time: 17 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious and alert; restless
+
+
+Respirations
+
+	
+
+28 breaths/min; shallow
+
+
+Pulse
+
+	
+
+128 beats/min; weak and regular
+
+
+Skin
+
+	
+
+Cool, clammy, and diaphoretic
+
+
+Blood pressure
+
+	
+
+96/58 mm Hg
+
+
+SpO2
+
+	
+
+97% (on oxygen)
+
+The patient’s condition is unchanged on arrival at the hospital. You give your verbal report to the charge nurse. After further assessment and treatment in the ED, the patient is taken to surgery. You later learn that he had an expanding AAA, which was successfully repaired.
+
+Could you have done anything definitively for this patient in the field? Why or why not?
+
+Interventions generally include treatment for shock, providing emotional support, and keeping the patient as comfortable as possible. Administer oxygen if the patient is hypoxemic, cover the patient with a blanket for warmth, and provide gentle transport for the patient without delay. Place the patient in a position of comfort. You will find that patients often want to be supine with their knees drawn up. If the patient wants to lie on his or her side, try to make that possible. Be sure that you can observe and maintain the patient’s airway because vomiting is common. If the patient’s pain is extreme or he or she is showing significant signs of shock, consider the use of ALS assistance (if available) for intravenous fluids and management of pain, nausea, or vomiting. If transport time is extended and rapid transport is needed, consider air medical transport if available.
+
+Emergency Medical Care
+
+Although you cannot treat the causes of acute abdomen, you can take steps to provide comfort and lessen the effects of shock by reassuring the patient and making the patient feel at ease. Treat the patient for shock even when obvious signs of shock are not apparent. Position patients who are vomiting to 
+maintain a patent airway. Contain the vomitus to prevent the spread of infections (by using a biohazard bag). Airborne bacteria and viruses produced from vomiting can be easily transmitted to others. Ensure you are wearing gloves, eye protection, and a gown to prevent contamination of yourself, and wear a mask to prevent breathing in any infectious organisms. When you have released your patient to the hospital staff, clean the ambulance and any equipment you have used, preferably with an antibacterial cleaner. Do not forget to wash your hands even though you were wearing gloves.
+
+Loosen restrictive clothing and transport the patient gently in a position of comfort. Constantly reassess your patient’s condition for signs of deterioration.
+
+Dialysis Emergencies
+
+Patients with end-stage renal disease (ESRD), also referred to as chronic renal failure, are treated with either peritoneal dialysis (PD) or hemodialysis. In these processes, the patient’s blood is filtered and cleansed of the toxins and then returned to the body. The treatment eliminates waste, normalizes the blood chemistry, and reduces excess fluid. If a patient misses a dialysis treatment, weakness and pulmonary edema can be the first in a series of conditions that can become progressively more serious if normal balance is not returned to the patient’s body.
+
+In the past, hemodialysis required the patient to make trips to a dialysis center several times a week for treatment. Now, patients and their care partner have the option to receive training and perform hemodialysis in the comfort of their home. This method allows the patient flexibility over his or her dialysis schedule. Unfortunately, complications once encountered in a controlled medical environment will now be seen in private residences, where trained medical staff are not there to assist.
+
+Words of Wisdom
+
+Contact local dialysis centers and inquire about home hemodialysis programs. They may be able to provide training to your department, which will help you care for home dialysis patients more effectively if an emergency arises.
+
+In PD, fluid circulates within the peritoneal cavity. Urea and other toxins diffuse across the peritoneum into the dialysis fluid, which is then drained from the peritoneum, allowing the peritoneum to essentially function as a kidney. Patients on home PD will have a catheter in their abdomen that they use to connect to a PD machine, typically at night.
+
+In hemodialysis, the patient’s blood circulates through a dialysis machine that functions in much the same way as the normal kidneys. Most patients undergoing long-term hemodialysis have some sort of shunt or fistula, a surgically created connection between a vein and an artery. The patient is connected to the dialysis machine through the shunt or fistula, which allows blood to flow from the body into the dialysis machine and back to the body. The shunt or fistula is usually located in the forearm or upper arm (FIGURE 19-5).
+
+FIGURE 19-5 Patient connected to a dialysis machine.
+
+© Picsfive/iStock/Getty Images Plus/Getty Images.
+
+In PD, large amounts of specially formulated dialysis fluid are infused into (and back out of) a large catheter in the abdominal cavity (FIGURE 19-6). This fluid stays in the cavity for 1 to 2 hours, allowing equilibrium to occur. With proper training, PD can be performed in the home. PD is very effective but carries a very small risk of peritonitis. Peritonitis can occur due to bacteria contaminating the dialysis site. A patient with peritonitis may present with abdominal pain, hypotension, fever, nausea, diarrhea, and cloudy dialysis fluid.
+
+FIGURE 19-6 Patient receiving peritoneal dialysis.
+
+© Jakovo/iStock/Getty Images Plus/Getty Images.
+
+The adverse effects of dialysis include hypotension, dysrhythmias, chest pain, muscle cramps, nausea and vomiting, altered mental status, electrolyte imbalances, hemorrhage from the access site, and infection at the access site. If your call involves a patient on dialysis, start with the XABCs: control life-threatening hemorrhage (exsanguination), and assess and manage the airway, breathing, and circulation. Provide high-flow oxygen if indicated. Position the patient sitting up in cases of pulmonary edema or supine if the patient is in shock, and transport promptly. Remember, when assessing vital signs in a patient with a dialysis shunt or fistula, do not place a blood pressure cuff over the site. Doing so may damage the shunt or fistula or cause a blood clot to form. If possible, avoid using the arm with the shunt or fistula for vital signs; instead, use the patient’s other arm.
+
+Words of Wisdom
+
+Bleeding from a fistula that cannot be controlled with pressure after the dialysis needle is removed may be difficult to manage. If bleeding is brisk, firm fingertip pressure should be applied over the bleeding site with one hand while pressure is applied proximal to the bleeding area with the fingers of the other hand for 15 to 30 minutes. Massive bleeding that cannot be controlled in this manner may require application of a tourniquet.
+
+Some dialysis patients also have urinary catheters. The catheter is placed in the bladder so the urine can run into a bag. These catheters can often be a source of infection. The patient may report fever and general malaise (illness) in addition to any symptoms specific to kidney failure. Leave the device in place. Treat any signs and symptoms and transport the patient for further evaluation.
+
+During transport, unless there is a life-threatening event, make all attempts to deliver the patient to a hospital with dialysis capability.
+
+YOU are the Provider SUMMARY
+
+What is the definition of an acute abdomen?
+
+Acute abdomen is a term used to describe the sudden (acute) onset of abdominal pain that is not caused by a traumatic injury. It is generally associated with severe, progressive symptoms that require medical attention. Acute abdominal pain can be caused by dysfunction of one or more of the abdominal organs, such as the liver, spleen, gallbladder, stomach, pancreas, kidneys, large or small intestines, or appendix. It can also be due to an irritation or infection of the lining of the abdominal cavity—the peritoneum.
+
+What is your role as an EMT in treating a patient with abdominal pain?
+
+The underlying cause of a patient’s abdominal pain, acute or chronic, is often difficult to identify—even for a physician. As an EMT, it is far more important for you to recognize life-threatening conditions and provide prompt emergency care than it is to identify the underlying cause of the patient’s pain. It is important to watch for signs of shock and treat it quickly. Patients who are in pain, especially when the pain occurs suddenly, are often very anxious and scared; providing emotional support is an important part of your role. Allowing the patient to assume a position of comfort may also help.
+
+What is the proper technique of assessing a patient’s abdomen? What should you assess for?
+
+Although assessment of the abdomen may help localize the source of a patient’s pain, it should not be prolonged. During the exam, place the patient supine with the legs drawn up and flexed at the knees; this position will relax the abdominal muscles and may alleviate some of his or her pain. Look at the abdomen first; does it appear distended (enlarged)? Do you see any pulsating masses (suggests an AAA)? Is 
+there bruising of the abdominal wall (suggests internal hemorrhage)? Ask the patient where the pain is most intense and assess that area last. If the most painful area is palpated first, the patient may guard against further examination, making your assessment more difficult and less reliable. Gently palpate the four abdominal quadrants to determine whether each quadrant is rigid or soft or if there is tenderness, and note the presence of any masses. Pay particular attention to the patient’s facial expressions when palpating each abdominal quadrant; this may yield valuable information. Note whether the pain is localized to a particular quadrant or diffuse (widespread). Determine whether the patient can relax the abdominal wall on command; if he or she cannot, the abdomen is said to be rigid. Avoid vigorous palpation of the abdomen; doing so will only cause the patient more pain and can worsen his or her condition, especially if one of the abdominal organs is enlarged and fragile.
+
+What is the difference between radiating pain and referred pain?
+
+Radiating pain moves from its point of origin to other parts of the body, such as the pain from pancreatitis, which may radiate to the back, or the pain from a kidney stone blockage, which may radiate to the groin. With radiating pain, there is pain at point A and point B, with a trail of pain in between the two points.
+
+Referred pain originates in a particular organ but is described or perceived by the patient as pain in a different location or pain at the point of origin and another location. For example, the origin of pain associated with cholecystitis—inflammation of the gallbladder—is usually the right upper quadrant of the abdomen. However, the patient commonly reports pain in the right shoulder. In some cases, the patient reports pain in both the right upper quadrant and the right shoulder. Unlike with radiating pain, there is no pain in between the two points.
+
+What do the patient’s vital signs indicate?
+
+The patient’s vital signs indicate shock. His respirations are rapid (tachypnea); he has a rapid heart rate (tachycardia); his skin is cool, pale, and diaphoretic (sweaty); and his blood pressure—considering the fact that he has a history of hypertension—is low. Whether the patient has an intra-abdominal infection (peritonitis) or intra-abdominal bleeding, the end result, if untreated, will be the same—death!
+
+It is more important to recognize life-threatening conditions (eg, shock) than it is to determine the exact cause of a patient’s abdominal pain, or any pain for that matter. You must begin immediate treatment aimed at maintaining adequate perfusion, such as applying high-flow oxygen when indicated (your partner has already done this), keeping him warm, and rapidly preparing for transport.
+
+What do you suspect is the cause of the patient’s abdominal pain?
+
+The lack of fever, vomiting, or diarrhea makes an infectious cause less likely in this patient.
+
+Although only a physician can determine the exact cause of the patient’s pain, a severe abdominal pain that radiates to the lower back is characteristic of an AAA.
+
+The typical patient with an AAA is a male in his late 60s or older. As long as the aneurysm is not expanding, the patient usually will be asymptomatic. When the aneurysm starts to expand, however, the patient has a sudden onset of abdominal pain, which is classically described as a ripping or searing sensation in the abdomen that radiates to the back. When an AAA starts expanding and producing symptoms, rupture may be imminent. If aortic rupture occurs, the patient often bleeds to death (exsanguination) very quickly. If the aneurysm is leaking, however, blood will accumulate in the retroperitoneal space and cause signs of shock; this is what may be happening to your patient.
+
+Are there any special considerations for this patient? If so, what are they?
+
+As with any patient exhibiting signs of shock, your priority is to provide transport to an appropriate medical facility with surgical capability without delay. Patients with a suspected aortic aneurysm must be handled carefully; avoid rough driving and unnecessary bumps in the road. Because this is a potentially a fragile situation, with a large, leaking artery, avoid further palpation of the abdomen. Some patients with an abdominal aortic aneurysm have a pulsating mass that can be palpated (and sometimes seen) near the umbilicus. If you see a pulsating mass, do not touch it; manipulating an aortic aneurysm could cause it to rupture. However, if you do not see or feel a pulsating mass, it does not necessarily rule out the patient having an abdominal aneurysm, so the same precautions in assessment and treatment should be considered.
+
+Avoid anything that will make the patient more anxious; anxiety causes increases in heart rate and blood pressure. An acute increase in blood pressure, even a slight one, may be all that is needed to cause an aortic rupture. In this particular patient, you should avoid elevating the patient’s legs. Elevating the lower extremities may cause a surge of blood back to the heart, resulting in an increase in blood pressure.
+
+Could you have done anything definitively for this patient in the field? Why or why not?
+
+No. Definitive care (eg, surgically repairing the aneurysm) can only be provided at the hospital. Although paramedics can start intravenous lines and give pain medications, these interventions are simply aimed at controlling pain and partially treating shock, not fixing the aneurysm. Your role as an EMT is to recognize the patient’s condition is serious, provide emergency medical treatment, and transport without delay.
+
+Unit 1 dispatched for 79-year-old man who complains of abdominal pain.
+
+Chief Complaint: Abdominal pain
+
+History: History is significant for hypertension, depression, and an appendectomy 30 years ago. The patient states that the pain, which began suddenly, is in his abdomen and is severe and feels like something is being pulled apart. He further states that the pain radiates to his lower back. Pain severity, per patient, is a 10 on a scale of 0 to 10. Patient denies nausea, vomiting, fever, or any other symptoms.
+
+Assessment: On arrival at the scene, found the patient lying in bed in obvious discomfort. He was conscious and alert, but very restless and in severe pain. His skin was cool, pale, and diaphoretic. Vital signs as above. Abdomen was diffusely tender to palpation and guarded. No abdominal distention was noted.
+
+Treatment (Rx): Applied high-flow oxygen via nonrebreathing mask due to signs of shock and unobtainable SaO2 initially, obtained vital signs, and performed further assessment.
+
+Transport: Covered patient with blanket to keep him warm, slid patient from the bed to the stretcher using a soft stretcher, loaded him into the ambulance, and began transport to the hospital. Continued oxygen therapy en route and continuously monitored his condition. He remained conscious and alert, but restless, and stated that his pain was still a 10/10. Called radio report to the hospital; no further orders were given by the attending physician. ALS was not available so transported BLS. Delivered patient to the emergency department without incident. Verbal report was given to charge nurse Jackson.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+The acute abdomen is a medical emergency, requiring prompt but gentle transport.
+The pain, tenderness, and abdominal distention associated with an acute abdomen may be signs of peritonitis, which may be caused by any condition that allows pus, blood, feces, urine, gastric juice, intestinal contents, bile, pancreatic juice, amniotic fluid, or other foreign material to lie within or adjacent to the peritoneum.
+In addition to abdominal disease or injury, problems in the gastrointestinal, genital, and urinary systems may cause peritonitis.
+Signs and symptoms of acute abdomen include pain, nausea, vomiting, and a tense, distended abdomen.
+Pain is common directly over the inflamed area of the peritoneum, or it may be referred to another part of the body. Referred pain occurs because of the connections between the two different nervous systems supplying the parietal peritoneum and the visceral peritoneum.
+Do not give the patient with an acute abdomen anything by mouth.
+A patient in shock or with any life-threatening condition should be transported without delay. Call for advanced life support assistance if your patient’s condition deteriorates during transport.
+
+Vital Vocabulary
+
+acute abdomen A condition of sudden onset of pain within the abdomen, usually indicating peritonitis; immediate medical or surgical treatment is necessary.
+
+appendicitis Inflammation or infection of the appendix.
+
+cholecystitis Inflammation of the gallbladder.
+
+cystitis Inflammation of the bladder.
+
+diverticulitis Inflammation in small pockets at weak areas in the muscle walls of the intestines.
+
+emesis Vomiting.
+
+gastroesophageal reflux disease (GERD) A condition in which the sphincter between the esophagus and the stomach opens, allowing stomach acid to move up into the esophagus, usually resulting in a burning sensation within the chest; also called acid reflux.
+
+guarding Involuntary muscle contractions (spasm) of the abdominal wall; an effort to protect the inflamed abdomen.
+
+hematemesis Vomiting blood.
+
+hernia The protrusion of an organ or tissue through an abnormal body opening.
+
+ileus Paralysis of the bowel, arising from any one of several causes; stops contractions that move material through the intestine.
+
+kidney stones Solid crystalline masses formed in the kidney, resulting from an excess of insoluble salts or uric acid crystallizing in the urine; may become trapped anywhere along the urinary tract.
+
+melena Black, foul-smelling, tarry stool containing digested blood.
+
+pancreatitis Inflammation of the pancreas.
+
+peritoneum The membrane lining the abdominal cavity (parietal peritoneum) and covering the abdominal organs (visceral peritoneum).
+
+peritonitis Inflammation of the peritoneum.
+
+referred pain Pain felt in an area of the body other than the area where the cause of pain is located.
+
+strangulation Complete obstruction of blood circulation in a given organ as a result of compression or entrapment; an emergency situation causing death of tissue.
+
+uremia Severe kidney failure resulting in the buildup of waste products within the blood. Eventually brain functions will be impaired.
+
+urinary tract infection (UTI) An infection, usually of the lower urinary tract (urethra and bladder), that occurs when normal flora bacteria enter the urethra and grow.
+
+References
+
+1.
+Anand B. Peptic ulcer disease. Medscape. https://emedicine.medscape.com/article/181753-overview#a3. Updated August 1, 2019. Accessed November 2, 2019.
+
+2.
+Antunes C, Curtis S. Gastroesophageal Reflux Disease. StatPearls [Internet]. Treasure Island, FL: StatPearls Publishing; 2019. https://www.ncbi.nlm.nih.gov/books/NBK441938/. Accessed November 2, 2019.
+
+3.
+Bloom A. Cholecystitis clinical presentation. Medscape. https://emedicine.medscape.com/article/171886-clinical#b1. Updated March 12, 2019. Accessed November 2, 2019.
+
+4.
+Burkhart J. Patient education: peritoneal dialysis (beyond the basics). uptodate.com. https://www.uptodate.com/contents/peritoneal-dialysis-beyond-the-basics#H15. Updated March 12, 2018. Accessed November 2, 2019.
+
+5.
+Krause R. Dialysis complications of chronic renal failure. Medscape. https://emedicine.medscape.com/article/1918879-overview#a1. Updated September 28, 2015. Accessed November 2, 2019.
+
+6.
+Mann J. Overview of hypertension in acute and chronic kidney disease. uptodate.com. https://www.uptodate.com/contents/overview-of-hypertension-in-acute-and-chronic-kidney-disease. Published December 6, 2018. Accessed November 2, 2019.
+
+7.
+National Association of State EMS Officials. National Model EMS Clinical Guidelines. https://nasemso.org/wp-content/uploads/National-Model-EMS-Clinical-Guidelines-2017-PDF-Version-2.2.pdf. Published January 2019. Accessed November 2, 2019.
+
+8.
+National Highway Traffic Safety Administration. National Emergency Medical Services Education Standards. DOT HS 811 077A. ems.gov. www.ems.gov/pdf/811077a.pdf. Published January 2009. Accessed November 2, 2019.
+
+9.
+National Highway Traffic Safety Administration. National Emergency Medical Services Education Standards. Emergency Medical Technician Instructional Guidelines. DOT HS 811 077C. ems.gov. www.ems.gov/pdf/811077c.pdf. Published January 2009. Accessed November 2, 2019.
+
+10.
+National Kidney Foundation. Home dialysis. https://www.kidney.org/atoz/content/homehemo. Accessed November 2, 2019.
+
+11.
+Rawla P, Devasahayam J. Mallory Weiss Syndrome. StatPearls [Internet]. Treasure Island, FL: StatPearls Publishing. https://www.ncbi.nlm.nih.gov/books/NBK538190/. Updated June 26, 2019. Accessed November 2, 2019.
+
+12.
+Ridao N, Luño J, García de Vinuesa S, et al. Prevalence of hypertension in renal disease. Nephrol Dial Transplant. 2001;16(1):70-73.

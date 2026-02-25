@@ -1,0 +1,4305 @@
+Medical Terminology
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Medical Terminology
+
+Uses foundational anatomical and medical terms and abbreviations in written and oral communication with colleagues and other health care professionals.
+
+KNOWLEDGE OBJECTIVES
+
+Explain the purpose of medical terminology. (p 165)
+Identify the four components of a medical term. (p 165)
+Describe the following directional terms: anterior (ventral), posterior (dorsal), right, left, superior, inferior, proximal, distal, medial, lateral, superficial, and deep. (pp 170–173)
+Describe the prone, supine, Fowler, and semi-Fowler positions of the body. (pp 173–174)
+Break down the meaning of a medical term based on the components of the term. (p 174)
+Identify error-prone medical abbreviations and symbols. (pp 174–175)
+Interpret selected medical abbreviations and symbols. (pp 174–175)
+
+SKILLS OBJECTIVES
+
+There are no skills objectives for this chapter.
+
+Anatomy of a Medical Term
+
+Medical terms are composed of distinct parts that perform specific functions. Changing or deleting any of those parts can significantly change the function (or meaning) of a word. Components of medical terms include the following:
+
+Word root—the foundation of the word
+Prefix—what occurs before the word root
+Suffix—what occurs after the word root
+Combining vowel—a vowel that joins one or more word roots to other components of a term
+
+How the parts of a term are combined determines its meaning. Accurate spelling, especially when some words are pronounced almost the same way, is essential in medical terminology. For example, the suffix -phasia means speaking, whereas -phagia means eating or swallowing. The prefix dys- means difficult or painful. Combining those two parts, dysphasia means difficulty speaking, while dysphagia means difficulty eating or swallowing. These are very different terms and the two words, although spelled differently, sound almost identical. Likewise, the terms ilium and ileum are pronounced exactly the same, but refer to different anatomic parts. The ilium is the largest bone of the pelvis, and the ileum is the last part of the small intestine. Knowing anatomy and the context of how these words are used will help you correctly determine (and spell) the term in a given situation.
+
+Word Roots
+
+The main part or stem of a word is called a word root. Some books use the term word root; others use root word. Both terms mean the same thing. A word root conveys the essential meaning of the word and frequently indicates a body part, organ, or organ system. Most terms have at least one word root, and some have more than one word root. Adding a prefix or suffix to the word root creates a term. Changing the prefix or suffix will change the meaning of the term.
+
+A frequently used medical abbreviation is CPR, which stands for cardiopulmonary resuscitation. Cardiopulmonary breaks down as follows: cardio is a word root meaning “heart,” and pulmon is a word root meaning “lungs.” By performing CPR, you introduce air into the lungs and circulate blood by compressing the heart to resuscitate the patient. Some word roots may also be used as prefixes or suffixes for other terms.
+
+Examples of some word roots are shown in TABLE 5-1. See the tables at the end of this chapter for additional common word roots. Combining forms are discussed later in the chapter.
+
+TABLE 5-1 Common Word Roots in Medical Terminology
+
+Description
+
+© Jones & Bartlett Learning.
+
+Prefixes
+
+A prefix is the part of a term that appears at the beginning of a word. It generally describes location and intensity. Prefixes are frequently found in general language (ie, autopilot, submarine, tricycle), as well as in medical and scientific terminology. Not all medical terms have prefixes.
+
+A prefix gives the word root a specific meaning. When a medical word contains a prefix, the meaning of the word is altered. For example, pnea is the word root for breathing. Adding the prefix a- (without), brady- (slow), or tachy- (rapid) to a word creates three very different terms:
+
+a/pnea—without breathing
+brady/pnea—slow breathing
+tachy/pnea—rapid breathing
+
+By learning to recognize a few of the more commonly used medical prefixes, you can figure out 
+the meaning of terms that may not be immediately familiar to you. Some common prefixes are shown in TABLE 5-2. See the tables at the end of the chapter for additional common prefixes.
+
+TABLE 5-2 Common Prefixes in EMS
+
+Description
+
+© Jones & Bartlett Learning.
+
+Suffixes
+
+Suffixes are placed at the end of words and usually indicate a procedure, condition, disease, or part of speech.
+
+A commonly used suffix is -itis, which means “inflammation.” When this suffix is paired with the word root arthro-, meaning joint, the resulting word is arthritis, an inflammation of the joints.
+
+YOU are the Provider
+
+It is almost the end of your shift when you get a call for a routine transfer from the nursing home to the hospital for a 79-year-old woman with constipation and abdominal pain. She has not had any gastroenteritis symptoms including vomiting or diarrhea. On your arrival, you are met by a nurse who informs you the patient is new to the facility. She hands you the medical record, which includes the following information:
+
+Patient Hx: AAA; HTN; CHF; AMI in 2010; GERD; and type 1 DM.
+
+Your patient is pale and her skin is wet. When you gently palpate her abdomen, you feel a pulsating mass in the area of her umbilicus. Your partner has placed a nonrebreathing oxygen mask on the patient at 12 L/min and obtained vital signs.
+
+What can you determine about the patient’s medical history based on the abbreviations in the record?
+
+Some common suffixes are listed in TABLE 5-3. See the tables at the end of this chapter for more common suffixes.
+
+TABLE 5-3 Common Suffixes in Medical Terminology
+
+Description
+
+© Jones & Bartlett Learning.
+
+Combining Vowels
+
+A combining vowel is the part of a term that connects a word root to a suffix or another word root. In most cases, the combining vowel is an o; however, it may also be an i or an e. A combining vowel 
+is usually used when joining a suffix that begins with a consonant or when joining another word root. For example, take the term gastroenterology, the study of diseases of the stomach and small intestines:
+
+gastr/o + enter/o + logy
+stomach + small intestines + the study of
+
+In this term, gastr and enter are both word roots, -logy is the suffix, and o is the combining vowel (used twice). The combining vowel helps ease the pronunciation of the term. Without the vowel, the term would be rather difficult to pronounce—gastrenterlogy.
+
+YOU are the Provider
+
+Advanced life support (ALS) assistance is 15 minutes away, so after administering oxygen you prepare the patient for transport. En route to the hospital, you call with a report:
+
+“EMT 123 to Regional Medical Center. We are en route to your facility with a 79-year-old woman reporting abdominal pain that started 2 hours ago. History of abdominal aortic aneurysm, hypertension, congestive heart failure; acute myocardial infarction in 2010, gastroesophageal reflux disease, and type 1 diabetes. Patient’s skin is pale and wet and there is a pulsing mass in the periumbilical area. Blood pressure is 80/50 mm Hg; pulse 108 beats/min; respirations 24 breaths/min. Patient is on nonrebreathing mask at 12 L/min. Our ETA is 10 minutes.”
+
+How could a misunderstanding of the medical terminology or abbreviations affect patient care?
+What other abbreviations could have been used in this report?
+
+Refer to the tables at the end of this chapter for combining vowels associated with common word roots. A combining vowel shown with the word root is called a combining form. Here are a few of the most common combining forms you will see:
+
+cardi/o (heart)
+gastr/o (stomach)
+hepat/o (liver)
+arthr/o (joint)
+oste/o (bone)
+pulmon/o (lungs)
+
+Plural Endings
+
+To change a term from a singular to plural form, certain rules apply. In some cases, you simply add an s to the word (lung becomes lungs). However, for some medical terms, making the plural form is more complicated. Rules you may encounter when converting terms from singular to plural are:
+
+Singular words that end in a change to ae when plural.
+Example: vertebra becomes vertebrae.
+Singular words that end in is change to es when plural.
+Example: diagnosis becomes diagnoses.
+Singular words that end in ex or ix change to ices.
+Example: apex becomes apices.
+Singular words that end in on or um change to a.
+Examples: ganglion becomes ganglia, ovum becomes ova.
+Singular words that end in us change to i.
+Example: bronchus becomes bronchi.
+
+Common Direction, Movement, and Position Terms
+Directional Terms
+
+When discussing where an injury is located or how pain radiates in the body, you need to know the correct directional terms (FIGURE 5-1). TABLE 5-7 provides the basic terms used in medicine. Notice how directional terms are paired as opposites.
+
+FIGURE 5-1 Directional terms indicate distance and direction from the midline.
+
+© Jones & Bartlett Learning.
+
+Description
+
+TABLE 5-7 Directional Terms
+
+Common Term
+
+	
+
+Directional Term
+
+	
+
+Definition
+
+
+Front
+
+and back
+
+	
+
+Anterior (ventral)
+
+Posterior (dorsal)
+
+	
+
+The front surface of the body
+
+The back surface of the body
+
+
+Right
+
+and left
+
+	
+
+Right
+
+Left
+
+	
+
+The patient’s right
+
+The patient’s left
+
+
+Top
+
+and bottom
+
+	
+
+Superior
+
+Inferior
+
+	
+
+Closest to the head
+
+Closest to the feet
+
+
+Closest
+
+and farthest
+
+	
+
+Proximal
+
+Distal
+
+	
+
+Closest to the point of attachment
+
+Farthest from the point of attachment
+
+
+Middle
+
+and side
+
+	
+
+Medial
+
+Lateral
+
+	
+
+Closest to the midline
+
+Farthest from the midline
+
+
+In
+
+and out
+
+	
+
+Deep
+
+Superficial
+
+	
+
+Farthest from the surface of the skin
+
+Closest to the surface of the skin
+
+
+© Jones & Bartlett Learning.
+
+Right and Left
+
+The terms right and left refer to the patient’s right and left sides, not to your right and left sides.
+
+Superior and Inferior
+
+The superior part of the body, or any body part, is the portion nearer to the head from a specific reference point. The part nearer to the feet is the inferior portion. These terms are also used to describe the relationship of one structure to another when both structures are part of the trunk or head. For example, the xyphoid is superior to the umbilicus and inferior to the mandible.
+
+Lateral and Medial
+
+Parts of the body that lie farther from the midline are called lateral (outer) structures. The parts that lie closer to the midline are called medial (inner) structures. For example, the thigh has medial (inner) and lateral (outer) surfaces. In general terms, lateral means side. For example, lying on the left side is called left lateral recumbent. Something that occurs on both sides is referred to as bilateral. When describing the location of an injury, the terms medial and lateral help pinpoint an exact location. For example, the patient has a 2-inch (5-cm) laceration on the medial aspect of the thigh (toward the inside).
+
+Proximal and Distal
+
+The terms proximal and distal are used to describe the relationship of any two structures on an extremity. Proximal describes structures that are closer to the trunk. Distal describes structures that are farther from the trunk or nearer to the free end of the extremity. For example, the elbow is distal to the shoulder and proximal to the wrist and hand.
+
+Superficial and Deep
+
+Superficial means closer to or on the skin. Deep means farther inside the body or tissue and away from the skin. For example, a superficial burn involves only the top layer of skin, similar to a sunburn. An abrasion is a superficial wound, similar to scraping your knee, whereas a deep laceration involves a cut deeper into the tissue such as with a knife.
+
+Ventral and Dorsal
+
+Ventral refers to the belly side of the body, or the anterior surface of the body. Dorsal refers to the spinal side of the body, or the posterior surface of the body, including the back of the hand. These terms are used less frequently than the terms anterior (the front surface of the body) and posterior (the back surface of the body). An easy way to remember dorsal is to think of the dorsal fin on a dolphin, which is on its back (posterior) side.
+
+Street Smarts
+
+It’s easy to recall dorsal if you think of a fish’s dorsal fin, which is on its back.
+
+Palmar and Plantar
+
+The front region of the hand is referred to as the palm or palmar surface. The bottom of the foot is referred to as the plantar surface.
+
+Apex
+
+The apex (plural apices) is the tip of a structure. For example, the apex of the heart is the bottom (inferior portion) of the ventricles in the left side of the chest.
+
+Movement Terms
+
+The following terms relate to movement (FIGURE 5-2):
+
+FIGURE 5-2 A. Flexion and extension at the elbow. B. Adduction and abduction at the shoulder.
+
+© Jones & Bartlett Learning.
+
+Description
+Flexion is decreasing the angle of the joint.
+Extension is increasing the angle of the joint.
+Adduction is motion toward the midline.
+Abduction is motion away from the midline.
+
+Words of Wisdom
+
+Using the correct anatomic terminology in your patient care report improves patient care by making the report more useful to hospital personnel and enhances your professional image as an EMT.
+
+Other Directional Terms
+
+Many structures of the body occur bilaterally. A body part that appears on both sides of the midline is bilateral. For example, the eyes, ears, hands, and feet are bilateral structures, meaning there is one on each side of the midline. This is also true for structures inside the body, such as the lungs and kidneys. Something that appears on only one side of the body is said to occur unilaterally. For example, unilateral chest expansion means that only one lung is expanding with inhalation (such as with a pneumothorax). Pain that occurs on only one side of the body could be called unilateral pain.
+
+As part of the assessment process, you will palpate the abdomen and report findings. Therefore, it is important that you are able to describe the exact location of areas of the abdomen. The way to describe the sections of the abdominal cavity is by quadrants. Imagine two lines intersecting at the umbilicus, dividing the abdomen into four equal areas (FIGURE 5-3). These are referred to as the right upper quadrant, left upper quadrant, right lower quadrant, and left lower quadrant. Remember that here, too, right and left refer to the patient’s right and left, not yours.
+
+FIGURE 5-3 The abdomen is divided into four quadrants. RUQ indicates right upper quadrant; LUQ, left upper quadrant; RLQ, right lower quadrant; and LLQ, left lower quadrant.
+
+© Jones & Bartlett Learning.
+
+Description
+
+It is important to learn all of these terms and concepts so you can describe the location of any injury or assessment findings. When you use these terms properly, any other medical personnel who care for the patient will know immediately where to look and what to expect.
+
+Anatomic Positions
+
+There are many terms used to describe the position of the patient on your arrival or during transport to the emergency department (FIGURE 5-4).
+
+FIGURE 5-4 A. Fowler position. B. Supine. C. Prone. D. Recovery position.
+
+A-D: © Jones & Bartlett Learning.
+
+
+Description
+Prone and Supine
+
+These terms describe the position of a body. The body is in the prone position when lying face down; the body is in the supine position when lying faceup.
+
+Fowler Position
+
+The Fowler position was named after a US surgeon, George R. Fowler, MD, at the end of the 19th century. Dr. Fowler placed his patients in a semi-reclining position with the head elevated to help them breathe easier and to control the airway. A patient who is sitting upright is therefore said to be in the Fowler position. Some refer to semi-Fowler position as sitting with the back of the stretcher at a 45° angle and high-Fowler position as sitting at a 90° angle.
+
+Breaking Terms Apart
+
+Just as you use parts of terms to build new words, you can use knowledge of the meaning of parts to decipher the meaning of a term. When trying to define a term, begin with the suffix and work backward. If the term also contains a prefix, define the suffix, then the prefix, and then the word root. Here are some examples:
+
+nephropathy
+nephr/o/pathy
+-pathy (suffix meaning “disease”)
+o (combining vowel)
+nephr (word root meaning “kidney”)
+nephropathy = disease of the kidney
+dysuria
+dys/ur/ia
+-ia (suffix meaning “condition of”)
+dys- (prefix meaning “difficult, painful, or abnormal”)
+ur (word root meaning “urine”)
+dysuria = painful urination (pain when urinating) or difficulty urinating
+hyperemesis
+hyper/emesis
+hyper- (prefix meaning “excessive”)
+emesis (word root meaning “vomiting”)
+hyperemesis = excessive vomiting
+analgesic
+an/alges/ic
+-ic (suffix meaning “pertaining to”)
+an- (prefix meaning “without” or “absence of”)
+alges (word root meaning “pain”)
+analgesic = pertaining to no pain
+
+YOU are the Provider
+
+Within 30 minutes of arriving at the hospital, your patient receives a CT scan that confirms a diagnosis of ruptured abdominal aortic aneurysm (AAA), and preparations for immediate surgery are underway.
+
+You sit down to carefully document your care, and start with: “EMT123 arrived to find a 79 yo female, AO, supine in hospital bed. CC: Periumbilical abdominal pain. Skin is pale and wet. On palpation, noted a pulsing midline abdominal mass in the epigastric region approximately 2 inches superior to the umbilicus.”
+
+What do the abbreviations in this portion of the report mean?
+
+Master Tables
+
+TABLES 5-9 through 5-12 provide a thorough reference list of common word roots, combining forms, prefixes, suffixes, and abbreviations.
+
+TABLE 5-9 Common Word Roots and Combining Forms
+
+Root
+
+	
+
+Meaning
+
+
+abdomin/o
+
+	
+
+abdomen
+
+
+acou/o
+
+	
+
+hear
+
+
+aden/o
+
+	
+
+gland
+
+
+adip/o
+
+	
+
+fat
+
+
+alb/o
+
+	
+
+white
+
+
+alges/o
+
+	
+
+pain
+
+
+andr/o
+
+	
+
+man, male
+
+
+angi/o
+
+	
+
+vessel
+
+
+angin/o
+
+	
+
+blood vessel
+
+
+ankyl/o
+
+	
+
+fused, stiff
+
+
+anter/o
+
+	
+
+front
+
+
+aort/o
+
+	
+
+aorta
+
+
+append/o
+
+	
+
+appendix
+
+
+arteri/o
+
+	
+
+artery
+
+
+arthr/o
+
+	
+
+joint
+
+
+asthen/o
+
+	
+
+weak
+
+
+atel/o
+
+	
+
+incomplete
+
+
+ather/o
+
+	
+
+fat
+
+
+atri/o
+
+	
+
+atrium
+
+
+audi/o
+
+	
+
+to hear
+
+
+aur/o
+
+	
+
+ear
+
+
+aut/o
+
+	
+
+self
+
+
+bacteri/o
+
+	
+
+bacteria
+
+
+bi
+
+	
+
+life; also two
+
+
+bil/i
+
+	
+
+bile
+
+
+blast/o
+
+	
+
+germ, bud, developing cell
+
+
+blephar/o
+
+	
+
+eyelid
+
+
+brachi/o
+
+	
+
+arm
+
+
+bronch/i
+
+	
+
+airway, bronchus
+
+
+bucc/o
+
+	
+
+cheek
+
+
+burs/o
+
+	
+
+pouch or sac
+
+
+calc/i
+
+	
+
+calcium
+
+
+capn/o
+
+	
+
+carbon dioxide
+
+
+carcin/o
+
+	
+
+cancer
+
+
+cardi/o
+
+	
+
+heart
+
+
+carp/o
+
+	
+
+wrist
+
+
+cartil/o
+
+	
+
+cartilage, gristle
+
+
+caud/o
+
+	
+
+tail
+
+
+cec/o
+
+	
+
+blind intestine, cecum
+
+
+cel/o
+
+	
+
+hernia, protrusion
+
+
+cent/e
+
+	
+
+to puncture (a body cavity)
+
+
+cent/i
+
+	
+
+one-hundredth or 100
+
+
+cephal/o
+
+	
+
+head
+
+
+cerebr/o
+
+	
+
+brain, cerebrum
+
+
+cervic/o
+
+	
+
+neck
+
+
+chol/e
+
+	
+
+bile
+
+
+chondr/o
+
+	
+
+cartilage
+
+
+chrom/o
+
+	
+
+color
+
+
+chron/o
+
+	
+
+time
+
+
+cirrh/o
+
+	
+
+yellow-orange
+
+
+cleid/o
+
+	
+
+clavicle
+
+
+col/o
+
+	
+
+colon
+
+
+colp/o
+
+	
+
+vagina
+
+
+condyl/o
+
+	
+
+knuckle of a joint
+
+
+cor/o
+
+	
+
+pupil
+
+
+corne/o
+
+	
+
+cornea
+
+
+cost/o
+
+	
+
+rib
+
+
+crani/o
+
+	
+
+cranium, skull
+
+
+crin/o
+
+	
+
+to secrete
+
+
+cubitus
+
+	
+
+elbow
+
+
+cutane/o
+
+	
+
+skin
+
+
+cyan/o
+
+	
+
+blue
+
+
+cycl/o
+
+	
+
+circle or cycle
+
+
+cyst/o
+
+	
+
+bladder
+
+
+cyt/o
+
+	
+
+cell
+
+
+derm(at)/o
+
+	
+
+skin
+
+
+digit
+
+	
+
+finger or toe
+
+
+dipl/o
+
+	
+
+two, double
+
+
+dips/o
+
+	
+
+thirst
+
+
+disk/o
+
+	
+
+flat shape, intervertebral disk
+
+
+dist/o
+
+	
+
+distant, away
+
+
+diverticul/o
+
+	
+
+diverticulum, a small blind pouch
+
+
+dors/o
+
+	
+
+back
+
+
+duct/o
+
+	
+
+lead, move
+
+
+duoden/o
+
+	
+
+duodenum
+
+
+ech/o
+
+	
+
+to bounce, sound
+
+
+ede
+
+	
+
+swelling
+
+
+elast/o
+
+	
+
+change shape
+
+
+electr/o
+
+	
+
+electricity
+
+
+embol/o
+
+	
+
+a plug
+
+
+embry/o
+
+	
+
+embryo
+
+
+emesis
+
+	
+
+vomit
+
+
+emmetr/o
+
+	
+
+according to measure
+
+
+encephal/o
+
+	
+
+brain
+
+
+enter/o
+
+	
+
+small intestine
+
+
+episi/o
+
+	
+
+vulva
+
+
+erythr/o
+
+	
+
+red
+
+
+esthesi
+
+	
+
+sensation or perception
+
+
+febr
+
+	
+
+fever
+
+
+flex
+
+	
+
+bend
+
+
+foramen
+
+	
+
+opening
+
+
+fract
+
+	
+
+break
+
+
+gastr/o
+
+	
+
+stomach
+
+
+gest
+
+	
+
+carry, produce, congestion
+
+
+glyc/o
+
+	
+
+sugar, sweet
+
+
+gno
+
+	
+
+know
+
+
+gyn/o
+
+	
+
+woman, female
+
+
+hem(at)/o
+
+	
+
+blood
+
+
+hepat/o
+
+	
+
+liver
+
+
+heter/o
+
+	
+
+other, different
+
+
+hom/o
+
+	
+
+the same
+
+
+hydr/o
+
+	
+
+water
+
+
+idi/o
+
+	
+
+person, self
+
+
+lact/o
+
+	
+
+milk
+
+
+leuk/o
+
+	
+
+white
+
+
+lingu/o
+
+	
+
+tongue
+
+
+mal/o
+
+	
+
+abnormal, bad
+
+
+medi/o
+
+	
+
+middle
+
+
+melan/o
+
+	
+
+black, dark
+
+
+men/o
+
+	
+
+month, menstruation
+
+
+mening/o
+
+	
+
+usually refers to the meninges
+
+
+myel/o
+
+	
+
+marrow or spinal cord
+
+
+my/o
+
+	
+
+muscle
+
+
+nephr/o
+
+	
+
+kidney
+
+
+neur/o
+
+	
+
+nerve
+
+
+ocul/o
+
+	
+
+eye
+
+
+ophthalm/o
+
+	
+
+eye
+
+
+oste/o
+
+	
+
+bone
+
+
+ot/o
+
+	
+
+ear
+
+
+ov/o
+
+	
+
+egg
+
+
+palpate
+
+	
+
+to examine by touch
+
+
+path/o
+
+	
+
+disease
+
+
+ped/o
+
+	
+
+child or foot
+
+
+percuss
+
+	
+
+to examine by striking
+
+
+phag/o
+
+	
+
+eat
+
+
+pharyng/o
+
+	
+
+throat
+
+
+phot/o
+
+	
+
+light
+
+
+pleur/o
+
+	
+
+rib, side
+
+
+pneum(at)/o
+
+	
+
+lungs, air
+
+
+pneumo(n)/o
+
+	
+
+lung
+
+
+pod(i)
+
+	
+
+foot
+
+
+pseud/o
+
+	
+
+false
+
+
+psych/o
+
+	
+
+mind
+
+
+pto
+
+	
+
+fall
+
+
+ptyal/o
+
+	
+
+saliva
+
+
+pulmon/o
+
+	
+
+lungs
+
+
+pur, py
+
+	
+
+pus
+
+
+pyr/o
+
+	
+
+fire, heat
+
+
+quadr/o; quar
+
+	
+
+four
+
+
+ren/o
+
+	
+
+kidney
+
+
+rhin/o
+
+	
+
+nose
+
+
+sangui(n)o
+
+	
+
+blood
+
+
+scler/o
+
+	
+
+hard
+
+
+sebum
+
+	
+
+fatty secretion of the sebaceous glands
+
+
+sect/o
+
+	
+
+cut
+
+
+sept/o
+
+	
+
+wall, divider; also seven
+
+
+serum
+
+	
+
+clear portion of blood
+
+
+sinus
+
+	
+
+cavity, channel, or hollow space
+
+
+som(at)
+
+	
+
+body
+
+
+spir/o
+
+	
+
+coil, to breathe
+
+
+stern/o
+
+	
+
+sternum (breastbone)
+
+
+stomat/o
+
+	
+
+mouth
+
+
+thorac/o
+
+	
+
+chest
+
+
+tom/o
+
+	
+
+cut
+
+
+toxic/o
+
+	
+
+poisonous
+
+
+trich/o
+
+	
+
+hair
+
+
+ur/o
+
+	
+
+urine
+
+
+uter/o
+
+	
+
+uterus, womb
+
+
+varic/o
+
+	
+
+dilated vein
+
+
+vas/o
+
+	
+
+blood vessel
+
+
+viscer/o
+
+	
+
+internal organs
+
+
+xen/o
+
+	
+
+foreign (material)
+
+
+xer/o
+
+	
+
+dry
+
+
+© Jones & Bartlett Learning.
+
+TABLE 5-10 Common Prefixes
+
+Prefix
+
+	
+
+Meaning
+
+
+a-
+
+	
+
+without, lack of
+
+
+ab-
+
+	
+
+away from
+
+
+ad-
+
+	
+
+to, toward
+
+
+an-
+
+	
+
+without, lack of
+
+
+ana-
+
+	
+
+up, back, again
+
+
+ante-
+
+	
+
+before, forward
+
+
+anti-
+
+	
+
+against, opposed to
+
+
+auto-
+
+	
+
+self
+
+
+bi-
+
+	
+
+two
+
+
+brady-
+
+	
+
+slow
+
+
+circum-
+
+	
+
+around, about
+
+
+contra-
+
+	
+
+against, opposite
+
+
+de-
+
+	
+
+down from, away
+
+
+di-
+
+	
+
+twice, double
+
+
+dia-
+
+	
+
+through, completely
+
+
+dys-
+
+	
+
+difficult, painful, abnormal
+
+
+ect(o)-
+
+	
+
+out, outside
+
+
+end(o)-
+
+	
+
+within
+
+
+epi-
+
+	
+
+upon, over, above
+
+
+eu-
+
+	
+
+easy, good, normal
+
+
+ex(o)-
+
+	
+
+outside, away from
+
+
+extra-
+
+	
+
+outside, in addition
+
+
+hemi-
+
+	
+
+half
+
+
+hyper-
+
+	
+
+over, excessive, high
+
+
+hypo-
+
+	
+
+under, below normal
+
+
+in-
+
+	
+
+in, into, not, without
+
+
+infra-
+
+	
+
+below, under
+
+
+inter-
+
+	
+
+between
+
+
+intra-
+
+	
+
+inside, within
+
+
+ipsi-
+
+	
+
+same
+
+
+iso-
+
+	
+
+equal
+
+
+macro-
+
+	
+
+large
+
+
+mal-
+
+	
+
+bad or abnormal
+
+
+mega-
+
+	
+
+large
+
+
+meta-
+
+	
+
+after, change
+
+
+micro-
+
+	
+
+small
+
+
+mono-
+
+	
+
+one, single
+
+
+multi-
+
+	
+
+many
+
+
+neo-
+
+	
+
+new
+
+
+noct-
+
+	
+
+night
+
+
+nulli-
+
+	
+
+none
+
+
+olig(o)-
+
+	
+
+little, deficient
+
+
+ortho-
+
+	
+
+straight or normal
+
+
+pan-
+
+	
+
+all, entire
+
+
+para-
+
+	
+
+near, beside, beyond, apart from
+
+
+per-
+
+	
+
+through
+
+
+peri-
+
+	
+
+around
+
+
+poly-
+
+	
+
+many
+
+
+post-
+
+	
+
+after, behind
+
+
+pre-
+
+	
+
+before
+
+
+primi-
+
+	
+
+first
+
+
+pro-
+
+	
+
+before, in front of
+
+
+quadr(i)-
+
+	
+
+four
+
+
+re-
+
+	
+
+back
+
+
+retro-
+
+	
+
+backward, behind
+
+
+semi-
+
+	
+
+half, partial
+
+
+sub-
+
+	
+
+under, below
+
+
+super-
+
+	
+
+above, excessive, or more than normal
+
+
+supra-
+
+	
+
+above, upper
+
+
+sym-
+
+	
+
+together, joined
+
+
+syn-
+
+	
+
+together, joined
+
+
+tachy-
+
+	
+
+rapid, fast
+
+
+tetra-
+
+	
+
+four
+
+
+trans-
+
+	
+
+across, through, beyond
+
+
+tri-
+
+	
+
+three
+
+
+uni-
+
+	
+
+one
+
+
+© Jones & Bartlett Learning.
+
+TABLE 5-11 Common Suffixes
+
+Suffix
+
+	
+
+Meaning
+
+
+-al
+
+	
+
+pertaining to
+
+
+-algia
+
+	
+
+pertaining to pain
+
+
+-asthenia
+
+	
+
+weakness
+
+
+-blast
+
+	
+
+immature cell
+
+
+-cele
+
+	
+
+pertaining to a tumor or swelling
+
+
+-centesis
+
+	
+
+pertaining to puncturing an organ or body cavity, often to drain excess fluid or obtain a sample for analysis
+
+
+-cyte
+
+	
+
+cell
+
+
+-ectomy
+
+	
+
+surgical removal of
+
+
+-emesis
+
+	
+
+vomiting
+
+
+-emia
+
+	
+
+pertaining to the presence of a substance in the blood
+
+
+-esthesia
+
+	
+
+pertaining to sensation or perception
+
+
+-genic
+
+	
+
+causing
+
+
+-gram
+
+	
+
+record
+
+
+-graph
+
+	
+
+a record or the instrument used to create the record
+
+
+-ia
+
+	
+
+condition of
+
+
+-ic
+
+	
+
+pertaining to
+
+
+-itis
+
+	
+
+inflammation
+
+
+-lysis
+
+	
+
+decline, disintegration, or destruction
+
+
+-megaly
+
+	
+
+enlargement of
+
+
+-meter
+
+	
+
+measuring instrument
+
+
+-ology
+
+	
+
+science or study of
+
+
+-oma
+
+	
+
+tumor
+
+
+-osis
+
+	
+
+pertaining to a disease process (see also -sis)
+
+
+-ostomy
+
+	
+
+surgical creation of an opening
+
+
+-pathy
+
+	
+
+disease or a system for treating disease
+
+
+-phagia
+
+	
+
+pertaining to eating or swallowing
+
+
+-phasia
+
+	
+
+pertaining to speech
+
+
+-phobia
+
+	
+
+pertaining to an irrational fear
+
+
+-plasty
+
+	
+
+plastic surgery
+
+
+-plegia
+
+	
+
+paralysis
+
+
+-pnea
+
+	
+
+pertaining to breathing
+
+
+-ptosis
+
+	
+
+drooping
+
+
+-rrhage
+
+	
+
+abnormal or excessive flow or discharge
+
+
+-rrhagia
+
+	
+
+abnormal or excessive flow or discharge
+
+
+-rrhaphy
+
+	
+
+suture of; repair of
+
+
+-rrhea
+
+	
+
+flow or discharge
+
+
+-scope
+
+	
+
+instrument for examination
+
+
+-scopy
+
+	
+
+examination with an instrument
+
+
+-sis
+
+	
+
+a process, action, or condition (see also -osis)
+
+
+-stasis
+
+	
+
+slowing or stopping of the normal flow of a fluid, such as blood
+
+
+-taxis
+
+	
+
+order, arrangement of
+
+
+-trophic
+
+	
+
+pertaining to nutrition
+
+
+© Jones & Bartlett Learning.
+
+TABLE 5-12 Common Abbreviations*
+
+Abbreviation
+
+	
+
+Meaning
+
+
+A&P
+
+	
+
+anatomy and physiology
+
+
+ā
+
+	
+
+before
+
+
+AAA
+
+	
+
+abdominal aortic aneurysm
+
+
+abd
+
+	
+
+abdomen
+
+
+ABC, ABCs
+
+	
+
+airway, breathing, circulation
+
+
+ac
+
+	
+
+before meals
+
+
+ACLS
+
+	
+
+advanced cardiac life support
+
+
+ADL, ADLs
+
+	
+
+activity/activities of daily living
+
+
+ad lib
+
+	
+
+as desired
+
+
+AED
+
+	
+
+automated external defibrillator
+
+
+AF, A-fib
+
+	
+
+atrial fibrillation
+
+
+AICD
+
+	
+
+automated implantable cardioverter defibrillator
+
+
+AIDS
+
+	
+
+acquired immunodeficiency syndrome
+
+
+AK
+
+	
+
+above the knee
+
+
+AKA
+
+	
+
+above-the-knee amputation
+
+
+ALTE
+
+	
+
+apparent life-threatening event
+
+
+AMA
+
+	
+
+against medical advice
+
+
+amb
+
+	
+
+ambulatory
+
+
+AMI
+
+	
+
+acute myocardial infarction
+
+
+ant
+
+	
+
+anterior
+
+
+AO × 4,
+
+A/O × 4
+
+	
+
+alert and oriented to person, place, time, and self
+
+
+AP
+
+	
+
+anteroposterior, front-to-back, action potential, angina pectoris, anterior pituitary, arterial pressure
+
+
+ARDS
+
+	
+
+adult respiratory distress syndrome
+
+
+ASA
+
+	
+
+aspirin (acetylsalicylic acid)
+
+
+ASHD
+
+	
+
+arteriosclerotic or atherosclerotic heart disease
+
+
+BGL
+
+	
+
+blood glucose level
+
+
+bid/b.i.d./BID
+
+	
+
+twice daily
+
+
+BKA
+
+	
+
+below-the-knee amputation
+
+
+BLS
+
+	
+
+basic life support
+
+
+BM
+
+	
+
+bowel movement
+
+
+BP, B/P
+
+	
+
+blood pressure
+
+
+BPM
+
+	
+
+beats per minute
+
+
+BRUE
+
+	
+
+brief resolved unexplained event
+
+
+BS
+
+	
+
+blood sugar, breath sounds, bowel sounds, bachelor of science (degree)
+
+
+BSA
+
+	
+
+body surface area
+
+
+BVM
+
+	
+
+bag-valve mask
+
+
+bx
+
+	
+
+biopsy
+
+
+c-
+
+	
+
+with
+
+
+°C
+
+	
+
+degrees Celsius (centigrade)
+
+
+CA
+
+	
+
+cancer, cardiac arrest, chronologic age, coronary artery, cold agglutinin
+
+
+CABG
+
+	
+
+coronary artery bypass graft
+
+
+CAD
+
+	
+
+coronary artery disease
+
+
+CBC
+
+	
+
+complete blood cell count
+
+
+CC or C/C
+
+	
+
+chief complaint
+
+
+CCU
+
+	
+
+coronary care unit
+
+
+C diff
+
+	
+
+Clostridium difficile
+
+
+CHF
+
+	
+
+congestive heart failure
+
+
+cm
+
+	
+
+centimeter
+
+
+CN
+
+	
+
+cyanide
+
+
+CNS
+
+	
+
+central nervous system
+
+
+c/o
+
+	
+
+complaining of
+
+
+CO
+
+	
+
+cardiac output, carbon monoxide
+
+
+CO2
+
+	
+
+carbon dioxide
+
+
+COLD
+
+	
+
+chronic obstructive lung disease
+
+
+COPD
+
+	
+
+chronic obstructive pulmonary disease
+
+
+CP
+
+	
+
+chest pain, chemically pure, cerebral palsy
+
+
+CPAP
+
+	
+
+continuous positive airway pressure
+
+
+CPR
+
+	
+
+cardiopulmonary resuscitation
+
+
+CRNA
+
+	
+
+certified registered nurse anesthetist
+
+
+CRT
+
+	
+
+capillary refill time, cathode ray tube
+
+
+CSF
+
+	
+
+cerebrospinal fluid
+
+
+CT
+
+	
+
+computed tomography
+
+
+CVA
+
+	
+
+cerebrovascular accident
+
+
+DM
+
+	
+
+diabetes mellitus
+
+
+DNR
+
+	
+
+do not resuscitate
+
+
+DOA
+
+	
+
+dead on arrival
+
+
+DOE
+
+	
+
+dyspnea on exertion
+
+
+DON
+
+	
+
+director of nursing
+
+
+DPT
+
+	
+
+diphtheria and tetanus toxoids and pertussis vaccine, doctor of physical therapy
+
+
+DSD
+
+	
+
+dry sterile dressing
+
+
+DtaP
+
+	
+
+diphtheria and tetanus toxoids and acellular pertussis vaccine
+
+
+DTP
+
+	
+
+diphtheria and tetanus toxoids and pertussis vaccine
+
+
+DTs
+
+	
+
+delirium tremens
+
+
+DVT
+
+	
+
+deep vein thrombosis
+
+
+Dx
+
+	
+
+diagnosis
+
+
+ECG
+
+	
+
+electrocardiogram
+
+
+ED
+
+	
+
+emergency department, erectile dysfunction
+
+
+EDC
+
+	
+
+estimated date of confinement
+
+
+EEG
+
+	
+
+electroencephalogram
+
+
+EKG
+
+	
+
+electrocardiogram
+
+
+ENT
+
+	
+
+ears, nose, and throat
+
+
+EOC
+
+	
+
+Emergency Operations Center
+
+
+ER
+
+	
+
+emergency room
+
+
+ET, ETT
+
+	
+
+endotracheal, endotracheal tube
+
+
+ETA
+
+	
+
+estimated time of arrival
+
+
+ETCO2
+
+	
+
+end-tidal carbon dioxide
+
+
+ETOH
+
+	
+
+ethyl alcohol
+
+
+°F
+
+	
+
+degrees Fahrenheit
+
+
+FIO2
+
+	
+
+fraction of inspired oxygen
+
+
+FBS
+
+	
+
+fasting blood sugar
+
+
+Fe
+
+	
+
+iron
+
+
+FHR
+
+	
+
+fetal heart rate
+
+
+FHx
+
+	
+
+family history
+
+
+fl. fld
+
+	
+
+fluid
+
+
+fx
+
+	
+
+fracture
+
+
+GB
+
+	
+
+gallbladder
+
+
+GCS
+
+	
+
+Glasgow Coma Scale
+
+
+GERD
+
+	
+
+gastroesophageal reflux disease
+
+
+GI
+
+	
+
+gastrointestinal
+
+
+GSW
+
+	
+
+gunshot wound
+
+
+gtt
+
+	
+
+drop(s)
+
+
+GTT
+
+	
+
+glucose tolerance test
+
+
+GU
+
+	
+
+genitourinary
+
+
+gyn
+
+	
+
+gynecology
+
+
+h
+
+	
+
+hour
+
+
+H&P
+
+	
+
+history and physical
+
+
+HA, H/A
+
+	
+
+headache
+
+
+Hb, Hgb
+
+	
+
+hemoglobin
+
+
+HBV
+
+	
+
+hepatitis B virus
+
+
+Hct
+
+	
+
+hematocrit
+
+
+HCV
+
+	
+
+hepatitis C virus
+
+
+HH
+
+	
+
+hiatal hernia
+
+
+HIV
+
+	
+
+human immunodeficiency virus
+
+
+H2O
+
+	
+
+water
+
+
+HPI
+
+	
+
+history of present illness
+
+
+HR
+
+	
+
+heart rate
+
+
+hr
+
+	
+
+hour
+
+
+HTN
+
+	
+
+hypertension
+
+
+Hx
+
+	
+
+history
+
+
+I&O
+
+	
+
+intake and output
+
+
+ICP
+
+	
+
+intracranial pressure
+
+
+ICS
+
+	
+
+incident command system, intercostal space
+
+
+ICU
+
+	
+
+intensive care unit
+
+
+IDDM
+
+	
+
+insulin-dependent diabetes mellitus
+
+
+IM
+
+	
+
+intramuscular
+
+
+IMS
+
+	
+
+incident management system
+
+
+IN
+
+	
+
+intranasal
+
+
+IO
+
+	
+
+intraosseous
+
+
+IUD
+
+	
+
+intrauterine device (contraceptive)
+
+
+IV
+
+	
+
+intravenous
+
+
+JVD
+
+	
+
+jugular venous distention
+
+
+kg
+
+	
+
+kilogram
+
+
+LE
+
+	
+
+lower extremity, left eye, lupus erythematosus
+
+
+LLL
+
+	
+
+left lower lobe of the lung
+
+
+LLQ
+
+	
+
+left lower quadrant of the abdomen
+
+
+L/m, LPM
+
+	
+
+liters per minute
+
+
+LMP
+
+	
+
+last menstrual period
+
+
+LOC
+
+	
+
+level of consciousness, loss of consciousness
+
+
+LUL
+
+	
+
+left upper lobe of the lung
+
+
+LUQ
+
+	
+
+left upper quadrant of the abdomen
+
+
+LVAD
+
+	
+
+left ventricular assist device
+
+
+MAE
+
+	
+
+moves all extremities
+
+
+MAEW
+
+	
+
+moves all extremities well
+
+
+mg
+
+	
+
+milligram
+
+
+MI
+
+	
+
+myocardial infarction
+
+
+MICU
+
+	
+
+mobile intensive care unit; medical intensive care unit
+
+
+min
+
+	
+
+minute
+
+
+mL
+
+	
+
+milliliter
+
+
+mm
+
+	
+
+millimeter
+
+
+mm Hg
+
+	
+
+millimeters of mercury
+
+
+MOI
+
+	
+
+mechanism of injury
+
+
+MRI
+
+	
+
+magnetic resonance imaging
+
+
+MRSA
+
+	
+
+methicillin-resistant Staphylococcus aureus
+
+
+MVA
+
+	
+
+motor vehicle accident
+
+
+MVC
+
+	
+
+motor vehicle crash
+
+
+MVP
+
+	
+
+mitral valve prolapse
+
+
+NA, N/A
+
+	
+
+not applicable
+
+
+NAD
+
+	
+
+no apparent distress, no appreciable disease
+
+
+NC
+
+	
+
+nasal cannula
+
+
+NG
+
+	
+
+nasogastric
+
+
+NICU
+
+	
+
+neonatal intensive care unit
+
+
+NIDDM
+
+	
+
+non–insulin-dependent diabetes mellitus
+
+
+NKA
+
+	
+
+no known allergies
+
+
+NKDA
+
+	
+
+no known drug allergies
+
+
+NP
+
+	
+
+nurse practitioner
+
+
+NPA
+
+	
+
+nasopharyngeal airway
+
+
+NPO
+
+	
+
+nil per os (nothing by mouth)
+
+
+NRB, NRBM
+
+	
+
+nonrebreathing mask
+
+
+NS
+
+	
+
+normal saline
+
+
+NSR
+
+	
+
+normal sinus rhythm
+
+
+NTG
+
+	
+
+nitroglycerin
+
+
+N/V
+
+	
+
+nausea and vomiting
+
+
+N/V/D
+
+	
+
+nausea, vomiting, and diarrhea
+
+
+O2
+
+	
+
+oxygen
+
+
+OB
+
+	
+
+obstetrics
+
+
+OBS
+
+	
+
+organic brain syndrome
+
+
+OD
+
+	
+
+overdose, right eye, optical density, outside diameter, doctor of optometry
+
+
+OP
+
+	
+
+outpatient
+
+
+OPA
+
+	
+
+oropharyngeal airway
+
+
+OR
+
+	
+
+operating room
+
+
+OS
+
+	
+
+left eye
+
+
+OU
+
+	
+
+both eyes
+
+
+oz
+
+	
+
+ounce
+
+
+	
+
+after
+
+
+PA
+
+	
+
+physician assistant
+
+
+pc
+
+	
+
+after meals
+
+
+PCO2
+
+	
+
+partial pressure of carbon dioxide
+
+
+PE
+
+	
+
+pulmonary embolism, physical examination
+
+
+PEARL or PERL
+
+	
+
+pupils equal and reactive to light
+
+
+PEARLA
+
+	
+
+pupils equal and reactive to light and accommodation
+
+
+PEARRL
+
+	
+
+pupils equal and round, regular in size, react to light
+
+
+ped or peds
+
+	
+
+pediatric
+
+
+PEEP
+
+	
+
+positive end-expiratory pressure
+
+
+PERRL
+
+	
+
+pupils equal, round, and reactive to light
+
+
+PID
+
+	
+
+pelvic inflammatory disease
+
+
+PMH
+
+	
+
+past medical history
+
+
+PND
+
+	
+
+paroxysmal nocturnal dyspnea
+
+
+po
+
+	
+
+per os (by mouth)
+
+
+PO
+
+	
+
+postoperative, post-op
+
+
+PRN
+
+	
+
+pro re nata (as needed)
+
+
+psi
+
+	
+
+pounds per square inch
+
+
+PSVT
+
+	
+
+paroxysmal supraventricular tachycardia
+
+
+pt
+
+	
+
+patient
+
+
+PT
+
+	
+
+physical therapy, prothrombin time
+
+
+PTA
+
+	
+
+prior to admission, plasma thromboplastin antecedent
+
+
+PTT
+
+	
+
+partial thromboplastin time
+
+
+PVC
+
+	
+
+premature ventricular contraction, polyvinyl chloride
+
+
+PVD
+
+	
+
+peripheral vascular disease
+
+
+q
+
+	
+
+every
+
+
+RA
+
+	
+
+rheumatoid arthritis, right atrium
+
+
+RAD
+
+	
+
+reactive airway disease, right axis deviation
+
+
+RBC
+
+	
+
+red blood cell
+
+
+Rh
+
+	
+
+Rhesus blood factor, rhodium
+
+
+RLL
+
+	
+
+right lower lobe of the lung
+
+
+RLQ
+
+	
+
+right lower quadrant of the abdomen
+
+
+RN
+
+	
+
+registered nurse
+
+
+R/O
+
+	
+
+rule out
+
+
+ROM
+
+	
+
+range of motion, rupture of membranes
+
+
+RUL
+
+	
+
+right upper lobe of the lung
+
+
+RUQ
+
+	
+
+right upper quadrant of the abdomen
+
+
+Rx
+
+	
+
+prescription
+
+
+	
+
+without
+
+
+SaO2
+
+	
+
+oxygen saturation
+
+
+SC
+
+	
+
+subcutaneous
+
+
+SG
+
+	
+
+supraglottic
+
+
+SICU
+
+	
+
+surgical intensive care unit
+
+
+SIDS
+
+	
+
+sudden infant death syndrome
+
+
+SL
+
+	
+
+sublingual
+
+
+SOB
+
+	
+
+shortness of breath
+
+
+SpO2
+
+	
+
+saturation of peripheral oxygen
+
+
+S/S, S&S
+
+	
+
+signs and symptoms
+
+
+stat
+
+	
+
+immediately
+
+
+STEMI
+
+	
+
+ST-segment elevation myocardial infarction
+
+
+STI
+
+	
+
+sexually transmitted infection
+
+
+subcut
+
+	
+
+subcutaneous
+
+
+SVT
+
+	
+
+supraventricular tachycardia
+
+
+sym or Sx
+
+	
+
+symptoms
+
+
+T
+
+	
+
+temperature
+
+
+tab
+
+	
+
+tablet
+
+
+TB
+
+	
+
+tuberculosis
+
+
+TBA
+
+	
+
+to be admitted, to be announced
+
+
+tech
+
+	
+
+technician, technologist
+
+
+TIA
+
+	
+
+transient ischemic attack
+
+
+tid/t.i.d./TID
+
+	
+
+three times a day
+
+
+Tx
+
+	
+
+treatment
+
+
+UA
+
+	
+
+urinalysis
+
+
+UE
+
+	
+
+upper extremity
+
+
+URI
+
+	
+
+upper respiratory infection
+
+
+UTI
+
+	
+
+urinary tract infection
+
+
+VD
+
+	
+
+venereal disease
+
+
+VF/V-fib
+
+	
+
+ventricular fibrillation
+
+
+VRE
+
+	
+
+vancomycin-resistant enterococcus
+
+
+VS
+
+	
+
+vital signs
+
+
+VT/V tach
+
+	
+
+ventricular tachycardia
+
+
+W/
+
+	
+
+with
+
+
+WBC
+
+	
+
+white blood cell
+
+
+WMD
+
+	
+
+weapon of mass destruction
+
+
+WNL
+
+	
+
+within normal limits
+
+
+W/O
+
+	
+
+without
+
+
+wt
+
+	
+
+weight
+
+
+x
+
+	
+
+except
+
+
+yo; y/o
+
+	
+
+year old
+
+
+* Abbreviations are sometimes written with periods (for example, abd. and a.c.), and different capitalization might be used that may convey a different meaning. This table does not include all possible meanings. If you are uncertain, always ask the person using the abbreviation.
+
+© Jones & Bartlett Learning.
+
+Street Smarts
+
+When transferring a patient from another health care facility, there may be terms or abbreviations you do not understand on the transfer paperwork. Take a moment to ask the meaning of these terms so you can fully understand the patient’s condition. Never repeat abbreviations that you are unfamiliar with in your own documentation or written communications as the chance of miscommunication is high.
+
+YOU are the Provider SUMMARY
+
+What can you determine about the patient’s medical history based on the abbreviations in the record?
+
+You can determine that the patient has a significant past medical history. The record indicates the patient has had an abdominal aortic aneurysm, hypertension, congestive heart failure, acute myocardial infarction (heart attack), gastroesophageal reflux disease, and type 1 diabetes.
+
+How could a misunderstanding of the medical terminology or abbreviations affect patient care?
+
+When providing a verbal report to the hospital, it is important to be as succinct as possible. Using abbreviations may help you deliver the most information in the minimum amount of time. Time in an emergency can be critical, so providing a concise report of essential information may be valuable; however, conciseness should never come at the expense of clarity. There is no savings in a report that uses abbreviations but requires clarification or, worse, is misunderstood by a receiving provider.
+
+What other abbreviations could have been used in this report?
+
+You could use abbreviations when reporting most of the past medical history, but ensure that the abbreviations you use do not adversely affect the ability of other providers to understand them. Appropriate abbreviations that could have been used for this report include AAA, CHF, AMI, and GERD. Abbreviations are useful in written and verbal reports. Also, LPM could be used in place of L/min when documenting oxygen flow.
+
+What do the abbreviations in this portion of the report mean?
+
+The abbreviations in this report include EMT for Emergency Medical Technician, AO meaning “alert and oriented,” and CC meaning chief complaint. The abbreviation yo is used for years old.
+
+What other medical terms or parts, such as prefixes, were used in this case?
+
+Word roots in this case include “gastro” (stomach) and “entero” (intestine), which are combined with the suffix “itis” (inflammation) in the word gastroenteritis. Additionally, “cardio” (heart) and “vas” (blood vessel) are word roots in the word cardiovascular. Some of the prefixes used in this case included “hyper” (high) in the word hypertension relating to the blood pressure, “peri” (around) in the word periumbilical related to the pain around the patient’s umbilicus, and “epi” (above or over) in the word epigastric related to pain above the stomach. The directional term “superior” (above) and the directional term “supine” (lying flat on back) were also used in this case.
+
+Description
+
+Dispatched for a female patient c/o constipation and abdominal pain.
+
+Chief Complaint: Abdominal pain
+
+History: Patient states the pain began suddenly approximately 20 minutes ago. Her medical history is significant for AAA, HTN, CHF, AMI in 2010, GERD, and type 1 diabetes. Patient denies chest pain, shortness of breath, nausea or vomiting, and any other symptoms. She further denies radiating and referred pain.
+
+Assessment: On arrival at the scene, found the patient, a 79-year-old female, lying on her side in bed with her knees drawn up into her abdomen. She was conscious and alert; her airway was patent, and breathing adequate. Skin was pale and wet. She reports pain is 8 on scale of 1 to 10. She denies symptoms of gastroenteritis.
+
+Treatment (Rx): Applied oxygen at 12 L/min via nonrebreathing mask and obtained vital signs. Further assessment of patient’s abdomen revealed an anterior, periumbilical pulsating mass; it was point tender to palpation of the RUQ.
+
+Transport: Patient was placed onto the stretcher in a position of comfort, loaded into the ambulance, and transported to the hospital. En route, continued to monitor patient’s condition, which remained unchanged. Vital signs reassessed and noted above.
+
+Reassessment: Shortly before arrival at the hospital, reassessment of the patient revealed that her vital signs were not stable and that her pain persisted. Transferred care of patient to receiving hospital without incident and gave verbal report to charge nurse. Departed the hospital and returned to service.
+
+**End of report**
+
+Prep Kit
+
+Ready for Review
+
+Knowledge of medical terminology is essential for health care team members to effectively communicate and document calls.
+Understanding how terms are formed, and the definitions for the various parts of a medical term, will help you determine the meaning of an unknown term.
+Parts that can make up a word include the word root, prefix, suffix, and combining vowels. Not every part is included in every word. Each part can significantly change the meaning of a word.
+The word root is the stem of the word and conveys the core meaning. It frequently indicates a body part. Most terms have at least one word root.
+A prefix and/or suffix can be added to the word root to create a term. Changing the prefix or suffix will change the meaning of the term.
+A prefix is the part of a term that appears at the beginning of a word. It generally describes location and intensity.
+A suffix is placed at the end of a word to change the original meaning. In medical terminology, a suffix usually indicates a procedure, condition, disease, or part of speech.
+A combining vowel is the part of a term that connects a word root to a suffix or other word root to make it easier to pronounce.
+To make some terms plural, an s is added to the term. Other terms use other plural forms.
+Prefixes can also indicate numbers, colors, or direction.
+Directional terms indicate distance and direction from the midline. These include right, left, superior, inferior, lateral, medial, proximal, distal, superficial, deep, ventral, dorsal, palmar, plantar, and apex.
+Terms related to movement include flexion, extension, adduction, and abduction.
+Anatomic position refers to the position of the body—for example, the position the patient is in when you arrive on scene. Anatomic positions include prone, supine, and Fowler.
+Abbreviations and symbols are used as shorthand to communicate and document in a concise manner. To avoid potentially dangerous misinterpretation of your documentation, be sure to use only abbreviations that are commonly understood; avoid using abbreviations that are not recommended.
+
+Vital Vocabulary
+
+abduction Motion of a limb away from the midline.
+
+adduction Motion of a limb toward the midline.
+
+anterior The front surface of the body; the side facing you in the standard anatomic position.
+
+apex (plural apices) The pointed extremity of a conical structure.
+
+bilateral A body part or condition that appears on both sides of the midline.
+
+combining vowel The vowel used to combine two word roots or a word root and suffix.
+
+deep Farther inside the body and away from the skin.
+
+distal Farther from the trunk or nearer to the free end of the extremity.
+
+dorsal The posterior surface of the body, including the back of the hand.
+
+extension The straightening of a joint.
+
+flexion The bending of a joint.
+
+Fowler position An inclined position in which the head of the bed is raised.
+
+inferior Below a body part or nearer to the feet.
+
+lateral Parts of the body that lie farther from the midline; also called outer structures.
+
+medial Parts of the body that lie closer to the midline; also called inner structures.
+
+palmar The forward-facing part of the hand in the anatomic position.
+
+plantar The bottom surface of the foot.
+
+posterior The back surface of the body; the side away from you in the standard anatomic position.
+
+prefix Part of a term that appears before a word root, changing the meaning of the term.
+
+prone Lying face down.
+
+proximal Closer to the trunk.
+
+quadrants Describes the sections of the abdominal cavity, in which two imaginary lines intersect at the umbilicus, dividing the abdomen into four equal areas.
+
+suffix The part of a term that comes after the word root, at the end of the term.
+
+superficial Closer to or on the skin.
+
+superior Above a body part or nearer to the head.
+
+supine Lying face up.
+
+ventral The anterior surface of the body.
+
+word root The main part of a term that contains the primary meaning.
+
+References
+
+1.
+Cimino JJ, Clayton PD, Hripcsak G, Johnson SB. Knowledge-based approaches to the maintenance of a large controlled medical terminology. J Am Med Inform Assoc. 1994;1(1):35-50.
+
+2.
+Hamiel U, Hecht I, Nemet A, et al. Frequency, comprehension and attitudes of physicians towards abbreviations in the medical record. Postgrad Med J. 2018;94(1111):254-258.
+
+3.
+Joint Commission International. Use of codes, symbols, and abbreviations. https://www.jointcommissioninternational.org/standards/hospital-standards-communication-center/use-of-codes-symbols-and-abbreviations. Accessed February 27, 2020.
+
+4.
+Schultz CH, Koenig KL, Whiteside M, Murray R; National Standardized All-Hazard Disaster Core Competencies Task Force. Development of national standardized all-hazard disaster core competencies for acute care physicians, nurses, and EMS professionals. Ann Emerg Med. 2012;59(3):196-208.e1.
+
+5.
+Taber’s Online. Medical abbreviations. https://www.tabers.com/tabersonline/.//view/Tabers-Dictionary/767492/all/Medical_Abbreviations?refer=true. Accessed February 27, 2020.
+
+6.
+Tariq RA, Sharma S. Inappropriate medical abbreviations. NCBI website (StatPearls). http://www.ncbi.nlm.nih.gov/books/NBK519006/. Updated June 24, 2019. Accessed February 27, 2020.
+
+7.
+Thompson CL, Pledger LM. Doctor–patient communication: is patient knowledge of medical terminology improving? Health Commun. 1993;5(2):89-97.

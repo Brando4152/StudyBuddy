@@ -1,0 +1,391 @@
+Chest Injuries
+
+NATIONAL EMS EDUCATION STANDARD COMPETENCIES
+
+Trauma
+
+Applies fundamental knowledge to provide basic emergency care and transportation based on assessment findings for an acutely injured patient.
+
+Chest Trauma
+
+Recognition and management of
+
+Blunt versus penetrating mechanisms (pp 1095–1097, 1102–1110)
+Open chest wound (pp 1095–1096)
+Impaled object (pp 1095–1096)
+
+Pathophysiology, assessment, and management of
+
+Blunt versus penetrating mechanisms (pp 1095–1102)
+Hemothorax (pp 1097–1102, 1105)
+Pneumothorax (pp 1102–1105)
+Open (pp 1102–1104)
+Simple (p 1104)
+Tension (pp 1104–1105)
+Cardiac tamponade (pp 1105–1107)
+Rib fractures (p 1107)
+Flail chest (pp 1107–1108)
+Commotio cordis (p 1109)
+
+KNOWLEDGE OBJECTIVES
+
+Explain the mechanics of ventilation in relation to chest injuries. (pp 1094–1095)
+Describe the differences between an open and closed chest injury. (pp 1095–1096)
+Recognize the signs of chest injury. (pp 1096–1097)
+Describe the management of a patient with a suspected chest injury, including pneumothorax, hemothorax, cardiac tamponade, rib fractures, flail chest, pulmonary contusion, traumatic asphyxia, blunt myocardial injury, commotio cordis, and laceration of the great vessels. (pp 1102–1110)
+Recognize the complications that can accompany chest injuries. (pp 1102–1110)
+Explain the complications of a patient with an open pneumothorax (sucking chest wound). (pp 1102–1104)
+Differentiate between a pneumothorax (open, simple, and tension) and a hemothorax. (pp 1102–1105)
+Describe the complications of cardiac tamponade. (pp 1105–1107)
+Describe the complications of rib fractures. (p 1107)
+Describe the complications of a patient with a flail chest. (pp 1107–1108)
+
+SKILLS OBJECTIVES
+
+Describe the steps to take in the assessment of a patient with a suspected chest injury. (pp 1097–1102)
+Demonstrate the management of a patient with a sucking chest wound. (pp 1103–1104)
+
+Introduction
+
+EMTs commonly encounter chest injuries. According to the Centers for Disease Control and Prevention (CDC), chest trauma causes more than 1.2 million emergency department (ED) visits in the United States annually. Given the location of the heart, lungs, and great blood vessels within the chest cavity, potentially serious injuries may occur. Chest injuries may be the result of blunt trauma, penetrating trauma, or both. Blunt trauma may occur from motor vehicle crashes or falls. Penetrating trauma may be due to shootings, stabbings, or other mechanisms, such as industrial or construction incidents.
+
+Any injury that interferes with breathing must be treated without delay to minimize or prevent permanent damage to tissues that depend on a continuous supply of oxygen. Another major problem with chest injuries may be internal bleeding. Blood from lacerations of the thoracic organs or major blood vessels can collect in the chest cavity, compressing the lungs or heart. This may also occur when air collects in the chest and prevents the lungs from expanding. Your ability to act quickly to care for patients with these injuries can make the difference between a successful outcome and death.
+
+This chapter begins with a review of the anatomy of the chest and the physiology of respiration. It then describes the common signs and symptoms of chest injuries and the proper emergency medical treatment for specific injuries.
+
+Mechanics of Ventilation
+
+When you inhale, the intercostal muscles between the ribs contract, elevating and expanding the rib cage. At the same time, the diaphragm contracts or flattens, increasing the inferior-superior diameter of the chest. The intrathoracic pressure inside the chest decreases, creating a negative pressure differential. Air then enters the lungs through the nose and mouth, which is the path of least resistance from the ambient air space to the upper and lower airway. When you exhale, the intercostal muscles and diaphragm relax, and the tissues move back to their normal positions, forcing the air out, referred to as exhalation (FIGURE 30-3). In a normal respiratory system, relaxation of the thoracic muscles and the diaphragm is a relatively passive function. When you are assessing the patient, you should be able to recognize when there is an increase in the work of breathing and equate that with respiratory distress.
+
+FIGURE 30-3 The mechanics of inhalation (A) and exhalation (B).
+
+A, B: © Jones & Bartlett Learning.
+
+Description
+
+Note that the nerves supplying the diaphragm (the phrenic nerves) exit the spinal cord at C3, C4, and C5. Refer to Chapter 6, The Human Body, for a review of the spinal column. A patient whose spinal cord is injured below the C5 level may lose the power to move the intercostal muscles, but the diaphragm should still be able to contract. The patient will still be able to breathe because the phrenic nerves remain intact, but the injury may cause belly breathing. Patients with spinal cord injuries at C3 or above can lose their ability to breathe entirely (FIGURE 30-4).
+
+FIGURE 30-4 A patient who sustains a spinal cord injury below the level of C5 and is paralyzed can still breathe spontaneously because the phrenic nerves, which cause the diaphragm to contract, originate at the C3, C4, and C5 levels.
+
+© Jones & Bartlett Learning.
+
+Description
+
+Tidal volume is the amount of air moved into or out of the lungs during a single breath (discussed further in Chapter 11, Airway Management). The average tidal volume is approximately 500 mL. If you multiply this amount of air by the number of breaths/min, the result is called the minute ventilation or minute volume. Changing either of these numbers (increasing or decreasing the rate or volume) affects the amount of air moving through the system. For example, if you ventilate a patient with 500 mL at the normal rate of 12 breaths/min, then the minute volume is 6,000 mL (6 L). If you increase the ventilation rate by four extra breaths per minute, then the minute volume increases to 8,000 mL (8 L). Conversely, if the amount of tidal volume decreases, then the minute volume will drop.
+
+This information is important because if the patient is only able to inhale small amounts of air (in the case of a chest injury), the patient will need to exceed the normal respiratory rate of 12 to 20 breaths/min to make up the difference in the minute volume. Remember that the average bag-mask device consists of a self-inflating bag that contains 1,000 to 1,500 mL of air. This device can quickly overinflate the lungs, causing gastric distention, and impair the function of the lungs. Overventilation can also increase intrathoracic pressure (pressure inside the chest), reducing venous return to the chest and secondarily reducing cardiac output. It can also potentially worsen chest injuries such as pneumothorax. In addition, there is the risk of causing acid–base imbalance by blowing off too much carbon dioxide if the rate of artificial ventilation is too high.
+
+Injuries of the Chest
+
+Recall the discussion of kinematics in Chapter 25, Trauma Overview. There are two basic types of chest injuries: open and closed. As the name implies, a closed chest injury is one in which the skin is not broken. This type of injury is generally caused by blunt trauma, such as when a person strikes a steering wheel or an airbag in a motor vehicle crash, is struck by a falling object, or is struck in the chest by some object during a fight (FIGURE 30-5). These types of injuries often cause significant contusions in both the cardiac muscle (cardiac contusion) and the lung tissue (pulmonary contusion), thus impairing the function of those organs.
+
+FIGURE 30-5 Closed chest injuries usually result from blunt trauma, such as when a patient strikes the steering wheel or an airbag in a motor vehicle crash, or is struck by a falling object. A closed chest injury can occur even when a seat belt is worn.
+
+Courtesy of ED, Royal North Shore Hospital/NSW Institute of Trauma & Injury.
+
+If the heart is damaged in this manner, it may not be able to refill with blood or blood may not be pumped with enough force out of the heart, creating a form of inadequate tissue oxygenation called cardiogenic shock. Any bruising of the lung tissue may result in the affected alveoli not functioning. This impairment can cause a decrease in available oxygen (hypoxia) and an increase in carbon dioxide in the blood (hypercarbia). Rib fractures create sharp broken bone ends that can lacerate lung tissue and cause further vessel damage with every movement of the chest wall. This type of bleeding can be hidden from external view and rapidly lead to hypovolemic shock.
+
+An open chest injury is generally caused by penetrating trauma. Some objects, such as a knife, a bullet, a piece of metal, or the broken end of a fractured rib, penetrate the chest wall itself (FIGURE 30-6). The damage occurring from this type of trauma typically is instant. However, the symptoms of these injuries may take time to develop as the damaged vessels continue to bleed or the lung collapses from a puncture that results in an expanding pneumothorax. Occasionally, the object that penetrates and creates an open chest injury remains in place. This is referred to as an impaled object. When you have a patient with an impaled object, do not attempt to move or remove the object because it may be occluding the hole in the vessel that has been punctured. Removing the object can lead to severe 
+bleeding. Another reason not to remove the impaled object from the chest is that the objects that cause tissue damage on entry will likely cause damage on removal, resulting in further injury. The removal is best left for the surgeon. Any alteration from this standard should come directly from online medical control.
+
+FIGURE 30-6 Open chest injuries can occur when an external object or the broken end of a fractured rib penetrates the chest wall.
+
+© Jones & Bartlett Learning.
+
+In blunt trauma, a blow to the chest may fracture the ribs, the sternum, or whole areas of the chest wall, bruise the lungs and the heart, and even damage the aorta. Almost one-third of people who are killed immediately in car crashes die as a result of traumatic rupture of the aorta when it is torn from its attachment to the chest cavity. Although the skin and chest wall are not penetrated in a closed injury, broken ribs may lacerate the contents of the chest. Damage to the chest wall structures may impair patients’ ability to ventilate on their own.
+
+YOU are the Provider
+
+You arrive at the scene and ensure it is safe. You are directed to the patient by a coworker. The patient, a 19-year-old man, was struck in the left side of the chest by a piece of lumber that was thrown from a piece of equipment operated by a coworker. You find the patient sitting on the ground; he is conscious and alert, but restless and is experiencing respiratory distress. He tells you that it hurts to take a breath.
+
+Recording Time: 0 Minutes
+
+
+Appearance
+
+	
+
+Restless; obvious respiratory distress
+
+
+Level of consciousness
+
+	
+
+Conscious and alert, but restless
+
+
+Airway
+
+	
+
+Open; clear of secretions and foreign bodies
+
+
+Breathing
+
+	
+
+Increased rate; labored
+
+
+Circulation
+
+	
+
+Radial pulses strong and rapid; skin is pink and moist; no obvious external bleeding
+
+Your partner applies high-flow oxygen via nonrebreathing mask as you perform a secondary assessment. The patient denies any other injuries, and coworkers confirm that he did not lose consciousness.
+
+How should you proceed with your secondary assessment?
+
+Street Smarts
+
+If the patient’s oxygen saturation was normal initially and begins to drop rapidly, suspect tension pneumothorax and immediately communicate your suspicions to the team. This life threat must be treated rapidly by a paramedic or physician. Rapid transport or intercept with an advanced life support (ALS) unit is essential.
+
+Signs and Symptoms of Chest Injury
+
+Important signs and symptoms of chest injury include the following:
+
+Pain at the site of injury
+Pain localized at the site of injury that is aggravated by or increased with breathing
+Bruising to the chest wall
+Crepitus (the sensation felt when broken bone ends grind together) with palpation of the chest
+Any penetrating injury to the chest
+Dyspnea (difficulty breathing, shortness of breath)
+Hemoptysis (coughing up blood)
+Failure of one or both sides of the chest to expand normally with inspiration
+Rapid, weak pulse and low blood pressure
+Cyanosis around the lips or fingernails
+Diminished breath sounds on one side
+Low oxygen saturation
+
+After a chest injury, any change in normal breathing is a particularly important sign. A healthy, uninjured adult usually breathes at a rate from 12 to 20 breaths/min without difficulty and without pain. The chest should rise and fall in a symmetric pattern with each breath. Respirations of fewer than 10 breaths/min or of more than 20 breaths/min may indicate inadequate breathing. Patients with chest injuries often have tachypnea (rapid respirations) and shallow respirations because it hurts to take a deep breath. Shallow breathing or chest wall trauma may interfere with the actual ability to move air. Check the respiratory rate and see if there is actual air movement from the mouth and/or nose. This is best accomplished through visualizing the chest wall for rise and fall.
+
+As with any other injury, pain and tenderness are common at the point of impact as a result of a bruise or fracture. The normal process of breathing usually aggravates pain. Irritation or damage to the pleural surfaces causes a characteristic sharp or sticking pain with each breath when these normally smooth surfaces slide on one another. This sharp pain is called pleuritic pain and is typical of chest injuries.
+
+In an injured patient, dyspnea, or difficulty breathing, has many causes, including airway obstruction, damage to the chest wall, poor chest expansion because of the loss of normal control of breathing, or lung compression because of accumulated blood or air in the chest cavity.
+
+Hemoptysis, the spitting or coughing up of blood, usually indicates that the lung itself or the air passages have been damaged. With a laceration of the lung tissue, blood can enter the bronchial passages and is coughed up as the patient tries to clear the airway.
+
+A rapid, weak pulse and low blood pressure are the principal signs of hypovolemic shock, which can result from extensive bleeding from lacerated structures within the chest cavity. Shock following a chest injury may also result from insufficient oxygenation of the blood by the poorly functioning lungs, from an increase in intrathoracic pressure from air or blood in the chest, or from direct injury to the heart itself.
+
+Cyanosis in a patient with a chest injury is a sign of inadequate respiration. The classic blue or ashen gray appearance around the lips and fingernails indicates that blood is not being oxygenated sufficiently. Patients with cyanosis are unable to provide a sufficient supply of oxygen to the blood through the lungs and require immediate ventilation and oxygenation.
+
+Many of these signs and symptoms occur simultaneously. When any one of these develops as a result of a chest injury, the patient requires prompt hospital care.
+
+Complications and Management of Chest Injuries
+PPE in Chest Injuries
+
+Movement of air out of an open chest wound can aerosolize droplets from the lung. If the patient is at risk for a communicable respiratory virus, extra PPE precautions are needed. When treating these patients, providers should wear an N95 mask, eye protection including goggles or face shield, a gown, and gloves. The unit needs to be thoroughly decontaminated after these calls if there is any ongoing suspicion of COVID-19 or other respiratory virus in the commmunity.
+
+Pneumothorax
+
+In any chest injury, damage to the heart, lungs, great vessels, and other organs in the chest can be complicated by the accumulation of air in the pleural space. This is a dangerous condition called a pneumothorax (commonly called a collapsed lung). In this condition, air enters through a hole in the chest wall or the surface of the lung as the patient attempts to breathe, causing the lung on that side to collapse (FIGURE 30-8). As a result, any blood that passes through the collapsed portion of the lung is not oxygenated, and hypoxia can develop. If the lung is collapsed past 30% to 40%, you may hear diminished breath sounds on that side of the chest. Absent breath sounds are a significant finding in chest trauma and may indicate the development of a tension pneumothorax, discussed later. Depending on the size of the hole and the rate at which air fills the cavity, the lung may collapse in a few seconds or a few hours. In the uncommon situation when the hole is in the chest wall, you may hear a sucking sound as the patient inhales and the sound of rushing air as he or she exhales. For this reason, an open or penetrating wound to the chest wall is often called an open pneumothorax or a sucking chest wound (FIGURE 30-9).
+
+FIGURE 30-8 Pneumothorax occurs when air leaks into the space between the pleural surfaces from an opening in the chest wall or the surface of the lung. Air in the pleural space causes the lung to collapse.
+
+© Jones & Bartlett Learning.
+
+Description
+
+FIGURE 30-9 With a sucking chest wound, air passes from the outside into the pleural space and back out with each breath, creating a sucking sound.
+
+© Jones & Bartlett Learning.
+
+Description
+
+This type of injury is a true emergency requiring immediate emergency medical care and transport. Initial emergency care, after clearing and maintaining the airway and then providing oxygen, is to rapidly seal the open wound with a vented chest seal or semiocclusive dressing. The purpose of the dressing is to seal the wound and prevent air from being sucked into the pleural space through the wound. Vented chest seals are designed to allow air to escape through the dressing but not be sucked back in, thus preventing the development of a pneumothorax. If a vented chest seal is not available, an occlusive dressing can be used. Vented chest seal dressings contain a one-way valve, called a flutter valve, that allows air to leave the chest cavity but not return (FIGURE 30-10). Follow local protocol and the manufacturer’s guidelines if you use such a dressing. An occlusive dressing without a flutter valve may be taped to the patient on three sides of the dressing, allowing air to leak from the fourth side (FIGURE 30-11). Regardless of which type of dressing you carry, use a dressing that is large enough so that it is not pulled or sucked into the chest cavity.
+
+FIGURE 30-10 A commercial occlusive dressing may be used to seal all four sides of a sucking chest wound. A. An Asherman Chest Seal, which is vented. B. A HALO Chest Seal, which is unvented.
+
+A, B: © Jones & Bartlett Learning.
+
+Description
+
+FIGURE 30-11 An improvised vented occlusive dressing seals three sides of a sucking chest wound, with the fourth left open to allow air to escape.
+
+© Jones & Bartlett Learning.
+
+Description
+
+Careful observation is required after placing an occlusive dressing. The occlusive seal or a clot in the injury may allow a tension pneumothorax to develop. If signs of a tension pneumothorax develop, it is suggested that the occlusive dressing be partially removed to allow air to escape and to then be resecured. You may hear a sudden release of air pressure when you remove one side of the dressing. This situation can develop even after a flutter valve has been applied.
+
+Words of Wisdom
+
+When a vented chest seal is not available, plastic wrap, foil, or petrolatum gauze can be used for the semiocclusive dressing. If the wound is very large and no suitable material is available, a defibrillation pad sealed on three sides can work as an occlusive dressing. When you use an occlusive dressing to seal an open chest wound, record the type of material used and any changes noted afterward: skin color, vital signs, breath sounds, and particularly the patient’s level of anxiety.
+
+Simple Pneumothorax
+
+Any pneumothorax that does not result in major changes in the patient’s cardiac physiology is referred to as a simple pneumothorax. These are commonly the result of blunt trauma that results in fractured ribs. As in the spontaneous pneumothorax, the simple pneumothorax is often difficult to diagnose. The lung has to collapse significantly before the effects will be heard as decreased breath sounds. The more common findings are similar to those of other types of pneumothoraces: pleuritic chest pain; dyspnea or increased work of breathing exhibited as increased rate; tachypnea and accessory muscle use; and decreasing oxygen saturation on the pulse oximeter. Another sign of pneumothorax can be a crackling sensation felt on palpation of the skin (called subcutaneous emphysema), which indicates that air escaping from a lacerated lung is leaking into the tissues of the chest wall. Late findings can be decreased breath sounds on the injured side as well as lethargy and cyanosis. Be vigilant because the simple pneumothorax can often worsen or deteriorate into a tension pneumothorax or develop complications such as bleeding or hemothorax. The treatment for a simple pneumothorax is much like any treatment for respiratory compromise; provide a high concentration of oxygen. Monitor oximeter readings and breath sounds, and treat underlying causes of the injury. As in all pneumothorax treatment, adding positive-pressure ventilation may cause the pathology to advance rapidly and possibly cause a tension pneumothorax to develop. However, you should not withhold positive-pressure ventilation if the patient needs the support. Simply be aware of the risk, and plan on how to resolve complications. Most patients with this problem require ALS intervention, so call for it early or transport rapidly to the nearest hospital or trauma center, depending on which is the fastest way to get your patient to a higher level of care.
+
+Tension Pneumothorax
+
+A potential complication that may develop following chest injuries with pneumothorax is a tension pneumothorax (FIGURE 30-12). This can occur when there is significant ongoing air accumulation in the pleural space. This air gradually increases the pressure in the chest, first causing the complete collapse of the affected lung and then pushing the mediastinum (the central part of the chest containing the heart and great vessels) into the opposite pleural cavity. This prevents blood from returning through the venae cavae to the heart, decreasing cardiac output, causing shock, and ultimately leading to death.
+
+FIGURE 30-12 A tension pneumothorax can develop if a penetrating chest wound is bandaged tightly and air from a damaged lung cannot escape. The air then accumulates in the pleural space, eventually causing compression of the heart and great vessels. If a dressing sealed on four sides with no vent is used, monitor for signs of tension pneumothorax developing and prepare to vent one side of the dressing.
+
+© Jones & Bartlett Learning.
+
+Description
+
+Tension pneumothorax occurs more commonly as a result of closed, blunt injury to the chest in which a fractured rib lacerates a lung or bronchus. Only rarely does a tension pneumothorax arise spontaneously.
+
+Words of Wisdom
+
+The conscious, spontaneously breathing patient in whom tension pneumothorax is developing may exhibit a slower onset of signs and symptoms of tension pneumothorax. In this patient, complaints of chest pain, increasing dyspnea, and dropping oxygen saturation levels, despite administration of oxygen, may be noted before the blood pressure drops.
+
+A patient with a tension pneumothorax will have chest pain, tachycardia, marked respiratory distress, low or rapidly dropping oxygen saturation, and absent or severely decreased lung sounds on the affected side, with signs of shock such as hypotension or altered mental status. The patient may also exhibit jugular vein distention, cyanosis, or tracheal deviation, but these signs are not always present. Jugular vein distention is best assessed for with the patient sitting at a 45° angle. Tracheal deviation, if seen, is a late and grave finding and is a sign that the patient requires immediate intervention.
+
+Relieving a tension pneumothorax that is the result of blunt trauma is often done by inserting a needle through the rib cage into the pleural space, called a needle thoracotomy; however, this procedure typically is performed by ALS personnel or ED staff, depending on local protocols. A tension pneumothorax is a life-threatening condition. Be prepared to support ventilation with high-flow oxygen, and request ALS support or transport immediately to the closest hospital.
+
+Hemothorax
+
+In blunt and penetrating chest injuries, blood can collect in the pleural space from bleeding around the rib cage or from a lung or great vessel. This condition is called a hemothorax (FIGURE 30-13). Suspect a hemothorax if the patient has signs and symptoms of shock without any obvious external bleeding or apparent reason for the shock state, or decreased breath sounds on the affected side, an indication that the lung is being compressed by the blood in the cavity. Because the bleeding is typically caused by severe damage within the chest cavity, there is virtually no way to control the bleeding in the prehospital setting. The only person who can treat this condition is often a surgeon. The presence of air and blood in the pleural space is known as a hemopneumothorax. Again, because the injury has occurred within the walls of the chest, the treatment involves providing rapid transport to the nearest facility capable of inserting a chest tube and potentially performing surgery.
+
+FIGURE 30-13 A. A hemothorax is a collection of blood in the pleural space produced by bleeding within the chest. B. When both blood and air are present, the condition is a hemopneumothorax.
+
+A, B: © Jones & Bartlett Learning.
+
+Description
+Cardiac Tamponade
+
+Cardiac tamponade (pericardial tamponade) occurs when the pericardial sac, the space between the protective membrane around the heart (pericardium) and the heart, fills with blood or fluid, perhaps from a ruptured, torn, or lacerated coronary artery or vein (FIGURE 30-14). The pericardial sac can also fill with fluid as a result of cancer or an autoimmune disease such as lupus. As the amount of blood or fluid increases, the heart is less able to fill with blood during each relaxation phase. As a result, the heart cannot pump an adequate amount of blood and the patient experiences a decrease in systemic blood flow, or cardiac output. The signs of this condition are often subtle until the situation is dire. The signs and symptoms, referred to as the Beck triad, include distended or engorged jugular veins seen on both sides of the trachea, a narrowing pulse pressure (the difference between the systolic and diastolic blood pressure numbers), and muffled heart sounds. Because the heart cannot pump sufficiently, the jugular veins fill with blood and, thus, blood backs up. The narrowing pulse pressure occurs as the diastolic pressure increases but the systolic pressure cannot, because the heart cannot stretch to contract harder. An associated and more commonly noticed sign is a decrease in mental status as blood flow decreases to the brain. The heart muscle is unique in that it needs to be stretched to create a good contraction to pump blood out of the ventricles. This mechanism can fail because of tamponade and can be directly related to a decrease in blood returning to the heart.
+
+FIGURE 30-14 Cardiac tamponade, also known as pericardial tamponade, is a potentially fatal condition in which fluid or blood builds up within the pericardial sac, causing compression of the heart’s chambers and dramatically impairing its ability to pump blood to the body.
+
+© Jones & Bartlett Learning.
+
+YOU are the Provider
+
+The patient is placed onto the stretcher and loaded into the ambulance. While continuing to provide high-flow oxygen via nonrebreathing mask, you reassess his condition and vital signs shortly before departing the scene.
+
+Recording Time: 10 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious, but confused and restless
+
+
+Respirations
+
+	
+
+28 breaths/min; labored and shallow
+
+
+Pulse
+
+	
+
+124 beats/min; weak at the radial artery
+
+
+Skin
+
+	
+
+Cool, clammy, and pale; cyanosis around the mouth
+
+
+Blood pressure
+
+	
+
+104/58 mm Hg
+
+
+SpO2
+
+	
+
+88% (on oxygen)
+
+Breath sounds are now inaudible on the entire left side of his chest, and you note that cyanosis is developing around his mouth. His jugular veins appear somewhat distended, and his trachea is midline. The closest appropriate facility is about 10 minutes away, so you instruct your partner to begin transport at once.
+
+What is most likely happening to your patient?
+Should you adjust your current treatment? If so, how?
+
+Treatment for this condition involves recognition and supportive care. Oxygen should never be withheld from a patient who needs it; provide positive-pressure ventilation to any patient who is hypoventilating or apneic. Rapidly transport the patient to a facility that is capable of intervention.
+
+Words of Wisdom
+
+In a trauma situation, even a small amount of fluid or blood in the pericardial sac is enough to cause fatal pericardial tamponade. Occasionally, fluid in surprisingly large amounts may collect slowly in the pericardial sac as a result of chronic medical conditions, such as cancers and autoimmune diseases or due to infection. Fluid that builds up over time is tolerated much better than fluid from injury that accumulates rapidly within the pericardial sac.
+
+Rib Fractures
+
+Rib fractures are very common, particularly in older people, whose bones can be more brittle. Because the upper four ribs are well protected by the bony girdle of the clavicle and scapula, a fracture of one of these upper ribs is a sign of a substantial MOI.
+
+Be aware that a fractured rib that penetrates into the pleural space may lacerate the surface of the lung, causing a pneumothorax, a tension pneumothorax, a hemothorax, or a hemopneumothorax.
+
+Patients with one or more cracked ribs will report localized tenderness and pain when breathing. The pain is the result of broken ends of the fracture rubbing against each other with each inspiration and expiration. Patients will tend to avoid taking deep breaths, and their breathing will be rapid and shallow instead. They will often hold the affected portion of the rib cage to minimize the discomfort. Patients with rib fractures should receive supplemental oxygen during assessment and transport if they are experiencing any respiratory distress.
+
+Flail Chest
+
+Ribs may be fractured in more than one place. If two or more adjacent ribs are fractured in two or more places, a segment of chest wall may be detached from the rest of the thoracic cage (FIGURE 30-15). This condition, known as flail chest, can also occur if the sternum is fractured along with several ribs. In what is called paradoxical motion, the detached portion of the chest wall moves opposite of normal: It moves in instead of out during inhalation and out instead of in during exhalation. Breathing with a flail chest can be painful and ineffective, and hypoxemia easily results as air is circulated between the lungs due to the flail segment. A flail segment seriously interferes with the body’s normal mechanics of ventilation and must be treated quickly. Paradoxical motion is a late sign of flail segment; therefore, an absence of paradoxical motion does not mean the patient does not have a flail segment.
+
+FIGURE 30-15 When two or more adjacent ribs are fractured in two or more places, a flail chest results. A flail segment will move paradoxically when the patient breathes.
+
+© Jones & Bartlett Learning.
+
+Description
+
+Treatment of a patient with a flail chest should include maintaining the airway, providing respiratory support if necessary, giving supplemental oxygen, and performing ongoing assessments for possible pneumothorax or other respiratory complications. Treatment may also require positive-pressure ventilation with a bag-mask device. Historically, other treatments have been recommended, including splinting the flail segment; however, these treatments are not evidence-based and should not be used to treat a patient.
+
+Keep in mind that although flail chest itself is a serious condition, it also suggests an injury that was forceful enough to cause other serious internal damage and possible spinal injury.
+
+YOU are the Provider
+
+You promptly call for ALS, but it is 15 minutes away, so you elect to continue treatment and transport. After reassessing the patient’s condition, you call a radio report to the receiving facility.
+
+Recording Time: 15 Minutes
+
+
+Level of consciousness
+
+	
+
+Conscious, but confused and restless
+
+
+Respirations
+
+	
+
+28 breaths/min; labored and shallow
+
+
+Pulse
+
+	
+
+128 beats/min; weak at the radial artery
+
+
+Skin
+
+	
+
+Cool and clammy; cyanosis around the mouth
+
+
+Blood pressure
+
+	
+
+90/60 mm Hg
+
+
+SpO2
+
+	
+
+85% (on oxygen)
+
+You arrive at the hospital and find a physician and nurse waiting for you in the ambulance bay. The patient is quickly taken into a treatment room, where further assessment is performed. After the physician performs a needle decompression, the patient’s condition improves. After returning to service, you follow up with the hospital and learn that the patient had a tension hemopneumothorax which required a chest tube. They report the patient will likely recover after a stay in the intensive care unit.
+
+What is a tension hemopneumothorax?
+Should you attempt to distinguish a tension pneumothorax from a tension hemopneumothorax? Why or why not?
